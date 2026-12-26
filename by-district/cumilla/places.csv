@@ -1,0 +1,402 @@
+﻿source_id,category,name,bn_name,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1,mosque,নূর মানিকচর জামে মসজিদ,নূর মানিকচর জামে মসজিদ,,"নুরমানিকচর, দেবিদ্বার, কুমিল্লা। 'ঢাকা-চট্টগ্রাম মহাসড়ক' এর নূরমানিকচর বাস স্টেশনের আধা কিলোমিটার উত্তরে অবস্থিত",Debidwar,দেবিদ্বার,,,,,source,https://comilla.gov.bd/pages/tourist-spot/নূর-মানিকচর-জামে-মসজিদ-efdb8d-6990be1b35ce18e1c07073f9
+2,other,উটখাড়া মাজার,উটখাড়া মাজার,,দেবিদ্বার সদর থেকে প্রায় ৭ কিলোমিটার পূর্ব দক্ষিণে এবং কুমিল্লা শহর থেকে প্রায় ২৯ কিলোমিটার উত্তর-পশ্চিমে অবস্থিত,Debidwar,দেবিদ্বার,,,,,source,https://comilla.gov.bd/pages/tourist-spot/উটখাড়া-মাজার-61af14-6990be1b35ce18e1c07073e0
+3,heritage_site,অর্জুন তলা মসজিদ,অর্জুন তলা মসজিদ,,বরুড়া অর্জুনতলা,Barura,বরুড়া,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+4,heritage_site,চিতড্ডা মসজিদ,চিতড্ডা মসজিদ,,বরুড়া চিতড্ডা,Barura,বরুড়া,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+5,heritage_site,সিঙ্গাচোঁ ভূঁইয়া বাড়ি জামে মসজিদ,সিঙ্গাচোঁ ভূঁইয়া বাড়ি জামে মসজিদ,,বরুড়া,Barura,বরুড়া,Aganagar,আগানগর,23.420639,91.060417,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+6,mosque,Upazilla Mosque,,,Pourosova,Barura,বরুড়া,,,23.374600,91.051129,coordinates,https://www.openstreetmap.org/node/3738472725
+7,heritage_site,নবাব ফয়জুন্নেসা জমিদার বাড়ি,নবাব ফয়জুন্নেসা জমিদার বাড়ি,,লাকসাম,Laksam,লাকসাম,,,23.229778,91.113556,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+8,heritage_site,প্রখ্যাত সংগীত শিল্পী শচীন দেব বর্মণ-এর বাড়ি,প্রখ্যাত সংগীত শিল্পী শচীন দেব বর্মণ-এর বাড়ি,,কুমিল্লা আদর্শ সদর চর্থা,,,,,23.455972,91.188722,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+9,heritage_site,রাণীর কুঠি,রাণীর কুঠি,,কুমিল্লা আদর্শ সদর,,,,,23.466722,91.179528,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+10,heritage_site,সতের রত্ন মন্দির,সতের রত্ন মন্দির,,কুমিল্লা আদর্শ সদর,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.462250,91.210861,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+11,heritage_site,বড় শরীফপুর মসজিদ,বড় শরীফপুর মসজিদ,,মনোহরগঞ্জ শরীফপুর,Manoharganj,মনোহরগঞ্জ,Baishgaon,বাইশগাঁও,23.158444,91.006333,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+12,buddhist_monastery,শালবন বৌদ্ধ বিহার,শালবন বৌদ্ধ বিহার,,কুমিল্লা শহর হতে প্রায় ৮ কিলোমিটার পশ্চিমে সদর দক্ষিণ উপজেলার কুমিল্লা কোটবাড়ী এলাকায় অবস্থিত,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://comilla.gov.bd/pages/tourist-spot/শালবন-বৌদ্ধ-বিহার-82e13a-6990be1b35ce18e1c07073db
+13,heritage_site,আনন্দ রাজার প্রাসাদ (আনন্দ বিহার),আনন্দ রাজার প্রাসাদ (আনন্দ বিহার),,কুমিল্লা সদর দক্ষিণ বিজয়পুর (সেনানিবাসের অভ্যন্তরে),Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+14,heritage_site,ইটাখোলা (ইটাখোলা মুড়া বিহার ও মন্দির),ইটাখোলা (ইটাখোলা মুড়া বিহার ও মন্দির),,কুমিল্লা সদর দক্ষিণ বিজয়পুর,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+15,heritage_site,উজিরপুর ঢিবি,উজিরপুর ঢিবি,,কুমিল্লা সদর দক্ষিণ,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.428694,91.117222,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+16,heritage_site,কর্ণেলের মুড়া,কর্ণেলের মুড়া,,"কুমিল্লা সদর দক্ষিণ বার পাড়া, বড় ধর্মপুর",Sadar Dakkhin,সদর দক্ষিণ,Baropara,বারপাড়া,23.372000,91.131333,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+17,heritage_site,কুটিলা মুড়া (কুটিলা মুড়া বিহার),কুটিলা মুড়া (কুটিলা মুড়া বিহার),,কুমিল্লা সদর দক্ষিণ বিজয়পুর (সেনানিবাসের অভ্যন্তরে),Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+18,heritage_site,কোটবাড়ী মুড়া,কোটবাড়ী মুড়া,,"কুমিল্লা সদর দক্ষিণ বিজয়পুর, কোটবাড়ী",Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.436778,91.120833,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+19,heritage_site,ঘিলা মুড়া,ঘিলা মুড়া,,কুমিল্লা সদর দক্ষিণ বিজয়পুর,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+20,heritage_site,চন্ডী মুড়া (মন্দির),চন্ডী মুড়া (মন্দির),,কুমিল্লা সদর দক্ষিণ বার পাড়া বড় ধর্মপুর,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+21,heritage_site,চার পত্র মুড়া,চার পত্র মুড়া,,কুমিল্লা সদর দক্ষিণ (সেনানিবাসের অভ্যন্তরে),Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.473750,91.115611,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+22,heritage_site,পাক্কা মুড়া,পাক্কা মুড়া,,"কুমিল্লা সদর দক্ষিণ বিজয়পুর, কোটবাড়ী",Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.420000,91.113833,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+23,heritage_site,বালাগাজীর মুড়া,বালাগাজীর মুড়া,,কুমিল্লা সদর দক্ষিণ বার পাড়া বড় ধর্মপুর,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+24,heritage_site,বৈরাগি মুড়া,বৈরাগি মুড়া,,কুমিল্লা সদর দক্ষিণ বিজয়পুর (সেনানিবাসের অভ্যন্তরে),Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+25,heritage_site,ভোজ রাজার প্রাসাদ (ভোজ বিহার),ভোজ রাজার প্রাসাদ (ভোজ বিহার),,কুমিল্লা সদর দক্ষিণ বিজয়পুর (সেনানিবাসের অভ্যন্তরে),Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.442083,91.131528,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+26,heritage_site,ময়নামতি মাউন্ড - ১,ময়নামতি মাউন্ড - ১,,কুমিল্লা সদর দক্ষিণ (সেনানিবাসের অভ্যন্তরে),Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+27,heritage_site,ময়নামতি মাউন্ড - ১ক,ময়নামতি মাউন্ড - ১ক,,কুমিল্লা সদর দক্ষিণ (সেনানিবাসের অভ্যন্তরে),Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+28,heritage_site,ময়নামতি মাউন্ড - ২ক,ময়নামতি মাউন্ড - ২ক,,কুমিল্লা সদর দক্ষিণ (সেনানিবাসের অভ্যন্তরে),Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+29,heritage_site,ময়নামতি মাউন্ড - ২খ,ময়নামতি মাউন্ড - ২খ,,কুমিল্লা সদর দক্ষিণ (সেনানিবাসের অভ্যন্তরে),Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+30,heritage_site,রূপবান কন্যা মুড়া,রূপবান কন্যা মুড়া,,কুমিল্লা সদর দক্ষিণ,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+31,heritage_site,রূপবান মুড়া (রূপবান মুড়া বিহার ও মন্দির),রূপবান মুড়া (রূপবান মুড়া বিহার ও মন্দির),,কুমিল্লা সদর দক্ষিণ বিজয়পুর,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+32,heritage_site,রূপবানি মুড়া,রূপবানি মুড়া,,কুমিল্লা সদর দক্ষিণ বিজয়পুর,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+33,heritage_site,লতিকোট মুড়া বিহার,লতিকোট মুড়া বিহার,,কুমিল্লা সদর দক্ষিণ,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.438722,91.131528,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+34,heritage_site,শালবন রাজার প্রাসাদ (শালবন বিহার),শালবন রাজার প্রাসাদ (শালবন বিহার),,কুমিল্লা সদর দক্ষিণ বিজয়পুর,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+35,heritage_site,হাতিগাড়া (হাতিগাড়া মুড়া),হাতিগাড়া (হাতিগাড়া মুড়া),,"কুমিল্লা সদর দক্ষিণ বিজয়পুর, কোটবাড়ী",Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.435500,91.117083,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+36,tourist_attraction,বাংলাদেশ পল্লী উন্নয়ন একাডেমী (বার্ড),বাংলাদেশ পল্লী উন্নয়ন একাডেমী (বার্ড),,কুমিল্লা শহর হতে ৮ কিলোমিটার পশ্চিমে সদর দক্ষিণ উপজেলার কুমিল্লা কোটবাড়ী এলাকায় অবস্থিত,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://comilla.gov.bd/pages/tourist-spot/বাংলাদেশ-পল্লী-উন্নয়ন-একাডেমী-বার্ড-7f9532-6990be1b35ce18e1c07073dd
+37,heritage_site,রানী ময়নামতির প্রাসাদ ও মন্দির,রানী ময়নামতির প্রাসাদ ও মন্দির,,বুড়িচং ময়নামতি,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.496361,91.107639,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+38,tourist_attraction,ময়নামতি ওয়ার সিমেট্রি,ময়নামতি ওয়ার সিমেট্রি,,কুমিল্লা শহর হতে প্রায় ৯ কিলোমিটার উত্তর পশ্চিমে বুড়িচং উপজেলার কুমিল্লা ক্যান্টনমেন্ট এলাকায় অবস্থিত,Burichang,বুড়িচং,,,,,source,https://comilla.gov.bd/pages/tourist-spot/ময়নামতি-ওয়ার-সিমেট্রি-bba38f-6990be1b35ce18e1c07073dc
+39,buddhist_monastery,Shalban Buddist Temple,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.425535,91.134511,coordinates,https://www.openstreetmap.org/node/5297458843
+40,church,Our Lady of Fatima Catholic Church,,,,,,,,23.467018,91.181763,coordinates,https://www.openstreetmap.org/node/5755197232
+41,heritage_site,Allahu Square,,,,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.638928,90.930942,coordinates,https://www.openstreetmap.org/node/2887285207
+42,heritage_site,Ananda Vihara,আনন্দ বিহার,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.449252,91.129618,coordinates,https://www.openstreetmap.org/node/7472549285
+43,heritage_site,Bara Keshtola High School Shaheed Minar,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195222,91.045804,coordinates,https://www.openstreetmap.org/way/1097684464
+44,heritage_site,"Beltali Gate, Comilla",,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.426516,91.156285,coordinates,https://www.openstreetmap.org/way/1132359479
+45,heritage_site,Comilla Central Shaheed Minar,কুমিল্লা শহীদ মিনাার,,"Town Hall Road, Comilla",,,,,23.461333,91.181422,coordinates,https://www.openstreetmap.org/node/2573097988
+46,heritage_site,Itakhola Mura,ইটাখোলা মুড়া,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.438879,91.129345,coordinates,https://www.openstreetmap.org/node/7472548987
+47,heritage_site,Kutila Mura,কুটিলা মুড়া,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.457954,91.123392,coordinates,https://www.openstreetmap.org/way/1013952598
+48,heritage_site,Latikot Mura,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.438754,91.131500,coordinates,https://www.openstreetmap.org/node/9354675395
+49,heritage_site,Mozammal Hoque Villa,মোজাম্মেল হক ভিলা,,,Barura,বরুড়া,Galimpur,গালিমপুর,23.300026,91.046275,coordinates,https://www.openstreetmap.org/node/11942904738
+50,heritage_site,Nawab Faizunnesa House,নবাব ফয়জুন্নেছা বাড়ী,,"Laksam College Road, Cumilla",Laksam,লাকসাম,,,23.229800,91.113536,coordinates,https://www.openstreetmap.org/way/404534372
+51,heritage_site,Nazrul Memorial Sculpture,,,,,,,,23.466698,91.182458,coordinates,https://www.openstreetmap.org/node/5755189539
+52,heritage_site,Nobab Bari,,,,Laksam,লাকসাম,,,23.229984,91.113816,coordinates,https://www.openstreetmap.org/node/4068146410
+53,heritage_site,Palace of King Bhoj,ভোজ রাজার বিহার,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.442062,91.131516,coordinates,https://www.openstreetmap.org/node/7472549185
+54,heritage_site,Palace of Queen Mainamati,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.496380,91.107629,coordinates,https://www.openstreetmap.org/way/1013952599
+55,heritage_site,Rupban Mura,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.436399,91.129248,coordinates,https://www.openstreetmap.org/node/7472548888
+56,heritage_site,SAHID MINAR,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.742969,91.002320,coordinates,https://www.openstreetmap.org/node/4604408079
+57,heritage_site,Shaheed Minar,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.416995,91.132460,coordinates,https://www.openstreetmap.org/node/6337105300
+58,heritage_site,shahid miner,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740146,91.001175,coordinates,https://www.openstreetmap.org/node/4449028523
+59,heritage_site,Shalban Bihar,শালবন বিহার,,"কোটবাড়ি, কুমিল্লা",Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.426229,91.137698,coordinates,https://www.openstreetmap.org/node/12187556395
+60,heritage_site,Shalban Vihara,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.425149,91.137497,coordinates,https://www.openstreetmap.org/way/24694184
+61,heritage_site,ইটাখোলা বিহার,ইটাখোলা বিহার,,"কোটবাড়ি, কুমিল্লা",,,,,,,source,https://archaeology.gov.bd/pages/static-pages/6922e0fd933eb65569e29704
+62,heritage_site,কটক বাজার মুক্তিযুদ্ধ স্মৃতি সৌধ,কটক বাজার মুক্তিযুদ্ধ স্মৃতি সৌধ,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.464060,91.249304,coordinates,https://www.openstreetmap.org/node/11167023575
+63,heritage_site,কর্নেল মুড়া,কর্নেল মুড়া,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.439729,91.129208,coordinates,https://www.openstreetmap.org/node/12187556305
+64,heritage_site,গোলচত্বর,গোলচত্বর,,,,,,,23.463139,91.181015,coordinates,https://www.openstreetmap.org/way/1062300427
+65,heritage_site,পাঁচথুবি মন্তের মুড়া (মহন্তের মুড়া),পাঁচথুবি মন্তের মুড়া (মহন্তের মুড়া),,কুমিল্লা সদর,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+66,heritage_site,বড় কামতা মাউন্ড (মহামায়া মাউন্ড),বড় কামতা মাউন্ড (মহামায়া মাউন্ড),,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+67,heritage_site,ময়নামতি মাউন্ড - ১খ,ময়নামতি মাউন্ড - ১খ,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/65bb70db424146eeaa3421c194f3dec9.pdf
+68,heritage_site,যুদ্ধ জয়,যুদ্ধ জয়,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.476708,91.136681,coordinates,https://www.openstreetmap.org/node/5292988703
+69,heritage_site,রূপবানমূড়া,রূপবানমূড়া,,"কোটবাড়ি, কুমিল্লা",,,,,,,source,https://archaeology.gov.bd/pages/static-pages/6922e0fd933eb65569e29704
+70,library,Knowledge library জ্ঞান ভান্ডার লাইব্রেরী,Knowledge library জ্ঞান ভান্ডার লাইব্রেরী,,,Chauddagram,চৌদ্দগ্রাম,,,23.222210,91.313865,coordinates,https://www.openstreetmap.org/way/527233000
+71,library,"জেলা সরকারি গণগ্রন্থাগার, কুমিল্লা","জেলা সরকারি গণগ্রন্থাগার, কুমিল্লা",http://publiclibrary.comilla.gov.bd,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922db9a933eb65569e0b31c
+72,library,বীরচন্দ্র গণপাঠাগার ও নগর মিলনায়তন,বীরচন্দ্র গণপাঠাগার ও নগর মিলনায়তন,,কুমিল্লা শহরের প্রাণকেন্দ্র কান্দিরপাড়ে অবস্থিত,,,,,,,source,https://comilla.gov.bd/pages/tourist-spot/বীরচন্দ্র-গণপাঠাগার-ও-নগর-মিলনায়তন-a31993-6990be1b35ce18e1c07073df
+73,mosque,2no Section Jame Masjid,,,Comilla,,,,,23.451903,91.197499,coordinates,https://www.openstreetmap.org/way/548064459
+74,mosque,4no Section Jame Masjid,,,"Medical-Nurpur Road, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.451953,91.199828,coordinates,https://www.openstreetmap.org/way/547867654
+75,mosque,Abdul Mottaleb Mosque,,,"Sonakanda, Comilla",Meghna,মেঘনা,Barakanda,বড়কান্দা,23.627542,90.658210,coordinates,https://www.openstreetmap.org/node/8115002068
+76,mosque,Adinamura Majar,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.402909,91.116419,coordinates,https://www.openstreetmap.org/node/3894563745
+77,mosque,Adinamura Masjid,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.402962,91.116392,coordinates,https://www.openstreetmap.org/node/3893456368
+78,mosque,Al Baraka Jame Masjid আল বারাকা জামে মসজিদ,Al Baraka Jame Masjid আল বারাকা জামে মসজিদ,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.419469,91.170185,coordinates,https://www.openstreetmap.org/node/5123977907
+79,mosque,Al Madina Jame Masjid,,,Rahimpur,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.641641,90.943481,coordinates,https://www.openstreetmap.org/way/692679357
+80,mosque,Al-Amin Jame Masjid আল-আমিন জামে মসজিদ,Al-Amin Jame Masjid আল-আমিন জামে মসজিদ,,,Daudkandi,দাউদকান্দি,Zinglatoli,জিংলাতলী,23.535193,90.826114,coordinates,https://www.openstreetmap.org/node/5119246580
+81,mosque,Amtoli Shahi Jam E Masjid আমতলীতে শাহী জ্যাম ই মসজিদ,Amtoli Shahi Jam E Masjid আমতলীতে শাহী জ্যাম ই মসজিদ,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479862,91.127890,coordinates,https://www.openstreetmap.org/way/526966520
+82,mosque,Bachair Bazar Jame Masjid,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.180457,91.048309,coordinates,https://www.openstreetmap.org/way/1097714872
+83,mosque,Bachair Mizibari Jame Masjid,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.179832,91.043393,coordinates,https://www.openstreetmap.org/way/1097713719
+84,mosque,Bagichagoan Boro Mosque,,,,,,,,23.462438,91.172883,coordinates,https://www.openstreetmap.org/node/1621004491
+85,mosque,Bagmara Boro Mosjid,,,,Lalmai,লালমাই,,,23.338505,91.146029,coordinates,https://www.openstreetmap.org/node/2813697427
+86,mosque,Baitul Aman Jamee Mosque,,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.265991,91.306137,coordinates,https://www.openstreetmap.org/way/527195018
+87,mosque,Baitul Mamur Jame Mosjid,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.380409,91.237598,coordinates,https://www.openstreetmap.org/node/10288670755
+88,mosque,Baitul Mamur Mosque,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.429236,91.156906,coordinates,https://www.openstreetmap.org/node/10302706677
+89,mosque,Baitul Noor Panjagana Mosque,বায়তুল নূর পাঞ্জেগানা মসজিদ,,"Narayanpur, Uttar Narayanpur",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.653676,91.156422,coordinates,https://www.openstreetmap.org/way/1289809062
+90,mosque,Baitus Salam Jame Masjid,,,Shunapur,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.645830,90.879086,coordinates,https://www.openstreetmap.org/way/697915922
+91,mosque,Baitut Taqwa Mosque,বায়তুত তাক্ওয়া মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,23.110322,91.080094,coordinates,https://www.openstreetmap.org/node/14098624428
+92,mosque,Bakhrabad Jame Masjid বাখরাবাদ জামে মসজিদ,Bakhrabad Jame Masjid বাখরাবাদ জামে মসজিদ,,,Chandina,চান্দিনা,Madhaiya,মাধাইয়া,23.505474,90.919532,coordinates,https://www.openstreetmap.org/node/5119350050
+93,mosque,Bakhshi Jame Masjid,,,"Comilla Bypass Road, Comilla",,,,,23.455118,91.197344,coordinates,https://www.openstreetmap.org/way/547368339
+94,mosque,Bakshaganj Bazar Jame Masjid,,,"A189, Bakshaganj Bazar Road, Comilla",Nangalkot,নাঙ্গলকোট,Boxgonj,বক্সগঞ্জ,23.066144,91.236678,coordinates,https://www.openstreetmap.org/way/473296595
+95,mosque,Baniapara Masjid বানিয়াপাড়া মসজিদ,Baniapara Masjid বানিয়াপাড়া মসজিদ,,,Daudkandi,দাউদকান্দি,Zinglatoli,জিংলাতলী,23.534593,90.815427,coordinates,https://www.openstreetmap.org/node/6220071907
+96,mosque,Bara Keshtala Bazar Central Jame Masjid,,,"Bara Keshtala - Amtali Road, Monohorganj",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.194581,91.045887,coordinates,https://www.openstreetmap.org/way/1097697850
+97,mosque,Bara Keshtala Gainbari Jame Masjid,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195612,91.045186,coordinates,https://www.openstreetmap.org/way/1118641085
+98,mosque,Bara Keshtala Pathanbari Jame Masjid,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195667,91.049516,coordinates,https://www.openstreetmap.org/way/1120241376
+99,mosque,Bara Keshtala South Mollabari Jame Masjid,,,"Bara Keshtala - Laulhori Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.190459,91.048653,coordinates,https://www.openstreetmap.org/way/1097805047
+100,mosque,Bara Keshtola Barabari Jame Masjid,বড় কেশতলা বড়বাড়ি জামে মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.197301,91.052475,coordinates,https://www.openstreetmap.org/way/1120240917
+101,mosque,Bara Keshtola Talukdarbari Jame Masjid,বড় কেশতলা তালুকদারবাড়ি জামে মসজিদ,,"Bara Keshtala - Sreeyang Road, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.198343,91.048657,coordinates,https://www.openstreetmap.org/node/12329936062
+102,mosque,Barura College Masjid,,,,Barura,বরুড়া,,,23.375330,91.047896,coordinates,https://www.openstreetmap.org/node/4385498121
+103,mosque,Barura Jame Masjid,,,,Barura,বরুড়া,,,23.375950,91.055482,coordinates,https://www.openstreetmap.org/node/3894563747
+104,mosque,Basantpur road head Baitul Noor Masjid,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.189762,91.318937,coordinates,https://www.openstreetmap.org/node/10252238173
+105,mosque,Batisa High School Jame Mosjid,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.198438,91.313844,coordinates,https://www.openstreetmap.org/way/527235502
+106,mosque,Bejoypur Jameey Mosjid,,,Comilla,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.321751,91.275953,coordinates,https://www.openstreetmap.org/way/527191494
+107,mosque,Betiara Juma Mosjid,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.117394,91.337486,coordinates,https://www.openstreetmap.org/way/527413044
+108,mosque,Bhabanipur Mosque,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.420527,91.167355,coordinates,https://www.openstreetmap.org/node/10298187965
+109,mosque,Bhanti Jami Mosque,,,,Burichang,বুড়িচং,Sholonal,ষোলনল,23.492941,91.125663,coordinates,https://www.openstreetmap.org/node/6162860737
+110,mosque,Bhatpara dhanpur Central Jami masjid,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.368516,91.253459,coordinates,https://www.openstreetmap.org/node/10286800922
+111,mosque,BhazonKora Mosque - ভাজনকরা জামে মসজিদ,BhazonKora Mosque - ভাজনকরা জামে মসজিদ,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.100753,91.341490,coordinates,https://www.openstreetmap.org/way/527414845
+112,mosque,Bhuiya Bari Jame Masjid,,,Chowdhury Kandi,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.636010,90.937248,coordinates,https://www.openstreetmap.org/way/691568860
+113,mosque,Birahimpur Mosque,,,"Birahimpur Dharmapur Road, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.379953,91.273363,coordinates,https://www.openstreetmap.org/way/252494256
+114,mosque,Birahimpur Porba Para Mosque,,,"Birahimpur to India Road, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.378908,91.276618,coordinates,https://www.openstreetmap.org/way/252093341
+115,mosque,Birahimpur Uttar Para Mosque,,,"Birahimpur Road, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.381679,91.274208,coordinates,https://www.openstreetmap.org/way/252092220
+116,mosque,Bishnupur Moulovipara Jame Mosjid,,,,,,,,23.477720,91.174438,coordinates,https://www.openstreetmap.org/relation/11313997
+117,mosque,Cantonment Board Jame Masjid ক্যান্টনমেন্ট বোর্ড জামে মসজিদ,Cantonment Board Jame Masjid ক্যান্টনমেন্ট বোর্ড জামে মসজিদ,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478791,91.118904,coordinates,https://www.openstreetmap.org/way/526961124
+118,mosque,Chan Mia Fakir Jame Mosque,চাঁন মিয়া ফকির জামে মসজিদ,,"Narayanpur, Uttar Narayanpur",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.645609,91.156619,coordinates,https://www.openstreetmap.org/way/1462399912
+119,mosque,Chandgaon Madina Complex Jame Masjid,,,,Daudkandi,দাউদকান্দি,Sundolpur,সুন্দলপুর,23.530330,90.752877,coordinates,https://www.openstreetmap.org/way/526419606
+120,mosque,Chandina Bazar Mosjid,,,,Chandina,চান্দিনা,,,23.486976,91.005380,coordinates,https://www.openstreetmap.org/node/2815348245
+121,mosque,Chaora Jama Masjid,,,,,,,,23.400397,91.198801,coordinates,https://www.openstreetmap.org/node/10296885643
+122,mosque,CHASAPARA PURBO PARA MOSQUE,,,,,,,,23.397940,91.222158,coordinates,https://www.openstreetmap.org/way/527006380
+123,mosque,Chatipotti Jame Masjid,ছাতিপট্টি জামে মসজিদ,,,,,,,23.465684,91.186753,coordinates,https://www.openstreetmap.org/way/607216062
+124,mosque,Chauddagram Central Jame Masjid চৌদ্দগ্রাম কেন্দ্রীয় জামে মসজিদ,Chauddagram Central Jame Masjid চৌদ্দগ্রাম কেন্দ্রীয় জামে মসজিদ,,Chauddagram,Chauddagram,চৌদ্দগ্রাম,,,23.223914,91.313813,coordinates,https://www.openstreetmap.org/way/527229742
+125,mosque,Chauddagram Masjid,,,,Chauddagram,চৌদ্দগ্রাম,,,23.224993,91.314507,coordinates,https://www.openstreetmap.org/way/527226038
+126,mosque,Coleege MOSQUE,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740204,91.002122,coordinates,https://www.openstreetmap.org/way/439337603
+127,mosque,Collectorate Jame Masjid,,,,,,,,23.468860,91.179087,coordinates,https://www.openstreetmap.org/node/6155557421
+128,mosque,College Masjid কলেজ মসজিদ,College Masjid কলেজ মসজিদ,,"Hasanpur Road, Daudkandi",Daudkandi,দাউদকান্দি,,,23.529176,90.741286,coordinates,https://www.openstreetmap.org/node/5119161376
+129,mosque,Comilla City Corporation Office Masjid,,,,,,,,23.467303,91.175827,coordinates,https://www.openstreetmap.org/node/6155538925
+130,mosque,Corpai Afjal Bari Masque,,,"Chittagong Hwy Corpai, Dhaka",Burichang,বুড়িচং,Mokam,মোকাম,23.481758,91.047798,coordinates,https://www.openstreetmap.org/way/526945513
+131,mosque,Dadghor Keyari Dakhil Madrasha Mosque,,,,Manoharganj,মনোহরগঞ্জ,Baishgaon,বাইশগাঁও,23.133316,91.039685,coordinates,https://www.openstreetmap.org/node/10081120541
+132,mosque,Daroga Bari Majar,,,,,,,,23.460495,91.186939,coordinates,https://www.openstreetmap.org/node/4390217645
+133,mosque,Darus Salam Jame Masjid,,,,,,,,23.461263,91.179424,coordinates,https://www.openstreetmap.org/node/6120566253
+134,mosque,Daudkandi Biswa Road Masjid দাউদকান্দি বিশ্ব রোড মসজিদ,Daudkandi Biswa Road Masjid দাউদকান্দি বিশ্ব রোড মসজিদ,,,Daudkandi,দাউদকান্দি,,,23.534207,90.724804,coordinates,https://www.openstreetmap.org/way/526387279
+135,mosque,Daudkandi Highway Thana Jame Masjid,,,Daudkandi,Daudkandi,দাউদকান্দি,,,23.534007,90.723583,coordinates,https://www.openstreetmap.org/way/526386651
+136,mosque,Daudkandi Markaj Mosque দাউদকান্দি মারকাজ মসজিদ,Daudkandi Markaj Mosque দাউদকান্দি মারকাজ মসজিদ,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.531651,90.765842,coordinates,https://www.openstreetmap.org/node/5119183958
+137,mosque,Dharmapur Nurani Madrasha Mosque,,,"Birahimpur Kamolpur Road, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.381744,91.271491,coordinates,https://www.openstreetmap.org/way/252506626
+138,mosque,Dhitpur Bhuiyan Bari Jame Mosjeed,,,,Daudkandi,দাউদকান্দি,Zinglatoli,জিংলাতলী,23.527060,90.817161,coordinates,https://www.openstreetmap.org/node/6226470251
+139,mosque,Dilalpur Central Jame Masjid,,,Dilalpur,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.644336,90.912277,coordinates,https://www.openstreetmap.org/way/689853208
+140,mosque,Dimatoly Mosque,,,,Chauddagram,চৌদ্দগ্রাম,Cheora,চিওড়া,23.152278,91.323947,coordinates,https://www.openstreetmap.org/way/527239179
+141,mosque,Dotola Jamay Masjid,,,,Debidwar,দেবিদ্বার,Vani,ভানী,23.501596,90.945830,coordinates,https://www.openstreetmap.org/node/5119391814
+142,mosque,Dottosar Madrasa Masjid,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.072529,91.360662,coordinates,https://www.openstreetmap.org/way/479415619
+143,mosque,Doulkhar Bazar Jame Mosque,দোঁলখার বাজার জামে মসজিদ,,comilla,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.078812,91.204949,coordinates,https://www.openstreetmap.org/node/7742799751
+144,mosque,Dubair Char Baitul Aman Jame Masjid,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.477030,91.083472,coordinates,https://www.openstreetmap.org/node/3889036050
+145,mosque,Durlovpur Jame Mosjid,,,"Durlovpur, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.442333,91.244294,coordinates,https://www.openstreetmap.org/node/4767115085
+146,mosque,Durlovpur Madina Jame Mosjid,,,"Durlovpur Road, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.440954,91.237608,coordinates,https://www.openstreetmap.org/node/4767736050
+147,mosque,East Elashpur Jame Mosjid,,,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,23.431345,91.035902,coordinates,https://www.openstreetmap.org/way/940904885
+148,mosque,East Padua (Madhyo Para) Mosque,পূর্ব পদুয়া (মধ্য পাড়া) মসজিদ,,,Barura,বরুড়া,Bhabanipur,ভবানীপুর,23.389068,91.110085,coordinates,https://www.openstreetmap.org/node/3740298330
+149,mosque,Education Board Jame Mosjid,,,,,,,,23.456488,91.179708,coordinates,https://www.openstreetmap.org/node/6120545745
+150,mosque,Forayeji Bari Jame Masjid,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.077977,91.359272,coordinates,https://www.openstreetmap.org/way/527415715
+151,mosque,Gazibari Jaame Masjid,,,,Chauddagram,চৌদ্দগ্রাম,,,23.344319,91.264051,coordinates,https://www.openstreetmap.org/node/10281843522
+152,mosque,Ghosgaon Jama Masjid ঘোষগাও জামে মসজিদ,Ghosgaon Jama Masjid ঘোষগাও জামে মসজিদ,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.428649,91.156970,coordinates,https://www.openstreetmap.org/way/526993770
+153,mosque,Gobindapur Mosque,,,,Chandina,চান্দিনা,,,23.482693,91.025413,coordinates,https://www.openstreetmap.org/way/526943400
+154,mosque,Gondamara Mosque,,,"Atim Khana Road, Laksam",Laksam,লাকসাম,,,23.244611,91.128736,coordinates,https://www.openstreetmap.org/way/315573030
+155,mosque,Gonopurto Office Jame Masjid,,,,,,,,23.467950,91.181469,coordinates,https://www.openstreetmap.org/way/548276428
+156,mosque,Gouripur Bus Stand Jame Mosque গৌরীপুরের বাসস্ট্যান্ড জামে মসজিদ,Gouripur Bus Stand Jame Mosque গৌরীপুরের বাসস্ট্যান্ড জামে মসজিদ,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.530794,90.782412,coordinates,https://www.openstreetmap.org/way/526424055
+157,mosque,Gouripur Masjid গৌরিপুর মসজিদ,Gouripur Masjid গৌরিপুর মসজিদ,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.529403,90.784147,coordinates,https://www.openstreetmap.org/node/5119217335
+158,mosque,govindhapur Mosque,,,"Birahimpur Kamolpur Road, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.379932,91.268697,coordinates,https://www.openstreetmap.org/way/252506398
+159,mosque,Haria Hossainpur Jame Masjid,,,"Bara Keshtola Bazar Road, Monohorganj",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.191044,91.045610,coordinates,https://www.openstreetmap.org/way/1118642710
+160,mosque,Haria Hossainpur Westpara Jame Masjid,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.190053,91.039541,coordinates,https://www.openstreetmap.org/way/1118643295
+161,mosque,Highway Police Camp Jame Mosque হাইওয়ে পুলিশের ক্যাম্প জামে মসজিদ,Highway Police Camp Jame Mosque হাইওয়ে পুলিশের ক্যাম্প জামে মসজিদ,,,Daudkandi,দাউদকান্দি,,,23.531400,90.714183,coordinates,https://www.openstreetmap.org/way/526383763
+162,mosque,Horipur Northpara Mosque হরিপুর উত্তরপাড়া মসজিদ,Horipur Northpara Mosque হরিপুর উত্তরপাড়া মসজিদ,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.531022,90.796598,coordinates,https://www.openstreetmap.org/node/5119221398
+163,mosque,Hossainpur Pascim Para Baitul Aman Jame Moshjid,,,"Hossainpur, Pascim Para, Cumilla",Chauddagram,চৌদ্দগ্রাম,Sreepur,শ্রীপুর,23.298202,91.206940,coordinates,https://www.openstreetmap.org/node/14017337468
+164,mosque,Ibrahimia Jame Mosque,ইবরাহিমিয়া জামে মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Shoroshpur,সরসপুর,23.096501,91.050234,coordinates,https://www.openstreetmap.org/way/1326428549
+165,mosque,Jalalia Darbar Sharif Jame Masjid,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.197519,91.043523,coordinates,https://www.openstreetmap.org/way/1097701000
+166,mosque,Jame Masjid Chondipur জমে মসজিদ চন্ডিপুর,Jame Masjid Chondipur জমে মসজিদ চন্ডিপুর,,"Chondipur Road, Chittagong Division",Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.207670,91.319609,coordinates,https://www.openstreetmap.org/way/527234718
+167,mosque,Jame Muszid,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.167766,91.320271,coordinates,https://www.openstreetmap.org/way/527238300
+168,mosque,Jammura Mosque,,,"Jammura, Dhaka–Chittagong Highway",Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.322445,91.285332,coordinates,https://www.openstreetmap.org/way/583112012
+169,mosque,Jashpur Jami Mosque,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.494509,91.184609,coordinates,https://www.openstreetmap.org/node/6154755443
+170,mosque,Jhautola Jame Masjid,,,,,,,,23.465501,91.174227,coordinates,https://www.openstreetmap.org/node/6180185400
+171,mosque,Kaksar Mosjid,,,,Lalmai,লালমাই,Perul (North),পেরুল (উত্তর),23.294988,91.129365,coordinates,https://www.openstreetmap.org/node/2813691200
+172,mosque,"Kamalapur Jame Masjid, Comilla",,,,,,,,23.388220,91.227893,coordinates,https://www.openstreetmap.org/node/10288954742
+173,mosque,Kamarkhara Central Jami Mosque,,,,Burichang,বুড়িচং,Sholonal,ষোলনল,23.485203,91.134135,coordinates,https://www.openstreetmap.org/node/6162829475
+174,mosque,"Kamol Pur Central Eidgha Ground, Kamol Pur, Chauddagram, Comilla",,,,Chauddagram,চৌদ্দগ্রাম,,,23.237129,91.312173,coordinates,https://www.openstreetmap.org/node/10268910025
+175,mosque,Kamolpur west mosque,,,"Lampur Kamolpur Road, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.379046,91.261997,coordinates,https://www.openstreetmap.org/way/252503673
+176,mosque,Kanra Penjagaan Mosque,,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.529737,90.771052,coordinates,https://www.openstreetmap.org/way/526422406
+177,mosque,Kashipur Jame Mosjid,কাশিপুর জামে মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,23.142896,91.066248,coordinates,https://www.openstreetmap.org/way/1222182457
+178,mosque,Katharpol Masjid কাঠেরপুল মসজিদ,Katharpol Masjid কাঠেরপুল মসজিদ,,Barkamta,Debidwar,দেবিদ্বার,Barkamta,বরকামতা,23.486671,91.017031,coordinates,https://www.openstreetmap.org/way/526938322
+179,mosque,Kendrio Bus Terminal Jame Mosjid কেন্দ্রীয় বাস টার্মিনাল জামে মসজিদ,Kendrio Bus Terminal Jame Mosjid কেন্দ্রীয় বাস টার্মিনাল জামে মসজিদ,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.435102,91.172295,coordinates,https://www.openstreetmap.org/node/6070309480
+180,mosque,KeronKhal Moddo Phara Jhame Mosjid কেরনখাল মধ্য পাড়া জামে মসজিদ,KeronKhal Moddo Phara Jhame Mosjid কেরনখাল মধ্য পাড়া জামে মসজিদ,,,Debidwar,দেবিদ্বার,,,23.498766,90.961639,coordinates,https://www.openstreetmap.org/node/5119394544
+181,mosque,Khadijatul kubra (R.) Mohila Madrasa Balikhara,,,,Burichang,বুড়িচং,Sholonal,ষোলনল,23.492697,91.128482,coordinates,https://www.openstreetmap.org/node/6162860738
+182,mosque,Khalil miah mosjid,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.742747,90.996255,coordinates,https://www.openstreetmap.org/node/4369702952
+183,mosque,Khondoker Bari Mosque,,,,Chauddagram,চৌদ্দগ্রাম,Cheora,চিওড়া,23.146403,91.324269,coordinates,https://www.openstreetmap.org/way/527246803
+184,mosque,Komolapur Jame Masjid কমলাপুর জামে মসজিদ,Komolapur Jame Masjid কমলাপুর জামে মসজিদ,,,,,,,23.391166,91.232513,coordinates,https://www.openstreetmap.org/way/527007486
+185,mosque,Kotbari Highway Jame Masjid,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.446386,91.147666,coordinates,https://www.openstreetmap.org/node/10305036983
+186,mosque,Kurer Par Central Mosque,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.742431,90.999174,coordinates,https://www.openstreetmap.org/node/4365196305
+187,mosque,kutumbpur bazar mosjid,,,,Chandina,চান্দিনা,Madhaiya,মাধাইয়া,23.505480,90.908706,coordinates,https://www.openstreetmap.org/way/526441676
+188,mosque,Lakshmanpur Islamia Fazil Madrasah Mosque,লক্ষ্মণপুর ইসলামিয়া ফাজিল মাদ্রাসা মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Shoroshpur,সরসপুর,23.112961,91.075467,coordinates,https://www.openstreetmap.org/node/14098641511
+189,mosque,Lalbagh Bindu Mosque,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.357856,91.253361,coordinates,https://www.openstreetmap.org/node/6149384522
+190,mosque,Lalchandpur Jame Mosjid,লালচাঁদপুর জামে মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.196802,91.030963,coordinates,https://www.openstreetmap.org/node/10083101722
+191,mosque,Lampur Mosque,,,"Lampur Kamolpur Road, Comilla Sadar South",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.376331,91.260510,coordinates,https://www.openstreetmap.org/way/252503371
+192,mosque,Madani Jami Mosque,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.377343,91.241364,coordinates,https://www.openstreetmap.org/node/6149095824
+193,mosque,Madhaia Bazar Jame Masjid মাধাইয়া বাজার জামে মসজিদ,Madhaia Bazar Jame Masjid মাধাইয়া বাজার জামে মসজিদ,,,Debidwar,দেবিদ্বার,Vani,ভানী,23.503487,90.937814,coordinates,https://www.openstreetmap.org/node/5119380667
+194,mosque,Madina Jama Masjid Mostafapur মোস্তফাপুর মদিনা জামে মসজিদ,Madina Jama Masjid Mostafapur মোস্তফাপুর মদিনা জামে মসজিদ,,,,,,,23.414309,91.186505,coordinates,https://www.openstreetmap.org/node/5124034636
+195,mosque,Madrasa Masjid,,,,Barura,বরুড়া,,,23.375457,91.056489,coordinates,https://www.openstreetmap.org/way/386118268
+196,mosque,Madrasha Mosque,,,,Muradnagar,মুরাদনগর,Bangara (East),বাঙ্গরা (পূর্ব),23.725767,90.991328,coordinates,https://www.openstreetmap.org/node/6253213775
+197,mosque,Mainamati Jame Masjid,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.493367,91.106772,coordinates,https://www.openstreetmap.org/node/6177760636
+198,mosque,Mainamati Museum Jame Mosque,ময়নামতি জাদুঘর মসজিদ,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.422927,91.136866,coordinates,https://www.openstreetmap.org/node/12553534856
+199,mosque,Markaj Masjid,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,23.476862,91.202865,coordinates,https://www.openstreetmap.org/node/6155662276
+200,mosque,Miah Bari Mosqe,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.482243,91.039967,coordinates,https://www.openstreetmap.org/way/526944271
+201,mosque,Miazi Bari Jame Mosjid,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.162948,91.033304,coordinates,https://www.openstreetmap.org/node/11199967115
+202,mosque,Middle Nankara Jame Mosque,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.180882,91.317851,coordinates,https://www.openstreetmap.org/node/10252207883
+203,mosque,Model Mosque Cumilla,মডেল মসজিদ কুমিল্লা,,,,,,,23.471173,91.172124,coordinates,https://www.openstreetmap.org/way/1572359447
+204,mosque,Monohorganj Jame Masjid,মনোহরগঞ্জ জামে মসজিদ,,Cumilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.162388,91.057691,coordinates,https://www.openstreetmap.org/node/9610301358
+205,mosque,Monohorgonj Upazila Mosque,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.155746,91.058802,coordinates,https://www.openstreetmap.org/node/10564215392
+206,mosque,Morkata pochim para jame moshjid,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.185904,91.319599,coordinates,https://www.openstreetmap.org/node/10252230685
+207,mosque,Mosque - উত্তর ফাল্গুন করা জামে মসজিদ,Mosque - উত্তর ফাল্গুন করা জামে মসজিদ,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.219038,91.310326,coordinates,https://www.openstreetmap.org/way/527233892
+208,mosque,Mosque - জগন্নাথদীঘি শাহী জামে মসজিদ,Mosque - জগন্নাথদীঘি শাহী জামে মসজিদ,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.137138,91.326707,coordinates,https://www.openstreetmap.org/way/527246995
+209,mosque,Munshi Hajji's Jame Masjid,,,Rahimpur3,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.641911,90.941015,coordinates,https://www.openstreetmap.org/way/691569412
+210,mosque,Murgaon Hajibari Jame Masjid,মুরগাঁও হাজীবাড়ি জামে মসজিদ,,,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.095620,91.194462,coordinates,https://www.openstreetmap.org/node/13703330691
+211,mosque,Murgaon Uttar Para Central Jame Masjid,মুরগাঁও উত্তর পাড়া কেন্দ্রীয় জামে মসজিদ,,,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.099163,91.198716,coordinates,https://www.openstreetmap.org/node/13703330689
+212,mosque,Narankara Madrasah Mosque,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.135455,91.323617,coordinates,https://www.openstreetmap.org/way/527247108
+213,mosque,Narayanpur Jame Masjid,নারায়নপুর জামে মসজিদ,,"Manara - Narayanpur, Narayanpur, Uttar Narayanpur",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.653587,91.148888,coordinates,https://www.openstreetmap.org/way/1462399911
+214,mosque,Narayanpur Madhyapara Noore Madina Jame Masjid,নারায়নপুর মধ্যপাড়া নূরে মদিনা জামে মসজিদ,,"Narayanpur, Uttar Narayanpur",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.649278,91.159731,coordinates,https://www.openstreetmap.org/way/1416805405
+215,mosque,Narayanpur North Para Jame Mosque,নারায়নপুর উত্তর পাড়া জামে মসজিদ,,"Narayanpur, Uttar Narayanpur",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.652381,91.159671,coordinates,https://www.openstreetmap.org/way/1289809066
+216,mosque,Narayanpur South para Jame Mosque,নারায়নপুর দক্ষিনপাড়া জামে মসজিদ,,"Narayanpur, Uttar Narayanpur",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.646137,91.159686,coordinates,https://www.openstreetmap.org/way/1211588247
+217,mosque,Nather Petua Railway Station Jame Masjid,নাথের পেটুয়া রেলওয়ে স্টেশন জামে মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Natherpetua,নাথেরপেটুয়া,23.113310,91.115067,coordinates,https://www.openstreetmap.org/way/1326433952
+218,mosque,Nawab Faizunnesa Jame Masjid,,,"Laksam College Road, Cumilla",Laksam,লাকসাম,,,23.229588,91.113168,coordinates,https://www.openstreetmap.org/way/956367932
+219,mosque,New Hostel Jame Mosjid,,,,,,,,23.451661,91.179136,coordinates,https://www.openstreetmap.org/node/6112514333
+220,mosque,Nimsar Jame Masjid,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.481695,91.058431,coordinates,https://www.openstreetmap.org/node/3889036660
+221,mosque,Nimsar noor electrick,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.481138,91.054756,coordinates,https://www.openstreetmap.org/node/5123587401
+222,mosque,Noagao Jame Mosjid নোয়াগাও জামে মসজিদ,Noagao Jame Mosjid নোয়াগাও জামে মসজিদ,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.438484,91.174092,coordinates,https://www.openstreetmap.org/node/6081956951
+223,mosque,North Kaichuty Jame Masjid,নর্থ কায়চুতী জমে মসজিদ,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.084605,91.355338,coordinates,https://www.openstreetmap.org/way/527415366
+224,mosque,North Majigachha Sadar Gazi Para Central Jami Mosque,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.493578,91.189699,coordinates,https://www.openstreetmap.org/node/6154816814
+225,mosque,Nur Masjid,,,"Badshah Mia Bazar Road, Comilla",,,,,23.469053,91.167775,coordinates,https://www.openstreetmap.org/node/6155051054
+226,mosque,Nure Qaderiya Jame Masjid,,,"Medical-Nurpur Road, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.456761,91.199830,coordinates,https://www.openstreetmap.org/node/5348955669
+227,mosque,P.D.B. Jame Masjid পি.ডি.বি. জামে মসজিদ,P.D.B. Jame Masjid পি.ডি.বি. জামে মসজিদ,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.430640,91.171694,coordinates,https://www.openstreetmap.org/node/6070207072
+228,mosque,Paduar Bazar Mosque,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.418777,91.171970,coordinates,https://www.openstreetmap.org/way/337401616
+229,mosque,Payalgacha Jame Masjid,,,,Barura,বরুড়া,,,23.285370,91.000241,coordinates,https://www.openstreetmap.org/node/3894564058
+230,mosque,Police Station Jame Masjid,,,Muradnagar,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.637473,90.931424,coordinates,https://www.openstreetmap.org/way/690847882
+231,mosque,Pratap Pur Jame Masjid,,,,Chauddagram,চৌদ্দগ্রাম,,,23.340311,91.263668,coordinates,https://www.openstreetmap.org/node/10281855243
+232,mosque,Puran Kadba Jame Maszid,,,,Barura,বরুড়া,,,23.390076,91.053582,coordinates,https://www.openstreetmap.org/node/3883409791
+233,mosque,Purbo Padua Jame Masjid,,,,Barura,বরুড়া,Bhabanipur,ভবানীপুর,23.387402,91.107502,coordinates,https://www.openstreetmap.org/node/3894564061
+234,mosque,Pushkarinirpar Jame Mosjid,,,,Muradnagar,মুরাদনগর,Chapitala,চাপিতলা,23.701873,90.962784,coordinates,https://www.openstreetmap.org/node/2887194292
+235,mosque,Raipur Mosque রায়পুর মসজিদ,Raipur Mosque রায়পুর মসজিদ,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.533745,90.830461,coordinates,https://www.openstreetmap.org/node/6220451953
+236,mosque,Rajendrapur jamee Mosque,,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.263660,91.307423,coordinates,https://www.openstreetmap.org/way/527195305
+237,mosque,Ranir Bazar Jame Masjid,,,,,,,,23.459629,91.173173,coordinates,https://www.openstreetmap.org/node/6153124319
+238,mosque,Rasulpur Central Jame Masjid,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.519540,91.169156,coordinates,https://www.openstreetmap.org/node/6152934261
+239,mosque,Rasulpur Dokkhin Para Masjid,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.516586,91.165818,coordinates,https://www.openstreetmap.org/node/6152934284
+240,mosque,Rasulpur Gausia Jame Masjid,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.518822,91.164845,coordinates,https://www.openstreetmap.org/node/6152934264
+241,mosque,Roads and Highway Office Jame Mosque,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.443115,91.174691,coordinates,https://www.openstreetmap.org/node/6092145154
+242,mosque,S R Office Jame Masjid,,,"Gomti Beribadh Road, Muradnagar",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.637898,90.932659,coordinates,https://www.openstreetmap.org/way/604532752
+243,mosque,Shah Pur Darbar Sharif,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,23.473026,91.239621,coordinates,https://www.openstreetmap.org/node/6187281426
+244,mosque,Shahidnagar Bazar Masjid শহীদনগর বাজার মসজিদ,Shahidnagar Bazar Masjid শহীদনগর বাজার মসজিদ,,,Daudkandi,দাউদকান্দি,Sundolpur,সুন্দলপুর,23.530056,90.756058,coordinates,https://www.openstreetmap.org/way/526420073
+245,mosque,Shamsul Haque Jame Mushjid,,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.112204,91.092178,coordinates,https://www.openstreetmap.org/way/1545708045
+246,mosque,Sharifpur Shahi Mosjid,শরীফপুর শাহী মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Baishgaon,বাইশগাঁও,23.158477,91.006363,coordinates,https://www.openstreetmap.org/node/11143311257
+247,mosque,Shawalpur East Para Jame Mosjid,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,23.479735,91.234701,coordinates,https://www.openstreetmap.org/node/6180167160
+248,mosque,Shemailkhara Uttar Para Jame Mosjid,,,,Burichang,বুড়িচং,Sholonal,ষোলনল,23.490416,91.140262,coordinates,https://www.openstreetmap.org/node/6162829474
+249,mosque,Shikarpur Jame Masjid,শিকারপুর জামে মসজিদ,,,Barura,বরুড়া,Bhabanipur,ভবানীপুর,23.386827,91.102194,coordinates,https://www.openstreetmap.org/node/3894564062
+250,mosque,Shim Pur Northern Para Baitul Mamur Jami Mosque,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.502282,91.173316,coordinates,https://www.openstreetmap.org/node/6154742318
+251,mosque,Shimailkhara South para Jami Mosque,,,,Burichang,বুড়িচং,Sholonal,ষোলনল,23.488271,91.140431,coordinates,https://www.openstreetmap.org/node/6162829473
+252,mosque,Shingula Dighirpar Masjid শিনকোলা দীঘিরপাড় মসজিদ,Shingula Dighirpar Masjid শিনকোলা দীঘিরপাড় মসজিদ,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.529965,90.835923,coordinates,https://www.openstreetmap.org/way/526433878
+253,mosque,Sobdulpur Jame Masjid,,,,Chandina,চান্দিনা,Bataghashi,বাতাঘাসি,23.506566,90.872007,coordinates,https://www.openstreetmap.org/way/526440032
+254,mosque,South Narankora Mosque দক্ষিণ নারানকরা জামে মসজিদ,South Narankora Mosque দক্ষিণ নারানকরা জামে মসজিদ,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.129899,91.324917,coordinates,https://www.openstreetmap.org/way/527247902
+255,mosque,Sreeballovpur Paschim Para Baitul Jannat Jame Mosjid,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.422979,91.169663,coordinates,https://www.openstreetmap.org/node/10299665494
+256,mosque,Sreepur Shahi Masjid,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,23.481618,91.188533,coordinates,https://www.openstreetmap.org/node/6155605211
+257,mosque,Suagazi Bazar Big Jami Mask Pipiliya,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.375176,91.240033,coordinates,https://www.openstreetmap.org/node/6149095280
+258,mosque,Suarkhil Jame Mosjid,,,,Chauddagram,চৌদ্দগ্রাম,,,23.334092,91.274976,coordinates,https://www.openstreetmap.org/way/527190898
+259,mosque,Sujatpur Mahila Madrasa Road,,,,Chauddagram,চৌদ্দগ্রাম,Cheora,চিওড়া,23.162689,91.321133,coordinates,https://www.openstreetmap.org/node/10250265778
+260,mosque,Talptri Mosque,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.375577,91.272410,coordinates,https://www.openstreetmap.org/node/2582074166
+261,mosque,Tara Masjid ( T&T Masjid),তারা মসজিদ (টি & টি মসজিদ),,,,,,,23.468819,91.182002,coordinates,https://www.openstreetmap.org/node/5755197235
+262,mosque,Thana Masjid,,,,Barura,বরুড়া,,,23.374644,91.052884,coordinates,https://www.openstreetmap.org/way/386118273
+263,mosque,Thana Road Maszid,,,,Barura,বরুড়া,,,23.375853,91.052976,coordinates,https://www.openstreetmap.org/node/3894564065
+264,mosque,Tomsom Bridge Jame Mosjid,,,,,,,,23.449929,91.178532,coordinates,https://www.openstreetmap.org/node/3444940171
+265,mosque,Upazila Complex Mosque,,,,,,,,23.409476,91.197608,coordinates,https://www.openstreetmap.org/way/527003122
+266,mosque,Upazila Jame Masjid,,,Muradnagar,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.639300,90.933762,coordinates,https://www.openstreetmap.org/way/689587928
+267,mosque,"Upazila Model Mosque and Islamic Cultural Centre, Monohorganj, Cumilla","উপজেলা মডেল মসজিদ ও ইসলামী সাংস্কৃতিক কেন্দ্র, মনোহরগঞ্জ, কুমিল্লা",,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.152450,91.058917,coordinates,https://www.openstreetmap.org/node/12313457772
+268,mosque,Uttar Dhonpur Jame Mosque,,,,Lalmai,লালমাই,Bagmara (North),বাগমারা (উত্তর),23.345515,91.164162,coordinates,https://www.openstreetmap.org/node/6189219761
+269,mosque,Uttor Surjonagor Jame Mosjid,,,,Sadar Dakkhin,সদর দক্ষিণ,Goliara,গলিয়ারা,23.447019,91.252778,coordinates,https://www.openstreetmap.org/node/6189275315
+270,mosque,Victoria College Mosque,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.456413,91.165605,coordinates,https://www.openstreetmap.org/way/438623367
+271,mosque,West Dhonmuri Jame Mosque পশ্চিম ধনমুড়ী জামে মসজিদ 5.0·1 review,West Dhonmuri Jame Mosque পশ্চিম ধনমুড়ী জামে মসজিদ 5.0·1 review,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.217210,91.312301,coordinates,https://www.openstreetmap.org/way/527233797
+272,mosque,আছানপুর জামে মসজিদ,আছানপুর জামে মসজিদ,,Asanpur,Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.679251,90.920519,coordinates,https://www.openstreetmap.org/node/7438551175
+273,mosque,আলহাজ্ব জমির খাঁ জামে মসজিদ,আলহাজ্ব জমির খাঁ জামে মসজিদ,,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,23.434072,91.035683,coordinates,https://www.openstreetmap.org/way/690991657
+274,mosque,উত্তর লাটিমী জামে মসজিদ,উত্তর লাটিমী জামে মসজিদ,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.075773,91.351281,coordinates,https://www.openstreetmap.org/way/527415753
+275,mosque,ঐচারচর বায়তুন নূর জামে মসজিদ,ঐচারচর বায়তুন নূর জামে মসজিদ,,,Homna,হোমনা,Joypur,জয়পুর,23.626063,90.815380,coordinates,https://www.openstreetmap.org/node/14452508897
+276,mosque,করিমপুর পশ্চিম পাড়া জামে মসজিদ,করিমপুর পশ্চিম পাড়া জামে মসজিদ,,Karim Pur,Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.663766,90.920931,coordinates,https://www.openstreetmap.org/node/7415346031
+277,mosque,করিমপুর মধ্যপাড়া জামে মসজিদ,করিমপুর মধ্যপাড়া জামে মসজিদ,,"Muradnagar-Ramchandrapur Road, Muradnagar",Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.661353,90.923993,coordinates,https://www.openstreetmap.org/node/7415293172
+278,mosque,করিমপুর মহিউস সুন্নাহ মাদ্রাসা মসজিদ,করিমপুর মহিউস সুন্নাহ মাদ্রাসা মসজিদ,,"Muradnagar-Ramchandrapur Road, Karim Pur",Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.655894,90.926930,coordinates,https://www.openstreetmap.org/way/696613185
+279,mosque,কলেজ পাড়া জামে মসজিদ,কলেজ পাড়া জামে মসজিদ,,"Muradnagar-Homna Road, Muradnagar",Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.640882,90.920828,coordinates,https://www.openstreetmap.org/way/689863493
+280,mosque,কাককরা বায়তুল মোকারম জামে মসজিদ,কাককরা বায়তুল মোকারম জামে মসজিদ,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.121641,91.330432,coordinates,https://www.openstreetmap.org/node/6888117072
+281,mosque,কাজীপাড়া জামে মসজিদ,কাজীপাড়া জামে মসজিদ,,"Muradnagar-Homna Road, Muradnagar",Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.639721,90.924354,coordinates,https://www.openstreetmap.org/node/7415375732
+282,mosque,কাশিপুর কেন্দ্রীয় জামে মসজিদ,কাশিপুর কেন্দ্রীয় জামে মসজিদ,,"Muradnagar-Ramchandrapur Road, Kashipur",Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.666410,90.922299,coordinates,https://www.openstreetmap.org/node/7438582217
+283,mosque,কুমিল্লা পলিটেকনিক জামে মসজিদ,কুমিল্লা পলিটেকনিক জামে মসজিদ,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.434717,91.136653,coordinates,https://www.openstreetmap.org/node/12537161543
+284,mosque,কেন্দ্রীয় জামে মসজিদ,কেন্দ্রীয় জামে মসজিদ,,"Zadabpur - Norhoripur Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.179613,91.022715,coordinates,https://www.openstreetmap.org/way/957557672
+285,mosque,খাইয়ার বক্তার বাড়ীর কেন্দ্রীয় জামে মাসজিদ,খাইয়ার বক্তার বাড়ীর কেন্দ্রীয় জামে মাসজিদ,,"গ্রাম, খাইয়ার বক্তার বাড়ি।, Cumilla",Debidwar,দেবিদ্বার,Rasulpur,রসুলপুর,23.648450,91.026371,coordinates,https://www.openstreetmap.org/node/12981429794
+286,mosque,চান্দিনা বাজার বড় মসজিদ,চান্দিনা বাজার বড় মসজিদ,,,Chandina,চান্দিনা,,,23.487976,91.002785,coordinates,https://www.openstreetmap.org/node/4387215371
+287,mosque,তেতুইতলা জামে মসজিদ,তেতুইতলা জামে মসজিদ,,Muradnagar,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.637746,90.924602,coordinates,https://www.openstreetmap.org/node/7415388065
+288,mosque,দিশাবন্দ পূর্বপাড়া জামে মসজিদ,দিশাবন্দ পূর্বপাড়া জামে মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.161821,91.065253,coordinates,https://www.openstreetmap.org/way/1213608115
+289,mosque,দিশাবন্ধ নবীশুর জামে মসজিদ,দিশাবন্ধ নবীশুর জামে মসজিদ,,Cumilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.157685,91.063703,coordinates,https://www.openstreetmap.org/node/10067979484
+290,mosque,নগরপাড় কেন্দ্রীয় জামে মসজিদ,নগরপাড় কেন্দ্রীয় জামে মসজিদ,,Nagarpar,Muradnagar,মুরাদনগর,Nobipur (East),নবীপুর (পুর্ব),23.641637,90.965375,coordinates,https://www.openstreetmap.org/way/690104906
+291,mosque,নবীপুর বাজার জামে মসজিদ,নবীপুর বাজার জামে মসজিদ,,"Muradnagar - Companiganj Road, Nabipur",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.639291,90.948821,coordinates,https://www.openstreetmap.org/way/690120582
+292,mosque,নহল চৌমহনী বাজার মসজিদ,নহল চৌমহনী বাজার মসজিদ,,,Muradnagar,মুরাদনগর,Damgar,ধামঘর,23.619488,90.930407,coordinates,https://www.openstreetmap.org/node/7519167672
+293,mosque,নামতলা বড়বাড়ী জামে মসজিদ,নামতলা বড়বাড়ী জামে মসজিদ,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.494668,91.082684,coordinates,https://www.openstreetmap.org/node/6880530154
+294,mosque,নুরানী মাদ্রাসা জামে মসজিদ,নুরানী মাদ্রাসা জামে মসজিদ,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.165511,91.149392,coordinates,https://www.openstreetmap.org/way/665250212
+295,mosque,নেয়ামতপুর দক্ষিণপাড়া জামে মসজিদ,নেয়ামতপুর দক্ষিণপাড়া জামে মসজিদ,,"Muradnagar-Ramchandrapur Road, নেয়ামতপুর",Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.665272,90.921482,coordinates,https://www.openstreetmap.org/way/698158891
+296,mosque,নেয়ামতপুর বড় জামে মসজিদ,নেয়ামতপুর বড় জামে মসজিদ,,"Muradnagar-Ramchandrapur Road, নেয়ামতপুর",Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.674899,90.920668,coordinates,https://www.openstreetmap.org/way/737514077
+297,mosque,নেয়ামতপুর মধ্যপাড়া জামে মসজিদ,নেয়ামতপুর মধ্যপাড়া জামে মসজিদ,,"Muradnagar-Ramchandrapur Road, নেয়ামতপুর",Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.670123,90.921793,coordinates,https://www.openstreetmap.org/way/698230292
+298,mosque,নোয়াকান্দি জামে মসজিদ,নোয়াকান্দি জামে মসজিদ,,"Gomti Beribadh Road, Noakandi",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.632057,90.942326,coordinates,https://www.openstreetmap.org/way/690164016
+299,mosque,নোয়াগাঁও উত্তরপাড়া জামে মসজিদ,নোয়াগাঁও উত্তরপাড়া জামে মসজিদ,,"Muradnagar-Ramchandrapur Road, নোয়াগাঁও",Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.684142,90.913074,coordinates,https://www.openstreetmap.org/way/698230056
+300,mosque,পল্লী বিদ্যুৎ জামে মসজিদ,পল্লী বিদ্যুৎ জামে মসজিদ,,,Chandina,চান্দিনা,,,23.490287,90.994080,coordinates,https://www.openstreetmap.org/way/375102710
+301,mosque,পশ্চিমপাড়া জামে মসজিদ,পশ্চিমপাড়া জামে মসজিদ,,পশ্চিমপাড়া জামে মসজিদ রোড,,,,,23.480790,91.172235,coordinates,https://www.openstreetmap.org/node/12260389774
+302,mosque,পূর্ব পাড়া জামে মসজিদ,পূর্ব পাড়া জামে মসজিদ,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.162989,91.147330,coordinates,https://www.openstreetmap.org/way/665251108
+303,mosque,বনফুল শাহি জামে মসজিদ,বনফুল শাহি জামে মসজিদ,,,Burichang,বুড়িচং,Mokam,মোকাম,23.479328,91.072214,coordinates,https://www.openstreetmap.org/way/526949247
+304,mosque,বাঁকরা স্কুলবাড়ী জামে মসজিদ,বাঁকরা স্কুলবাড়ী জামে মসজিদ,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.104532,91.098442,coordinates,https://www.openstreetmap.org/way/1322063887
+305,mosque,বাজার জামে মসজিদ,বাজার জামে মসজিদ,,"Shreekail - Nabipur Road, Muchagora",Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.663939,90.947925,coordinates,https://www.openstreetmap.org/node/7504332322
+306,mosque,বাজার জামে মসজিদ,বাজার জামে মসজিদ,,"Muradnagar-Homna Road, Muradnagar",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.638891,90.930650,coordinates,https://www.openstreetmap.org/way/690848313
+307,mosque,বায়তুল আজগর জামে মসজিদ,বায়তুল আজগর জামে মসজিদ,,,,,,,,,source,https://comilla.gov.bd/pages/tourist-spot/বায়তুল-আজগর-জামে-মসজিদ-83b129-6990be1b35ce18e1c07073f8
+308,mosque,বারাইশ পশ্চিম পাড়া মসজিদ,বারাইশ পশ্চিম পাড়া মসজিদ,,,Chauddagram,চৌদ্দগ্রাম,,,23.244095,91.308652,coordinates,https://www.openstreetmap.org/node/5125811893
+309,mosque,বেপারী বাড়ি জামে মসজিদ,বেপারী বারি জামে মসজিদ,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.159750,91.142638,coordinates,https://www.openstreetmap.org/way/665249842
+310,mosque,ভাকড্যা বাইন্নাপাড়া জামে মসজিদ,ভাকড্যা বাইন্নাপাড়া জামে মসজিদ,,,Laksam,লাকসাম,Kandirpar,কান্দিরপাড়,23.245094,91.083348,coordinates,https://www.openstreetmap.org/node/11556625426
+311,mosque,ভাটপাড়া পূর্বপাড়া জামে মসজিদ,ভাটপাড়া পূর্বপাড়া জামে মসজিদ,,জামে মসজিদ রোড,,,,,23.480667,91.176059,coordinates,https://www.openstreetmap.org/node/12247560849
+312,mosque,ভূইয়ার বাড়ি জামে মসজিদ,ভূইয়ার বাড়ি জামে মসজিদ,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.164377,91.144207,coordinates,https://www.openstreetmap.org/way/665249490
+313,mosque,মদিনা জামে মসজিদ,মদিনা জামে মসজিদ,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.456145,91.129099,coordinates,https://www.openstreetmap.org/way/547819223
+314,mosque,মধ্যনগর কেন্দ্রীয় জামে মসজিদ,মধ্যনগর কেন্দ্রীয় জামে মসজিদ,,"Muradnagar-Ramchandrapur Road, Muradnagar",Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.652529,90.927582,coordinates,https://www.openstreetmap.org/way/696607542
+315,mosque,মধ্যনগর দক্ষিণপাড়া জামে মসজিদ,মধ্যনগর দক্ষিণপাড়া জামে মসজিদ,,"Muradnagar-Ramchandrapur Road, মধ্যনগর",Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.648361,90.928286,coordinates,https://www.openstreetmap.org/way/696629436
+316,mosque,মধ্যপাড়া জামে মসজিদ,মধ্যপাড়া জামে মসজিদ,,,Chandina,চান্দিনা,Bataghashi,বাতাঘাসি,23.507724,90.873125,coordinates,https://www.openstreetmap.org/node/5119322292
+317,mosque,মধ্যম কাইচ্চুটি জামে মসজিদ,মধ্যম কাইচ্চুটি জামে মসজিদ,,"মধ্যম কাইচ্চুটি সড়ক, comilla",Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.081967,91.356086,coordinates,https://www.openstreetmap.org/way/735395297
+318,mosque,মধ্যম কাইচ্চুটি পূর্ব পাড়া জামে মসজিদ,মধ্যম কাইচ্চুটি পূর্ব পাড়া জামে মসজিদ,,"মধ্যম কাইচ্চুটি সড়ক, কুমিল্লা",Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.081637,91.358539,coordinates,https://www.openstreetmap.org/way/735390381
+319,mosque,মহারং পূর্বপাড়া জামে মসজিদ,মহারং পূর্বপাড়া জামে মসজিদ,,,Chandina,চান্দিনা,,,23.486671,91.003240,coordinates,https://www.openstreetmap.org/node/4387215364
+320,mosque,মামিশ্বর বাইতুন নূর কেন্দ্রীয় জামে মসজিদ,মামিশ্বর বাইতুন নূর কেন্দ্রীয় জামে মসজিদ,,,Laksam,লাকসাম,Uttarda,উত্তরদা,23.194712,91.115088,coordinates,https://www.openstreetmap.org/node/11363583883
+321,mosque,মাষ্টারপাড়া জামে মসজিদ,মাষ্টারপাড়া জামে মসজিদ,,"বেরিবাঁধ সড়ক, Muradnagar",Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.636415,90.927809,coordinates,https://www.openstreetmap.org/way/690851016
+322,mosque,মুরগাঁও মজুমদার বাড়ি জামে মসজিদ,মুরগাঁও মজুমদার বাড়ি জামে মসজিদ,,,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.096736,91.194662,coordinates,https://www.openstreetmap.org/node/13703330699
+323,mosque,মুরাদনগর কেন্দ্রীয় জামে মসজিদ,মুরাদনগর কেন্দ্রীয় জামে মসজিদ,,"Muradnagar-Homna Road, Muradnagar",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.638166,90.928980,coordinates,https://www.openstreetmap.org/way/604532694
+324,mosque,মুরাদনগর হাসপাতাল জামে মসজিদ,মুরাদনগর হাসপাতাল জামে মসজিদ,,"Muradnagar-Ramchandrapur Road, Muradnagar",Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.640044,90.931159,coordinates,https://www.openstreetmap.org/way/689587580
+325,mosque,মোচাগড়া মিঞাবাড়ি মসজিদ,মোচাগড়া মিঞাবাড়ি মসজিদ,,Muchagora,Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.661793,90.945940,coordinates,https://www.openstreetmap.org/way/723959540
+326,mosque,রহিমপুর মধ্যপাড়া বাইতুল্লাহ জামে মসজিদ,রহিমপুর মধ্যপাড়া বাইতুল্লাহ জামে মসজিদ,,,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.638382,90.943491,coordinates,https://www.openstreetmap.org/way/690872959
+327,mosque,রাজারবাগ বাজার কেন্দ্রীয় জামে মসজিদ,রাজারবাগ বাজার কেন্দ্রীয় জামে মসজিদ,,,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.094932,91.198864,coordinates,https://www.openstreetmap.org/node/13703330690
+328,mosque,রায়পুর স্টেশন মসজিদ,রায়পুর স্টেশন মসজিদ,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.534085,90.831195,coordinates,https://www.openstreetmap.org/node/5119276025
+329,mosque,লতিফপুর দঃ পূর্ব পাড়া জামে মসজিদ,লতিফপুর দঃ পূর্ব পাড়া জামে মসজিদ,,,Barura,বরুড়া,North Shilmuri,উত্তর শিলমুড়ি,23.373983,91.078070,coordinates,https://www.openstreetmap.org/node/4460400493
+330,mosque,লাজৈর মুন্সীবাড়ী মসজিদ,লাজৈর মুন্সীবাড়ী মসজিদ,,,Muradnagar,মুরাদনগর,Babutipara,বাবুটিপাড়া,23.513347,90.879964,coordinates,https://www.openstreetmap.org/node/5119332725
+331,mosque,শাকতলী কেন্দ্রীয় জামে মসজিদ,শাকতলী কেন্দ্রীয় জামে মসজিদ,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.135205,91.172722,coordinates,https://www.openstreetmap.org/node/11499325770
+332,mosque,শাহ সুজা মসজিদ,শাহ সুজা মসজিদ,,কুমিল্লা শহরের মোগলটুলী এলাকায় (আদর্শ সদর উপজেলা),,,,,,,source,https://comilla.gov.bd/pages/tourist-spot/শাহ-সুজা-মসজিদ-6e27f7-6990be1b35ce18e1c07073de
+333,mosque,শোলাপুকুরিয়া জামে মসজিদ,শোলাপুকুরিয়া জামে মসজিদ,,"Maddonagar-Muchagora Road, Shulapokuriya",Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.654104,90.938635,coordinates,https://www.openstreetmap.org/way/696640999
+334,mosque,শ্রীপুর উত্তর পাড়া জামে মসজিদ,শ্রীপুর উত্তর পাড়া জামে মসজিদ,,Cumilla,Manoharganj,মনোহরগঞ্জ,Hasnabad,হাসনাবাদ,23.119623,91.022388,coordinates,https://www.openstreetmap.org/node/11029806776
+335,mosque,সাওরাতলী জামে মসজিদ,সাওরাতলী জামে মসজিদ,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.425952,91.153818,coordinates,https://www.openstreetmap.org/way/526994389
+336,mosque,সুরপুর দখিন পারা জামে মসজিদ,সুরপুর দখিন পারা জামে মসজিদ,,,Debidwar,দেবিদ্বার,,,23.498186,90.968968,coordinates,https://www.openstreetmap.org/way/526450636
+337,mosque,হাটিরপাড় পূর্ব পাড়া জামে মসজিদ,হাটিরপাড় পূর্ব পাড়া জামে মসজিদ,,Cumilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.165035,91.066281,coordinates,https://www.openstreetmap.org/node/8860671731
+338,mosque,১ম গোবিন্দপুর জামে মসজিদ,১ম গোবিন্দপুর জামে মসজিদ,,"1st Govindapur, 1, Jagatpur, Titas",Titas,তিতাস,Jagatpur,জগতপুর,23.604159,90.758204,coordinates,https://www.openstreetmap.org/node/9526279984
+339,museum,Mainamati Museum,ময়নামতি জাদুঘর,,"কোটবাড়ি, কুমিল্লা",Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.423594,91.137198,coordinates,https://www.openstreetmap.org/node/3955339124
+340,museum,Shalbon Vihara,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.428552,91.138132,coordinates,https://www.openstreetmap.org/node/5321458922
+341,other,Aggapur eidgah ground,আজ্ঞাপুর ঈদগাহ মাঠ,,,Burichang,বুড়িচং,Bakshimul,বাকশীমূল,23.553107,91.176360,coordinates,https://www.openstreetmap.org/node/13697701401
+342,other,Alekharchar Eid Gah,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.472630,91.142285,coordinates,https://www.openstreetmap.org/node/5123822198
+343,other,Bangora Shahi Eidgah,,,,Muradnagar,মুরাদনগর,Bangara (East),বাঙ্গরা (পূর্ব),23.720349,90.986863,coordinates,https://www.openstreetmap.org/node/4455209940
+344,other,Bara Keshtala Eidgah,,,"Bara Keshtola - Bernaia Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195571,91.045423,coordinates,https://www.openstreetmap.org/way/1097694739
+345,other,Baro Lakkhiipur Central Eidgah,,,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,23.350517,91.087657,coordinates,https://www.openstreetmap.org/node/3869157061
+346,other,Bhuyan Bazar Eidgah,,,,Barura,বরুড়া,Bhabanipur,ভবানীপুর,23.399297,91.090510,coordinates,https://www.openstreetmap.org/node/3894563750
+347,other,Bodorshah Mazar Sharif Jame Masjid,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.179856,91.055307,coordinates,https://www.openstreetmap.org/way/1097680386
+348,other,Chandiara Eidgah,,,,Chandina,চান্দিনা,Borcoit,বরকইট,23.466651,91.027431,coordinates,https://www.openstreetmap.org/node/3746073225
+349,other,Chandshree Eidgah Maidan,,,,Chauddagram,চৌদ্দগ্রাম,,,23.347269,91.264291,coordinates,https://www.openstreetmap.org/node/10284263734
+350,other,Gazipur Eidgah,,,"Suagonj to Talpatri Road, Comilla Sadar South",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.375337,91.268447,coordinates,https://www.openstreetmap.org/way/252093484
+351,other,Hatirpar Forkania Eidgah Ground,হাটিরপাড় ফোরকানীয়া ঈদগাহ মাঠ,,"Hatirpar Road, Comilla",Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.165172,91.065101,coordinates,https://www.openstreetmap.org/way/956389342
+352,other,Horipur Mosque,হরিপুর শাহী ঈদগাহ জামে মসজিদ,,Gouripur,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.530547,90.797487,coordinates,https://www.openstreetmap.org/way/526425886
+353,other,Kabila Eidgah,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.477552,91.078933,coordinates,https://www.openstreetmap.org/way/526950340
+354,other,Kamarkhara Eidgah,,,,Burichang,বুড়িচং,Sholonal,ষোলনল,23.489261,91.134771,coordinates,https://www.openstreetmap.org/node/6162829464
+355,other,Lalchandpur Eidgah,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.192144,91.028914,coordinates,https://www.openstreetmap.org/way/1222670164
+356,other,Mochagora-Bhabanipur Eidgah,,,,Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.660780,90.947154,coordinates,https://www.openstreetmap.org/way/802262691
+357,other,Narayanpur Dakshinpara Central Eidgah,নারায়নপুর দক্ষিণপাড়া কেন্দ্রীয় ঈদগাহ,,"Narayanpur, Uttar Narayanpur",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.646852,91.158068,coordinates,https://www.openstreetmap.org/way/1416805406
+358,other,Pushkarinirpar Eidgah,,,,Muradnagar,মুরাদনগর,Chapitala,চাপিতলা,23.699948,90.960420,coordinates,https://www.openstreetmap.org/node/2887199677
+359,other,Rasulpur Central Jame Masjid,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.519971,91.169234,coordinates,https://www.openstreetmap.org/way/545998862
+360,other,Shahebbazar Eidgah,,,,Brahmanpara,ব্রাহ্মণপাড়া,Shahebabad,সাহেবাবাদ,23.589085,91.115717,coordinates,https://www.openstreetmap.org/node/2459292808
+361,other,Shrine of Achu Shah Fakir,,,,Chauddagram,চৌদ্দগ্রাম,,,23.225963,91.309733,coordinates,https://www.openstreetmap.org/node/10266594604
+362,other,West Dhonmuri Eidgah Moydan পশ্চিম ধনমুড়ী ঈদগাহ ময়দান,West Dhonmuri Eidgah Moydan পশ্চিম ধনমুড়ী ঈদগাহ ময়দান,,Chauddagram,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.218742,91.313621,coordinates,https://www.openstreetmap.org/way/527233634
+363,other,কামাল্লা পশ্চিমপাড়া ঈদগা মাঠ,কামাল্লা পশ্চিমপাড়া ঈদগা মাঠ,,"Muradnagar-Ramchandrapur Road, Kamalla",Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.690622,90.908276,coordinates,https://www.openstreetmap.org/way/669635680
+364,other,গাইটুলি ঈদগাহ জামে মসজিদ,গাইটুলি ঈদগাহ জামে মসজিদ,,,Muradnagar,মুরাদনগর,Damgar,ধামঘর,23.615942,90.929962,coordinates,https://www.openstreetmap.org/way/692914595
+365,other,গাইটুলি কেন্দ্রীয় ঈদগাহ মাঠ,গাইটুলি কেন্দ্রীয় ঈদগাহ মাঠ,,,Muradnagar,মুরাদনগর,Damgar,ধামঘর,23.614952,90.929673,coordinates,https://www.openstreetmap.org/way/692696504
+366,other,নরহরিপুর ঈদগাহ,নরহরিপুর ঈদগাহ,,"Zadabpur - Norhoripur Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.179618,91.022857,coordinates,https://www.openstreetmap.org/way/957557671
+367,other,ভাকড্যা ঈদগাহ ময়দান,ভাকড্যা ঈদগাহ ময়দান,,,Laksam,লাকসাম,Kandirpar,কান্দিরপাড়,23.244275,91.082881,coordinates,https://www.openstreetmap.org/way/1243452680
+368,other,মুরাদনগর কেন্দ্রীয় ঈদগা ময়দান,মুরাদনগর কেন্দ্রীয় ঈদগা ময়দান,,"Muradnagar-Homna Road, Muradnagar",Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.641949,90.924745,coordinates,https://www.openstreetmap.org/node/7438107385
+369,other,শোলাপুকুরিয়া কেন্দ্রীয় ঈদগাহ মাঠ,শোলাপুকুরিয়া কেন্দ্রীয় ঈদগাহ মাঠ,,"Maddonagar-Muchagora Road, Shulapokuriya",Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.653915,90.938884,coordinates,https://www.openstreetmap.org/way/800840143
+370,park,Birahimpur Shal Forest,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.382375,91.278220,coordinates,https://www.openstreetmap.org/way/252496192
+371,park,Comilla Fun Town,,,,,,,,23.446550,91.191461,coordinates,https://www.openstreetmap.org/way/655137418
+372,park,Cumilla City Park,কুমিল্লা নগর পার্ক,,"Eid-Gah Road, Comilla",,,,,23.467031,91.179458,coordinates,https://www.openstreetmap.org/relation/9138892
+373,park,Daudkandi Eidgah,,,,Daudkandi,দাউদকান্দি,,,23.531583,90.715868,coordinates,https://www.openstreetmap.org/node/5118906019
+374,park,Daudkandi Eidgah Ground,দাউদকান্দি ঈদগাহ ময়দান,,,Daudkandi,দাউদকান্দি,,,23.534228,90.724960,coordinates,https://www.openstreetmap.org/node/5118919915
+375,park,Doctor's Khil,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.383599,91.276328,coordinates,https://www.openstreetmap.org/node/2585448483
+376,park,Housing Estate Park Playground,,,"housing estate, Gol Market Road, Comilla",,,,,23.452894,91.197772,coordinates,https://www.openstreetmap.org/way/629386089
+377,park,Nursery,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.443686,91.174876,coordinates,https://www.openstreetmap.org/node/6092146231
+378,park,Public jogging park,,,,,,,,23.450990,91.186887,coordinates,https://www.openstreetmap.org/way/538997237
+379,park,Public park,,,,,,,,23.450426,91.187190,coordinates,https://www.openstreetmap.org/way/538997989
+380,park,R & H Lake,,,,Chauddagram,চৌদ্দগ্রাম,,,23.351416,91.257285,coordinates,https://www.openstreetmap.org/node/10284275329
+381,park,Rajespur Eco Park,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.353558,91.275606,coordinates,https://www.openstreetmap.org/node/1621027575
+382,park,Shalbon Park,,,Comilla Varsity Road,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.423245,91.135977,coordinates,https://www.openstreetmap.org/node/6497022894
+383,park,নীলাচল পাহাড়,নীলাচল পাহাড়,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.428593,91.126973,coordinates,https://www.openstreetmap.org/node/12187556610
+384,stadium,Chouddagram stadium,,,,Chauddagram,চৌদ্দগ্রাম,,,23.228265,91.312716,coordinates,https://www.openstreetmap.org/way/527222424
+385,stadium,Comilla District Stadium,কুমিল্লা স্টেডিয়াম,,,,,,,23.464494,91.181332,coordinates,https://www.openstreetmap.org/relation/9120908
+386,stadium,daudkandi pailot high school play ground,,,,Daudkandi,দাউদকান্দি,,,23.536980,90.716018,coordinates,https://www.openstreetmap.org/way/687170590
+387,stadium,Laksam Stadium,,,laksam,Laksam,লাকসাম,,,23.247359,91.121471,coordinates,https://www.openstreetmap.org/way/315571214
+388,stadium,sonakatia stadium,,,,Chauddagram,চৌদ্দগ্রাম,,,23.250085,91.303212,coordinates,https://www.openstreetmap.org/node/10270560180
+389,temple,Chandimura Mandir,,,,Sadar Dakkhin,সদর দক্ষিণ,Baropara,বারপাড়া,23.353345,91.131906,coordinates,https://www.openstreetmap.org/node/6163425909
+390,temple,Lokkhonpur Kali Mondir Durga Puja Mondop,,,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,23.117205,91.074642,coordinates,https://www.openstreetmap.org/node/14065810940
+391,temple,Sri Sri Karunamoyee Kalibari,শ্রী শ্রী করুণাময়ী কালীবাড়ি,,,,,,,23.469411,91.181777,coordinates,https://www.openstreetmap.org/node/5755201988
+392,temple,গোসাই মন্দির,গোসাই মন্দির,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.158952,91.151129,coordinates,https://www.openstreetmap.org/way/665251746
+393,temple,মনসা মন্দির,মনসা মন্দির,,,Manoharganj,মনোহরগঞ্জ,Shoroshpur,সরসপুর,23.110332,91.077552,coordinates,https://www.openstreetmap.org/node/14098624430
+394,temple,রহিমপুর আশ্রম,রহিমপুর আশ্রম,,"Muradnagar - Companiganj Road, Rahimpur",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.638957,90.945810,coordinates,https://www.openstreetmap.org/node/7434775040
+395,temple,"শ্রী শ্রী সত্য নারায়ণ মন্দির, লক্ষনপুর","শ্রী শ্রী সত্য নারায়ণ মন্দির, লক্ষনপুর",,,Manoharganj,মনোহরগঞ্জ,Shoroshpur,সরসপুর,23.110105,91.076817,coordinates,https://www.openstreetmap.org/node/14098624429
+396,tourist_attraction,Charapatra Mura,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.473812,91.115618,coordinates,https://www.openstreetmap.org/node/7472549086
+397,tourist_attraction,chatkhil daroga bari,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.437712,91.152078,coordinates,https://www.openstreetmap.org/node/5083231921
+398,tourist_attraction,Koatbarii Bishwaroad Main point,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.446990,91.147973,coordinates,https://www.openstreetmap.org/node/10305036984
+399,tourist_attraction,Kotila Mura,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.460924,91.123514,coordinates,https://www.openstreetmap.org/node/7472549186
+400,tourist_attraction,Magic Paradise Park,ম্যাজিক প্যারাডাইস পার্ক,https://magicparadisepark.com/,Cumilla,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.412777,91.130869,coordinates,https://www.openstreetmap.org/node/12553535680
+401,tourist_attraction,Satbaria Water Basin,সাতবাড়িয়া জলা,,"Satbaria Road, Cumilla",Nangalkot,নাঙ্গলকোট,Satbaria,সাতবাড়ীয়া,23.075249,91.278804,coordinates,https://www.openstreetmap.org/node/7775396376

@@ -1,0 +1,55 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1519,digital_centre,Bandarban Sadar Union Digital Centre,বান্দরবান সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bandarban Sadar,বান্দরবান সদর,Bandarban Sadar,বান্দরবান সদর,,,source,https://bandarbansadarup.bandarban.gov.bd/
+1520,digital_centre,Kuhalong Union Digital Centre,কুহালং ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bandarban Sadar,বান্দরবান সদর,Kuhalong,কুহালং,,,source,https://kuhalongup.bandarban.gov.bd/
+1521,digital_centre,Rajbila Union Digital Centre,রাজবিলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bandarban Sadar,বান্দরবান সদর,Rajbila,রাজবিলা,,,source,https://rajbilaup.bandarban.gov.bd/
+1522,digital_centre,Suwalok Union Digital Centre,সুয়ালক ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bandarban Sadar,বান্দরবান সদর,Suwalok,সুয়ালক,,,source,https://suwalokup.bandarban.gov.bd/
+1523,digital_centre,Tongkaboty Union Digital Centre,টংকাবতী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bandarban Sadar,বান্দরবান সদর,Tongkaboty,টংকাবতী,,,source,https://tongkabotyup.bandarban.gov.bd/
+1524,post_office,Bandarban Sadar,,,,,,Bandarban Sadar,বান্দরবান সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1525,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, বান্দরবান সদর","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, বান্দরবান সদর",,,https://dphe.sadar.bandarban.gov.bd/,,Bandarban Sadar,বান্দরবান সদর,,,,,source,https://dphe.sadar.bandarban.gov.bd/
+1526,digital_centre,Alikadam Sadar Union Digital Centre,আলীকদম সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Alikadam,আলীকদম,Alikadam Sadar,আলীকদম সদর,,,source,https://alikadamsadarup.bandarban.gov.bd/
+1527,digital_centre,Chwekhyong Union Digital Centre,চৈক্ষ্যং ইউনিয়ন ডিজিটাল সেন্টার,,,,,Alikadam,আলীকদম,Chwekhyong,চৈক্ষ্যং,,,source,https://chwekhyongup.bandarban.gov.bd/
+1528,post_office,Alikadam,,,,,,Alikadam,আলীকদম,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1529,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.alikadam.bandarban.gov.bd/,,Alikadam,আলীকদম,,,,,source,https://dphe.alikadam.bandarban.gov.bd/
+1530,digital_centre,Baishari Union Digital Centre,বাইশারী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Naikkhongchhari,নাইক্ষ্যংছড়ি,Baishari,বাইশারী,,,source,https://baishariup.bandarban.gov.bd/
+1531,digital_centre,Duwchari Union Digital Centre,দোছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Naikkhongchhari,নাইক্ষ্যংছড়ি,Duwchari,দোছড়ি,,,source,https://duwchariup.bandarban.gov.bd/
+1532,digital_centre,Gumdhum Union Digital Centre,ঘুমধুম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Naikkhongchhari,নাইক্ষ্যংছড়ি,Gumdhum,ঘুমধুম,,,source,https://gumdhumup.bandarban.gov.bd/
+1533,digital_centre,Naikhyongchari Sadar Union Digital Centre,নাইক্ষ্যংছড়ি সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Naikkhongchhari,নাইক্ষ্যংছড়ি,Naikhyongchari Sadar,নাইক্ষ্যংছড়ি সদর,,,source,https://naikhyongcharisadarup.bandarban.gov.bd/
+1534,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.naikhongchhari.bandarban.gov.bd/,,Naikkhongchhari,নাইক্ষ্যংছড়ি,,,,,source,https://post.naikhongchhari.bandarban.gov.bd/
+1535,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.naikhongchhari.bandarban.gov.bd/,,Naikkhongchhari,নাইক্ষ্যংছড়ি,,,,,source,https://dphe.naikhongchhari.bandarban.gov.bd/
+1536,digital_centre,Alekyong Union Digital Centre,আলেক্ষ্যং ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rowangchhari,রোয়াংছড়ি,Alekyong,আলেক্ষ্যং,,,source,https://alekyongup.bandarban.gov.bd/
+1537,digital_centre,Nawapotong Union Digital Centre,নোয়াপতং ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rowangchhari,রোয়াংছড়ি,Nawapotong,নোয়াপতং,,,source,https://nawapotongup.bandarban.gov.bd/
+1538,digital_centre,Rowangchari Sadar Union Digital Centre,রোয়াংছড়ি সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rowangchhari,রোয়াংছড়ি,Rowangchari Sadar,রোয়াংছড়ি সদর,,,source,https://rowangcharisadarup.bandarban.gov.bd/
+1539,digital_centre,Taracha Union Digital Centre,তারাছা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rowangchhari,রোয়াংছড়ি,Taracha,তারাছা,,,source,https://tarachaup.bandarban.gov.bd/
+1540,post_office,Roanchhari,,,,,,Rowangchhari,রোয়াংছড়ি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1541,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.rowangchhari.bandarban.gov.bd/,,Rowangchhari,রোয়াংছড়ি,,,,,source,https://post.rowangchhari.bandarban.gov.bd/
+1542,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.rowangchhari.bandarban.gov.bd/,,Rowangchhari,রোয়াংছড়ি,,,,,source,https://dphe.rowangchhari.bandarban.gov.bd/
+1543,digital_centre,Aziznagar Union Digital Centre,আজিজনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lama,লামা,Aziznagar,আজিজনগর,,,source,https://aziznagarup.bandarban.gov.bd/
+1544,digital_centre,Fasiakhali Union Digital Centre,ফাসিয়াখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lama,লামা,Fasiakhali,ফাসিয়াখালী,,,source,https://fasiakhaliup.bandarban.gov.bd/
+1545,digital_centre,Fythong Union Digital Centre,ফাইতং ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lama,লামা,Fythong,ফাইতং,,,source,https://fythongup.bandarban.gov.bd/
+1546,digital_centre,Gajalia Union Digital Centre,গজালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lama,লামা,Gajalia,গজালিয়া,,,source,https://gajaliaup.bandarban.gov.bd/
+1547,digital_centre,Lama Sadar Union Digital Centre,লামা সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lama,লামা,Lama Sadar,লামা সদর,,,source,https://lamasadarup.bandarban.gov.bd/
+1548,digital_centre,Rupushipara Union Digital Centre,রূপসীপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lama,লামা,Rupushipara,রূপসীপাড়া,,,source,https://rupushiparaup.bandarban.gov.bd/
+1549,digital_centre,Sarai Union Digital Centre,সরই ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lama,লামা,Sarai,সরই,,,source,https://saraiup.bandarban.gov.bd/
+1550,post_office,Naikhong,,,,,,Lama,লামা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1551,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.lama.bandarban.gov.bd/,,Lama,লামা,,,,,source,https://post.lama.bandarban.gov.bd/
+1552,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.lama.bandarban.gov.bd/,,Lama,লামা,,,,,source,https://dphe.lama.bandarban.gov.bd/
+1553,digital_centre,Galanggya Union Digital Centre,গ্যালেংগ্যা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ruma,রুমা,Galanggya,গ্যালেংগ্যা,,,source,https://galanggyaup.bandarban.gov.bd/
+1554,digital_centre,Paind Union Digital Centre,পাইন্দু ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ruma,রুমা,Paind,পাইন্দু,,,source,https://painduup.bandarban.gov.bd/
+1555,digital_centre,Ramakreprangsa Union Digital Centre,রেমাক্রীপ্রাংসা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ruma,রুমা,Ramakreprangsa,রেমাক্রীপ্রাংসা,,,source,https://ramakreprangsaup.bandarban.gov.bd/
+1556,digital_centre,Ruma Sadar Union Digital Centre,রুমা সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ruma,রুমা,Ruma Sadar,রুমা সদর,,,source,https://rumasadarup.bandarban.gov.bd/
+1557,post_office,Ruma,,,,,,Ruma,রুমা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1558,post_office,পোষ্ট অফিস,পোষ্ট অফিস,,,https://post.ruma.bandarban.gov.bd/,,Ruma,রুমা,,,,,source,https://post.ruma.bandarban.gov.bd/
+1559,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.ruma.bandarban.gov.bd/,,Ruma,রুমা,,,,,source,https://dphe.ruma.bandarban.gov.bd/
+1560,digital_centre,Balipara Union Digital Centre,বলিপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Thanchi,থানচি,Balipara,বলিপাড়া,,,source,https://baliparaup.bandarban.gov.bd/
+1561,digital_centre,Thanchi Sadar Union Digital Centre,থানচি সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Thanchi,থানচি,Thanchi Sadar,থানচি সদর,,,source,https://thanchisadarup.bandarban.gov.bd/
+1562,digital_centre,Tind Union Digital Centre,তিন্দু ইউনিয়ন ডিজিটাল সেন্টার,,,,,Thanchi,থানচি,Tind,তিন্দু,,,source,https://tinduup.bandarban.gov.bd/
+1563,post_office,Lama,,,,,,Thanchi,থানচি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1564,post_office,Thanchi,,,,,,Thanchi,থানচি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1565,post_office,উপজেলা ডাকঘর,উপজেলা ডাকঘর,,,https://post.thanchi.bandarban.gov.bd/,,Thanchi,থানচি,,,,,source,https://post.thanchi.bandarban.gov.bd/
+1566,water_office,সহকারী প্রকৌশলীর কার্যালয় (জনস্বাস্থ্য),সহকারী প্রকৌশলীর কার্যালয় (জনস্বাস্থ্য),,,https://dphe.thanchi.bandarban.gov.bd/,,Thanchi,থানচি,,,,,source,https://dphe.thanchi.bandarban.gov.bd/
+1567,electricity_office,"বিদ্যুৎ উন্নয়ন বোর্ড, বান্দরবান","বিদ্যুৎ উন্নয়ন বোর্ড, বান্দরবান",,,https://pdb.bandarban.gov.bd/,,,,,,,,source,https://pdb.bandarban.gov.bd/
+1568,post_office,Naikhongchhari Post Office,,,,,,Naikkhongchhari,নাইক্ষ্যংছড়ি,Naikhyongchari Sadar,নাইক্ষ্যংছড়ি সদর,21.429687,92.178553,coordinates,https://www.openstreetmap.org/node/11165117526
+1569,post_office,"ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, বান্দরবান বিভাগ, বান্দরবান","ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, বান্দরবান বিভাগ, বান্দরবান",02333302625,dpmgbandarbandivision@gmail.com,https://dpmg.bandarban.gov.bd/,,,,,,,,source,https://dpmg.bandarban.gov.bd/pages/static-pages/6990f36635ce18e1c072da42
+1570,post_office,"সহকারি পোস্টমাস্টার জেনারেল কাম- পোস্টমাস্টার বান্দরবান প্রধান ডাকঘর এর কার্যালয়, বান্দরবান","সহকারি পোস্টমাস্টার জেনারেল কাম- পোস্টমাস্টার বান্দরবান প্রধান ডাকঘর এর কার্যালয়, বান্দরবান","0361-63461, 0361-63542",,https://post.bandarban.gov.bd/,,,,,,,,source,https://post.bandarban.gov.bd/pages/static-pages/6990cf3935ce18e1c071a355
+1571,telecom_office,"বিটিসিএল, বান্দরবান","বিটিসিএল, বান্দরবান",02333303200,,https://btcl.bandarban.gov.bd/,,,,,,,,source,https://btcl.bandarban.gov.bd/pages/static-pages/6990eef935ce18e1c072a836
+1572,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, বান্দরবান","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, বান্দরবান",0233-3302206,,https://dphe.bandarban.gov.bd/,"নির্বাহী প্রকৌশলীর কার্যালয়, কবিরাজ পাড়া, বান্দরবান",,,,,,,source,https://dphe.bandarban.gov.bd/

@@ -1,0 +1,19 @@
+﻿source_id,category,name,bn_name,phone,email,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+330,airport,Shah Makhdum Airport,শাহ মখদুম বিমানবন্দর,+880 2 47800053,apmrajshahi@caab.gov.bd,Paba,পবা,,,24.437880,88.615053,coordinates,
+331,bus_terminal,"Basantapur Bus Stand, Rajshahi - Nawabganj Hwy",,,,Godagari,গোদাগাড়ী,Gogram,গোগ্রাম,24.423790,88.413519,coordinates,https://www.openstreetmap.org/node/10600472270
+332,bus_terminal,Nawdapara Bus Terminal নওদাপাড়া বাস টার্মিনাল,Nawdapara Bus Terminal নওদাপাড়া বাস টার্মিনাল,,,,,,,24.406208,88.615747,coordinates,https://www.openstreetmap.org/way/527544177
+333,bus_terminal,Rajshahi Old Bus Terminal,,,,,,,,24.374233,88.609725,coordinates,https://www.openstreetmap.org/node/2150863605
+334,bus_terminal,Talaimari Truck Stand Truck dealer,,,,,,,,24.359398,88.625750,coordinates,https://www.openstreetmap.org/way/1044491462
+335,bus_terminal,রেলগেট বাস টার্মিনাল,রেলগেট বাস টার্মিনাল,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.448987,88.345438,coordinates,https://www.openstreetmap.org/way/901819346
+336,ferry_ghat,"Talaimari Balur Ghat, Rajshahi",,,,,,,,24.358967,88.625284,coordinates,https://www.openstreetmap.org/node/10581197366
+337,other,Keshor Hat Bus Stop,,,,Mohanpur,মোহনপুর,,,24.591790,88.654220,coordinates,https://www.openstreetmap.org/node/5142493556
+338,other,"Vodra Bus Stand, Bhadra Bus Stop, Rajshahi city",,,,,,,,24.375092,88.622291,coordinates,https://www.openstreetmap.org/way/1040928672
+339,railway_station,Arani Railway Station,আড়ানী রেল ষ্টেশন,,,Bagha,বাঘা,Arani,আড়ানী,24.289764,88.882573,coordinates,https://www.openstreetmap.org/node/7780059234
+340,railway_station,Nandangachi Railway Station,নন্দনগাছি রেল স্টেশন,,,Charghat,চারঘাট,Nimpara,নিমপাড়া,24.315166,88.801373,coordinates,https://www.openstreetmap.org/node/12151809021
+341,railway_station,Rajshahi Court Rail Station,রাজশাহী কোর্ট রেলওয়ে স্টেশন,+880721774122,,,,,,24.379050,88.565547,coordinates,https://www.openstreetmap.org/node/6816903869
+342,railway_station,Rajshahi Railway Station,রাজশাহী,"+8802774043, +8802776040",,,,,,24.375003,88.608568,coordinates,https://www.openstreetmap.org/node/1671923183
+343,railway_station,Rajshahi University Railway Station,রাজশাহী বিশ্ববিদ্যালয় রেলওয়ে স্টেশন,,,,,,,24.375464,88.643191,coordinates,https://www.openstreetmap.org/node/7755725842
+344,railway_station,Sardah,সারদা,,,Charghat,চারঘাট,Solua,শলুয়া,24.337291,88.752525,coordinates,https://www.openstreetmap.org/node/2572513555
+345,railway_station,হরিয়ান,হরিয়ান,,,Paba,পবা,Harian,হরিয়ান,24.375542,88.685897,coordinates,https://www.openstreetmap.org/node/6535258393
+346,river_port,Rajshahi River Port,রাজশাহী নদী বন্দর,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+347,river_port,Sultanganj (Godagari) River Port,সুলতানগঞ্জ (গোদাগাড়ি) নদী বন্দর,,,Godagari,গোদাগাড়ী,,,,,text,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

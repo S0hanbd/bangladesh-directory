@@ -1,0 +1,35 @@
+﻿source_id,category,name,bn_name,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+810,tourist_attraction,মজু চৌধুরী হাট,মজু চৌধুরী হাট,,লক্ষ্মীপুর সদর উপজেলার চর রমণী মোহন ইউনিয়ন,Lakshmipur Sadar,লক্ষ্মীপুর সদর,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/মজু-চৌধুরী-হাট-6b3a1b-6990be1a35ce18e1c07073a7
+811,tourist_attraction,মতিরহাট মাছঘাট,মতিরহাট মাছঘাট,,কমলনগর উপজেলার মতিরহাট বাজারের মাছঘাট,Kamalnagar,কমলনগর,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/মতিরহাট-মাছঘাট-87db44-6990be2735ce18e1c0707ab2
+812,mosque,জ্বীনের মসজিদ,জ্বীনের মসজিদ,,"রায়পুর, লক্ষ্মীপুর",Raipur,রায়পুর,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/জ্বীনের-মসজিদ-287f24-6990be1f35ce18e1c07075ea
+813,tourist_attraction,খোয়া সাগর দিঘী,খোয়া সাগর দিঘী,,"দালাল বাজার, রায়পুর, লক্ষ্মীপুর",Raipur,রায়পুর,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/খোয়া-সাগর-দিঘী-5b0635-6990be1f35ce18e1c07075eb
+814,tourist_attraction,চর আবদুল্যাহ,চর আবদুল্যাহ,,রামগতি উপজেলার,Ramgati,রামগতি,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/চর-আবদুল্যাহ-98220e-6990be1a35ce18e1c07073ab
+815,tourist_attraction,লক্ষ্মীধরপাড়া দিখী,লক্ষ্মীধরপাড়া দিখী,,"রামগঞ্জ, লক্ষ্মীপুর",Ramganj,রামগঞ্জ,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/লক্ষ্মীধরপাড়া-দিখী-fecd67-6990be1b35ce18e1c07073c3
+816,heritage_site,Ramgonj Cintiel Monument,,,"Haziganj-Ramganj Road, Ramgonj",Ramganj,রামগঞ্জ,,,23.107302,90.859383,coordinates,https://www.openstreetmap.org/node/4316680931
+817,heritage_site,Shahid Minar,,,,Lakshmipur Sadar,লক্ষ্মীপুর সদর,,,22.942415,90.838847,coordinates,https://www.openstreetmap.org/way/1534496008
+818,heritage_site,দালাল বাজার জমিদার বাড়ি,দালাল বাজার জমিদার বাড়ি,,লক্ষ্ণীপুর সদর,Lakshmipur Sadar,লক্ষ্মীপুর সদর,Dalalbazar,দালাল বাজার,22.968222,90.804722,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/0bf4b3d766fe4b51824faeeab9a6fe3a.pdf
+819,heritage_site,দালাল বাজার জমিদার বাড়ী,দালাল বাজার জমিদার বাড়ী,,"দালাল বাজার, লক্ষ্মীপুর",,,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/দালাল-বাজার-জমিদার-বাড়ী-2abfd4-6990be1f35ce18e1c07075e6
+820,library,জেলা সরকারি গণগ্রন্থাগার লক্ষ্মীপুর,জেলা সরকারি গণগ্রন্থাগার লক্ষ্মীপুর,http://publiclibrary.lakshmipur.gov.bd,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922db9a933eb65569e0b31c
+821,mosque,Baitul Aman Jame Masjid (Markaz Masjid),,,"Lakshmipur-Ramgati Road, Lakshmipur",Lakshmipur Sadar,লক্ষ্মীপুর সদর,Laharkandi,লাহারকান্দি,22.933460,90.834603,coordinates,https://www.openstreetmap.org/node/6522050651
+822,mosque,Baitul Mamur Masjid,,,,Lakshmipur Sadar,লক্ষ্মীপুর সদর,,,22.935912,90.836670,coordinates,https://www.openstreetmap.org/node/6522057308
+823,mosque,Hospital Road Jame Masjid,,,,Lakshmipur Sadar,লক্ষ্মীপুর সদর,,,22.936265,90.832839,coordinates,https://www.openstreetmap.org/node/6522057307
+824,mosque,Molla Barir Jame Mosjid,,,"Maijdee - Chandragonj road, Lakshmipur",Lakshmipur Sadar,লক্ষ্মীপুর সদর,Charshahi,চরশাহী,22.913700,90.967350,coordinates,https://www.openstreetmap.org/node/9717834697
+825,mosque,mufti Ahmed jame masjid,,,"2, Mufti Ahmed Ullah Road 1, charapata, raipur",Raipur,রায়পুর,Charpata,চর পাতা,23.056166,90.761171,coordinates,https://www.openstreetmap.org/way/791200799
+826,mosque,Nagmud Bazar Mosque,,,"Nagmud Bazar, Ramgonj, Luxmipur",Ramganj,রামগঞ্জ,Bholakot,ভোলাকোট,23.106505,90.908247,coordinates,https://www.openstreetmap.org/way/431006900
+827,mosque,Nur Mia Pandit Bari Masjid,,,"Abdul Gani Headmaster Road, Lakshmipur",Lakshmipur Sadar,লক্ষ্মীপুর সদর,,,22.935083,90.834498,coordinates,https://www.openstreetmap.org/node/6522050667
+828,mosque,Shanki Bhanga jameh mosjid,,,"Hospital Road, Shanki Bhanga",Lakshmipur Sadar,লক্ষ্মীপুর সদর,Digli,দিঘলী,22.898781,90.941439,coordinates,https://www.openstreetmap.org/node/4968714332
+829,mosque,Sonapur Courasdha Jame Moszidh,,,"Haziganj-Ramganj Road, Ramgonj",Ramganj,রামগঞ্জ,,,23.107375,90.859427,coordinates,https://www.openstreetmap.org/way/432721942
+830,mosque,Sondora Munshi Bari jame moshjid,সোন্দড়া মুন্সী বাড়ী জামে মসজিদ,,sondora munshi bari road,Ramganj,রামগঞ্জ,Ichhapur,ইছাপুর,23.119238,90.818508,coordinates,https://www.openstreetmap.org/node/14219147152
+831,mosque,Tewariganj Bazar Jame Masjid,তেওয়ারীগঞ্জ বাজার জামে মসজিদ,,,Lakshmipur Sadar,লক্ষ্মীপুর সদর,Tearigonj,তেয়ারীগঞ্জ,22.874452,90.894182,coordinates,https://www.openstreetmap.org/node/13056467972
+832,mosque,West Bhadur Jame Mosjid,,,"West Bhadur, Ershad Hossen Road, Ramganj",Ramganj,রামগঞ্জ,Bhadur,ভাদুর,23.101276,90.874039,coordinates,https://www.openstreetmap.org/node/7539585475
+833,mosque,পশ্চিম কেরোয়া দারুশ সালাম জামে মসজিদ,পশ্চিম কেরোয়া দারুশ সালাম জামে মসজিদ,,Saliabakpur Union,Raipur,রায়পুর,Keora,কেরোয়া,23.039376,90.789992,coordinates,https://www.openstreetmap.org/way/1544967592
+834,mosque,শাহাদাতপুর বায়তুল আমান জামে মসজিদ,শাহাদাতপুর বায়তুল আমান জামে মসজিদ,,Keroa,Raipur,রায়পুর,Keora,কেরোয়া,23.038847,90.786772,coordinates,https://www.openstreetmap.org/way/1544967593
+835,mosque,সোন্দড়া দর্জি বাড়ি জামে মসজিদ,সোন্দড়া দর্জি বাড়ি জামে মসজিদ,,,Ramganj,রামগঞ্জ,Ichhapur,ইছাপুর,23.120920,90.821637,coordinates,https://www.openstreetmap.org/node/14219296368
+836,other,Nagmud Bazar EID Gah Math,,,"Nagmud Bazar, Ramgonj, Luxmipur",Ramganj,রামগঞ্জ,Bholakot,ভোলাকোট,23.106344,90.907206,coordinates,https://www.openstreetmap.org/way/431023827
+837,other,Namazer Gor,,,,Ramganj,রামগঞ্জ,Bholakot,ভোলাকোট,23.118140,90.913302,coordinates,https://www.openstreetmap.org/node/3940994048
+838,other,ramgonj bus stop,,,,Ramganj,রামগঞ্জ,,,23.097984,90.863791,coordinates,https://www.openstreetmap.org/way/1383225200
+839,stadium,Lakshmipur Stadium,,,,Lakshmipur Sadar,লক্ষ্মীপুর সদর,,,22.932607,90.839755,coordinates,https://www.openstreetmap.org/way/234112514
+840,temple,শ্রী শ্রী বুড়াকর্তার সমাধি আশ্রম,শ্রী শ্রী বুড়াকর্তার সমাধি আশ্রম,,"Lakshmipur - Char Alaxander Rd, Ramgati",Ramgati,রামগতি,Alxendar,আলেকজান্ডার,22.682310,90.910209,coordinates,https://www.openstreetmap.org/node/13663307701
+841,tourist_attraction,মেঘনা নদী,মেঘনা নদী,,লক্ষ্মীপুর জেলার মধ্য দিয়ে প্রবাহিত একটি বিশাল নদী,,,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/মেঘনা-নদী-3c0ff5-6990be1b35ce18e1c07073c7
+842,tourist_attraction,শহিদ মিনার,শহিদ মিনার,,লক্ষ্মীপুর জেলা সার্কিট হাউজের সম্মুখে লক্ষ্মীপুরের কেন্দ্রীয় শহিদ মিনারটি অবস্থিত,,,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/শহিদ-মিনার-83dd19-6990be2735ce18e1c0707aee
+843,tourist_attraction,শ্রী শ্রী আনন্দময়ী কালী বাড়ি,শ্রী শ্রী আনন্দময়ী কালী বাড়ি,,লক্ষ্মীপুর সরকারি বালিকা উচ্চ বিদ্যালয় সংলগ্ন,,,,,,,source,https://lakshmipur.gov.bd/pages/tourist-spot/শ্রী-শ্রী-আনন্দময়ী-কালী-বাড়ি-c53f27-6990be2635ce18e1c0707a6d

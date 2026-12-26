@@ -1,0 +1,654 @@
+﻿source_id,category,name,bn_name,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+44609,atm,AB Bank Limited,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627048,88.632863,coordinates,https://www.openstreetmap.org/node/4545973991
+44610,atm,Al-Arafah Islami Bank Limited ATM,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.632485,88.636176,coordinates,https://www.openstreetmap.org/node/11986151268
+44611,atm,"Bank Asia, ATM Booth",,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627059,88.635603,coordinates,https://www.openstreetmap.org/node/11986056402
+44612,atm,Brack training center,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.643293,88.647433,coordinates,https://www.openstreetmap.org/node/5229679391
+44613,atm,City Bank ATM,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.632163,88.635980,coordinates,https://www.openstreetmap.org/node/11986142786
+44614,atm,Dutch Bangla Bank ATM,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.629671,88.625433,coordinates,https://www.openstreetmap.org/node/11986088757
+44615,atm,Dutch Bangla Bank Ltd.,,,,,Parbatipur,পার্বতীপুর,,,25.655846,88.916787,coordinates,https://www.openstreetmap.org/node/3037419850
+44616,atm,Dutch-Bangla Bank Limited ATM,ডাচ-বাংলা ব্যাংক লিমিটেড এটিএম,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.697747,88.655680,coordinates,https://www.openstreetmap.org/node/5229723743
+44617,atm,IBBL Bank ATM,আইবিবিএল ব্যাংক এটিএম,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627474,88.632916,coordinates,https://www.openstreetmap.org/node/4545973501
+44618,atm,IFIC Bank Limited ATM,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.632377,88.636398,coordinates,https://www.openstreetmap.org/node/11986143645
+44619,atm,Islami Bank Bangladesh Limited,ইসলামী ব্যাংক,,,,Birampur,বিরামপুর,,,25.389397,88.990480,coordinates,https://www.openstreetmap.org/node/7410340032
+44620,atm,National Bank Limited ATM,,,,,Birampur,বিরামপুর,,,25.389636,88.990680,coordinates,https://www.openstreetmap.org/node/7410068786
+44621,atm,Trust Bank Atm,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.633931,88.636993,coordinates,https://www.openstreetmap.org/node/11986114909
+44622,atm,ডাচ-বাংলা ব্যাংক লিমিটেড এটিএম,ডাচ-বাংলা ব্যাংক লিমিটেড এটিএম,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.622519,88.643961,coordinates,https://www.openstreetmap.org/node/5227853178
+44623,cafe,Coffee House,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.650580,88.646793,coordinates,https://www.openstreetmap.org/way/540605085
+44624,cafe,College Cafe,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.623204,88.642286,coordinates,https://www.openstreetmap.org/node/5227854881
+44625,cafe,Dadur Tea Stall,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.610898,88.656768,coordinates,https://www.openstreetmap.org/node/5227829712
+44626,cafe,Fozu Coffee House ফজু কফি হাউস,Fozu Coffee House ফজু কফি হাউস,,,,Birganj,বীরগঞ্জ,,,25.865453,88.649199,coordinates,https://www.openstreetmap.org/node/5201792939
+44627,cafe,Gardenia Café,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.631220,88.644186,coordinates,https://www.openstreetmap.org/node/11986166707
+44628,cafe,Jim Tea Stole,,,,,Birampur,বিরামপুর,,,25.384581,88.986560,coordinates,https://www.openstreetmap.org/node/7410655939
+44629,cafe,Rabbi Alu Parota House,রাব্বি আলু পরোটা হাউস,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.397235,88.994246,coordinates,https://www.openstreetmap.org/node/9040838997
+44630,cafe,Real Cafe,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.629093,88.623213,coordinates,https://www.openstreetmap.org/node/11986103100
+44631,cafe,"Sahid Cafe, University",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.772663,88.777880,coordinates,https://www.openstreetmap.org/node/13124858491
+44632,cafe,Simanto Cafeteria,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.616518,88.631227,coordinates,https://www.openstreetmap.org/way/457042836
+44633,cafe,Sohag & Shikha Sweet Store,,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.298383,89.220653,coordinates,https://www.openstreetmap.org/node/5222641080
+44634,cafe,Sumon Coffee House And Confectionery,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627806,88.633331,coordinates,https://www.openstreetmap.org/node/11986082719
+44635,cafe,TSC_cafeteria building of HSTU,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.698606,88.656147,coordinates,https://www.openstreetmap.org/node/5229747860
+44636,cinema,Aboshor Cinema Hall,,,,,Birampur,বিরামপুর,,,25.388622,88.988459,coordinates,https://www.openstreetmap.org/way/347412238
+44637,cinema,Mordan Cinema Hall,মর্ডান সিনেমা হল,,,"Nimtola - Modern More Road, Dinajpur",Dinajpur Sadar,দিনাজপুর সদর,,,25.632377,88.636471,coordinates,https://www.openstreetmap.org/node/6815465604
+44638,cinema,Obokash Hall,,,,,Fulbari,ফুলবাড়ী,,,25.499524,88.950223,coordinates,https://www.openstreetmap.org/way/540122644
+44639,cinema,Sonali Takij,,,,,Ghoraghat,ঘোড়াঘাট,,,25.237714,89.281667,coordinates,https://www.openstreetmap.org/way/539771273
+44640,cinema,Star Cinema Hall,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.394693,88.996148,coordinates,https://www.openstreetmap.org/node/9847854834
+44641,cinema,Tajmahal Cinema Hall,,,,,Birganj,বীরগঞ্জ,,,25.862659,88.654369,coordinates,https://www.openstreetmap.org/node/11966300021
+44642,cinema,Ullash Cinema Hall,,,,,Birganj,বীরগঞ্জ,,,25.865737,88.648883,coordinates,https://www.openstreetmap.org/way/537103183
+44643,cinema,Urboshi Hall,,,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.500308,88.953086,coordinates,https://www.openstreetmap.org/way/540122159
+44644,community_centre,Bandhan Community Center,বন্ধন কমিউনিটি সেন্টার,,,"Hospital Road, Dinajpur",Dinajpur Sadar,দিনাজপুর সদর,,,25.627682,88.638777,coordinates,https://www.openstreetmap.org/node/6813395049
+44645,community_centre,Need Community Center Gopalganj,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.672205,88.651040,coordinates,https://www.openstreetmap.org/node/11975252037
+44646,factory,Bismillah Auto Rice Mill,,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.905569,88.599991,coordinates,https://www.openstreetmap.org/node/11960323739
+44647,factory,"Dinajpur Textiles Mill, Mill",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.755344,88.694639,coordinates,https://www.openstreetmap.org/node/13119173631
+44648,factory,Forhad Jute Industry,,,,,Birganj,বীরগঞ্জ,Sujalpur,সুজালপুর,25.888162,88.623225,coordinates,https://www.openstreetmap.org/node/11966242345
+44649,factory,"Greenland Block And Tiles Ind., Manufacturer",,,,,Chirirbandar,চিরিরবন্দর,Alokdihi,আলোকডিহি,25.770024,88.807067,coordinates,https://www.openstreetmap.org/node/13116176163
+44650,factory,"Haser Mohammad Automatic Rice Mills Ltd., Rice mill",,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.662188,88.649744,coordinates,https://www.openstreetmap.org/node/11975211326
+44651,factory,"Janata Auto Rice Mill, Mill",,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.902929,88.604844,coordinates,https://www.openstreetmap.org/node/11960321431
+44652,factory,Jubeda Automatic Rice Mile,,,,,Birganj,বীরগঞ্জ,,,25.856948,88.655277,coordinates,https://www.openstreetmap.org/node/11971895999
+44653,factory,"N R Rice mill, Produce wholesaler",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.769089,88.853289,coordinates,https://www.openstreetmap.org/node/13119172588
+44654,factory,Nasima Engineering & Industries,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.640587,88.649089,coordinates,https://www.openstreetmap.org/node/11993710252
+44655,factory,"Sarker Bricks, Brick manufacturer",,,,,Parbatipur,পার্বতীপুর,Belaichandi,বেলাইচন্ডি,25.769439,88.860305,coordinates,https://www.openstreetmap.org/node/13119159358
+44656,fast_food,Poshra,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.632818,88.632703,coordinates,https://www.openstreetmap.org/way/1421360980
+44657,food_court,"Ranirbandar Raw Market, Fresh food market",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.773884,88.783293,coordinates,https://www.openstreetmap.org/node/13124858790
+44658,fuel_station,Aga Khan LPG Filling Station,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.630286,88.648135,coordinates,https://www.openstreetmap.org/node/11993697537
+44659,fuel_station,Agrani Filling Station অগ্রণী ফিলিং স্টেশনে,Agrani Filling Station অগ্রণী ফিলিং স্টেশনে,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.607097,88.669432,coordinates,https://www.openstreetmap.org/way/540365310
+44660,fuel_station,Ali Filling Station আলী ফিলিং স্টেশন,Ali Filling Station আলী ফিলিং স্টেশন,,,,Birganj,বীরগঞ্জ,Sator,সাতোর,25.933835,88.549177,coordinates,https://www.openstreetmap.org/way/537112969
+44661,fuel_station,Birampur Filling Station বিরামপুর ফিলিং স্টেশন,Birampur Filling Station বিরামপুর ফিলিং স্টেশন,,,,Birampur,বিরামপুর,,,25.375957,88.991682,coordinates,https://www.openstreetmap.org/way/539776685
+44662,fuel_station,Fahim Filling Station ফাহিম ফিলিং স্টেশন,Fahim Filling Station ফাহিম ফিলিং স্টেশন,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.807135,88.675872,coordinates,https://www.openstreetmap.org/way/534144974
+44663,fuel_station,Filling station,,,,,Nababganj,নবাবগঞ্জ,Putimara,পুটিমারা,25.338175,89.054273,coordinates,https://www.openstreetmap.org/way/539775251
+44664,fuel_station,Filling station,,,,,Fulbari,ফুলবাড়ী,Aloary,এলুয়াড়ী,25.512102,88.875878,coordinates,https://www.openstreetmap.org/way/540124450
+44665,fuel_station,Filling station,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.595917,88.704489,coordinates,https://www.openstreetmap.org/way/540364658
+44666,fuel_station,Filling station,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.641891,88.648207,coordinates,https://www.openstreetmap.org/way/540603750
+44667,fuel_station,Forida Filling Station,,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.754397,88.688788,coordinates,https://www.openstreetmap.org/way/537087982
+44668,fuel_station,Hussain Filling Station হুসেন ফিলিং ষ্টেশন,Hussain Filling Station হুসেন ফিলিং ষ্টেশন,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.907754,88.585715,coordinates,https://www.openstreetmap.org/way/537105973
+44669,fuel_station,Islam filling Station,,,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.503379,88.945059,coordinates,https://www.openstreetmap.org/way/540123707
+44670,fuel_station,Janani Filing Station জননী ফিলিং ষ্টেশন,Janani Filing Station জননী ফিলিং ষ্টেশন,,,,Birganj,বীরগঞ্জ,,,25.849934,88.655164,coordinates,https://www.openstreetmap.org/way/532485444
+44671,fuel_station,Josna Filling Station জ্যোৎস্না ফিলিং স্টেশন,Josna Filling Station জ্যোৎস্না ফিলিং স্টেশন,,,,Birganj,বীরগঞ্জ,Sujalpur,সুজালপুর,25.869210,88.643463,coordinates,https://www.openstreetmap.org/way/537103291
+44672,fuel_station,Khandakar Badre Arefin Filling Station,,,,,Ghoraghat,ঘোড়াঘাট,,,25.246829,89.276030,coordinates,https://www.openstreetmap.org/way/539771398
+44673,fuel_station,Lutfa Petrol Pump,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.617933,88.647620,coordinates,https://www.openstreetmap.org/node/9529696599
+44674,fuel_station,Lutfar Rahman Gas Station,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.642222,88.648129,coordinates,https://www.openstreetmap.org/way/540603687
+44675,fuel_station,M/S Choudhori Filling Station মেসার্স চৌধরী ফিলিং স্টেশন,M/S Choudhori Filling Station মেসার্স চৌধরী ফিলিং স্টেশন,,,,Nababganj,নবাবগঞ্জ,Mahmudpur,মাহামুদপুর,25.328118,89.150808,coordinates,https://www.openstreetmap.org/way/539774757
+44676,fuel_station,M/S Fenchi Petroliam,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.541782,88.839194,coordinates,https://www.openstreetmap.org/way/540124593
+44677,fuel_station,"Ma Filling Station, Gas station",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.766640,88.840896,coordinates,https://www.openstreetmap.org/node/13119161977
+44678,fuel_station,Marina Filling Station মারিনা ফিলিং স্টেশন,Marina Filling Station মারিনা ফিলিং স্টেশন,,,,Fulbari,ফুলবাড়ী,,,25.497651,88.965739,coordinates,https://www.openstreetmap.org/node/5222884875
+44679,fuel_station,Miskah filling station,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.762368,88.673767,coordinates,https://www.openstreetmap.org/node/11971903271
+44680,fuel_station,Moitry Filling Station,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.641419,88.648002,coordinates,https://www.openstreetmap.org/node/11993689555
+44681,fuel_station,MR Filing Station এম আর ফিলিং ষ্ট্রেশন,MR Filing Station এম আর ফিলিং ষ্ট্রেশন,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.701587,88.657105,coordinates,https://www.openstreetmap.org/way/540616461
+44682,fuel_station,MR Filling Station,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.701606,88.657168,coordinates,https://www.openstreetmap.org/node/11975220503
+44683,fuel_station,"Ms. Smita Filling Station, Gas station",,,,,Chirirbandar,চিরিরবন্দর,Alokdihi,আলোকডিহি,25.768955,88.812847,coordinates,https://www.openstreetmap.org/node/13116176156
+44684,fuel_station,Nowrin Filling Station,,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.300299,89.217946,coordinates,https://www.openstreetmap.org/way/539773806
+44685,fuel_station,Nowshin Filling Station,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.641294,88.648433,coordinates,https://www.openstreetmap.org/way/540603654
+44686,fuel_station,"Paionear Petrol Pump, Dinajpur",,,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.614899,88.651848,coordinates,https://www.openstreetmap.org/way/540376774
+44687,fuel_station,Patrol Pump প্যাট্রোল পাম্প,Patrol Pump প্যাট্রোল পাম্প,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.646125,88.646871,coordinates,https://www.openstreetmap.org/way/540604663
+44688,fuel_station,Rangdhonu Filling Station,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.583136,88.722602,coordinates,https://www.openstreetmap.org/way/526242234
+44689,fuel_station,Ranirbandar Petrol Station,,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.773798,88.787411,coordinates,https://www.openstreetmap.org/way/536863284
+44690,fuel_station,SR Filling Station & Services Center,,,,,Birganj,বীরগঞ্জ,,,25.866938,88.646236,coordinates,https://www.openstreetmap.org/way/537103246
+44691,fuel_station,Suchona Filling Station,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.637827,88.649541,coordinates,https://www.openstreetmap.org/node/11993697980
+44692,fuel_station,"Tripti Filling Station, Fuel supplier",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.766581,88.729479,coordinates,https://www.openstreetmap.org/node/13124840599
+44693,fuel_station,মেসার্স সরকার ফিলিং ষ্টেসন,মেসার্স সরকার ফিলিং ষ্টেসন,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.394243,88.990108,coordinates,https://www.openstreetmap.org/node/9526525249
+44694,fuel_station,শারমিন ফিলিং স্টেশন,শারমিন ফিলিং স্টেশন,,,,Birampur,বিরামপুর,,,25.364326,89.001286,coordinates,https://www.openstreetmap.org/way/539775321
+44695,graveyard,Birampur Central Cemetery,বিরামপুর কেন্দ্রীয় কবরস্থান,,,,Birampur,বিরামপুর,,,25.385859,88.993205,coordinates,https://www.openstreetmap.org/way/1249257403
+44696,graveyard,Cemetery,কবরস্থান,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.396632,88.989123,coordinates,https://www.openstreetmap.org/way/1249257402
+44697,graveyard,Chandoa Graveyard,,,,,Parbatipur,পার্বতীপুর,,,25.642715,88.915624,coordinates,https://www.openstreetmap.org/way/299707974
+44698,graveyard,"Shirine, Maulana Syed Abdul Kader Kadiri",,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.303304,89.211792,coordinates,https://www.openstreetmap.org/way/308694023
+44699,graveyard,Suihari Graveyard,সুইহারী গোরস্থান,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.644680,88.639963,coordinates,https://www.openstreetmap.org/way/727259460
+44700,graveyard,প্রাচীন কবস্থান,প্রাচীন কবস্থান,,,,Hakimpur,হাকিমপুর,Alihat,আলীহাট,25.291153,89.129873,coordinates,https://www.openstreetmap.org/node/13843868994
+44701,guest_house,"Brac Learning Center, Dinajpur",,,,Dhaka - Dinajpur Hwy,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.712483,88.659814,coordinates,https://www.openstreetmap.org/node/6325006782
+44702,hostel,Caritas Guest House. কারিতাস অতিথিশালা,Caritas Guest House. কারিতাস অতিথিশালা,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.670137,88.651966,coordinates,https://www.openstreetmap.org/way/540609355
+44703,hostel,Chowdhury Female Dormitory,,,,,Birganj,বীরগঞ্জ,,,25.863189,88.652505,coordinates,https://www.openstreetmap.org/node/11966326421
+44704,hostel,College Hostel কলেজ হোস্টেল,College Hostel কলেজ হোস্টেল,,,,Birganj,বীরগঞ্জ,,,25.863260,88.649782,coordinates,https://www.openstreetmap.org/node/5201790923
+44705,hostel,Dinajpur Govt College Girl's Hostel,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.651899,88.646239,coordinates,https://www.openstreetmap.org/way/540605261
+44706,hostel,Dinajpur Zilla School Hostel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.623046,88.638598,coordinates,https://www.openstreetmap.org/node/11993719225
+44707,hostel,Dr. M A Aziz Hall,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.696769,88.655254,coordinates,https://www.openstreetmap.org/way/540613328
+44708,hostel,"Fazilatunnesa Muzib hall, HSTU",,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.699340,88.654156,coordinates,https://www.openstreetmap.org/way/540615747
+44709,hostel,Good Luck Mess,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.637129,88.649399,coordinates,https://www.openstreetmap.org/way/540602804
+44710,hostel,Hemal Hostel হিমেল হোষ্টেল,Hemal Hostel হিমেল হোষ্টেল,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.699619,88.657360,coordinates,https://www.openstreetmap.org/node/5229759088
+44711,hostel,Jamidar Hotel,,,,,Fulbari,ফুলবাড়ী,,,25.498812,88.959247,coordinates,https://www.openstreetmap.org/node/5222907591
+44712,hostel,PDB Guesthouse বিদ্যুৎ উন্নয়ন বোর্ড গেস্টহাউজ,PDB Guesthouse বিদ্যুৎ উন্নয়ন বোর্ড গেস্টহাউজ,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.657535,88.648068,coordinates,https://www.openstreetmap.org/node/5229700027
+44713,hostel,Phulbari Dakbangla,,,,,Fulbari,ফুলবাড়ী,,,25.499424,88.967155,coordinates,https://www.openstreetmap.org/way/539805672
+44714,hostel,Purnima Mess,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.638525,88.648270,coordinates,https://www.openstreetmap.org/way/540603498
+44715,hostel,"RHD, Phulbari Inspection Banglow সওজ, ফুলবাড়ী পরিদর্শন বাংলো","RHD, Phulbari Inspection Banglow সওজ, ফুলবাড়ী পরিদর্শন বাংলো",,,,Fulbari,ফুলবাড়ী,,,25.498810,88.965531,coordinates,https://www.openstreetmap.org/node/5222902017
+44716,hostel,Singer Mes (Hostel) সিঙ্গার মেস (হোস্টেল),Singer Mes (Hostel) সিঙ্গার মেস (হোস্টেল),,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.621905,88.643933,coordinates,https://www.openstreetmap.org/way/540379505
+44717,hostel,"Taiyobur Rahman Girls Hostel, DjMC, Dinajpur",,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.611146,88.654595,coordinates,https://www.openstreetmap.org/way/540375616
+44718,hostel,Taposhi Rabeya Women Hostel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.624809,88.645973,coordinates,https://www.openstreetmap.org/way/540588979
+44719,hostel,"Yusuf Ali Boys Hostel, DjMC, Dinajpur",,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.609326,88.657047,coordinates,https://www.openstreetmap.org/way/540365581
+44720,hostel,Zia hall,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.695363,88.652202,coordinates,https://www.openstreetmap.org/way/540615170
+44721,hostel,Zooti Hostel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627286,88.646520,coordinates,https://www.openstreetmap.org/node/5229588263
+44722,hostel,"মা ছাত্রাবাস( মির্রজাপুর রোড, দিনাজপুর )","মা ছাত্রাবাস( মির্রজাপুর রোড, দিনাজপুর )",,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.646616,88.646279,coordinates,https://www.openstreetmap.org/way/540604671
+44723,hostel,শিশির ছাত্রাবাস,শিশির ছাত্রাবাস,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.620965,88.643734,coordinates,https://www.openstreetmap.org/way/540378876
+44724,hotel,Birampur Rest House,,,,,Birampur,বিরামপুর,,,25.383926,88.988174,coordinates,https://www.openstreetmap.org/node/7410720572
+44725,hotel,Hotel Saudiya,হোটেল সাউদিয়া,,,,Birampur,বিরামপুর,,,25.389184,88.989890,coordinates,https://www.openstreetmap.org/node/7410340028
+44726,hotel,Hotel Sunview International(Res),,,,,Birampur,বিরামপুর,,,25.383204,88.989039,coordinates,https://www.openstreetmap.org/node/9521023376
+44727,hotel,Hotel unique resedential,,,,Mintola Maldhahpatty,Dinajpur Sadar,দিনাজপুর সদর,,,25.632369,88.638817,coordinates,https://www.openstreetmap.org/node/13341724607
+44728,hotel,Moubon hostel,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.699698,88.656694,coordinates,https://www.openstreetmap.org/node/5229759026
+44729,hotel,Muslim Hotel মুসলিম হোটেল,Muslim Hotel মুসলিম হোটেল,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.698879,88.656740,coordinates,https://www.openstreetmap.org/way/540616096
+44730,hotel,Pollobi Rest House,,,,,Birampur,বিরামপুর,,,25.385194,88.987852,coordinates,https://www.openstreetmap.org/node/9521023369
+44731,hotel,Sadiq hotel সাদিক হোটেল,Sadiq hotel সাদিক হোটেল,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.698778,88.656737,coordinates,https://www.openstreetmap.org/way/540616095
+44732,hotel,Towfic Rest House,,,,,Birampur,বিরামপুর,,,25.383325,88.989000,coordinates,https://www.openstreetmap.org/node/7410720571
+44733,hotel,VIP Guest House,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.698240,88.653669,coordinates,https://www.openstreetmap.org/way/540616040
+44734,industrial_area,BADC Cereal Seed Godown বিএডিসি খাদ্যশস্য বীজ গুদামঘর,BADC Cereal Seed Godown বিএডিসি খাদ্যশস্য বীজ গুদামঘর,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.732875,88.668168,coordinates,https://www.openstreetmap.org/way/529684836
+44735,industrial_area,Bangladesh Agricultural Development Corporation (BADC) Jute Seed Production Farm বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশন (বিএডিসি),Bangladesh Agricultural Development Corporation (BADC) Jute Seed Production Farm বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশন (বিএডিসি),,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.731323,88.669665,coordinates,https://www.openstreetmap.org/way/529684839
+44736,industrial_area,Brick field,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.678201,88.661592,coordinates,https://www.openstreetmap.org/way/526244601
+44737,industrial_area,brick field,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.681164,88.662989,coordinates,https://www.openstreetmap.org/way/526244602
+44738,industrial_area,brick field,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.683055,88.665166,coordinates,https://www.openstreetmap.org/way/526244603
+44739,industrial_area,"C.P. Bangladesh Co., Ltd.",,,,,Fulbari,ফুলবাড়ী,Khairbari,খয়েরবাড়ী,25.475368,88.963545,coordinates,https://www.openstreetmap.org/way/525701264
+44740,industrial_area,Central Locomotive Workshop (Disused),,,,,Parbatipur,পার্বতীপুর,Rampur,রামপুর,25.680716,88.912376,coordinates,https://www.openstreetmap.org/way/537363913
+44741,industrial_area,Industrial area,শিল্প অঞ্চল,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.607094,88.695338,coordinates,https://www.openstreetmap.org/way/526784056
+44742,industrial_area,Industrial area,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.538672,88.808222,coordinates,https://www.openstreetmap.org/way/526792304
+44743,industrial_area,industry,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.663850,88.642628,coordinates,https://www.openstreetmap.org/way/526228143
+44744,industrial_area,Kali Rice Meal,,,,,Fulbari,ফুলবাড়ী,,,25.495660,88.953453,coordinates,https://www.openstreetmap.org/way/577421892
+44745,industrial_area,Oil Depot,,,,,Parbatipur,পার্বতীপুর,Rampur,রামপুর,25.669217,88.912638,coordinates,https://www.openstreetmap.org/way/537363897
+44746,industrial_area,Palli Biddut Area,,,,,Parbatipur,পার্বতীপুর,Polashbari,পলাশবাড়ী,25.626582,88.921845,coordinates,https://www.openstreetmap.org/way/1386592124
+44747,industrial_area,Parbatipur Hard Rock Mine,,,,,Parbatipur,পার্বতীপুর,Harirampur,হরিরামপুর,25.565929,89.064672,coordinates,https://www.openstreetmap.org/way/299707978
+44748,marketplace,16 Mile Bazar,,,,,Birganj,বীরগঞ্জ,,,25.836761,88.660732,coordinates,https://www.openstreetmap.org/node/11971944524
+44749,marketplace,Afzal Sobahan Market,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.545974,88.837340,coordinates,https://www.openstreetmap.org/node/5227704997
+44750,marketplace,Amin Super Market,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.608684,88.658757,coordinates,https://www.openstreetmap.org/node/9529696609
+44751,marketplace,Battala Bazaar,,,,,Kaharole,কাহারোল,Mukundapur,মুকুন্দপুর,25.827629,88.662106,coordinates,https://www.openstreetmap.org/node/11971949214
+44752,marketplace,"Bekipul Bazar, Bazar",,,,,Chirirbandar,চিরিরবন্দর,Alokdihi,আলোকডিহি,25.770743,88.802568,coordinates,https://www.openstreetmap.org/node/13124812464
+44753,marketplace,Bhaduria Bazar,,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.328506,89.144827,coordinates,https://www.openstreetmap.org/node/5222652765
+44754,marketplace,Board Office Bazar,,,,,Birganj,বীরগঞ্জ,Polashbari,পলাশবাড়ী,26.025830,88.626124,coordinates,https://www.openstreetmap.org/node/11955729498
+44755,marketplace,Bokultala Bazar বকুলতলা বাজার,Bokultala Bazar বকুলতলা বাজার,,,,Bochaganj,বোচাগঞ্জ,Eshania,ঈশানিয়া,25.864358,88.491161,coordinates,https://www.openstreetmap.org/node/5203684909
+44756,marketplace,Boleya-বলেয়া বাজার,Boleya-বলেয়া বাজার,,,,Kaharole,কাহারোল,Rasulpur,রসুলপুর,25.856206,88.566327,coordinates,https://www.openstreetmap.org/node/5203680145
+44757,marketplace,Chorar Hat চড়ার হাট,Chorar Hat চড়ার হাট,,,,Nababganj,নবাবগঞ্জ,Putimara,পুটিমারা,25.339656,89.050587,coordinates,https://www.openstreetmap.org/node/5222655855
+44758,marketplace,College Market,,,,,Birampur,বিরামপুর,,,25.379108,88.991422,coordinates,https://www.openstreetmap.org/node/5222687052
+44759,marketplace,Debiganj Market,,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.769391,88.852794,coordinates,https://www.openstreetmap.org/node/5199796389
+44760,marketplace,"Dior, Bottoli Bazar, Birampur",,,,,Birampur,বিরামপুর,Dior,দিওড়,25.345848,89.033065,coordinates,https://www.openstreetmap.org/node/5222652106
+44761,marketplace,Dolua Bazar দলুয়া বাজার,Dolua Bazar দলুয়া বাজার,,,,Birganj,বীরগঞ্জ,Sator,সাতোর,25.940725,88.545566,coordinates,https://www.openstreetmap.org/node/5201851477
+44762,marketplace,"Fatejangpur Bhorsa Bazar, Market",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.766998,88.840199,coordinates,https://www.openstreetmap.org/node/13116157067
+44763,marketplace,Fulbari Bazar ফুলবাড়ি বাজার,Fulbari Bazar ফুলবাড়ি বাজার,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.622309,88.643654,coordinates,https://www.openstreetmap.org/node/5227855257
+44764,marketplace,Fulbari Vegetable Market ফুলবাড়ি সব্জির বাজার,Fulbari Vegetable Market ফুলবাড়ি সব্জির বাজার,,,,Fulbari,ফুলবাড়ী,,,25.496518,88.953761,coordinates,https://www.openstreetmap.org/node/5225859150
+44765,marketplace,"Futkibari Hat, Bochaganj, Dinajpur",,,,,Bochaganj,বোচাগঞ্জ,Nafanagar,নাফানগর,25.856651,88.411217,coordinates,https://www.openstreetmap.org/node/5203780781
+44766,marketplace,Golapganj Mor Market গোলাপগঞ্জ মোড় বাজার,Golapganj Mor Market গোলাপগঞ্জ মোড় বাজার,,,,Birganj,বীরগঞ্জ,,,25.864605,88.650669,coordinates,https://www.openstreetmap.org/node/5201791892
+44767,marketplace,Gopalgonj,,,,"Kaborbari, Kotalipara, Gopalgonj, Gopalgonj",Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.673990,88.651732,coordinates,https://www.openstreetmap.org/node/5229719816
+44768,marketplace,Haripara Bazar,,,,,Ghoraghat,ঘোড়াঘাট,Bulakipur,বুলাকীপুর,25.319379,89.191391,coordinates,https://www.openstreetmap.org/node/5222650279
+44769,marketplace,Kazi market কাজী মার্কেট,Kazi market কাজী মার্কেট,,,,Birganj,বীরগঞ্জ,,,25.863407,88.653043,coordinates,https://www.openstreetmap.org/node/5201753562
+44770,marketplace,Laxmitola Bazar লক্ষীতলা বাজার,Laxmitola Bazar লক্ষীতলা বাজার,,,,Dinajpur Sadar,দিনাজপুর সদর,Sankarpur,শংকরপুর,25.552521,88.749692,coordinates,https://www.openstreetmap.org/node/5227737079
+44771,marketplace,Malik's Farm Bazar মালিক'স ফার্ম বাজার,Malik's Farm Bazar মালিক'স ফার্ম বাজার,,,,Birganj,বীরগঞ্জ,Sator,সাতোর,25.927719,88.552420,coordinates,https://www.openstreetmap.org/node/5201849333
+44772,marketplace,Manik Chand Market,,,,,Fulbari,ফুলবাড়ী,,,25.496383,88.954589,coordinates,https://www.openstreetmap.org/node/5224202910
+44773,marketplace,Modati Bazar,,,,,Birganj,বীরগঞ্জ,Polashbari,পলাশবাড়ী,26.006207,88.635868,coordinates,https://www.openstreetmap.org/node/11955753504
+44774,marketplace,Monija Market,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.659644,88.648347,coordinates,https://www.openstreetmap.org/node/5229700141
+44775,marketplace,Montri Market,,,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.500091,88.953616,coordinates,https://www.openstreetmap.org/node/5225868693
+44776,marketplace,Palashbari Minor School Market,,,,,Birganj,বীরগঞ্জ,Polashbari,পলাশবাড়ী,26.014444,88.614046,coordinates,https://www.openstreetmap.org/node/11955748472
+44777,marketplace,"Panchbari Bazar, Dinajpur","পাঁচবাড়ী বাজার, দিনাজপুর",,,Dinajpur,Chirirbandar,চিরিরবন্দর,Viail,ভিয়াইল,25.588184,88.712318,coordinates,https://www.openstreetmap.org/node/5227739882
+44778,marketplace,"Panchbari Hat, Dinajpur","পাঁচবাড়ী হাট, দিনাজপুর",,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.588964,88.710628,coordinates,https://www.openstreetmap.org/way/625696880
+44779,marketplace,Phulbari Fish Market ফুলবাড়ীর মাছের বাজার,Phulbari Fish Market ফুলবাড়ীর মাছের বাজার,,,,Fulbari,ফুলবাড়ী,,,25.496652,88.954264,coordinates,https://www.openstreetmap.org/node/5225860390
+44780,marketplace,Phulbari Vegetable Market,,,,,Fulbari,ফুলবাড়ী,,,25.496545,88.954003,coordinates,https://www.openstreetmap.org/way/577421902
+44781,marketplace,Rail Bazar,রেল বাজার,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.635541,88.643771,coordinates,https://www.openstreetmap.org/way/526244599
+44782,marketplace,Rajapukur bazzer,রাজাপুকুর বাজার,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.607272,88.700464,coordinates,https://www.openstreetmap.org/node/5227750077
+44783,marketplace,Ranigonj Bazar,রাণীগঞ্জ বাজার,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.297462,89.220865,coordinates,https://www.openstreetmap.org/node/5222637756
+44784,marketplace,"Ranir Bandar Bus Stand, Market",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774368,88.783009,coordinates,https://www.openstreetmap.org/node/13124867204
+44785,marketplace,"Ranirbandar Bazar bike shoroam, Bazar",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774184,88.784291,coordinates,https://www.openstreetmap.org/node/13124858490
+44786,marketplace,Ratanpur Bazar,,,,,Birampur,বিরামপুর,Khanpur,খানপুর,25.444202,88.998226,coordinates,https://www.openstreetmap.org/node/9097255469
+44787,marketplace,Sarkar Market সরকার বাজার,Sarkar Market সরকার বাজার,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.297743,89.220720,coordinates,https://www.openstreetmap.org/node/5222638269
+44788,marketplace,SHAH SUPER MARKET শাহ সুপার মার্কেট,SHAH SUPER MARKET শাহ সুপার মার্কেট,,,,Birganj,বীরগঞ্জ,,,25.858868,88.655227,coordinates,https://www.openstreetmap.org/node/5201721999
+44789,marketplace,"Taufiq Garments and Clothes Store, Market",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774468,88.783673,coordinates,https://www.openstreetmap.org/node/13116226934
+44790,marketplace,Zayan Super Market,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.702980,88.656881,coordinates,https://www.openstreetmap.org/node/5229763332
+44791,marketplace,দত্ত মার্কেট,দত্ত মার্কেট,,,,Birganj,বীরগঞ্জ,,,25.862311,88.654504,coordinates,https://www.openstreetmap.org/node/5201760489
+44792,marketplace,বিরামপুর হাট,বিরামপুর হাট,,,,Birampur,বিরামপুর,,,25.387704,88.987061,coordinates,https://www.openstreetmap.org/node/5222705188
+44793,marketplace,ভাদুরিয়া বাজার,ভাদুরিয়া বাজার,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.327770,89.139947,coordinates,https://www.openstreetmap.org/node/5222654571
+44794,marketplace,মৌ-বন সুপার মার্কেট,মৌ-বন সুপার মার্কেট,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.698990,88.656587,coordinates,https://www.openstreetmap.org/node/5229752452
+44795,marketplace,লক্ষিপুর বাজার,লক্ষিপুর বাজার,,,,Fulbari,ফুলবাড়ী,Khairbari,খয়েরবাড়ী,25.457678,88.969177,coordinates,https://www.openstreetmap.org/node/5222881200
+44796,motel,Dinajpur Porjoton Corporation Motel,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.614959,88.652797,coordinates,https://www.openstreetmap.org/way/540376709
+44797,motel,Tayaba Mazumdar Blood Bank & Rest House,তৈয়বা মজুমদার ব্লাড ব্যাংক ও রেষ্ট হাউস,,,"Diabetic Hospital Road, Dinajpur",Dinajpur Sadar,দিনাজপুর সদর,,,25.620664,88.647291,coordinates,https://www.openstreetmap.org/node/6801949883
+44798,office,8 no. Vognagar Union Parishad 8 নং ভোগনগর ইউনিয়ন পরিশোধ,8 no. Vognagar Union Parishad 8 নং ভোগনগর ইউনিয়ন পরিশোধ,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.904778,88.597701,coordinates,https://www.openstreetmap.org/way/537104685
+44799,office,Anasoftlab,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.613500,88.643604,coordinates,https://www.openstreetmap.org/node/11001871263
+44800,office,"ARIF HAIR GROUP, Corporate office",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.773653,88.781866,coordinates,https://www.openstreetmap.org/node/13124862092
+44801,office,Bangladesh Agricultural Development Corporation (BADC),,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.731616,88.669377,coordinates,https://www.openstreetmap.org/node/11975233400
+44802,office,Bangladesh Krira Shikkha Protishtan,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.700682,88.655282,coordinates,https://www.openstreetmap.org/node/11975238993
+44803,office,Banglalink Customer Care Point বাংলালিংক কাস্টমার কেয়ার পয়েন্ট,Banglalink Customer Care Point বাংলালিংক কাস্টমার কেয়ার পয়েন্ট,,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.500141,88.952829,coordinates,https://www.openstreetmap.org/node/5225868612
+44804,office,BERC OFFICE,,,,,Birganj,বীরগঞ্জ,Sujalpur,সুজালপুর,25.873382,88.639153,coordinates,https://www.openstreetmap.org/node/11966299869
+44805,office,"Bharsa Sit Ekta Banijya Loy Bija Bhandar, Non-profit organization",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.754557,88.690625,coordinates,https://www.openstreetmap.org/node/13119240218
+44806,office,BirampurIT,বিরামপুর আইটি,,,,Birampur,বিরামপুর,,,25.388464,88.989312,coordinates,https://www.openstreetmap.org/node/5222738771
+44807,office,Birganj Digital Studio & Telecom,,,,,Birganj,বীরগঞ্জ,,,25.863552,88.651965,coordinates,https://www.openstreetmap.org/node/11966311057
+44808,office,Birganj Paurashava Office বীরগঞ্জ পৌরসভা কার্যালয়,Birganj Paurashava Office বীরগঞ্জ পৌরসভা কার্যালয়,,,,Birganj,বীরগঞ্জ,,,25.866815,88.648022,coordinates,https://www.openstreetmap.org/way/532080987
+44809,office,Bottoli Madrasah,,,,,Birganj,বীরগঞ্জ,Sator,সাতোর,25.911901,88.567751,coordinates,https://www.openstreetmap.org/node/11960364029
+44810,office,"BRAC Learning Center, Dinajpur ব্র্যাক লার্নিং সেন্টার, দিনাজপুর","BRAC Learning Center, Dinajpur ব্র্যাক লার্নিং সেন্টার, দিনাজপুর",,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.708025,88.658095,coordinates,https://www.openstreetmap.org/node/5229767609
+44811,office,"BRAC Learning Center, Dinajpur ব্র্যাক লার্নিং সেন্টার, দিনাজপুর","BRAC Learning Center, Dinajpur ব্র্যাক লার্নিং সেন্টার, দিনাজপুর",,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.712723,88.658975,coordinates,https://www.openstreetmap.org/way/526294150
+44812,office,"Brac Training Centre, Basherhat",,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.700691,88.657624,coordinates,https://www.openstreetmap.org/way/540616443
+44813,office,BURO Bangladesh - Birgonj Branch,,,,,Birganj,বীরগঞ্জ,,,25.863756,88.649887,coordinates,https://www.openstreetmap.org/node/11966300620
+44814,office,"BURO Bangladesh - Ranirbondor Bajar Branch, Non-governmental organization",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774669,88.784954,coordinates,https://www.openstreetmap.org/node/13116224836
+44815,office,Dinajpur District Truck and Tanker Workers Union Office,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.656865,88.647234,coordinates,https://www.openstreetmap.org/node/11975225611
+44816,office,Dinajpur Municipality High School,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.624263,88.638005,coordinates,https://www.openstreetmap.org/node/13064282136
+44817,office,Dinajpur Press Club,দিনাজপুর প্রেস ক্লাব,,,"Kalitola - Charubabaur Mor Rd, Dinajpur",Dinajpur Sadar,দিনাজপুর সদর,,,25.635189,88.638220,coordinates,https://www.openstreetmap.org/way/543322967
+44818,office,Dinajpur Zilla School,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.624502,88.636826,coordinates,https://www.openstreetmap.org/node/13064282119
+44819,office,Fareast Islami Life Insuranve Co. Ltd,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.543138,88.835826,coordinates,https://www.openstreetmap.org/way/540360584
+44820,office,Fulbon Fazil Madrasah,,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.752552,88.704672,coordinates,https://www.openstreetmap.org/node/13124827072
+44821,office,Graphic Live,,tayebjon4@gmail.com,https://www.graphiclive.com/,"SK Tower, Dinajpur Road, Phulbari, Dinajpur, Phulbari",Fulbari,ফুলবাড়ী,,,25.498996,88.959340,coordinates,https://www.openstreetmap.org/node/6086482196
+44822,office,"Islamic Foundation, Training centre",,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.682536,88.654047,coordinates,https://www.openstreetmap.org/node/11975210733
+44823,office,"JAAGO Foundation, Dinajpur School, Educational institution",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.757157,88.727472,coordinates,https://www.openstreetmap.org/node/13124837117
+44824,office,Jatio Mohila Songstha,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.626915,88.635075,coordinates,https://www.openstreetmap.org/way/458625546
+44825,office,"M/S Milon Bazar, Non-profit organization",,,,,Chirirbandar,চিরিরবন্দর,Tetulia,তেতুলিয়া,25.772620,88.744002,coordinates,https://www.openstreetmap.org/node/13116150194
+44826,office,Motor Life মোটর লাইফ,Motor Life মোটর লাইফ,,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.501099,88.948593,coordinates,https://www.openstreetmap.org/node/5225877075
+44827,office,Naima Nagar Makrai Noore Madina Hijul Quran Madrasa,,,,,Birganj,বীরগঞ্জ,,,25.850869,88.658217,coordinates,https://www.openstreetmap.org/node/11971900007
+44828,office,National Life Insurance Company Limited ন্যাশনাল লাইফ ইন্স্যুরেন্স কোম্পানি লিমিটেড,National Life Insurance Company Limited ন্যাশনাল লাইফ ইন্স্যুরেন্স কোম্পানি লিমিটেড,,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.500604,88.949635,coordinates,https://www.openstreetmap.org/way/540123408
+44829,office,PDB Office,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.658329,88.646963,coordinates,https://www.openstreetmap.org/node/11975219255
+44830,office,PDW Office Dinajpur,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.619428,88.633787,coordinates,https://www.openstreetmap.org/way/457041007
+44831,office,Regional Scout Training Center,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.747557,88.675937,coordinates,https://www.openstreetmap.org/node/11971858842
+44832,office,Square Pharmaceutical Company,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.662645,88.649765,coordinates,https://www.openstreetmap.org/node/11975246906
+44833,office,Suihari Credit Office,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.654786,88.646768,coordinates,https://www.openstreetmap.org/way/540605934
+44834,office,Tajul Uloom Madrasah,,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.910490,88.588953,coordinates,https://www.openstreetmap.org/node/11960326078
+44835,office,"TRILLION GOLD LIMITED TGL GT-07, Corporate office",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.766924,88.840039,coordinates,https://www.openstreetmap.org/node/13116196149
+44836,office,Upazila Bhumi Office ফুলবাড়িয়া উপজেলা ভূমি অফিস,Upazila Bhumi Office ফুলবাড়িয়া উপজেলা ভূমি অফিস,,,,Fulbari,ফুলবাড়ী,,,25.499281,88.953560,coordinates,https://www.openstreetmap.org/way/540121645
+44837,office,Upazila Social Service Office,,,,,Birganj,বীরগঞ্জ,,,25.855739,88.654596,coordinates,https://www.openstreetmap.org/node/11971936473
+44838,office,"Winner Private Program, Education center",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.775676,88.782883,coordinates,https://www.openstreetmap.org/node/13116209332
+44839,office,দিনাজপুর প্রেসক্লাব,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.635206,88.638199,coordinates,https://www.openstreetmap.org/node/5928019585
+44840,pharmacy,Al madina pharmacy,,,,,Birganj,বীরগঞ্জ,Sator,সাতোর,25.936683,88.544494,coordinates,https://www.openstreetmap.org/node/11960224321
+44841,pharmacy,Al-Biruni Medicine Store,,,,,Birampur,বিরামপুর,,,25.390149,88.991114,coordinates,https://www.openstreetmap.org/node/7410117608
+44842,pharmacy,"Alhamdulillah Pharmacy And Departmental Store, Pharmacy",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.769562,88.853670,coordinates,https://www.openstreetmap.org/node/13114395850
+44843,pharmacy,Arman Medical Store,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625813,88.636613,coordinates,https://www.openstreetmap.org/node/11986027805
+44844,pharmacy,Bablu Medicine Store,,,,,Birampur,বিরামপুর,,,25.388802,88.989888,coordinates,https://www.openstreetmap.org/node/7410340020
+44845,pharmacy,Bhai Bhai Pharmacy Arjunhar,,,,,Birganj,বীরগঞ্জ,Polashbari,পলাশবাড়ী,25.990526,88.638337,coordinates,https://www.openstreetmap.org/node/11955742671
+44846,pharmacy,City Homeo Hall,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627844,88.635281,coordinates,https://www.openstreetmap.org/node/11986005166
+44847,pharmacy,Dhaka Madical Store,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.626441,88.632524,coordinates,https://www.openstreetmap.org/node/11986116899
+44848,pharmacy,Farabi Surgica,,,,,Birampur,বিরামপুর,,,25.386261,88.987808,coordinates,https://www.openstreetmap.org/node/9521023357
+44849,pharmacy,Jahanara Pharmacy,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.545069,88.837030,coordinates,https://www.openstreetmap.org/node/5227701929
+44850,pharmacy,Jalil Pharmacy,,,,,Birampur,বিরামপুর,,,25.385902,88.988219,coordinates,https://www.openstreetmap.org/node/7410655944
+44851,pharmacy,Jalil Pharmacy,,,,,Birampur,বিরামপুর,,,25.386262,88.988048,coordinates,https://www.openstreetmap.org/node/9521023359
+44852,pharmacy,Janata Homeo,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.394960,88.995703,coordinates,https://www.openstreetmap.org/node/9520912462
+44853,pharmacy,Janoni homeopathic,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.547670,88.837354,coordinates,https://www.openstreetmap.org/node/5227711881
+44854,pharmacy,Jewel Pharmacy জুয়েল ফার্মেসী,Jewel Pharmacy জুয়েল ফার্মেসী,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.298629,89.220088,coordinates,https://www.openstreetmap.org/node/5222641872
+44855,pharmacy,M/s Abedia Pharmacy,,,,,Birganj,বীরগঞ্জ,,,25.862142,88.654257,coordinates,https://www.openstreetmap.org/node/11966303117
+44856,pharmacy,"M/S Azad pharmacy, Pharmacy",,,,,Chirirbandar,চিরিরবন্দর,Tetulia,তেতুলিয়া,25.772273,88.743719,coordinates,https://www.openstreetmap.org/node/13116187564
+44857,pharmacy,"M/S MUMU MEDICINE STORE, Pharmacy",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.773878,88.783775,coordinates,https://www.openstreetmap.org/node/13124858132
+44858,pharmacy,Ma Pharmacy,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.395510,88.996134,coordinates,https://www.openstreetmap.org/node/9520912463
+44859,pharmacy,"Ma pharmacy, Pharmacy",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.752341,88.706666,coordinates,https://www.openstreetmap.org/node/13124819782
+44860,pharmacy,New Anower Pharmacy,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625909,88.636630,coordinates,https://www.openstreetmap.org/node/11986034444
+44861,pharmacy,Nur Pharmacy,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.626894,88.634597,coordinates,https://www.openstreetmap.org/node/11986060722
+44862,pharmacy,Oishi,ঐশী ফার্মেসী,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634822,88.637454,coordinates,https://www.openstreetmap.org/node/11986151909
+44863,pharmacy,"Parimal Bakali, Tero Mile Garaya Hat, Pharmacy",,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.802320,88.676481,coordinates,https://www.openstreetmap.org/node/11971878948
+44864,pharmacy,Payra e-Pharma,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634885,88.637477,coordinates,https://www.openstreetmap.org/node/11986167870
+44865,pharmacy,Poshu Shastha,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625682,88.636526,coordinates,https://www.openstreetmap.org/node/11986006249
+44866,pharmacy,"Providing Ayurvedic treatment, Pharmacy",,,,,Birganj,বীরগঞ্জ,,,25.853329,88.656072,coordinates,https://www.openstreetmap.org/node/11971903228
+44867,pharmacy,Rahamat Medical Store,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.611287,88.654454,coordinates,https://www.openstreetmap.org/node/5227829211
+44868,pharmacy,Razu Drug House,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.619643,88.646948,coordinates,https://www.openstreetmap.org/node/5227836854
+44869,pharmacy,Rubel Pharmacy,রুবেল ফার্মেসী,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.394813,88.989391,coordinates,https://www.openstreetmap.org/node/7410340008
+44870,pharmacy,Sana Pharmacy,,,,,Birampur,বিরামপুর,,,25.386553,88.988048,coordinates,https://www.openstreetmap.org/node/9521023356
+44871,pharmacy,Seba Pharmacy,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634608,88.637277,coordinates,https://www.openstreetmap.org/node/11986151806
+44872,pharmacy,Sharif Pharmacy,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634775,88.636655,coordinates,https://www.openstreetmap.org/node/11986143158
+44873,pharmacy,Shuvo Pharmacy,,,,"Birampur-Nawabganj, বিরামপুর",Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.391370,88.991871,coordinates,https://www.openstreetmap.org/node/5222806393
+44874,pharmacy,Tamim Pharmacy,,,,,Nababganj,নবাবগঞ্জ,Daudpur,দাউদপুর,25.396431,89.116067,coordinates,https://www.openstreetmap.org/node/11091009260
+44875,pharmacy,Uttara Pharmacy,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634563,88.637230,coordinates,https://www.openstreetmap.org/node/11986143647
+44876,pharmacy,বিরামপুর মেডিসিন কর্ণার,বিরামপুর মেডিসিন কর্ণার,,,,Birampur,বিরামপুর,,,25.386546,88.987764,coordinates,https://www.openstreetmap.org/node/7410655943
+44877,pharmacy,মামা-ভাগ্না মেডিসিন মার্ট,মামা-ভাগ্না মেডিসিন মার্ট,,,,Birampur,বিরামপুর,,,25.387166,88.988016,coordinates,https://www.openstreetmap.org/node/5222706225
+44878,pharmacy,মোহাম্মাদ ফার্মেসি,মোহাম্মাদ ফার্মেসি,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.395098,88.988097,coordinates,https://www.openstreetmap.org/node/5222844799
+44879,pharmacy,সেফওয়ে মেডিকেল সার্ভিসেস,সেফওয়ে মেডিকেল সার্ভিসেস,,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.615956,88.650987,coordinates,https://www.openstreetmap.org/node/9529696603
+44880,pitch,BKSP Cricket ground,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.700801,88.654673,coordinates,https://www.openstreetmap.org/way/540616330
+44881,pitch,Ghoraghat Play Ground,,,,,Ghoraghat,ঘোড়াঘাট,,,25.240306,89.278682,coordinates,https://www.openstreetmap.org/way/539771352
+44882,pitch,Skating Club,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.615810,88.632829,coordinates,https://www.openstreetmap.org/way/542715208
+44883,playground,Boro (High School) Math,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.396103,88.990792,coordinates,https://www.openstreetmap.org/way/347411480
+44884,playground,Playground Of Djmc,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.609796,88.656144,coordinates,https://www.openstreetmap.org/way/540366449
+44885,playground,St. Philips High School and College boys hostel basketball play ground,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.609162,88.629614,coordinates,https://www.openstreetmap.org/node/11993722884
+44886,playground,Sujapur High School Ground,সুজাপুর মাঠ,,,,Fulbari,ফুলবাড়ী,,,25.494046,88.950038,coordinates,https://www.openstreetmap.org/way/577819323
+44887,playground,Tazuddin Hall Playground,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.695412,88.653376,coordinates,https://www.openstreetmap.org/way/540614019
+44888,playground,কলেজ মাঠ,কলেজ মাঠ,,,,Fulbari,ফুলবাড়ী,,,25.497215,88.951373,coordinates,https://www.openstreetmap.org/way/577826483
+44889,power_plant,Barapukuria Coal Power Plant,,,,,Parbatipur,পার্বতীপুর,Hamidpur,হামিদপুর,25.553499,88.949027,coordinates,https://www.openstreetmap.org/way/299707977
+44890,power_substation,Barapukuria,,,,,Parbatipur,পার্বতীপুর,Hamidpur,হামিদপুর,25.550083,88.952992,coordinates,https://www.openstreetmap.org/way/354100531
+44891,power_substation,Barapukuria Coal Power Plant,,,,,Parbatipur,পার্বতীপুর,Hamidpur,হামিদপুর,25.554955,88.951289,coordinates,https://www.openstreetmap.org/way/354100533
+44892,power_substation,Dinajpur,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.608419,88.676545,coordinates,https://www.openstreetmap.org/way/1382020905
+44893,power_substation,Pabatipur,,,,,Parbatipur,পার্বতীপুর,Polashbari,পলাশবাড়ী,25.626060,88.925383,coordinates,https://www.openstreetmap.org/way/1455566530
+44894,power_substation,Purbasadipur,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.754505,88.678911,coordinates,https://www.openstreetmap.org/way/354100538
+44895,power_substation,পল্লী বিদ্যুৎ সাব ষ্টেশন বিরামপুর,পল্লী বিদ্যুৎ সাব ষ্টেশন বিরামপুর,,,,Birampur,বিরামপুর,,,25.367905,88.994164,coordinates,https://www.openstreetmap.org/node/7410720569
+44896,restaurant,10 Mile Restaurant 10 মাইল রেঁস্তোরা,10 Mile Restaurant 10 মাইল রেঁস্তোরা,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.754832,88.673497,coordinates,https://www.openstreetmap.org/node/5229786476
+44897,restaurant,Amdadul,এমদাদুল হোটেল এন্ড রেস্টুরেন্ট,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.629344,88.625068,coordinates,https://www.openstreetmap.org/node/11986096910
+44898,restaurant,Anika,আনিকা ভ্রাম্যমান চাইনিজ,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627902,88.633554,coordinates,https://www.openstreetmap.org/node/11986080467
+44899,restaurant,Anu's Cafe Thai and Chinese Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.628145,88.640564,coordinates,https://www.openstreetmap.org/node/11986020784
+44900,restaurant,Asha Hotel আশা হোটেল,Asha Hotel আশা হোটেল,,,,Birganj,বীরগঞ্জ,,,25.861868,88.654323,coordinates,https://www.openstreetmap.org/node/5201770608
+44901,restaurant,Babur Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,Sankarpur,শংকরপুর,25.552153,88.749883,coordinates,https://www.openstreetmap.org/node/5227738908
+44902,restaurant,Badshahi Bhoj Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.622535,88.644003,coordinates,https://www.openstreetmap.org/node/11986026810
+44903,restaurant,Berar Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.629217,88.623190,coordinates,https://www.openstreetmap.org/node/11986098504
+44904,restaurant,Bioscope Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.632351,88.636609,coordinates,https://www.openstreetmap.org/node/11986113802
+44905,restaurant,BIPLOP FOOD COMPLEX,,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.905179,88.599154,coordinates,https://www.openstreetmap.org/node/5201808789
+44906,restaurant,Bismillah Chinese & Fast Food,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.610931,88.657372,coordinates,https://www.openstreetmap.org/node/9529696608
+44907,restaurant,Bolai Bhat Vandar,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.628231,88.641851,coordinates,https://www.openstreetmap.org/node/11986007800
+44908,restaurant,Bolai Cha Ghar,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.628310,88.641863,coordinates,https://www.openstreetmap.org/node/11986003767
+44909,restaurant,Bostaner Vajapura,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627087,88.633173,coordinates,https://www.openstreetmap.org/node/11986059781
+44910,restaurant,Dilshad,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625985,88.636651,coordinates,https://www.openstreetmap.org/node/11986034325
+44911,restaurant,Dinajpur Medical College Canteen,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.610255,88.654860,coordinates,https://www.openstreetmap.org/way/540374973
+44912,restaurant,Dui Konna Departmental Store,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.611238,88.656253,coordinates,https://www.openstreetmap.org/node/5227829552
+44913,restaurant,Five Star Hotel,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.755153,88.673548,coordinates,https://www.openstreetmap.org/node/5229786420
+44914,restaurant,Five Ster Resturent and Berani House,,,,,Birampur,বিরামপুর,,,25.386085,88.987935,coordinates,https://www.openstreetmap.org/node/9521023358
+44915,restaurant,Foodcourt,,,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.499820,88.954708,coordinates,https://www.openstreetmap.org/node/5225866402
+44916,restaurant,Friend's Square,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.653961,88.647333,coordinates,https://www.openstreetmap.org/node/13017197201
+44917,restaurant,Gesco Kabab,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.628504,88.631320,coordinates,https://www.openstreetmap.org/node/11986028211
+44918,restaurant,Habubila Hotal and Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.622220,88.643891,coordinates,https://www.openstreetmap.org/node/11986010172
+44919,restaurant,Happy Tree Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627242,88.642295,coordinates,https://www.openstreetmap.org/node/11985957854
+44920,restaurant,Hazi Biriani,হাজী বিরিয়ানী হাউস,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.628023,88.633649,coordinates,https://www.openstreetmap.org/node/11985953960
+44921,restaurant,Hotel first choice and confectionary,,,,,Birampur,বিরামপুর,,,25.364586,89.000724,coordinates,https://www.openstreetmap.org/node/5222657719
+44922,restaurant,Hotel Grand Noor,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627382,88.634155,coordinates,https://www.openstreetmap.org/node/11986062275
+44923,restaurant,Karim Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.618921,88.646800,coordinates,https://www.openstreetmap.org/node/9529696594
+44924,restaurant,Kashipur,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634727,88.636840,coordinates,https://www.openstreetmap.org/node/11986096942
+44925,restaurant,"KFC, Dinajpur Medical College, Dinajpur",,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.610507,88.654644,coordinates,https://www.openstreetmap.org/node/5227823675
+44926,restaurant,Khana Khajana,থানা খাজানা,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.635898,88.639553,coordinates,https://www.openstreetmap.org/node/5909862588
+44927,restaurant,"Komol Pan & Variety Store, Restaurant",,,,,Birganj,বীরগঞ্জ,Sujalpur,সুজালপুর,25.877458,88.637925,coordinates,https://www.openstreetmap.org/node/11966249038
+44928,restaurant,Krisnokoli,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.617589,88.630939,coordinates,https://www.openstreetmap.org/way/457042935
+44929,restaurant,Marjan Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.620399,88.645183,coordinates,https://www.openstreetmap.org/node/9529696589
+44930,restaurant,Martin Chinese Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.630600,88.637327,coordinates,https://www.openstreetmap.org/node/11986086461
+44931,restaurant,Masum Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.626895,88.632865,coordinates,https://www.openstreetmap.org/node/11986036553
+44932,restaurant,Masuma Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627106,88.632944,coordinates,https://www.openstreetmap.org/node/4545974148
+44933,restaurant,Mizan Mistanno Vandar,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.545440,88.837011,coordinates,https://www.openstreetmap.org/node/5227700982
+44934,restaurant,Mokbul Hotel মকবুল হোটেল,Mokbul Hotel মকবুল হোটেল,,,,Birganj,বীরগঞ্জ,,,25.858328,88.654866,coordinates,https://www.openstreetmap.org/node/5201708926
+44935,restaurant,Mostakim Hotel & Restaurant মোস্তাকিম হোটেল এন্ড রেঁস্তোরা,Mostakim Hotel & Restaurant মোস্তাকিম হোটেল এন্ড রেঁস্তোরা,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.904663,88.600997,coordinates,https://www.openstreetmap.org/node/5201800999
+44936,restaurant,mouchak hotel and restaurant মৌচাক হোটেল এবং রেস্টুরেন্ট,mouchak hotel and restaurant মৌচাক হোটেল এবং রেস্টুরেন্ট,,,,Chirirbandar,চিরিরবন্দর,Viail,ভিয়াইল,25.541428,88.772483,coordinates,https://www.openstreetmap.org/node/5227736502
+44937,restaurant,Mukta Restaurant মুক্তা রেস্তোরা,Mukta Restaurant মুক্তা রেস্তোরা,,,,Birganj,বীরগঞ্জ,,,25.862689,88.654582,coordinates,https://www.openstreetmap.org/node/5201777888
+44938,restaurant,New Hotel &Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625550,88.632209,coordinates,https://www.openstreetmap.org/way/458623182
+44939,restaurant,New Hotel And Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625541,88.632399,coordinates,https://www.openstreetmap.org/node/11986112720
+44940,restaurant,New Sadhona Sweets নিউ সাধনা সুইটস,New Sadhona Sweets নিউ সাধনা সুইটস,,,,Birganj,বীরগঞ্জ,,,25.858421,88.654865,coordinates,https://www.openstreetmap.org/node/5201714479
+44941,restaurant,New Star Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627582,88.639236,coordinates,https://www.openstreetmap.org/node/11986020783
+44942,restaurant,New Uttorbongo Hotel & Biriani House,,,,,Fulbari,ফুলবাড়ী,,,25.499267,88.956950,coordinates,https://www.openstreetmap.org/way/539948772
+44943,restaurant,Pansi,পানসী,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634207,88.637178,coordinates,https://www.openstreetmap.org/node/11986151625
+44944,restaurant,Papillon Rooftop restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.630318,88.637249,coordinates,https://www.openstreetmap.org/node/11986113801
+44945,restaurant,Pipilika Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.635532,88.639739,coordinates,https://www.openstreetmap.org/node/11986160637
+44946,restaurant,Poddo Koli Sweets পদ্ম কলি মিষ্টি,Poddo Koli Sweets পদ্ম কলি মিষ্টি,,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.500170,88.954753,coordinates,https://www.openstreetmap.org/way/507941651
+44947,restaurant,Puffin Chinese Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625423,88.632377,coordinates,https://www.openstreetmap.org/node/11986093105
+44948,restaurant,Purnima Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625353,88.633452,coordinates,https://www.openstreetmap.org/node/11986045427
+44949,restaurant,Rabbi Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.629373,88.625426,coordinates,https://www.openstreetmap.org/node/11986045801
+44950,restaurant,Rahamania Hotel,,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.297042,89.221541,coordinates,https://www.openstreetmap.org/node/5222637906
+44951,restaurant,RajLokkhi Hotel & Restaurant,,,,,Ghoraghat,ঘোড়াঘাট,,,25.240654,89.279228,coordinates,https://www.openstreetmap.org/node/5222617715
+44952,restaurant,Ramzan Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625186,88.642549,coordinates,https://www.openstreetmap.org/node/5227885889
+44953,restaurant,"Rejul Tea Hotel, Futkibari রেজুল চা হোটেল, ফুটকিবাড়ী","Rejul Tea Hotel, Futkibari রেজুল চা হোটেল, ফুটকিবাড়ী",,,,Bochaganj,বোচাগঞ্জ,Nafanagar,নাফানগর,25.856855,88.410892,coordinates,https://www.openstreetmap.org/node/5203786305
+44954,restaurant,Rustom Hotel,রুস্তম হোটেল,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.619901,88.634445,coordinates,https://www.openstreetmap.org/node/11986103665
+44955,restaurant,Sadhona Hotel সাধনা হোটেল,Sadhona Hotel সাধনা হোটেল,,,,Birganj,বীরগঞ্জ,,,25.861777,88.654176,coordinates,https://www.openstreetmap.org/node/5201764965
+44956,restaurant,Sadhona Sweets সাধনা মিষ্টি,Sadhona Sweets সাধনা মিষ্টি,,,,Birganj,বীরগঞ্জ,,,25.861798,88.654438,coordinates,https://www.openstreetmap.org/node/5201768927
+44957,restaurant,Saheb Foods,,,,,Dinajpur Sadar,দিনাজপুর সদর,Auliapur,আউলিয়াপুর,25.577502,88.627947,coordinates,https://www.openstreetmap.org/node/9529717875
+44958,restaurant,Sananda Birani,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634054,88.636755,coordinates,https://www.openstreetmap.org/node/11986153199
+44959,restaurant,Sananda Thai-Chinese Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634139,88.636884,coordinates,https://www.openstreetmap.org/node/11986052934
+44960,restaurant,Shafi Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625371,88.636412,coordinates,https://www.openstreetmap.org/node/11986035179
+44961,restaurant,Shahi Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.630724,88.644787,coordinates,https://www.openstreetmap.org/node/11986120460
+44962,restaurant,Shaukhin Hotel (হোটেল সৌখিন),Shaukhin Hotel (হোটেল সৌখিন),,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.392849,88.990398,coordinates,https://www.openstreetmap.org/way/539795030
+44963,restaurant,Shoriful Hotel,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627738,88.633382,coordinates,https://www.openstreetmap.org/node/11986084651
+44964,restaurant,Shyamoli Hotel & Restaurant শ্যামলী হোটেল এন্ড রেঁস্তোরা,Shyamoli Hotel & Restaurant শ্যামলী হোটেল এন্ড রেঁস্তোরা,,,,Ghoraghat,ঘোড়াঘাট,,,25.236986,89.283707,coordinates,https://www.openstreetmap.org/node/5222611522
+44965,restaurant,Staff Canteen DjMC,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.610780,88.654130,coordinates,https://www.openstreetmap.org/node/5227827580
+44966,restaurant,Taxi Burger,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.635400,88.639959,coordinates,https://www.openstreetmap.org/node/11986173016
+44967,restaurant,The Sky Restaurant,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.635832,88.639632,coordinates,https://www.openstreetmap.org/node/11986149422
+44968,restaurant,Vinnota Foods,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.630676,88.644959,coordinates,https://www.openstreetmap.org/node/11986146014
+44969,restaurant,Well Food,,,,,Dinajpur Sadar,দিনাজপুর সদর,Auliapur,আউলিয়াপুর,25.580870,88.627806,coordinates,https://www.openstreetmap.org/node/9529717869
+44970,restaurant,WOW Omelette,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.626966,88.635600,coordinates,https://www.openstreetmap.org/node/11986010615
+44971,restaurant,Zana's kitchen,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.636240,88.639482,coordinates,https://www.openstreetmap.org/node/11986156328
+44972,restaurant,ঘরোয়া স্বাদ হোটেল এন্ড রেস্টুরেন্ট,ঘরোয়া স্বাদ হোটেল এন্ড রেস্টুরেন্ট,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.620784,88.644476,coordinates,https://www.openstreetmap.org/node/9529696588
+44973,restaurant,হোটেল আপ্যায়ন,হোটেল আপ্যায়ন,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.619125,88.646960,coordinates,https://www.openstreetmap.org/node/9529696592
+44974,shop,25 Mile Bazar,,,,,Birganj,বীরগঞ্জ,Sator,সাতোর,25.914039,88.556816,coordinates,https://www.openstreetmap.org/node/5201834260
+44975,shop,Abasik Bostraloy & Afzal Shoe Store,,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.775155,88.783730,coordinates,https://www.openstreetmap.org/node/5199801858
+44976,shop,Abir Telecom,,,,,Birampur,বিরামপুর,,,25.386457,88.987478,coordinates,https://www.openstreetmap.org/node/5222695036
+44977,shop,Active Computer,,,,,Fulbari,ফুলবাড়ী,,,25.497680,88.955302,coordinates,https://www.openstreetmap.org/node/5538395434
+44978,shop,Adiba Furniture,,,,,Birampur,বিরামপুর,,,25.381583,88.990128,coordinates,https://www.openstreetmap.org/node/9521023374
+44979,shop,"Afzal Traders, Hardware store",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.752205,88.706978,coordinates,https://www.openstreetmap.org/node/13124855316
+44980,shop,Akai,আকাই,,,,Birampur,বিরামপুর,,,25.388129,88.989313,coordinates,https://www.openstreetmap.org/node/9520917386
+44981,shop,Al-Hera Dairy Milk And Sweets,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.629461,88.625141,coordinates,https://www.openstreetmap.org/node/11986034839
+44982,shop,Alamin Store,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.543088,88.836069,coordinates,https://www.openstreetmap.org/node/5227724232
+44983,shop,"Alamin Store, Grocery store",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.770115,88.857910,coordinates,https://www.openstreetmap.org/node/13114393170
+44984,shop,"Alhaj Bastra Bitan And Imran Garments, Clothing store",,,,,Chirirbandar,চিরিরবন্দর,Tetulia,তেতুলিয়া,25.772243,88.744422,coordinates,https://www.openstreetmap.org/node/13124858130
+44985,shop,Alif Furniture,,,,,Birampur,বিরামপুর,,,25.389959,88.990471,coordinates,https://www.openstreetmap.org/node/9040807267
+44986,shop,Alif Varieties Store,,,,,Birganj,বীরগঞ্জ,,,25.862876,88.653681,coordinates,https://www.openstreetmap.org/node/11966300516
+44987,shop,Aloms Shop,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.614549,88.653080,coordinates,https://www.openstreetmap.org/node/5227833580
+44988,shop,Ambari Vegetable Market,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.544703,88.837998,coordinates,https://www.openstreetmap.org/node/5225892783
+44989,shop,Amin Super Market আমিন সুপার মার্কেট,Amin Super Market আমিন সুপার মার্কেট,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.608712,88.658701,coordinates,https://www.openstreetmap.org/way/540365476
+44990,shop,Annapurna Automobiles,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.660994,88.649127,coordinates,https://www.openstreetmap.org/way/540607180
+44991,shop,"Anu Computer, Sarkar Shopping Comples",,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.756358,88.674039,coordinates,https://www.openstreetmap.org/node/5201658833
+44992,shop,Apex,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.390512,88.991407,coordinates,https://www.openstreetmap.org/node/9520953537
+44993,shop,Apon Collections আপন কালেকশনস,Apon Collections আপন কালেকশনস,,,,Birganj,বীরগঞ্জ,,,25.862127,88.654812,coordinates,https://www.openstreetmap.org/node/5201768696
+44994,shop,Arju Electronic,,,,,Birampur,বিরামপুর,,,25.380744,88.990236,coordinates,https://www.openstreetmap.org/node/9521023371
+44995,shop,"Arshi Music and Multimedia, Electronics store",,,,,Chirirbandar,চিরিরবন্দর,Tetulia,তেতুলিয়া,25.772795,88.744302,coordinates,https://www.openstreetmap.org/node/13116211802
+44996,shop,Asha Electronics,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.543216,88.836847,coordinates,https://www.openstreetmap.org/node/5227718836
+44997,shop,asif electronics আসিফ ইলেকট্রনিক্স,asif electronics আসিফ ইলেকট্রনিক্স,,,,Ghoraghat,ঘোড়াঘাট,,,25.224539,89.292524,coordinates,https://www.openstreetmap.org/node/5222613574
+44998,shop,B. Rahman shopping complex বি রহমান শপিং কমপ্লেক্স,B. Rahman shopping complex বি রহমান শপিং কমপ্লেক্স,,,,Birganj,বীরগঞ্জ,,,25.861776,88.655551,coordinates,https://www.openstreetmap.org/node/5201773904
+44999,shop,BADC Agro Service Centre,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.668194,88.651046,coordinates,https://www.openstreetmap.org/node/11975219256
+45000,shop,Baghdad Bakery,,,,,Fulbari,ফুলবাড়ী,,,25.499308,88.954440,coordinates,https://www.openstreetmap.org/node/5225865027
+45001,shop,Bahar Tea Stall,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.784560,88.675355,coordinates,https://www.openstreetmap.org/node/5201673467
+45002,shop,Bangladesh Agricultural Development Corporations farm,,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.740500,88.667615,coordinates,https://www.openstreetmap.org/node/11975224983
+45003,shop,Bari motors,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.541779,88.839445,coordinates,https://www.openstreetmap.org/way/540124646
+45004,shop,Bata,,,,,Fulbari,ফুলবাড়ী,,,25.499244,88.954270,coordinates,https://www.openstreetmap.org/node/5225864181
+45005,shop,Bata Bazar,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627607,88.633571,coordinates,https://www.openstreetmap.org/node/4547933487
+45006,shop,Beeztola,,,,,Birganj,বীরগঞ্জ,Sator,সাতোর,25.928464,88.552310,coordinates,https://www.openstreetmap.org/node/5201851662
+45007,shop,Bhai Bhai Computer,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.545364,88.838066,coordinates,https://www.openstreetmap.org/node/5227702520
+45008,shop,Bhai Bhai Telecom ভাই ভাই টেলিকম,Bhai Bhai Telecom ভাই ভাই টেলিকম,,,,Birampur,বিরামপুর,,,25.389338,88.989203,coordinates,https://www.openstreetmap.org/way/370422000
+45009,shop,Bhushirbandar Bazar ভূষিরবন্দর বাজার,Bhushirbandar Bazar ভূষিরবন্দর বাজার,,,,Chirirbandar,চিরিরবন্দর,Tetulia,তেতুলিয়া,25.772584,88.743877,coordinates,https://www.openstreetmap.org/node/5199807822
+45010,shop,Big Bazar,,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774898,88.784804,coordinates,https://www.openstreetmap.org/node/5199793926
+45011,shop,"Big Bazar, Shopping mall",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774822,88.784748,coordinates,https://www.openstreetmap.org/node/13116200419
+45012,shop,Bijli Engineering Workshop,,,,,Birampur,বিরামপুর,,,25.382087,88.989699,coordinates,https://www.openstreetmap.org/node/5222688599
+45013,shop,Bishu Tea Store,,,,,Dinajpur Sadar,দিনাজপুর সদর,Auliapur,আউলিয়াপুর,25.598320,88.633382,coordinates,https://www.openstreetmap.org/node/9529812884
+45014,shop,Bismillah Traders বিসমিল্লাহ ব্যবসায়ীরা,Bismillah Traders বিসমিল্লাহ ব্যবসায়ীরা,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.547985,88.837577,coordinates,https://www.openstreetmap.org/node/5227712321
+45015,shop,Bissmillah Auto & Machinary Store,,,,,Birampur,বিরামপুর,,,25.384774,88.987415,coordinates,https://www.openstreetmap.org/node/5222694160
+45016,shop,"Bithi Furniture, Furniture store",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.773926,88.779757,coordinates,https://www.openstreetmap.org/node/13124815744
+45017,shop,Bodi Tea Stall,,,,,Birampur,বিরামপুর,,,25.378140,88.991592,coordinates,https://www.openstreetmap.org/node/5222674439
+45018,shop,Bondhu garments&mannan shoes stor,,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.775440,88.783810,coordinates,https://www.openstreetmap.org/node/5199802008
+45019,shop,Bondhu Telecom,,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.328274,89.144351,coordinates,https://www.openstreetmap.org/node/5222653498
+45020,shop,BRB Cable,,,,,Birampur,বিরামপুর,,,25.387970,88.988620,coordinates,https://www.openstreetmap.org/node/9520917382
+45021,shop,Butterfly,,,,,Birampur,বিরামপুর,,,25.386008,88.987759,coordinates,https://www.openstreetmap.org/node/9521023361
+45022,shop,Chamak Fashion,,,,,Fulbari,ফুলবাড়ী,,,25.496995,88.953671,coordinates,https://www.openstreetmap.org/way/540121446
+45023,shop,Champion Zone,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.638249,88.648744,coordinates,https://www.openstreetmap.org/way/540603434
+45024,shop,"Chanchal Mecanik, Dosmile, Kaharol, Dinajpur",,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.755371,88.673315,coordinates,https://www.openstreetmap.org/node/5229787831
+45025,shop,Chaudhary tea stall চৌধুরীর চায়ের দোকান,Chaudhary tea stall চৌধুরীর চায়ের দোকান,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.546317,88.838053,coordinates,https://www.openstreetmap.org/node/5227705038
+45026,shop,Clean Agro,,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.899704,88.607848,coordinates,https://www.openstreetmap.org/node/11960244319
+45027,shop,Cocacola point,,,,,Birampur,বিরামপুর,,,25.387032,88.986904,coordinates,https://www.openstreetmap.org/node/5222704896
+45028,shop,Computer Media Center & Kutumbari Gift House,,,,,Birampur,বিরামপুর,,,25.390409,88.990873,coordinates,https://www.openstreetmap.org/node/5222795823
+45029,shop,Dada Motors,,,,,Birampur,বিরামপুর,,,25.380925,88.990104,coordinates,https://www.openstreetmap.org/node/9521023372
+45030,shop,Das Bike Servicing,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.547264,88.837509,coordinates,https://www.openstreetmap.org/node/5227706537
+45031,shop,Das Store দাস স্টোর,Das Store দাস স্টোর,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.391494,88.991963,coordinates,https://www.openstreetmap.org/node/5222808116
+45032,shop,Dasmail Chilling Center,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.756625,88.673442,coordinates,https://www.openstreetmap.org/way/537088397
+45033,shop,Different ডিফারেন্ট,Different ডিফারেন্ট,,,,Birganj,বীরগঞ্জ,,,25.862219,88.654281,coordinates,https://www.openstreetmap.org/node/5201773905
+45034,shop,Dilshad Sweets,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.626949,88.636566,coordinates,https://www.openstreetmap.org/node/11986001443
+45035,shop,"Dinajpur Depot - Quality Feeds Limited, Warehouse",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.752626,88.708806,coordinates,https://www.openstreetmap.org/node/13119182001
+45036,shop,Dinajpur Palli Biddut 2,,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.291812,89.226719,coordinates,https://www.openstreetmap.org/node/12811530656
+45037,shop,Dipannita Departmental Store,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.784276,88.675032,coordinates,https://www.openstreetmap.org/node/11971862951
+45038,shop,Dristy Electro,,,,,Birganj,বীরগঞ্জ,,,25.860656,88.655052,coordinates,https://www.openstreetmap.org/node/5201734007
+45039,shop,Dui Vai Furniture Mart,,,,"Dhaka - Thakurgaon Highway, Birganj, Dinajpur",Birganj,বীরগঞ্জ,,,25.864964,88.649412,coordinates,https://www.openstreetmap.org/node/8247419929
+45040,shop,Dui Vai Photostate & Computer,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.614302,88.653043,coordinates,https://www.openstreetmap.org/node/5227833579
+45041,shop,Easytouch Dnj.,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.618462,88.645985,coordinates,https://www.openstreetmap.org/node/5227823612
+45042,shop,Fosiur Grocery Shop,,,,,Birampur,বিরামপুর,,,25.378048,88.991597,coordinates,https://www.openstreetmap.org/node/5222673391
+45043,shop,Gabura Bazar,গাবুড়া বাজার,,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.637930,88.668775,coordinates,https://www.openstreetmap.org/node/12699344501
+45044,shop,Gallery 4R Xtreme Shoes & Fashion,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.391765,88.992478,coordinates,https://www.openstreetmap.org/node/5222808153
+45045,shop,Ghoraghat bazar,,,,,Ghoraghat,ঘোড়াঘাট,,,25.237919,89.281988,coordinates,https://www.openstreetmap.org/node/6726950785
+45046,shop,Grand Kashim Place,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.546547,88.838022,coordinates,https://www.openstreetmap.org/node/5227705085
+45047,shop,Hanif Hardware হানিফ হার্ডওয়্যারের,Hanif Hardware হানিফ হার্ডওয়্যারের,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.395055,88.989638,coordinates,https://www.openstreetmap.org/node/5222833787
+45048,shop,Hasan Store,,,,,Birampur,বিরামপুর,,,25.388008,88.987263,coordinates,https://www.openstreetmap.org/node/5222705835
+45049,shop,Hasina Telecom,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.546380,88.837420,coordinates,https://www.openstreetmap.org/node/5227707058
+45050,shop,Hira motors,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.546140,88.837498,coordinates,https://www.openstreetmap.org/node/5227704931
+45051,shop,Hosanna General Store & Remedy Center,,,,,Birganj,বীরগঞ্জ,,,25.852490,88.655204,coordinates,https://www.openstreetmap.org/node/11971903422
+45052,shop,Housing Auto,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.613813,88.652753,coordinates,https://www.openstreetmap.org/node/5227833002
+45053,shop,Ideal Books,আইডিয়াল বুকস,,,,Birampur,বিরামপুর,,,25.390073,88.991074,coordinates,https://www.openstreetmap.org/node/5222794596
+45054,shop,Islam Bostraloy,,,,,Birampur,বিরামপুর,,,25.389988,88.991064,coordinates,https://www.openstreetmap.org/node/9520119124
+45055,shop,Jadur Mor যদুর মোড়,Jadur Mor যদুর মোড়,,,,Birganj,বীরগঞ্জ,Sujalpur,সুজালপুর,25.877271,88.637691,coordinates,https://www.openstreetmap.org/node/5201795817
+45056,shop,Jahanara Cycle Store,,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.298584,89.220325,coordinates,https://www.openstreetmap.org/node/5222641089
+45057,shop,Jahangir Tea Stall,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.634106,88.649697,coordinates,https://www.openstreetmap.org/node/5229595993
+45058,shop,Jamuna Hardware,,,,,Fulbari,ফুলবাড়ী,,,25.498329,88.953982,coordinates,https://www.openstreetmap.org/node/5225863511
+45059,shop,"Janani Online & Stationary (JOS), Shopping mall",,,,,Birganj,বীরগঞ্জ,,,25.863134,88.653182,coordinates,https://www.openstreetmap.org/node/11966325114
+45060,shop,"Janani Telecom and Variety Store, Home goods store",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.769064,88.852288,coordinates,https://www.openstreetmap.org/node/13119096881
+45061,shop,Janata Machinery Store,,,,,Birampur,বিরামপুর,,,25.386437,88.987974,coordinates,https://www.openstreetmap.org/node/5222696420
+45062,shop,Janata Shoe Store,জনতা সু ষ্টোর,,,,Birampur,বিরামপুর,,,25.390121,88.990706,coordinates,https://www.openstreetmap.org/node/9519907651
+45063,shop,Jeher Battery,,,,,Birampur,বিরামপুর,,,25.388531,88.989365,coordinates,https://www.openstreetmap.org/node/5222664722
+45064,shop,"JELLY HARDWARE STORE, Hardware store",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.761620,88.726835,coordinates,https://www.openstreetmap.org/node/13124820086
+45065,shop,Jogodish Tea Stall জগদীশ টি ষ্টল,Jogodish Tea Stall জগদীশ টি ষ্টল,,,,Birganj,বীরগঞ্জ,,,25.862551,88.654314,coordinates,https://www.openstreetmap.org/node/5201777913
+45066,shop,Johur Traders,,,,,Birampur,বিরামপুর,,,25.385136,88.988511,coordinates,https://www.openstreetmap.org/node/9521023368
+45067,shop,jolly Traders জলি ব্যবসায়ীরা,jolly Traders জলি ব্যবসায়ীরা,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.672512,88.651709,coordinates,https://www.openstreetmap.org/node/5229716203
+45068,shop,jonuna motors,,,,,Fulbari,ফুলবাড়ী,,,25.499195,88.958543,coordinates,https://www.openstreetmap.org/node/5222914708
+45069,shop,Jorna Super Shoping Complex,,,,,Birampur,বিরামপুর,,,25.387973,88.988741,coordinates,https://www.openstreetmap.org/node/5222724495
+45070,shop,JR ELECTRONIC,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.620977,88.644196,coordinates,https://www.openstreetmap.org/node/5227840023
+45071,shop,"JTI LEAF-Dinajpur, Warehouse",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.757185,88.717983,coordinates,https://www.openstreetmap.org/node/13116236520
+45072,shop,"Jyotish Auto-Van Servicing Center, Auto repair shop",,,,,Chirirbandar,চিরিরবন্দর,Tetulia,তেতুলিয়া,25.771707,88.742694,coordinates,https://www.openstreetmap.org/node/13116197035
+45073,shop,Kaium Doctor,কাইয়ুম ডাক্তার,,,,Fulbari,ফুলবাড়ী,,,25.497631,88.954292,coordinates,https://www.openstreetmap.org/way/579359087
+45074,shop,kantanagar bazar,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.784406,88.675060,coordinates,https://www.openstreetmap.org/node/5201671726
+45075,shop,Kashem Store কাশেম স্টোর,Kashem Store কাশেম স্টোর,,,,Birganj,বীরগঞ্জ,Sator,সাতোর,25.927899,88.552283,coordinates,https://www.openstreetmap.org/node/5201850628
+45076,shop,Khaja Bakery,,,,,Fulbari,ফুলবাড়ী,,,25.498060,88.954430,coordinates,https://www.openstreetmap.org/node/5225863087
+45077,shop,Khan Bostraloy,,,,,Birampur,বিরামপুর,,,25.389956,88.991065,coordinates,https://www.openstreetmap.org/node/9520119123
+45078,shop,Kolikata Harbal,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627546,88.633579,coordinates,https://www.openstreetmap.org/way/458624641
+45079,shop,Kopil Pan Store,,,,,Fulbari,ফুলবাড়ী,,,25.497981,88.954709,coordinates,https://www.openstreetmap.org/node/5225863472
+45080,shop,lotto,লোটো,,,,Birampur,বিরামপুর,,,25.389876,88.990933,coordinates,https://www.openstreetmap.org/node/9520119137
+45081,shop,Lutfun Nesa Tower,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.627217,88.634533,coordinates,https://www.openstreetmap.org/way/458625489
+45082,shop,M T Telecom এম টি টেলিকম,M T Telecom এম টি টেলিকম,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.801820,88.677452,coordinates,https://www.openstreetmap.org/node/5201675348
+45083,shop,M/s Chowdhury Traders,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.675035,88.652415,coordinates,https://www.openstreetmap.org/node/5229721760
+45084,shop,M/S Khan General Store,,,,,Birampur,বিরামপুর,,,25.388112,88.987387,coordinates,https://www.openstreetmap.org/node/9526588236
+45085,shop,M/s Ma Telecom এম / সেকেন্ড মা টেলিকম,M/s Ma Telecom এম / সেকেন্ড মা টেলিকম,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.328419,89.145372,coordinates,https://www.openstreetmap.org/node/5222652981
+45086,shop,M/S Manik Traders,,,,,Birampur,বিরামপুর,,,25.384485,88.988146,coordinates,https://www.openstreetmap.org/node/9521023367
+45087,shop,M/s Mannan Tredars,,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.328516,89.143180,coordinates,https://www.openstreetmap.org/node/5222653515
+45088,shop,M/S PABNA TRADERS,,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.905091,88.597958,coordinates,https://www.openstreetmap.org/node/5201800564
+45089,shop,M/S Sharif Enterprise,,,,,Birampur,বিরামপুর,,,25.386682,88.988102,coordinates,https://www.openstreetmap.org/node/9521023355
+45090,shop,M/S star electronice&telecom,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.390797,88.991152,coordinates,https://www.openstreetmap.org/way/539373317
+45091,shop,Madhu Store মধু স্টোর,Madhu Store মধু স্টোর,,,,Fulbari,ফুলবাড়ী,,,25.498208,88.953938,coordinates,https://www.openstreetmap.org/node/5225863205
+45092,shop,Madina Ator,মদিনা আঁতর,,,,Birampur,বিরামপুর,,,25.390083,88.990652,coordinates,https://www.openstreetmap.org/node/9519907650
+45093,shop,"Maize Purchase Center(Dinajpur), Warehouse",,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.757139,88.683966,coordinates,https://www.openstreetmap.org/node/13119194886
+45094,shop,Mamun Store মামুন ষ্টোর,Mamun Store মামুন ষ্টোর,,,,Birganj,বীরগঞ্জ,,,25.864257,88.651222,coordinates,https://www.openstreetmap.org/node/5201791665
+45095,shop,Masud General Store,,,,,Birampur,বিরামপুর,Jatbani,জোতবানী,25.369893,88.923245,coordinates,https://www.openstreetmap.org/node/8789926543
+45096,shop,Masum Bakery & Confectionary,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.618978,88.646718,coordinates,https://www.openstreetmap.org/node/9529696593
+45097,shop,"Matrix Studio And Computer, Computer store",,,,,Chirirbandar,চিরিরবন্দর,Alokdihi,আলোকডিহি,25.769546,88.817178,coordinates,https://www.openstreetmap.org/node/13116212323
+45098,shop,"Mayer Dowa Digital computer And Studio, Computer accessories store",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.766770,88.840237,coordinates,https://www.openstreetmap.org/node/13119159359
+45099,shop,MEHEDI TeLecom Mobile Service,,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.328217,89.144825,coordinates,https://www.openstreetmap.org/node/5222652764
+45100,shop,Messrs. Ratan Furniture,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.725048,88.666526,coordinates,https://www.openstreetmap.org/node/11975206757
+45101,shop,MI,,,,,Birampur,বিরামপুর,,,25.390049,88.991067,coordinates,https://www.openstreetmap.org/node/9520119126
+45102,shop,Mim & Mitu Confectionery,,,,,Birampur,বিরামপুর,,,25.380470,88.990751,coordinates,https://www.openstreetmap.org/node/5222688403
+45103,shop,Mim's Tea Stall,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.651592,88.646348,coordinates,https://www.openstreetmap.org/node/5229690079
+45104,shop,Mintu Electronics,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.392592,88.993204,coordinates,https://www.openstreetmap.org/way/535501947
+45105,shop,Mitali Motors,,,,,Chirirbandar,চিরিরবন্দর,Viail,ভিয়াইল,25.541186,88.771003,coordinates,https://www.openstreetmap.org/node/5227735575
+45106,shop,Modern Cosmetics,,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774864,88.783413,coordinates,https://www.openstreetmap.org/node/5199803240
+45107,shop,"Modern Tailors, Clothing store",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774428,88.784213,coordinates,https://www.openstreetmap.org/node/13116213135
+45108,shop,Mohila Hostoshilpo,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.692570,88.655093,coordinates,https://www.openstreetmap.org/way/540610850
+45109,shop,Mohon Ali Pan Stor মোহন আলী প্যান মোটা ভদ্র,Mohon Ali Pan Stor মোহন আলী প্যান মোটা ভদ্র,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.613538,88.653619,coordinates,https://www.openstreetmap.org/node/5227832879
+45110,shop,Momin Beej Bhandar,,,,,Birampur,বিরামপুর,,,25.388941,88.989120,coordinates,https://www.openstreetmap.org/way/497742062
+45111,shop,Momotaj Saree Store,,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774511,88.784600,coordinates,https://www.openstreetmap.org/node/5199786448
+45112,shop,Monira Store,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.549419,88.838931,coordinates,https://www.openstreetmap.org/node/5227712479
+45113,shop,Moon Mobile মুন মোবাইল,Moon Mobile মুন মোবাইল,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.298178,89.220192,coordinates,https://www.openstreetmap.org/node/5222641240
+45114,shop,Mostakim Telecom,মোস্তাকিম টেলিকম,,,,Birampur,বিরামপুর,,,25.389991,88.990601,coordinates,https://www.openstreetmap.org/node/9519907649
+45115,shop,MR Motors,,,,,Birampur,বিরামপুর,,,25.385816,88.988127,coordinates,https://www.openstreetmap.org/node/9521023362
+45116,shop,"Ms. Hamza Trades, Confectionery store",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.764366,88.820059,coordinates,https://www.openstreetmap.org/node/13119163465
+45117,shop,Ms. Khaja Enterprise,,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.905181,88.596423,coordinates,https://www.openstreetmap.org/node/5201810451
+45118,shop,Muktijoddha Market,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.391640,88.992072,coordinates,https://www.openstreetmap.org/node/5222809788
+45119,shop,N One collection,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.544073,88.836881,coordinates,https://www.openstreetmap.org/node/5227698973
+45120,shop,Nahar Shoes Store,,,,,Birampur,বিরামপুর,,,25.389553,88.990588,coordinates,https://www.openstreetmap.org/node/9520876191
+45121,shop,Nasir Telecom,,,,,Birampur,বিরামপুর,,,25.390503,88.990982,coordinates,https://www.openstreetmap.org/node/9519907654
+45122,shop,National Builders & Ovijat Enterprize,,,,,Fulbari,ফুলবাড়ী,,,25.499196,88.958713,coordinates,https://www.openstreetmap.org/node/5222909728
+45123,shop,National Tailors & Fabrics,,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.328221,89.143850,coordinates,https://www.openstreetmap.org/node/5222652992
+45124,shop,Nayan Telecom,,,,,Fulbari,ফুলবাড়ী,,,25.499598,88.954623,coordinates,https://www.openstreetmap.org/node/5225865035
+45125,shop,Nayon Store,,,,,Birampur,বিরামপুর,,,25.388170,88.987300,coordinates,https://www.openstreetmap.org/node/9526588234
+45126,shop,New style,,,,,Fulbari,ফুলবাড়ী,,,25.496400,88.953461,coordinates,https://www.openstreetmap.org/node/5225855087
+45127,shop,Nexus Fashion,,,,,Fulbari,ফুলবাড়ী,,,25.497832,88.953716,coordinates,https://www.openstreetmap.org/way/540121473
+45128,shop,Nur Garments,নূর গার্মেন্টস,,,,Birampur,বিরামপুর,,,25.390204,88.990761,coordinates,https://www.openstreetmap.org/node/9519907653
+45129,shop,Oppo,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.390864,88.991449,coordinates,https://www.openstreetmap.org/node/9520953535
+45130,shop,Orittro Bipony অরীত্র বিপণী,Orittro Bipony অরীত্র বিপণী,,,,Birganj,বীরগঞ্জ,,,25.862694,88.653492,coordinates,https://www.openstreetmap.org/node/5201780342
+45131,shop,Otobi,অটবি,,,,Birampur,বিরামপুর,,,25.389587,88.990646,coordinates,https://www.openstreetmap.org/node/9520876192
+45132,shop,Pabna sweets,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625987,88.632821,coordinates,https://www.openstreetmap.org/node/5913212985
+45133,shop,Pabna Sweets,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.395233,88.995680,coordinates,https://www.openstreetmap.org/node/9520912465
+45134,shop,Panna Electronics,,,,,Birampur,বিরামপুর,,,25.383683,88.988744,coordinates,https://www.openstreetmap.org/node/9521023364
+45135,shop,"Panna Electronics, Birampur পান্না ইলেক্ট্রনিক্স, বিরামপুরে","Panna Electronics, Birampur পান্না ইলেক্ট্রনিক্স, বিরামপুরে",,,,Birampur,বিরামপুর,,,25.383682,88.988839,coordinates,https://www.openstreetmap.org/way/539779876
+45136,shop,Phulbari Cycle House,,,,,Fulbari,ফুলবাড়ী,,,25.499417,88.957653,coordinates,https://www.openstreetmap.org/node/5222918198
+45137,shop,Popular Enterprise,,,,,Fulbari,ফুলবাড়ী,,,25.497357,88.954082,coordinates,https://www.openstreetmap.org/node/5548623257
+45138,shop,Queen Cosmetics রানী প্রসাধনী,Queen Cosmetics রানী প্রসাধনী,,,,Fulbari,ফুলবাড়ী,,,25.498739,88.954003,coordinates,https://www.openstreetmap.org/node/5225864155
+45139,shop,Rabby Garmens & Bostrobitan,,,,,Birampur,বিরামপুর,,,25.387650,88.988515,coordinates,https://www.openstreetmap.org/node/5222718966
+45140,shop,Rahman Bostraloy,রহমান বস্ত্রালয়,,,,Birampur,বিরামপুর,,,25.390165,88.990728,coordinates,https://www.openstreetmap.org/node/9519907652
+45141,shop,Rahman Hardware & Paints Supplier,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.546580,88.837303,coordinates,https://www.openstreetmap.org/node/5227703683
+45142,shop,Rahmania & Son's Pvt Ltd,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.702809,88.656813,coordinates,https://www.openstreetmap.org/node/5229761025
+45143,shop,Rainbow telecom,,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.328586,89.146230,coordinates,https://www.openstreetmap.org/node/5222652398
+45144,shop,Rasel Cloth Store রাসেল কাপড়ের দোকান,Rasel Cloth Store রাসেল কাপড়ের দোকান,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.545044,88.836876,coordinates,https://www.openstreetmap.org/node/5227701402
+45145,shop,Rayhan Tea Stall,,,,,Ghoraghat,ঘোড়াঘাট,,,25.241116,89.278874,coordinates,https://www.openstreetmap.org/node/5222619103
+45146,shop,Regal Emporium,,,,,Birampur,বিরামপুর,,,25.388055,88.989248,coordinates,https://www.openstreetmap.org/node/9520917383
+45147,shop,Reza Cosmetics,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.544297,88.837059,coordinates,https://www.openstreetmap.org/node/5227699878
+45148,shop,Rezwan Maltimedia And Computer Training Centre,,,,"Deshma, Birampur, Dinajpur, Rangpur Division, Bangladesh",Birampur,বিরামপুর,Binail,বিনাইল,25.385395,88.857045,coordinates,https://www.openstreetmap.org/node/6741929293
+45149,shop,Roni Garments,,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.296719,89.222148,coordinates,https://www.openstreetmap.org/node/5222637687
+45150,shop,Rony Jewellary,,,,,Fulbari,ফুলবাড়ী,,,25.496430,88.953618,coordinates,https://www.openstreetmap.org/node/5225858701
+45151,shop,"Royal Digital Lab, Medical Center",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774166,88.779899,coordinates,https://www.openstreetmap.org/node/13116200866
+45152,shop,Rubel shoes Store & Bag House,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.544563,88.837058,coordinates,https://www.openstreetmap.org/node/5227699276
+45153,shop,S.R Messers Trader,এস আর মেসার্স ট্রেডার্স,,,,Birampur,বিরামপুর,,,25.380283,88.990977,coordinates,https://www.openstreetmap.org/node/9521023370
+45154,shop,S.S.B. Variety Store,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.679953,88.654061,coordinates,https://www.openstreetmap.org/node/5229723188
+45155,shop,Sabuz Telecom,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.392086,88.992353,coordinates,https://www.openstreetmap.org/way/539771903
+45156,shop,"Saiful Motors And Auto Spray Ranir Bandar, Auto repair shop",,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.773942,88.786512,coordinates,https://www.openstreetmap.org/node/13124859009
+45157,shop,Saju Garments,,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.298018,89.220999,coordinates,https://www.openstreetmap.org/node/5222641035
+45158,shop,Sakil Bike Servicing শাকিল সাইকেল পরিসেবা,Sakil Bike Servicing শাকিল সাইকেল পরিসেবা,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.542779,88.835801,coordinates,https://www.openstreetmap.org/node/5227724284
+45159,shop,Samim Electronics,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.392210,88.992651,coordinates,https://www.openstreetmap.org/way/497743079
+45160,shop,Samsung,,,,,Birampur,বিরামপুর,,,25.389926,88.990544,coordinates,https://www.openstreetmap.org/node/9294427772
+45161,shop,Sarkar Bostro Bitan সরকার বস্র বিতান,Sarkar Bostro Bitan সরকার বস্র বিতান,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.544751,88.837041,coordinates,https://www.openstreetmap.org/node/5227700899
+45162,shop,Sarkar Motors,,,,,Birampur,বিরামপুর,,,25.386048,88.987939,coordinates,https://www.openstreetmap.org/node/9521023360
+45163,shop,Satata Computer,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.548234,88.837687,coordinates,https://www.openstreetmap.org/node/5227712198
+45164,shop,Shahanaj Germents,,,,,Fulbari,ফুলবাড়ী,,,25.497610,88.953906,coordinates,https://www.openstreetmap.org/way/540121449
+45165,shop,Shahin Shoe,শাহীন সু,,,,Birampur,বিরামপুর,,,25.389775,88.990400,coordinates,https://www.openstreetmap.org/node/9520099752
+45166,shop,"Shapla Tailors And Sneha Fasan, Tailor",,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.767762,88.729870,coordinates,https://www.openstreetmap.org/node/13124859692
+45167,shop,"Shihab Traders, Hardware store",,,,,Chirirbandar,চিরিরবন্দর,Tetulia,তেতুলিয়া,25.771570,88.743371,coordinates,https://www.openstreetmap.org/node/13124859010
+45168,shop,Shill Hairdresser,,,,"Puratun Bazar Road, Birampur",Birampur,বিরামপুর,,,25.389015,88.987372,coordinates,https://www.openstreetmap.org/node/9294358727
+45169,shop,Shotota Bed And Brostaloy,,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.328320,89.143644,coordinates,https://www.openstreetmap.org/node/5222654728
+45170,shop,Shoukhin shoes,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.543328,88.836841,coordinates,https://www.openstreetmap.org/node/5227718469
+45171,shop,Shovon Store শোভন স্টোর,Shovon Store শোভন স্টোর,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.626366,88.644177,coordinates,https://www.openstreetmap.org/node/5229587542
+45172,shop,Shuveccha Store,শুভেচ্ছা স্টোর,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.621625,88.643461,coordinates,https://www.openstreetmap.org/node/9529696580
+45173,shop,Sibah Enterprise,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.620929,88.644275,coordinates,https://www.openstreetmap.org/node/9529696585
+45174,shop,Singer,সিঙ্গার,,,,Birampur,বিরামপুর,,,25.389444,88.990137,coordinates,https://www.openstreetmap.org/node/9520099750
+45175,shop,Singer showroom,সিঙ্গার শোরুম,,,,Birampur,বিরামপুর,,,25.387507,88.988742,coordinates,https://www.openstreetmap.org/node/5222717159
+45176,shop,Smart Computer,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.621124,88.643356,coordinates,https://www.openstreetmap.org/node/5227851977
+45177,shop,Software Lab সফটওয়্যার ল্যাব,Software Lab সফটওয়্যার ল্যাব,,,,Birganj,বীরগঞ্জ,,,25.859894,88.655150,coordinates,https://www.openstreetmap.org/node/5201733834
+45178,shop,Sorkar Paper House,সরকার পেপার হাউস,,,,Birampur,বিরামপুর,,,25.389333,88.990063,coordinates,https://www.openstreetmap.org/node/9520099745
+45179,shop,Sowkhin Shoe House,,,,,Fulbari,ফুলবাড়ী,,,25.498550,88.953983,coordinates,https://www.openstreetmap.org/node/5225864325
+45180,shop,"Student tailers, Clothing store",,,,,Chirirbandar,চিরিরবন্দর,Tetulia,তেতুলিয়া,25.772576,88.744559,coordinates,https://www.openstreetmap.org/node/13124858789
+45181,shop,Suchona Backery সূচনা বেকারী,Suchona Backery সূচনা বেকারী,,,,Birganj,বীরগঞ্জ,,,25.862886,88.653613,coordinates,https://www.openstreetmap.org/node/5201783546
+45182,shop,Suihari Cold Storage,সুইহারি কোল্ড ষ্টোর,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.642795,88.641425,coordinates,https://www.openstreetmap.org/way/727259459
+45183,shop,Sultan Veraity Stor,সুলতান ভ্যারাইটি স্টোর,,,,Dinajpur Sadar,দিনাজপুর সদর,Auliapur,আউলিয়াপুর,25.582665,88.640764,coordinates,https://www.openstreetmap.org/node/9529812894
+45184,shop,Suzuki,মাইশা এন্টারপ্রাইজ,,,,Birampur,বিরামপুর,,,25.389861,88.990512,coordinates,https://www.openstreetmap.org/node/9520099753
+45185,shop,Sworonika photo studio & clothing cosmetics,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.621457,88.643426,coordinates,https://www.openstreetmap.org/node/9529696581
+45186,shop,Tea Shop,,,,,Fulbari,ফুলবাড়ী,Daulatpur,দৌলতপুর,25.428338,88.958388,coordinates,https://www.openstreetmap.org/node/10726256742
+45187,shop,"TENTULIA MODEL UHAndFWC, Government office",,,,,Chirirbandar,চিরিরবন্দর,Tetulia,তেতুলিয়া,25.770041,88.742393,coordinates,https://www.openstreetmap.org/node/13124819788
+45188,shop,Thakur Store,,,,,Birampur,বিরামপুর,,,25.388367,88.987264,coordinates,https://www.openstreetmap.org/node/9526588233
+45189,shop,Time Video,,,,,Fulbari,ফুলবাড়ী,,,25.496477,88.954733,coordinates,https://www.openstreetmap.org/node/5538341381
+45190,shop,tomal telecom,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.756345,88.673853,coordinates,https://www.openstreetmap.org/node/5201657624
+45191,shop,"Tuba Trading, Uttora Motors",,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.298152,89.220317,coordinates,https://www.openstreetmap.org/node/5222640707
+45192,shop,Tuhin Store তুহিন স্টোর,Tuhin Store তুহিন স্টোর,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.545709,88.837080,coordinates,https://www.openstreetmap.org/node/5227704228
+45193,shop,TVS Motors টিভিএস মোটরস,TVS Motors টিভিএস মোটরস,,,,Fulbari,ফুলবাড়ী,,,25.498611,88.959981,coordinates,https://www.openstreetmap.org/node/5222906589
+45194,shop,Uttam Sweet,,,,Noni Gopal Mor,Fulbari,ফুলবাড়ী,,,25.498326,88.954107,coordinates,https://www.openstreetmap.org/node/5506188705
+45195,shop,Vai Vai Auto Parts,,,,,Birganj,বীরগঞ্জ,,,25.860623,88.654507,coordinates,https://www.openstreetmap.org/node/5201752741
+45196,shop,Vai Vai bike servicing centre,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.800859,88.677121,coordinates,https://www.openstreetmap.org/node/11971901108
+45197,shop,Vai Vai Confectionary,,,,,Fulbari,ফুলবাড়ী,,,25.498596,88.964165,coordinates,https://www.openstreetmap.org/node/5222904472
+45198,shop,Vai Vai tailors,,,,,Dinajpur Sadar,দিনাজপুর সদর,Auliapur,আউলিয়াপুর,25.567136,88.627042,coordinates,https://www.openstreetmap.org/node/9529717876
+45199,shop,VIP Saloon & Gents Parlour,,,,,Birampur,বিরামপুর,,,25.390516,88.990947,coordinates,https://www.openstreetmap.org/node/5222797664
+45200,shop,VISON Emporium,,,,,Birampur,বিরামপুর,,,25.388586,88.989364,coordinates,https://www.openstreetmap.org/node/5222738770
+45201,shop,Vivo,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.390833,88.991420,coordinates,https://www.openstreetmap.org/node/9520953536
+45202,shop,Vobai nogor,,,,,Dinajpur Sadar,দিনাজপুর সদর,Shashora,শশরা,25.607115,88.674357,coordinates,https://www.openstreetmap.org/node/5227753389
+45203,shop,Vuiya Fashion,,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.803954,88.676149,coordinates,https://www.openstreetmap.org/node/5201675290
+45204,shop,Walton,ওয়ালটন,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.620027,88.645051,coordinates,https://www.openstreetmap.org/node/5227838157
+45205,shop,Walton Plaza Birampur,,,,,Birampur,বিরামপুর,,,25.385754,88.987849,coordinates,https://www.openstreetmap.org/node/7410655940
+45206,shop,Walton Plaza ওয়ালটন প্লাজা,Walton Plaza ওয়ালটন প্লাজা,,,,Fulbari,ফুলবাড়ী,,,25.498916,88.959941,coordinates,https://www.openstreetmap.org/node/5222907366
+45207,shop,"Walton show room, Electronics store",,,,,Chirirbandar,চিরিরবন্দর,Fatejangpur,ফতেজংপুর,25.767153,88.840446,coordinates,https://www.openstreetmap.org/node/13116182953
+45208,shop,WALTON Showroom SHAH Traders,,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.542919,88.837826,coordinates,https://www.openstreetmap.org/node/5227718023
+45209,shop,Wedding Art,,,,,Dinajpur Sadar,দিনাজপুর সদর,Auliapur,আউলিয়াপুর,25.599361,88.633373,coordinates,https://www.openstreetmap.org/node/9529812877
+45210,shop,Wheat Research Centre গম গবেষণা কেন্দ্র,Wheat Research Centre গম গবেষণা কেন্দ্র,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.746720,88.671995,coordinates,https://www.openstreetmap.org/node/5229782842
+45211,shop,Zia store জিয়া দোকান,Zia store জিয়া দোকান,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.625214,88.642447,coordinates,https://www.openstreetmap.org/node/5227885807
+45212,shop,অনা ফ্যাশন,অনা ফ্যাশন,,,,Birganj,বীরগঞ্জ,,,25.863032,88.652942,coordinates,https://www.openstreetmap.org/node/5201787838
+45213,shop,আবরার মার্কেট,আবরার মার্কেট,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.546837,88.837564,coordinates,https://www.openstreetmap.org/node/5227708327
+45214,shop,আমবাগান টি স্টল,আমবাগান টি স্টল,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.705070,88.657348,coordinates,https://www.openstreetmap.org/node/5229765041
+45215,shop,আল মদিনা কনফেকশনারী এন্ড কফি হাউস,আল মদিনা কনফেকশনারী এন্ড কফি হাউস,,,,Birganj,বীরগঞ্জ,,,25.865247,88.649075,coordinates,https://www.openstreetmap.org/node/5201792852
+45216,shop,"আল মদিনা কনফেকশনারী, বিরামপুর","আল মদিনা কনফেকশনারী, বিরামপুর",,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.390874,88.991691,coordinates,https://www.openstreetmap.org/way/539373299
+45217,shop,আলহাজ্ব ট্রেডার্স,আলহাজ্ব ট্রেডার্স,,,,Birganj,বীরগঞ্জ,,,25.863529,88.652688,coordinates,https://www.openstreetmap.org/node/5201789302
+45218,shop,আলিম ভ্যারাইটি স্টোর,আলিম ভ্যারাইটি স্টোর,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.394772,88.995598,coordinates,https://www.openstreetmap.org/node/9520912461
+45219,shop,ইত্যাদি বেকারী,ইত্যাদি বেকারী,,,,Birganj,বীরগঞ্জ,,,25.862554,88.653891,coordinates,https://www.openstreetmap.org/node/5201780339
+45220,shop,খাঁন ষ্টোর,খাঁন ষ্টোর,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.618866,88.646905,coordinates,https://www.openstreetmap.org/node/9529696596
+45221,shop,গোলজার টি স্টল,গোলজার টি স্টল,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.394277,88.995120,coordinates,https://www.openstreetmap.org/node/9520912468
+45222,shop,গ্রামীণফোন সেন্টার,গ্রামীণফোন সেন্টার,,,,Birampur,বিরামপুর,,,25.389118,88.989823,coordinates,https://www.openstreetmap.org/node/9520914692
+45223,shop,জনতা কম্পিউটার এন্ড প্রিন্টার্স,জনতা কম্পিউটার এন্ড প্রিন্টার্স,,,,Chirirbandar,চিরিরবন্দর,Nashratpur,নশরতপুর,25.774149,88.784403,coordinates,https://www.openstreetmap.org/node/5199797873
+45224,shop,জিয়া স্টোর,জিয়া স্টোর,,,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.857388,88.595145,coordinates,https://www.openstreetmap.org/node/5203679342
+45225,shop,ড্রেস পার্ক,ড্রেস পার্ক,,,,Birganj,বীরগঞ্জ,,,25.858957,88.654767,coordinates,https://www.openstreetmap.org/node/5201721703
+45226,shop,ঢাকা মাল্টিমিডিয়া,ঢাকা মাল্টিমিডিয়া,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.394669,88.988207,coordinates,https://www.openstreetmap.org/node/5222846847
+45227,shop,তের মাইল গড়েয়া হাট,তের মাইল গড়েয়া হাট,,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.802183,88.676366,coordinates,https://www.openstreetmap.org/node/5201675411
+45228,shop,থ্রী স্টার সেলুন,থ্রী স্টার সেলুন,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.393668,88.993934,coordinates,https://www.openstreetmap.org/node/9526511972
+45229,shop,নওরীন টেইলার্স ও বস্ত্রালয়,নওরীন টেইলার্স ও বস্ত্রালয়,,,,Birampur,বিরামপুর,,,25.387409,88.988603,coordinates,https://www.openstreetmap.org/node/9521023354
+45230,shop,নুর টেলিকম,নুর টেলিকম,,,,Birampur,বিরামপুর,,,25.386583,88.987784,coordinates,https://www.openstreetmap.org/node/5222695675
+45231,shop,নুহিন বেকারি,নুহিন বেকারি,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.394860,88.988151,coordinates,https://www.openstreetmap.org/node/5222844809
+45232,shop,পণ্য কুঠির,পণ্য কুঠির,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.618463,88.646426,coordinates,https://www.openstreetmap.org/node/9529696597
+45233,shop,পদ্দকলী,পদ্দকলী,,,,Birampur,বিরামপুর,,,25.389135,88.989748,coordinates,https://www.openstreetmap.org/node/9520914693
+45234,shop,প্যারাডাইস মটরস,প্যারাডাইস মটরস,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.620792,88.644040,coordinates,https://www.openstreetmap.org/node/9529696586
+45235,shop,প্রিন্স আটোমোবাইল,প্রিন্স আটোমোবাইল,,,,Birganj,বীরগঞ্জ,,,25.851703,88.654947,coordinates,https://www.openstreetmap.org/node/5201697044
+45236,shop,ফকিরপাড়া,,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.641124,88.646187,coordinates,https://www.openstreetmap.org/node/5894264995
+45237,shop,বটের হাট,,,,,Dinajpur Sadar,দিনাজপুর সদর,Askorpur,আস্করপুর,25.536389,88.623270,coordinates,https://www.openstreetmap.org/node/13311006802
+45238,shop,বেলাল ফটোস্ট্যাট,বেলাল ফটোস্ট্যাট,,,,Birampur,বিরামপুর,,,25.388677,88.989471,coordinates,https://www.openstreetmap.org/node/9520917387
+45239,shop,মক্কা আতর অ্যান্ড বোরখা হউস,মক্কা আতর অ্যান্ড বোরখা হউস,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.392185,88.992570,coordinates,https://www.openstreetmap.org/node/5222818123
+45240,shop,মা স্টোর,মা স্টোর,,,,Birganj,বীরগঞ্জ,,,25.865308,88.648754,coordinates,https://www.openstreetmap.org/node/5201792987
+45241,shop,মাতৃ জুয়েলারি,মাতৃ জুয়েলারি,,,,Birampur,বিরামপুর,,,25.387564,88.987176,coordinates,https://www.openstreetmap.org/node/5222705024
+45242,shop,মানিক ভ্যারাইটি ষ্টোর,মানিক ভ্যারাইটি ষ্টোর,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.622709,88.644008,coordinates,https://www.openstreetmap.org/node/9529696562
+45243,shop,মানিক মটর সাইকেল সার্ভিস সেন্টার,মানিক মটর সাইকেল সার্ভিস সেন্টার,,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.616564,88.650000,coordinates,https://www.openstreetmap.org/node/9529696601
+45244,shop,মানিয়া কম্পিউটার্স,মানিয়া কম্পিউটার্স,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.295828,89.222841,coordinates,https://www.openstreetmap.org/node/5222637597
+45245,shop,মারিয়া স্টোর,মারিয়া স্টোর,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.653291,88.647173,coordinates,https://www.openstreetmap.org/node/5229693382
+45246,shop,মাহমুদ ষ্টোর,মাহমুদ ষ্টোর,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.547393,88.837371,coordinates,https://www.openstreetmap.org/node/5227710115
+45247,shop,মিঠুর চায়ের দোকান,মিঠুর চায়ের দোকান,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.391608,88.991158,coordinates,https://www.openstreetmap.org/node/5222807494
+45248,shop,মেসার্স ইনসাফ হার্ডওয়্যার এন্ড পেইন্ট,মেসার্স ইনসাফ হার্ডওয়্যার এন্ড পেইন্ট,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.621011,88.644123,coordinates,https://www.openstreetmap.org/node/9529696584
+45249,shop,মেসার্স শামীম ষ্টোর,মেসার্স শামীম ষ্টোর,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.621747,88.643492,coordinates,https://www.openstreetmap.org/node/9529696564
+45250,shop,মেসার্স সালাম হার্ডয়ার এন্ড স্যানেটারী,মেসার্স সালাম হার্ডয়ার এন্ড স্যানেটারী,,,,Birampur,বিরামপুর,,,25.388801,88.989165,coordinates,https://www.openstreetmap.org/node/5222741207
+45251,shop,রাজু কনফেকশনারী,রাজু কনফেকশনারী,,,,Dinajpur Sadar,দিনাজপুর সদর,Auliapur,আউলিয়াপুর,25.596920,88.632389,coordinates,https://www.openstreetmap.org/node/9529812889
+45252,shop,শফিকুল পেপার এন্ড কসমেটিক্স,শফিকুল পেপার এন্ড কসমেটিক্স,,,,Birampur,বিরামপুর,,,25.387615,88.988439,coordinates,https://www.openstreetmap.org/node/9521023353
+45253,shop,শাহ্ ইলেকট্রিক,শাহ্ ইলেকট্রিক,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.618894,88.646862,coordinates,https://www.openstreetmap.org/node/9529696595
+45254,shop,সাদিয়া সাইকেল ষ্টোর,সাদিয়া সাইকেল ষ্টোর,,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.500433,88.952740,coordinates,https://www.openstreetmap.org/node/5225869368
+45255,shop,সোহান ডেকোরেটর,সোহান ডেকোরেটর,,,,Chirirbandar,চিরিরবন্দর,Punotti,পুনট্টি,25.547528,88.837500,coordinates,https://www.openstreetmap.org/node/5227710803
+45256,swimming_pool,BKSP swimming pool,,,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.700540,88.653764,coordinates,https://www.openstreetmap.org/way/540616437
+45257,toilets,Public Toilet পাবলিক টয়লেট,Public Toilet পাবলিক টয়লেট,,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.612697,88.654213,coordinates,https://www.openstreetmap.org/way/540376450
+45258,townhall,Birampur Town Hall,,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.390811,88.991366,coordinates,https://www.openstreetmap.org/node/4892747126
+45259,workshop,Abu said engineering work shop,,,,,Birganj,বীরগঞ্জ,,,25.867397,88.645623,coordinates,https://www.openstreetmap.org/node/11966326395
+45260,workshop,Asha Photography,,,,,Fulbari,ফুলবাড়ী,,,25.497273,88.954318,coordinates,https://www.openstreetmap.org/node/5548621286
+45261,workshop,মানিক কাঁচ ঘর,মানিক কাঁচ ঘর,,,,Birampur,বিরামপুর,,,25.383460,88.988879,coordinates,https://www.openstreetmap.org/node/9521023365

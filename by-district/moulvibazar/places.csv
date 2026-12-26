@@ -1,0 +1,165 @@
+﻿source_id,category,name,bn_name,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+8004,park,Lawachara National Park,লাউয়াছড়া জাতীয় উদ্যান,,অবস্থান : কমলগঞ্জ উপজেলা,Kamalganj,কমলগঞ্জ,Kamalgonj,কমলগঞ্জ,24.329208,91.797609,coordinates,https://www.openstreetmap.org/way/1012210638
+8005,tourist_attraction,নয়নাভিরাম হামহাম জলপ্রপাত,নয়নাভিরাম হামহাম জলপ্রপাত,,কমলগঞ্জ উপজেলার ইসলামপুর ইউনিয়ন,Kamalganj,কমলগঞ্জ,Islampur,ইসলামপুর,,,text,https://moulvibazar.gov.bd/pages/tourist-spot/নয়নাভিরাম-হামহাম-জলপ্রপাত-28b13e-696ca15483f6c1a51f3ab788
+8006,tourist_attraction,মাধবপুর লেইক,মাধবপুর লেইক,,মাধবপুর লেক মৌলভীবাজার জেলার কমলগঞ্জ উপজেলায় অবস্থিত,Kamalganj,কমলগঞ্জ,,,,,source,https://moulvibazar.gov.bd/pages/tourist-spot/মাধবপুর-লেইক-99ef74-696ca15383f6c1a51f3ab3fc
+8007,heritage_site,ভাটেরা টিলা মাউন্ড,ভাটেরা টিলা মাউন্ড,,কুলাউড়া ভাটেরা কলিমাবাদ,Kulaura,কুলাউড়া,Bhatera,ভাটেরা,24.619528,91.985083,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/ae57bb38519e4299ab27a2b1c7f06132.pdf
+8008,tourist_attraction,শ্রী শ্রী বিষ্ণুপদ ধাম,শ্রী শ্রী বিষ্ণুপদ ধাম,,"তারাপাশা, রাজনগর, মৌলভীবাজার",Rajnagar,রাজনগর,,,,,source,https://moulvibazar.gov.bd/pages/tourist-spot/শ্রী-শ্রী-বিষ্ণুপদ-ধাম-f4600e-696ca15483f6c1a51f3ab817
+8009,tourist_attraction,বাইক্কা বিল,বাইক্কা বিল,,চায়ের দেশ শ্রীমঙ্গল উপজেলায় বাইক্কা বিলের অবস্থান,Sreemangal,শ্রীমঙ্গল,,,,,source,https://moulvibazar.gov.bd/pages/tourist-spot/বাইক্কা-বিল-95d9a7-696ca15483f6c1a51f3ab869
+8010,church,Sreemangal Catholic Church,শ্রীমঙ্গল ক্যাথলিক চার্চ,,Sreemangal,Sreemangal,শ্রীমঙ্গল,Sreemangal,শ্রীমঙ্গল,24.314854,91.732067,coordinates,https://www.openstreetmap.org/node/4875361820
+8011,heritage_site,Hazrat Shah Badruddin Qureshi (RAH),হযরত শাহ বদরুদ্দীন কোরেশী (রহঃ),,Moulvibazar,Sreemangal,শ্রীমঙ্গল,Mirzapur,মির্জাপুর,24.425511,91.620549,coordinates,https://www.openstreetmap.org/node/6001945748
+8012,heritage_site,Hazrat Shah Sadruddin Qureshi (RAH),হযরত শাহ সদরুদ্দিন কোরেশী (রহঃ),,Moulvibazar,Sreemangal,শ্রীমঙ্গল,Mirzapur,মির্জাপুর,24.425512,91.620547,coordinates,https://www.openstreetmap.org/node/4871519058
+8013,heritage_site,Hazrat Syed Shah Mustafa (RAH),হযরত সৈয়দ শাহ মোস্তফা (রহঃ),,Moulvibazar,Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.485537,91.768534,coordinates,https://www.openstreetmap.org/way/495591383
+8014,heritage_site,Khoja Mosque,খোজার মসজিদ গয়ঘর,,"Goyghar, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.461263,91.745087,coordinates,https://www.openstreetmap.org/way/498327830
+8015,heritage_site,Mass killing ground 71,বধ্যভূমি ৭১,,Sreemangal,Sreemangal,শ্রীমঙ্গল,Kalighat,কালীঘাট,24.303941,91.741305,coordinates,https://www.openstreetmap.org/node/4892361668
+8016,heritage_site,Sreemangal Municipal Shaheed Minar,শ্রীমঙ্গল পৌর শহীদ মিনার,,,Sreemangal,শ্রীমঙ্গল,,,24.307805,91.733883,coordinates,https://www.openstreetmap.org/way/1307690590
+8017,heritage_site,মুক্তিযোদ্ধা চত্তর,মুক্তিযোদ্ধা চত্তর,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Khalilpur,খলিলপুর,24.626432,91.677695,coordinates,https://www.openstreetmap.org/node/5168466112
+8018,library,"জেলা সরকারি গণগ্রন্থাগার, মৌলভীবাজার","জেলা সরকারি গণগ্রন্থাগার, মৌলভীবাজার",http://publiclibrary.moulvibazar.gov.bd,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922de55933eb65569e19eb6
+8019,mosque,Alhaz Alfata Jame Masjid,,,"Shreemangal Road, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.477565,91.765162,coordinates,https://www.openstreetmap.org/node/6787831159
+8020,mosque,Amtolabazar Jame Mosque,আমতলাবাজার জামে মসজিদ,,"2 No. Word, Sharifpur, Amtolabazar, Mulvibazar",Kulaura,কুলাউড়া,Sharifpur,শরীফপুর,24.345181,91.976562,coordinates,https://www.openstreetmap.org/node/7388623579
+8021,mosque,"Arengabad Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.635450,92.158006,coordinates,https://www.openstreetmap.org/node/13176620646
+8022,mosque,Ashroygram Jame Mosjid,আশ্রয়গ্রাম জামে মসজিদ,,,Kulaura,কুলাউড়া,Tilagaon,টিলাগাঁও,24.425252,91.955816,coordinates,https://www.openstreetmap.org/way/497869057
+8023,mosque,"Bahastola Mosque, Mosque",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.713555,92.183526,coordinates,https://www.openstreetmap.org/node/13197690544
+8024,mosque,"Baitul Aman Jame Mosque, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Uttar,দক্ষিণভাগ (উত্তর),24.667682,92.172953,coordinates,https://www.openstreetmap.org/node/13176661080
+8025,mosque,"Baitun Noor Panjegana Masjid(Laghati), Mosque",,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,24.746813,92.149974,coordinates,https://www.openstreetmap.org/node/13200551769
+8026,mosque,Baitus Salam Jame Masjid,বায়তুস সালাম জামে মসজিদ,,"Dhaka - Moulvibazar Highway, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.472236,91.765403,coordinates,https://www.openstreetmap.org/node/5622525183
+8027,mosque,"Barlekha boro moszid, Mosque",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.704170,92.191343,coordinates,https://www.openstreetmap.org/node/13192321468
+8028,mosque,BAZAR MOSQUE,,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.704052,92.191007,coordinates,https://www.openstreetmap.org/node/10286981601
+8029,mosque,Binnigaon Jame Masjid,বিন্নীগাও জামে মসজিদ,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Apar Kagabala,আপার কাগাবলা,24.469028,91.628543,coordinates,https://www.openstreetmap.org/node/5588092047
+8030,mosque,Brahmanbazar Jame Mosque,ব্রাহ্মণবাজার জামে মসজিদ,,,Kulaura,কুলাউড়া,Brammanbazar,ব্রাহ্মণবাজার,24.516940,91.975955,coordinates,https://www.openstreetmap.org/way/497877489
+8031,mosque,BTRI Jame Masjid,,,Sreemangal,Sreemangal,শ্রীমঙ্গল,Kalighat,কালীঘাট,24.293531,91.746848,coordinates,https://www.openstreetmap.org/way/538435397
+8032,mosque,Buddhimontopur Jame Masjid,বুদ্ধিমন্তপুর জামে মসজিদ,,"Buddhimontopur, Konokpur, Buddhimontopur Road, Moulovibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Konokpur,কনকপুর,24.511446,91.689785,coordinates,https://www.openstreetmap.org/way/589367631
+8033,mosque,"Central Surikandi Jame Mosque, Mosque",,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,24.736629,92.164733,coordinates,https://www.openstreetmap.org/node/13195585876
+8034,mosque,"Chakkatila Jame Masjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.610983,92.130652,coordinates,https://www.openstreetmap.org/node/13192349890
+8035,mosque,Chaudhury Bari Mosque,,,"Hajipur Village, Hajipur Union",Kulaura,কুলাউড়া,Hazipur,হাজীপুর,24.410604,91.938425,coordinates,https://www.openstreetmap.org/node/11272279016
+8036,mosque,chokgonj jame mosque,,,,Sreemangal,শ্রীমঙ্গল,Bhunabir,ভূনবীর,24.322905,91.651373,coordinates,https://www.openstreetmap.org/node/10181442676
+8037,mosque,Chowdhury Bari Jame Masjid,চৌধুরী বাড়ি জামে মসজিদ,,"কানিকিয়ারী চৌধুরী বাড়ি রোড, Kulaura",Kulaura,কুলাউড়া,Prithimpassa,পৃথিমপাশা,24.433617,91.999813,coordinates,https://www.openstreetmap.org/node/10612864685
+8038,mosque,"Dakbangla Mosque, Mosque",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.705410,92.192637,coordinates,https://www.openstreetmap.org/node/13195513995
+8039,mosque,"Dakshinbazar Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,,,24.702759,92.189270,coordinates,https://www.openstreetmap.org/node/13176623077
+8040,mosque,Dakshinbhag Mommadia Darul Hadis Title Madrasha Masjid,,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.642603,92.163151,coordinates,https://www.openstreetmap.org/node/13168692487
+8041,mosque,Darjir Mahal Jame Masjid,,,"Shreemangal Road, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.484172,91.765501,coordinates,https://www.openstreetmap.org/node/6787831176
+8042,mosque,"Dasher Bazar Jamey Masjid, Mosque",,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,24.744648,92.150186,coordinates,https://www.openstreetmap.org/node/13200574435
+8043,mosque,"East Basirpur Jame Masjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.605823,92.127363,coordinates,https://www.openstreetmap.org/node/13192349889
+8044,mosque,"East Jangirai Mosque, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.597292,92.118631,coordinates,https://www.openstreetmap.org/node/13168842086
+8045,mosque,"East Loghati & shankorpur Mosque, Mosque",,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,24.749138,92.156034,coordinates,https://www.openstreetmap.org/node/13195606770
+8046,mosque,East Pagulia Jame Masjid,পূর্ব পাগুলিয়া জামে মসজিদ,,"Pagulia Road, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.474814,91.761102,coordinates,https://www.openstreetmap.org/way/865202419
+8047,mosque,"East South Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.641993,92.166460,coordinates,https://www.openstreetmap.org/node/13192349891
+8048,mosque,"East talim pur mosque, Mosque",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.721897,92.174721,coordinates,https://www.openstreetmap.org/node/13195534278
+8049,mosque,Fazalbagh Jami Mosque,ফজলবাগ জামে মসজিদ,,,Kulaura,কুলাউড়া,Hazipur,হাজীপুর,24.424692,91.939593,coordinates,https://www.openstreetmap.org/way/497868272
+8050,mosque,"Gangkul Central Jame Mosque, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.651779,92.169805,coordinates,https://www.openstreetmap.org/node/13192350264
+8051,mosque,"Gangkul Puraton Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.654776,92.171712,coordinates,https://www.openstreetmap.org/node/13192343020
+8052,mosque,GURAIPHAR MOSJID,,,"2 NO. WORD, SHARIFPUR, Mulvibazar",Kulaura,কুলাউড়া,Sharifpur,শরীফপুর,24.343234,91.974657,coordinates,https://www.openstreetmap.org/node/7391599419
+8053,mosque,"Hafiz yasin khan bari, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.628094,92.156930,coordinates,https://www.openstreetmap.org/node/13192338372
+8054,mosque,"Hajiganj Bazar Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.703916,92.191112,coordinates,https://www.openstreetmap.org/node/13192314364
+8055,mosque,"Hatlia Rail Masjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.620352,92.148276,coordinates,https://www.openstreetmap.org/node/13192343883
+8056,mosque,Hazrat Shah Kala (RAH) Jame Masjid,হযরত শাহ কালা (রহঃ) জামে মসজিদ,,,Kulaura,কুলাউড়া,Baramchal,বরমচাল,24.574372,91.976430,coordinates,https://www.openstreetmap.org/way/497880900
+8057,mosque,"Ibrahim Nagar Masjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.615830,92.138626,coordinates,https://www.openstreetmap.org/node/13192335775
+8058,mosque,Jamunia Puraton Masjid,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Monumukh,মনুমুখ,24.577258,91.719879,coordinates,https://www.openstreetmap.org/node/1934385167
+8059,mosque,"Jangirai Jame Mosjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.601611,92.120021,coordinates,https://www.openstreetmap.org/node/13168900293
+8060,mosque,Kagabala Mosque,কাগাবলা মসজিদ,,Moulvibazar,Moulvibazar Sadar,মৌলভীবাজার সদর,Apar Kagabala,আপার কাগাবলা,24.484514,91.629107,coordinates,https://www.openstreetmap.org/way/539942561
+8061,mosque,"Kataltali Central Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,,,24.673193,92.176457,coordinates,https://www.openstreetmap.org/node/13192303594
+8062,mosque,"Kathal Tali Uttor Jame Mosque, Mosque",,,,Baralekha,বড়লেখা,,,24.676864,92.180376,coordinates,https://www.openstreetmap.org/node/13192299185
+8063,mosque,"Kathaltali Prachin Jame Mashjid, Mosque",,,,Baralekha,বড়লেখা,,,24.670576,92.175182,coordinates,https://www.openstreetmap.org/node/13192318929
+8064,mosque,"Kathaltali Saiding Jame Mosjid, Mosque",,,,Baralekha,বড়লেখা,,,24.674002,92.170572,coordinates,https://www.openstreetmap.org/node/13176684317
+8065,mosque,"Khanpara Mosque, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.626419,92.154173,coordinates,https://www.openstreetmap.org/node/13192343017
+8066,mosque,Khanqa-e-Chishtia,খানকাহ ই চিস্তিয়া,,"Islambag Road, Mostafapur, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.476433,91.760258,coordinates,https://www.openstreetmap.org/way/456546285
+8067,mosque,Khoja Masjid,খোজার মসজিদ গয়ঘর,,"Goyghar, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.461120,91.744211,coordinates,https://www.openstreetmap.org/way/498327594
+8068,mosque,"Kontinala Jame Mosjid, Mosque",,,,Juri,জুড়ী,Jafornagar,জায়ফরনগর,24.594179,92.109251,coordinates,https://www.openstreetmap.org/node/13167421800
+8069,mosque,"Laghati Shah Khawaja Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,24.750078,92.148897,coordinates,https://www.openstreetmap.org/node/13200536093
+8070,mosque,Lamagaon Jame Masjid,লামাগাও জামে মসজিদ,,,Sreemangal,শ্রীমঙ্গল,Bhunabir,ভূনবীর,24.302879,91.672194,coordinates,https://www.openstreetmap.org/way/503156994
+8071,mosque,Lawachora Jame Mashjid,,,,Kamalganj,কমলগঞ্জ,Kamalgonj,কমলগঞ্জ,24.326955,91.785037,coordinates,https://www.openstreetmap.org/node/9497768093
+8072,mosque,Markaz Masjid,মার্কাজ মসজিদ,,"Sreemangal - Bhanugach Road, Sreemangal",Sreemangal,শ্রীমঙ্গল,,,24.307226,91.738346,coordinates,https://www.openstreetmap.org/way/1138522118
+8073,mosque,"Masjid Abu-Hurayra (R.A) Rukonpur, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Uttar,দক্ষিণভাগ (উত্তর),24.667668,92.179101,coordinates,https://www.openstreetmap.org/node/13192328153
+8074,mosque,Masjid E Billal BTCL Jame Masjid,,,"Shreemangal Road, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.480314,91.765242,coordinates,https://www.openstreetmap.org/node/6787831163
+8075,mosque,"Masjid-Ut-Taqwa Amtail Jame Masjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.618913,92.134474,coordinates,https://www.openstreetmap.org/node/13168901537
+8076,mosque,Masjide Fatema (R) Poschim Gangkul Jame Mosque,,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.650532,92.162978,coordinates,https://www.openstreetmap.org/node/13176661308
+8077,mosque,"Moddho Basirpur Jame Masjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.609694,92.126412,coordinates,https://www.openstreetmap.org/node/13168906297
+8078,mosque,Mohajon Bari Masjid,মহাজন বাড়ী মসজিদ,,Hingazia,Kulaura,কুলাউড়া,Brammanbazar,ব্রাহ্মণবাজার,24.497775,91.980497,coordinates,https://www.openstreetmap.org/way/497876526
+8079,mosque,Mostafapur Puran Bari Mosque,,,"Mostafapur, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.478132,91.755928,coordinates,https://www.openstreetmap.org/node/4535205041
+8080,mosque,"Mujib Nagar Jame Mosjid, Mosque",,,,Juri,জুড়ী,Jafornagar,জায়ফরনগর,24.596348,92.110512,coordinates,https://www.openstreetmap.org/node/13167408274
+8081,mosque,"North Bashirpur Jame Masjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.616255,92.134642,coordinates,https://www.openstreetmap.org/node/13168881190
+8082,mosque,"Owabda Mosque, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.631409,92.155276,coordinates,https://www.openstreetmap.org/node/13192343019
+8083,mosque,"Pakhiala Chaumahoni Mosque, Mosque",,,,Baralekha,বড়লেখা,,,24.697993,92.186872,coordinates,https://www.openstreetmap.org/node/13176643160
+8084,mosque,"Panidhar Kendriya Masjid, Mosque",,,,Baralekha,বড়লেখা,,,24.686524,92.181228,coordinates,https://www.openstreetmap.org/node/13192336257
+8085,mosque,Paschim Bazar Jame Masjid,পশ্চিম বাজার জামে মসজিদ,,Moulvibazar,Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.489065,91.765886,coordinates,https://www.openstreetmap.org/way/538461819
+8086,mosque,"Paschim Gangkul Islamia Jame Mosque, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.653832,92.162431,coordinates,https://www.openstreetmap.org/node/13176674474
+8087,mosque,Phorbo Gaziteka Jame Mosque পূর্ব গাজীটেকা জামে মসজিদ,Phorbo Gaziteka Jame Mosque পূর্ব গাজীটেকা জামে মসজিদ,,"Aditter MHOHAL, Barlekha",Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.713578,92.188985,coordinates,https://www.openstreetmap.org/node/10286963106
+8088,mosque,Police lines Jame Masjid,পুলিশ লাইন জামে মসজিদ,,"Dhaka - Moulvibazar Highway, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Giasnagar,গিয়াসনগর,24.447594,91.762044,coordinates,https://www.openstreetmap.org/way/495602018
+8089,mosque,"Purba Shankarpur Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,24.742552,92.156574,coordinates,https://www.openstreetmap.org/node/13195609873
+8090,mosque,"Purbapar Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,24.734775,92.171355,coordinates,https://www.openstreetmap.org/node/13195596180
+8091,mosque,Railway Jame Moshjid,,,Sreemangal Station Road,Sreemangal,শ্রীমঙ্গল,,,24.306616,91.734314,coordinates,https://www.openstreetmap.org/way/1545698725
+8092,mosque,Rashidbad Masjid,,,"Sylhet Road, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.488666,91.762726,coordinates,https://www.openstreetmap.org/node/6787831191
+8093,mosque,Satgaon Bazar Jame Masjid,সাতগাঁও বাজার জামে মসজিদ,,Moulvibazar,Sreemangal,শ্রীমঙ্গল,Bhunabir,ভূনবীর,24.290348,91.665548,coordinates,https://www.openstreetmap.org/way/495414046
+8094,mosque,Shaharsree Jame Masjid,শহরশ্রী জামে মসজিদ,,"Shaharsree, Mirzapur, Sreemangal, Moulvibazar",Sreemangal,শ্রীমঙ্গল,Mirzapur,মির্জাপুর,24.428880,91.626128,coordinates,https://www.openstreetmap.org/way/456514328
+8095,mosque,Shahi Jame Masjid,শাহী জামে মাসজিদ,,"S.K. Road, Sreemangal",Sreemangal,শ্রীমঙ্গল,Sreemangal,শ্রীমঙ্গল,24.300184,91.727504,coordinates,https://www.openstreetmap.org/way/1072830919
+8096,mosque,Shyamoli Jame Masjid,শ্যামলী জামে মসজিদ,,Sreemangal,Sreemangal,শ্রীমঙ্গল,,,24.309006,91.739941,coordinates,https://www.openstreetmap.org/way/584530563
+8097,mosque,"Soforpur Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.629124,92.151837,coordinates,https://www.openstreetmap.org/node/13168882919
+8098,mosque,"South Gangul Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.649967,92.168841,coordinates,https://www.openstreetmap.org/node/13192323468
+8099,mosque,South Panidhar Jame Masjid,,,,Baralekha,বড়লেখা,,,24.681816,92.173530,coordinates,https://www.openstreetmap.org/node/13176664831
+8100,mosque,"South Suri Kandi jama masjid, Mosque",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.729866,92.161060,coordinates,https://www.openstreetmap.org/node/13200522007
+8101,mosque,"South Surikandi Jame Mosque, Mosque",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.730096,92.161466,coordinates,https://www.openstreetmap.org/node/13195591720
+8102,mosque,Sreemangal Jame Masjid,শ্রীমঙ্গল থানা-জামে মসজিদ,,"College Road, Sreemangal",Sreemangal,শ্রীমঙ্গল,,,24.310314,91.732360,coordinates,https://www.openstreetmap.org/way/578202183
+8103,mosque,"Talimpur Jame Mosque, Mosque",,,,Baralekha,বড়লেখা,Talimpur,তালিমপুর,24.725516,92.167358,coordinates,https://www.openstreetmap.org/node/13195544907
+8104,mosque,"Talimpur Uortila Jame Mosque, Mosque",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.727603,92.164397,coordinates,https://www.openstreetmap.org/node/13195573300
+8105,mosque,Tilagaon Jame Masjid,টিলাগাঁও জামে মসজিদ,,"Tilagaon, Kulaura, Moulvibazar",Kulaura,কুলাউড়া,Tilagaon,টিলাগাঁও,24.440375,91.954174,coordinates,https://www.openstreetmap.org/way/497871645
+8106,mosque,Town Dewani Jame Mashjid,টাউন দেওয়ানী জামে মসজিদ,,,Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.490398,91.774670,coordinates,https://www.openstreetmap.org/node/13116174586
+8107,mosque,"Train Station Masjid, Masjid",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.705304,92.191505,coordinates,https://www.openstreetmap.org/node/13192319041
+8108,mosque,Udarai Jame Masjid,উদারাই জামে মসজিদ,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Nazirabad,নাজিরাবাদ,24.460784,91.664703,coordinates,https://www.openstreetmap.org/way/498763007
+8109,mosque,Upazila Central Jame Mosque,উপজেলা কেন্দ্রীয় জামে মসজিদ,,Sreemangal,Sreemangal,শ্রীমঙ্গল,,,24.310686,91.737220,coordinates,https://www.openstreetmap.org/way/497713893
+8110,mosque,"Uthman Bin Affan (R.A) Jame Masjid, Mosque",,,,Baralekha,বড়লেখা,Dakshinbhag Uttar,দক্ষিণভাগ (উত্তর),24.665111,92.172187,coordinates,https://www.openstreetmap.org/node/13192333576
+8111,mosque,Uttar Gangkul Panjegana Masjid,,,,Baralekha,বড়লেখা,Dakshinbhag Uttar,দক্ষিণভাগ (উত্তর),24.659252,92.174758,coordinates,https://www.openstreetmap.org/node/13192384907
+8112,mosque,"West Hatlia South Jame Masjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.618920,92.141267,coordinates,https://www.openstreetmap.org/node/13192340332
+8113,mosque,"West Horirampur jame masjid, Mosque",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.596781,92.116293,coordinates,https://www.openstreetmap.org/node/13168892953
+8114,mosque,Zila Parishad Jame Masjid,জেলা পরিষদ জামে মসজিদ,,Moulvibazar,Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.486683,91.776063,coordinates,https://www.openstreetmap.org/way/495594165
+8115,mosque,Zila Parishad Masjid,,,"Court Road, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.488018,91.775526,coordinates,https://www.openstreetmap.org/node/6787831225
+8116,mosque,ওমর ইবনে খাত্তাব রা. জামে মসজিদ পশ্চিম দক্ষিন ভাগ,ওমর ইবনে খাত্তাব রা. জামে মসজিদ পশ্চিম দক্ষিন ভাগ,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.643014,92.160803,coordinates,https://www.openstreetmap.org/node/13168712953
+8117,mosque,গরের গাঁও জামে মসজিদ,গরের গাঁও জামে মসজিদ,,,Juri,জুড়ী,Jafornagar,জায়ফরনগর,24.593435,92.107734,coordinates,https://www.openstreetmap.org/node/13168698527
+8118,mosque,গ্রামতলা জামে মসজিদ,গ্রামতলা জামে মসজিদ,,,Baralekha,বড়লেখা,Dakkhin Shahbajpur,দক্ষিণ শাহবাজপুর,24.720255,92.196384,coordinates,https://www.openstreetmap.org/way/1105694438
+8119,mosque,চাঁন পুর জামে মসজিদ,চাঁন পুর জামে মসজিদ,,"3 No Word, Chandpur, Moulvibazar",Kulaura,কুলাউড়া,Sharifpur,শরীফপুর,24.336678,91.991963,coordinates,https://www.openstreetmap.org/node/5301581824
+8120,mosque,পশ্চিম দক্ষিণভাগ জামে মসজিদ,পশ্চিম দক্ষিণভাগ জামে মসজিদ,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.643318,92.160379,coordinates,https://www.openstreetmap.org/node/13168712594
+8121,mosque,হযরত আবুবক্কর (রা.) নূরানী মক্তব,হযরত আবুবক্কর (রা.) নূরানী মক্তব,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.643716,92.164563,coordinates,https://www.openstreetmap.org/node/13168699242
+8122,museum,Tea Museum,চা যাদুঘর,,Sreemangal - Bhanugach Road,Sreemangal,শ্রীমঙ্গল,Kalighat,কালীঘাট,24.299960,91.759987,coordinates,https://www.openstreetmap.org/way/34580584
+8123,other,Bhadgaon Eidgah,ভাদগাঁও ঈদগাহ,,"Bhadgaon Road, Moulovibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Konokpur,কনকপুর,24.523818,91.698493,coordinates,https://www.openstreetmap.org/way/589366506
+8124,other,Durlavpur Eidgah,দুর্লভপুর ঈদগাহ,,"Sylhet - Moulvibazar Highway, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Konokpur,কনকপুর,24.508839,91.728675,coordinates,https://www.openstreetmap.org/way/588013492
+8125,other,Ghulsha Model School,,,,Baralekha,বড়লেখা,Dakkhin Shahbajpur,দক্ষিণ শাহবাজপুর,24.724099,92.199921,coordinates,https://www.openstreetmap.org/way/1290831274
+8126,other,"Greater Surikandi Shahi Eidgah, Religious destination",,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,24.729678,92.159866,coordinates,https://www.openstreetmap.org/node/13200445374
+8127,other,GURAIPHAR EIDGAH,,,"2 NO. WORD, SHARIFPUR, Mulvibazar",Kulaura,কুলাউড়া,Sharifpur,শরীফপুর,24.343534,91.974621,coordinates,https://www.openstreetmap.org/node/7391599418
+8128,other,Jamunia Bitus-salam Jam-e Masjid & Eidgah,জমুনিয়া বায়তুস সালাম জামে মসজিদ ও ঈদগাহ,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Monumukh,মনুমুখ,24.576080,91.718132,coordinates,https://www.openstreetmap.org/way/183069292
+8129,other,Kashiuna Dargah Sharif,কাশিউনা দরগাহ শরীফ,,Moulvibazar,Sreemangal,শ্রীমঙ্গল,Mirzapur,মির্জাপুর,24.425770,91.620624,coordinates,https://www.openstreetmap.org/way/495402479
+8130,other,Kazirbazar Eidgah,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Akhailkura,আখাইলকুড়া,24.574724,91.722316,coordinates,https://www.openstreetmap.org/node/1934304159
+8131,other,Moulvibazar Central Eidgah,মৌলভীবাজার কেন্দ্রীয় ঈদগাহ,,Moulvibazar,Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.485872,91.768433,coordinates,https://www.openstreetmap.org/way/495590594
+8132,other,Niteshwar Eidgah,নিতেশ্বর ঈদগাহ,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Giasnagar,গিয়াসনগর,24.433996,91.760309,coordinates,https://www.openstreetmap.org/way/495608627
+8133,other,"Pakhiala Shahi Eidgah, Religious destination",,,,Baralekha,বড়লেখা,,,24.696778,92.187884,coordinates,https://www.openstreetmap.org/node/13195467077
+8134,other,Shaharsree Eidgah,শহরশ্রী ঈদগাহ,,Moulvibazar,Sreemangal,শ্রীমঙ্গল,Mirzapur,মির্জাপুর,24.428831,91.626454,coordinates,https://www.openstreetmap.org/way/495399306
+8135,other,Shahbandar Eidgah,শাহ বন্দর ঈদগাহ,,"Sylhet - Moulvibazar Highway, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,Konokpur,কনকপুর,24.498671,91.735397,coordinates,https://www.openstreetmap.org/way/498319915
+8136,other,Sreemangal Eidgah,শ্রীমঙ্গল ঈদগাহ,,"Dhaka - Moulvibazar Highway, Sreemangal",Sreemangal,শ্রীমঙ্গল,,,24.307864,91.726280,coordinates,https://www.openstreetmap.org/way/495723734
+8137,other,Tilla Bazar Shahi Eidgah,,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.641692,92.162739,coordinates,https://www.openstreetmap.org/node/13168696692
+8138,other,Tulapur Eidgah,তুলাপুর ঈদগাহ,,,Kulaura,কুলাউড়া,Bhatera,ভাটেরা,24.615691,91.987084,coordinates,https://www.openstreetmap.org/way/497884827
+8139,other,দেফলউরা ঈদগা,দেফলউরা ঈদগা,,,Rajnagar,রাজনগর,Tengra,টেংরা,24.518324,91.873726,coordinates,https://www.openstreetmap.org/way/1290140088
+8140,park,Barshijora Eco-Park,বরশীজোড়া ইকোপার্ক,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.458593,91.778544,coordinates,https://www.openstreetmap.org/way/1012210568
+8141,park,Dulla Beel,দুললা বিল,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Apar Kagabala,আপার কাগাবলা,24.539821,91.675845,coordinates,https://www.openstreetmap.org/way/588038792
+8142,park,Moulvibazar Walkway,মৌলভীবাজার ওয়াক ওয়ে,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Chadnighat,চাঁদনীঘাট,24.493925,91.773619,coordinates,https://www.openstreetmap.org/node/13647033901
+8143,park,বর্ষিজোড়া ইকোপার্ক,বর্ষিজোড়া ইকোপার্ক,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.468015,91.782139,coordinates,https://www.openstreetmap.org/node/6473949865
+8144,park,মুড়াইছড়া ইকোপার্ক,মুড়াইছড়া ইকোপার্ক,,,Kulaura,কুলাউড়া,Kormodha,কর্মধা,24.433123,92.084458,coordinates,https://www.openstreetmap.org/node/6473957514
+8145,stadium,Dakshin Dubag Football & Cricket ground,,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.639342,92.161662,coordinates,https://www.openstreetmap.org/node/13168772108
+8146,stadium,Nobin chandre High school Play Ground,,,,Kulaura,কুলাউড়া,,,24.519444,92.033099,coordinates,https://www.openstreetmap.org/way/224993938
+8147,stadium,Saifur Rahman Stadium,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,24.473228,91.774337,coordinates,https://www.openstreetmap.org/way/210211889
+8148,stadium,Sreemongal Stadium,,,,Sreemangal,শ্রীমঙ্গল,Kalighat,কালীঘাট,24.301142,91.739396,coordinates,https://www.openstreetmap.org/node/2333133282
+8149,temple,Gramtola Kali Mondir,,,,Baralekha,বড়লেখা,Dakkhin Shahbajpur,দক্ষিণ শাহবাজপুর,24.719728,92.196709,coordinates,https://www.openstreetmap.org/way/1105694441
+8150,temple,Lakshmi Narayan Temple,লক্ষ্মী নারায়ণ মন্দির,,ভুনবীর - সমশেরগঞ্জ সড়ক,Sreemangal,শ্রীমঙ্গল,Bhunabir,ভূনবীর,24.335555,91.652085,coordinates,https://www.openstreetmap.org/way/503155469
+8151,temple,"Lord Krishna Temple, Patrikul",,,"Patrikul, Mahasaya Bari Road, Moulvibazar",Sreemangal,শ্রীমঙ্গল,Bhunabir,ভূনবীর,24.325590,91.650670,coordinates,https://www.openstreetmap.org/way/798506418
+8152,temple,Patrikul Shiva Temple,পাত্রীকূল শিব মন্দির,,"Patrikul, Makrichara Tea Garden - Patrikul Road, Moulvibazar",Sreemangal,শ্রীমঙ্গল,Bhunabir,ভূনবীর,24.325611,91.651003,coordinates,https://www.openstreetmap.org/way/798502190
+8153,temple,"Shituli Devi Temple, Hindu temple",,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,24.708111,92.201668,coordinates,https://www.openstreetmap.org/node/13195516055
+8154,temple,"Shri Shri Bhairav Mandir, Hindu temple",,,,Baralekha,বড়লেখা,,,24.688833,92.179621,coordinates,https://www.openstreetmap.org/node/13176666250
+8155,temple,"Shri Sri Gauranga Mahaprabhu Akhra, Hindu temple",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.616879,92.132578,coordinates,https://www.openstreetmap.org/node/13168882957
+8156,temple,"Shri Sri Kali Kal Bhairav Shitali Mandir, Hindu temple",,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,24.595523,92.116315,coordinates,https://www.openstreetmap.org/node/13176625661
+8157,temple,Sree Sree Notun Kalibari,শ্রীশ্রী নতুন কালিবাড়ি,,M Saifur Rahman Road,Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.490865,91.773712,coordinates,https://www.openstreetmap.org/node/13114589899
+8158,temple,"Sri Sri Loknath Mandir, Hindu temple",,,,Baralekha,বড়লেখা,,,24.693572,92.180539,coordinates,https://www.openstreetmap.org/node/13176634776
+8159,temple,"Sri Sri Mahaprabhu Akhra Telugu, Hindu temple",,,,Baralekha,বড়লেখা,,,24.702023,92.186346,coordinates,https://www.openstreetmap.org/node/13176647579
+8160,temple,"Vishahari Devi Mandir, Hindu temple",,,,Baralekha,বড়লেখা,,,24.683588,92.180183,coordinates,https://www.openstreetmap.org/node/13192323819
+8161,temple,"West Gangkul Universal Puja Temple, Hindu temple",,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.654800,92.164765,coordinates,https://www.openstreetmap.org/node/13176679933
+8162,tourist_attraction,Baikka Beel Visitor Centre,,,,Sreemangal,শ্রীমঙ্গল,Kalapur,কালাপুর,24.351474,91.705516,coordinates,https://www.openstreetmap.org/way/662227909
+8163,tourist_attraction,Lawachara forest village,,,,Kamalganj,কমলগঞ্জ,Kamalgonj,কমলগঞ্জ,24.328131,91.777386,coordinates,https://www.openstreetmap.org/way/28986960
+8164,tourist_attraction,Zoo - Sitesh Ranjan Deb (Wildlife Conservationist),চিড়িয়াখানা - সিতেশ রঞ্জন দেব (বন্যপ্রাণী সংরক্ষণকারী),,Sreemangal,Sreemangal,শ্রীমঙ্গল,Sreemangal,শ্রীমঙ্গল,24.315020,91.723167,coordinates,https://www.openstreetmap.org/node/5587551059
+8165,tourist_attraction,জলের গ্রাম অন্তেহরি,জলের গ্রাম অন্তেহরি,,,,,,,,,source,https://moulvibazar.gov.bd/pages/tourist-spot/জলের-গ্রাম-অন্তেহরি-10ead3-696ca15483f6c1a51f3ab877
+8166,tourist_attraction,মাধবকুন্ড জলপ্রপাত,মাধবকুন্ড জলপ্রপাত,,মৌলভীবাজার জেলা শহর থেকে প্রায় ৭০ কিলোমিটার এবং কুলাউড়া রেলওয়ে জংশন থেকে প্রায় ৩২ কিলোমিটার দূরে বড়লেখা উপজেলার কাঁঠালতলী এলাকার পাথারিয়া পাহাড়ে অবস্থিত এই মায়াবী জলপ্রপাত,,,,,,,source,https://moulvibazar.gov.bd/pages/tourist-spot/মাধবকুন্ড-জলপ্রপাত-c709ff-696ca15383f6c1a51f3ab40e
+8167,tourist_attraction,হাকালুকি হাওড়,হাকালুকি হাওড়,,,,,,,,,source,https://moulvibazar.gov.bd/pages/tourist-spot/হাকালুকি-হাওড়-b1703b-696ca15383f6c1a51f3ab3da

@@ -1,0 +1,398 @@
+﻿source_id,category,name,bn_name,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+9360,cafe,Green coffee,,,,Академика Курчатова,Ishwardi,ঈশ্বরদী,Sahapur,সাহাপুর,24.079881,89.072271,coordinates,https://www.openstreetmap.org/node/12079690069
+9361,cafe,PUST Central Cafeteria,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.012944,89.279255,coordinates,https://www.openstreetmap.org/way/530737236
+9362,cafe,ROHIM COFHI SHOP,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.961429,89.603681,coordinates,https://www.openstreetmap.org/node/5149159723
+9363,cafe,Ummat's Tea Stall উম্মতের চায়ের দোকান,Ummat's Tea Stall উম্মতের চায়ের দোকান,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.102704,89.062548,coordinates,https://www.openstreetmap.org/node/4693178344
+9364,cafe,আতাইকুলা ইউনিয়ন ডিজিটাল সেন্টার,আতাইকুলা ইউনিয়ন ডিজিটাল সেন্টার,,,,Pabna Sadar,পাবনা সদর,Ataikula,আতাইকুলা,24.034983,89.381907,coordinates,https://www.openstreetmap.org/node/5149469928
+9365,community_centre,Pabna Zilla Truck Malik Group,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007905,89.259264,coordinates,https://www.openstreetmap.org/way/530738738
+9366,community_centre,Zilla Shilpokola Academy,,,,,Pabna Sadar,পাবনা সদর,,,23.998550,89.235189,coordinates,https://www.openstreetmap.org/way/1371891760
+9367,factory,Fakir Flour Mill,,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.079315,89.619709,coordinates,https://www.openstreetmap.org/node/7462854647
+9368,factory,Fakir Rice Mill,,,,"Bera Upazila Road, Bera",Bera,বেড়া,,,24.077263,89.619730,coordinates,https://www.openstreetmap.org/node/7466212298
+9369,factory,Roket Flour Mill,,,,"Bera Thana Road, Bera",Bera,বেড়া,,,24.081513,89.625816,coordinates,https://www.openstreetmap.org/node/7466816052
+9370,fitness_centre,Anytime Fitness,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.016681,89.231281,coordinates,https://www.openstreetmap.org/node/8661917391
+9371,fitness_centre,College Gymnasium,,,,,Pabna Sadar,পাবনা সদর,,,24.012606,89.239456,coordinates,https://www.openstreetmap.org/node/5221788595
+9372,fitness_centre,JJ Fitness Parlor Gym,,,,"Mohon's flour mill, kafil Uddin para, Pabna, Bangladesh, Kafil Uddin Para, Pabna",Pabna Sadar,পাবনা সদর,,,24.000802,89.240609,coordinates,https://www.openstreetmap.org/node/12906121822
+9373,food_court,New Hasina Food,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.962272,89.603216,coordinates,https://www.openstreetmap.org/node/5149144938
+9374,fuel_station,Assort CNG Refueling Station,,,,"Pabna City Bypass, Salgaria",Pabna Sadar,পাবনা সদর,,,24.019374,89.251914,coordinates,https://www.openstreetmap.org/node/4370144273
+9375,fuel_station,Bondhu CNG station পেট্রোল পাম্প,Bondhu CNG station পেট্রোল পাম্প,,,,Santhia,সাঁথিয়া,Karamja,করমজা,24.083091,89.600734,coordinates,https://www.openstreetmap.org/way/530198467
+9376,fuel_station,Fatema Filling Station ফাতেমা ফিলিং স্টেশন,Fatema Filling Station ফাতেমা ফিলিং স্টেশন,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.959066,89.605658,coordinates,https://www.openstreetmap.org/node/5149174311
+9377,fuel_station,Filling station,,,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.121304,89.126476,coordinates,https://www.openstreetmap.org/way/530760754
+9378,fuel_station,Filling Station,,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.074897,89.064649,coordinates,https://www.openstreetmap.org/way/530960679
+9379,fuel_station,Gas Intersection,,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.075183,89.050247,coordinates,https://www.openstreetmap.org/way/531652272
+9380,fuel_station,Gas station,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007935,89.258585,coordinates,https://www.openstreetmap.org/way/530738825
+9381,fuel_station,Ichamati Filling Station ইছামতি ফিলিং স্টেশন,Ichamati Filling Station ইছামতি ফিলিং স্টেশন,,,,Pabna Sadar,পাবনা সদর,Dapunia,দাপুনিয়া,24.079348,89.182734,coordinates,https://www.openstreetmap.org/way/530746019
+9382,fuel_station,Linja Filling station,,,,,Bera,বেড়া,,,24.072726,89.611528,coordinates,https://www.openstreetmap.org/way/530200207
+9383,fuel_station,Pabna brta,,,,,Pabna Sadar,পাবনা সদর,,,23.998881,89.233491,coordinates,https://www.openstreetmap.org/node/9946684817
+9384,fuel_station,Pabna Petroleum Agency,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007117,89.259061,coordinates,https://www.openstreetmap.org/way/530737944
+9385,fuel_station,Pabna Syndicate,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.006470,89.261342,coordinates,https://www.openstreetmap.org/way/371637307
+9386,fuel_station,RB CNG Station বিআরবি সিএনজি স্টেশন,RB CNG Station বিআরবি সিএনজি স্টেশন,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.072802,89.055178,coordinates,https://www.openstreetmap.org/way/530960687
+9387,fuel_station,Roton Filling Station,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.958133,89.607375,coordinates,https://www.openstreetmap.org/node/5149343605
+9388,fuel_station,Tamanna oil pump তামান্না তেল পাম্প,Tamanna oil pump তামান্না তেল পাম্প,,,,Ishwardi,ঈশ্বরদী,Silimpur,ছলিমপুর,24.086323,89.085638,coordinates,https://www.openstreetmap.org/way/530959787
+9389,fuel_station,Yakub Filling Station(Suqare tel Pump),,,,,Pabna Sadar,পাবনা সদর,,,24.014171,89.253595,coordinates,https://www.openstreetmap.org/way/530741591
+9390,fuel_station,"ইয়াকুব ফিলিং স্টেশন, পাবনা","ইয়াকুব ফিলিং স্টেশন, পাবনা",,,,Pabna Sadar,পাবনা সদর,,,24.015938,89.253052,coordinates,https://www.openstreetmap.org/node/5153076272
+9391,graveyard,Arifpur Graveyard,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.002945,89.251629,coordinates,https://www.openstreetmap.org/node/3687330317
+9392,graveyard,সম্ভুপুর কবরস্থান,সম্ভুপুর কবরস্থান,,,"Kawsar Alam Road, Bera",Bera,বেড়া,,,24.079303,89.632787,coordinates,https://www.openstreetmap.org/way/793418935
+9393,guest_house,BSRI Officer's Rest House,,,,,Ishwardi,ঈশ্বরদী,,,24.114699,89.079178,coordinates,https://www.openstreetmap.org/way/596269212
+9394,guest_house,Guest House,,,,,Pabna Sadar,পাবনা সদর,Gayeshpur,গয়েশপুর,24.022272,89.291424,coordinates,https://www.openstreetmap.org/way/914013764
+9395,hostel,Al Amana Hostel,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.008736,89.259385,coordinates,https://www.openstreetmap.org/way/530738695
+9396,hostel,Boys Hall 2,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.012857,89.277519,coordinates,https://www.openstreetmap.org/way/1374211724
+9397,hostel,BSMR Hall,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.012606,89.278378,coordinates,https://www.openstreetmap.org/way/1374210270
+9398,hostel,Girls Hostel 1,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.013439,89.281064,coordinates,https://www.openstreetmap.org/way/1374211733
+9399,hostel,Girls Hostel 2,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.013485,89.281614,coordinates,https://www.openstreetmap.org/way/1374211734
+9400,hostel,Green Valley Hostel সবুজ উপত্যকা হোস্টেল,Green Valley Hostel সবুজ উপত্যকা হোস্টেল,,,,Pabna Sadar,পাবনা সদর,,,24.013264,89.254036,coordinates,https://www.openstreetmap.org/node/5153065121
+9401,hostel,"Inspection Banglo, Kashinathpur, RHD পরিদর্শন বাংলো, কাশিনাথপুর, সওজ","Inspection Banglo, Kashinathpur, RHD পরিদর্শন বাংলো, কাশিনাথপুর, সওজ",,,,Bera,বেড়া,Jatsakhini,জাতসাখিনি,23.956393,89.609403,coordinates,https://www.openstreetmap.org/way/530249551
+9402,hostel,Pabna Boarding,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007036,89.257238,coordinates,https://www.openstreetmap.org/way/530739429
+9403,hostel,Pushpopara Madrasah Chhatrabas,,,,,Pabna Sadar,পাবনা সদর,Ataikula,আতাইকুলা,24.034253,89.334378,coordinates,https://www.openstreetmap.org/way/530268801
+9404,hotel,Hotel Balaka,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.006726,89.256705,coordinates,https://www.openstreetmap.org/way/371638457
+9405,hotel,"Inspection Banglo, Pakshi, Pabna, RHD পরিদর্শন বাংলো, পাকশী, সওজ","Inspection Banglo, Pakshi, Pabna, RHD পরিদর্শন বাংলো, পাকশী, সওজ",,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.069027,89.040482,coordinates,https://www.openstreetmap.org/way/530961301
+9406,industrial_area,Akij Jute Mills Limited আকিজ জুট মিলস লি,Akij Jute Mills Limited আকিজ জুট মিলস লি,,,,Pabna Sadar,পাবনা সদর,Ataikula,আতাইকুলা,24.032502,89.395123,coordinates,https://www.openstreetmap.org/way/530266717
+9407,industrial_area,Ishwardi Export Processing Zone,ঈশ্বর্দী রপ্তানী উন্নয়ন এলাকা,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.094732,89.037367,coordinates,https://www.openstreetmap.org/way/531650053
+9408,industrial_area,Railway Loco Shed (Train Repair Depot),রেলওয়ে লোকো শেড (ট্রেন রিপেয়ার ডিপোত),,,,Ishwardi,ঈশ্বরদী,,,24.141293,89.061735,coordinates,https://www.openstreetmap.org/way/1485429045
+9409,industrial_area,Sarker Oil Industries Limited সরকার তেল ইন্ডাস্ট্রিজ লিমিটেড,Sarker Oil Industries Limited সরকার তেল ইন্ডাস্ট্রিজ লিমিটেড,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.031631,89.411217,coordinates,https://www.openstreetmap.org/way/530266659
+9410,industrial_area,square pharmaceuticals,,,,,Pabna Sadar,পাবনা সদর,,,24.007949,89.241030,coordinates,https://www.openstreetmap.org/way/772288343
+9411,industrial_area,Square Toiletries Limited,স্কয়ার টয়লেট্রিজ লিমিটেড,,,,Pabna Sadar,পাবনা সদর,,,24.024692,89.250735,coordinates,https://www.openstreetmap.org/way/530742591
+9412,marketplace,A R Corner,,,,,Pabna Sadar,পাবনা সদর,,,24.007543,89.237817,coordinates,https://www.openstreetmap.org/node/5221821250
+9413,marketplace,A. R. Plaza,,,,,Pabna Sadar,পাবনা সদর,,,24.007190,89.237356,coordinates,https://www.openstreetmap.org/node/5221821251
+9414,marketplace,Ali Store,,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.102712,89.063197,coordinates,https://www.openstreetmap.org/node/4693178345
+9415,marketplace,bash bazar,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007551,89.255508,coordinates,https://www.openstreetmap.org/way/530740197
+9416,marketplace,Bazar,,,,,Santhia,সাঁথিয়া,Karamja,করমজা,24.076984,89.607702,coordinates,https://www.openstreetmap.org/node/5149062947
+9417,marketplace,Bera Bazar,,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.082699,89.619787,coordinates,https://www.openstreetmap.org/node/7462721075
+9418,marketplace,Bera Duarer Hat,বেড়া দুয়ারের হাট,,,"Bera Thana Road, Bera",Bera,বেড়া,,,24.082207,89.624091,coordinates,https://www.openstreetmap.org/node/7462647116
+9419,marketplace,Birahimpur Bazar বিরাহিমপুর বাজার,Birahimpur Bazar বিরাহিমপুর বাজার,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.965610,89.561943,coordinates,https://www.openstreetmap.org/node/5149365196
+9420,marketplace,Bismillah bag & ছাতা বাজার,Bismillah bag & ছাতা বাজার,,,,Bera,বেড়া,Jatsakhini,জাতসাখিনি,23.955983,89.611165,coordinates,https://www.openstreetmap.org/node/5149353530
+9421,marketplace,Bonogram Bazer,,,,Dhaka - Pabna Highway,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,23.996885,89.473553,coordinates,https://www.openstreetmap.org/node/5149432987
+9422,marketplace,Boral Bridge Cattle Market (Weekly),বড়াল সেতু গবাদি পশু বাজার (সাপ্তাহিক),,,,Bhangura,ভাঙ্গুড়া,,,24.216264,89.381952,coordinates,https://www.openstreetmap.org/node/5172729431
+9423,marketplace,Bou Bazar,,,,"Hatigara Road, Bera",Bera,বেড়া,,,24.075420,89.626307,coordinates,https://www.openstreetmap.org/node/7466718513
+9424,marketplace,Chinakhora Bazar,,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.962193,89.495131,coordinates,https://www.openstreetmap.org/node/5149389887
+9425,marketplace,Dr. Mozammel Haq Market ডাঃ মোজাম্মেল হক মার্কেট,Dr. Mozammel Haq Market ডাঃ মোজাম্মেল হক মার্কেট,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.032906,89.414426,coordinates,https://www.openstreetmap.org/node/5149456570
+9426,marketplace,Durgapur Fish Hut,,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.964590,89.542894,coordinates,https://www.openstreetmap.org/node/5149370995
+9427,marketplace,Gachpara Bazar গাছপাড়া বাজার,Gachpara Bazar গাছপাড়া বাজার,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.033013,89.225657,coordinates,https://www.openstreetmap.org/node/5153085545
+9428,marketplace,Haji Market হাজী মার্কেট,Haji Market হাজী মার্কেট,,,,Pabna Sadar,পাবনা সদর,Dapunia,দাপুনিয়া,24.082431,89.176349,coordinates,https://www.openstreetmap.org/node/5153110363
+9429,marketplace,Hazi N Zaman Shopping Complex হাজী এন জামান শপিং কমপ্লেক্স,Hazi N Zaman Shopping Complex হাজী এন জামান শপিং কমপ্লেক্স,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.959073,89.606475,coordinates,https://www.openstreetmap.org/node/5149176343
+9430,marketplace,Ishwardi Bazar,ইশ্বরদী বাজার,,,,Ishwardi,ঈশ্বরদী,,,24.130775,89.064327,coordinates,https://www.openstreetmap.org/node/5221726423
+9431,marketplace,Kashinathpur Bazar,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.958436,89.605503,coordinates,https://www.openstreetmap.org/node/5149176007
+9432,marketplace,Kashinathpur bazar,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.961460,89.602720,coordinates,https://www.openstreetmap.org/way/530217040
+9433,marketplace,Kenakata-2,,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.033047,89.413843,coordinates,https://www.openstreetmap.org/way/530266038
+9434,marketplace,"M.S. Traders, Bonogram Bazer.",,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,23.996992,89.473100,coordinates,https://www.openstreetmap.org/node/5149432895
+9435,marketplace,Mridha Super Market মৃধা সুপার মার্কেট,Mridha Super Market মৃধা সুপার মার্কেট,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.959757,89.602483,coordinates,https://www.openstreetmap.org/node/5149365140
+9436,marketplace,Muladuli Kacha Bazar কাচা বাজার,Muladuli Kacha Bazar কাচা বাজার,,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.158448,89.137826,coordinates,https://www.openstreetmap.org/node/5153228220
+9437,marketplace,MUNSHI SUPAR MARKET,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.961815,89.603208,coordinates,https://www.openstreetmap.org/node/5149146595
+9438,marketplace,PushpaPara Market,,,,,Pabna Sadar,পাবনা সদর,Ataikula,আতাইকুলা,24.033872,89.335684,coordinates,https://www.openstreetmap.org/node/5149476345
+9439,marketplace,SAFIA SUPER MARKET সাফিয়া সুপার মার্কেট,SAFIA SUPER MARKET সাফিয়া সুপার মার্কেট,,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.162668,89.140128,coordinates,https://www.openstreetmap.org/node/5153232529
+9440,marketplace,Satbaria Bazar,,,,Satbaria,Sujanagar,সুজানগর,Satbaria,সাতবাড়ীয়া,23.887256,89.440977,coordinates,https://www.openstreetmap.org/way/488653717
+9441,marketplace,Seed Goddown Bazzar Pabna,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.076152,89.198377,coordinates,https://www.openstreetmap.org/node/5153111343
+9442,marketplace,Sikder Super Market,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.959156,89.606252,coordinates,https://www.openstreetmap.org/node/5149173967
+9443,marketplace,Singa Bazar-সিংগা বাজার,Singa Bazar-সিংগা বাজার,,,,Pabna Sadar,পাবনা সদর,Malanchi,মালঞ্চি,24.025661,89.246536,coordinates,https://www.openstreetmap.org/node/5153076154
+9444,marketplace,Somrat Super Market,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007140,89.259578,coordinates,https://www.openstreetmap.org/node/5153039911
+9445,marketplace,Tabunia Bazar-টেবুনিয়া বাজার,Tabunia Bazar-টেবুনিয়া বাজার,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.070449,89.207433,coordinates,https://www.openstreetmap.org/node/5153091251
+9446,marketplace,Vitapara Bazar,,,,,Santhia,সাঁথিয়া,Karamja,করমজা,24.091839,89.590557,coordinates,https://www.openstreetmap.org/node/5149058933
+9447,marketplace,Walton Plaza,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007144,89.258390,coordinates,https://www.openstreetmap.org/way/530738361
+9448,marketplace,কলেজ বাজার,কলেজ বাজার,,,,Pabna Sadar,পাবনা সদর,,,24.012831,89.238106,coordinates,https://www.openstreetmap.org/node/5221788591
+9449,marketplace,গঙ্গারামপুর বাজার,গঙ্গারামপুর বাজার,,,,Pabna Sadar,পাবনা সদর,Ataikula,আতাইকুলা,24.034744,89.383341,coordinates,https://www.openstreetmap.org/node/5149464444
+9450,marketplace,মেসার্স সালাম স্টোর,মেসার্স সালাম স্টোর,,,,Ishwardi,ঈশ্বরদী,Sara,সাঁড়া,24.160143,89.022807,coordinates,https://www.openstreetmap.org/node/5160530739
+9451,office,41 No. Cahr Ghoshpur Govt. Primary School,,,,,Pabna Sadar,পাবনা সদর,Hemayetpur,হেমায়েতপুর,23.991700,89.203880,coordinates,https://www.openstreetmap.org/node/9705192966
+9452,office,41 No. Char Bhawanipur Govt. Primary School,,,,,Sujanagar,সুজানগর,,,23.934643,89.401428,coordinates,https://www.openstreetmap.org/node/9705295957
+9453,office,A.H.C TARANGA PRE CADET AND HIGH SCHOOL,,,,"Bera Thana Road, Bera",Bera,বেড়া,,,24.081386,89.630350,coordinates,https://www.openstreetmap.org/way/524585606
+9454,office,Adarsha Girls High School,,,,,Pabna Sadar,পাবনা সদর,,,24.010452,89.238045,coordinates,https://www.openstreetmap.org/node/9705192973
+9455,office,Al Haj Ahed Ali Biswas Collegiate High School,,,,,Pabna Sadar,পাবনা সদর,Hemayetpur,হেমায়েতপুর,23.998353,89.217054,coordinates,https://www.openstreetmap.org/node/9705192967
+9456,office,Amena Khatun Junior Girls School,,,,,Sujanagar,সুজানগর,Nazirganj,নাজিরগঞ্জ,23.846963,89.511829,coordinates,https://www.openstreetmap.org/node/9705354297
+9457,office,Amina Monsur Girls High School,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,23.999351,89.264871,coordinates,https://www.openstreetmap.org/node/9705227511
+9458,office,Amjad Hossain High School,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.024532,89.229796,coordinates,https://www.openstreetmap.org/node/9705203295
+9459,office,AMT City (Base Camp),,,,,Ishwardi,ঈশ্বরদী,Sahapur,সাহাপুর,24.081662,89.072236,coordinates,https://www.openstreetmap.org/node/11188359544
+9460,office,Art Cottage Technologies,,expert.abubakar@gmail.com,https://web.facebook.com/ArtCottageTechnologies/,"ঢাকা - পাবনা মহাসড়ক, Ishwardi",Ishwardi,ঈশ্বরদী,Dashuria,দাশুরিয়া,24.109896,89.125754,coordinates,https://www.openstreetmap.org/node/7382672510
+9461,office,Ashraf High School,,,,,Atgharia,আটঘরিয়া,Ekdanta,একদন্ত,24.055813,89.354442,coordinates,https://www.openstreetmap.org/node/9705227506
+9462,office,Bengal Jute Mill,,,,"Bri shalika, Bera",Bera,বেড়া,,,24.092707,89.614270,coordinates,https://www.openstreetmap.org/node/7467307731
+9463,office,Bera Fazil Madrash,বেড়া ফাযিল মাদরাসা,,https://facebook.com/berafazilmadrasah,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080189,89.631162,coordinates,https://www.openstreetmap.org/node/7418865852
+9464,office,Bera Girls High School,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080308,89.625840,coordinates,https://www.openstreetmap.org/node/7419659676
+9465,office,Bera Government B. B. Pilot High School,,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.083316,89.618139,coordinates,https://www.openstreetmap.org/way/797890390
+9466,office,Bera Government B. B. Primary School,,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.083967,89.618321,coordinates,https://www.openstreetmap.org/node/7462767923
+9467,office,Bera Government Degree College,বেড়া সরকারী ডিগ্রী কলেজ,,,"Haspital Road, Bera",Bera,বেড়া,,,24.075813,89.612144,coordinates,https://www.openstreetmap.org/way/796856469
+9468,office,Bera Hafizia Madrasah,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.081257,89.627039,coordinates,https://www.openstreetmap.org/node/7466854856
+9469,office,Bera High Government Primary School,,,,"Bera Thana Road, Bera",Bera,বেড়া,,,24.081553,89.628735,coordinates,https://www.openstreetmap.org/node/7444507865
+9470,office,Bera Monzur Kader Mohil Degree College,,,,"Haspital Road, Bera",Bera,বেড়া,,,24.077986,89.611122,coordinates,https://www.openstreetmap.org/way/796857233
+9471,office,Birahimpur Alhaz Mirza AB. Rashid High School,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.966674,89.561506,coordinates,https://www.openstreetmap.org/node/9705293753
+9472,office,Bishnopur Monirul Islam High School,,,,,Santhia,সাঁথিয়া,Khetupara,ক্ষেতুপাড়া,23.968441,89.515661,coordinates,https://www.openstreetmap.org/node/9705295964
+9473,office,Boral kinter Garten,বড়াল কিন্ডার গার্টেন,,,,Bhangura,ভাঙ্গুড়া,,,24.216179,89.381959,coordinates,https://www.openstreetmap.org/node/9004608431
+9474,office,Borodikshail Primary School,,,,Borodikshail,Pabna Sadar,পাবনা সদর,Dapunia,দাপুনিয়া,24.072424,89.170713,coordinates,https://www.openstreetmap.org/way/1067844351
+9475,office,"BRAC Learning Centre, BLC Pabna",,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.030853,89.227546,coordinates,https://www.openstreetmap.org/node/5153084632
+9476,office,Bri Shalika Ghat,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.089731,89.622910,coordinates,https://www.openstreetmap.org/node/7467317354
+9477,office,Bristy Model School,,,,,Pabna Sadar,পাবনা সদর,,,24.021544,89.247723,coordinates,https://www.openstreetmap.org/node/9705203292
+9478,office,BTCL Pabna,,,,,Pabna Sadar,পাবনা সদর,,,24.003846,89.232884,coordinates,https://www.openstreetmap.org/node/5221821259
+9479,office,BTCL Telephone Office,,,,,Ishwardi,ঈশ্বরদী,,,24.121201,89.067982,coordinates,https://www.openstreetmap.org/node/4693152636
+9480,office,Central Grils High School,,,,,Pabna Sadar,পাবনা সদর,,,24.007763,89.239221,coordinates,https://www.openstreetmap.org/node/9705192972
+9481,office,Debottar Pilot Girls High School,,,,,Atgharia,আটঘরিয়া,Debottar,দেবোত্তর,24.087464,89.221700,coordinates,https://www.openstreetmap.org/node/9705203304
+9482,office,Dhalar Char High School,,,,,Bera,বেড়া,Dhalar Char,ঢালার চর,23.845881,89.659987,coordinates,https://www.openstreetmap.org/node/9705354292
+9483,office,Dhobakhola Coronation S. High School,,,,,Bera,বেড়া,Ruppur,রূপপুর,23.917795,89.642515,coordinates,https://www.openstreetmap.org/node/9705293757
+9484,office,Dublia High School,,,,,Pabna Sadar,পাবনা সদর,Sadullahpur,সাদুল্লাপুর,23.972250,89.362415,coordinates,https://www.openstreetmap.org/node/9705227515
+9485,office,Dulai High School,,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.954335,89.522598,coordinates,https://www.openstreetmap.org/node/9705295963
+9486,office,Durgapur Jr. High School,,,,,Pabna Sadar,পাবনা সদর,Ataikula,আতাইকুলা,24.054188,89.348664,coordinates,https://www.openstreetmap.org/node/9705227507
+9487,office,Durgapur Nesara Khatun Girls High School,,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.961522,89.544068,coordinates,https://www.openstreetmap.org/node/9705295965
+9488,office,Edruc limited (pharmaceutical),,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,23.997902,89.247208,coordinates,https://www.openstreetmap.org/node/5324308921
+9489,office,Ekdanta High School,,,,,Atgharia,আটঘরিয়া,Ekdanta,একদন্ত,24.070876,89.336453,coordinates,https://www.openstreetmap.org/node/9705227508
+9490,office,Fareast Life Insurance Company Ltd.,,,,"Haspital Road, Bera",Bera,বেড়া,,,24.076241,89.610527,coordinates,https://www.openstreetmap.org/node/7467331926
+9491,office,Fazilatunnessa Girls High School,,,,,Pabna Sadar,পাবনা সদর,Sadullahpur,সাদুল্লাপুর,23.972107,89.355406,coordinates,https://www.openstreetmap.org/node/9705227514
+9492,office,Fokir Kandi Girls High School,,,,,Bera,বেড়া,Masumdia,মাসুমদিয়া,23.876599,89.638854,coordinates,https://www.openstreetmap.org/node/9705293760
+9493,office,GeoStructure Design & Planning,,engr.rayhanurrahman@gmail.com,https://tinyurl.com/gsdp3d,"Kashinathpur, Pabna-Bogura Highway, Kashinathpur",Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.962552,89.602568,coordinates,https://www.openstreetmap.org/node/13524084068
+9494,office,Gopalpur Azgor Ali High School,,,,,Sujanagar,সুজানগর,,,23.913326,89.431306,coordinates,https://www.openstreetmap.org/node/9705442592
+9495,office,GrameenPhone Customer Care Service,,,,"Bera - Madhpur Rd, Bera",Bera,বেড়া,,,24.076424,89.608877,coordinates,https://www.openstreetmap.org/node/7467264657
+9496,office,Hamchiapur High School,,,,,Pabna Sadar,পাবনা সদর,Malanchi,মালঞ্চি,24.044378,89.249628,coordinates,https://www.openstreetmap.org/node/9705203294
+9497,office,Harinathpur Sesdp Model High School,,,,,Bera,বেড়া,Puran Varenga,পুরান ভারেঙ্গা,23.947748,89.649947,coordinates,https://www.openstreetmap.org/node/9705293756
+9498,office,Hatigara ZKM Madrasah,,,,"hatigara, Bera",Bera,বেড়া,,,24.076524,89.627576,coordinates,https://www.openstreetmap.org/node/7466741511
+9499,office,Hazera Khatun Girls High School,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.068132,89.209846,coordinates,https://www.openstreetmap.org/node/9705203302
+9500,office,Hazi Wazel Ali High School,,,,,Sujanagar,সুজানগর,Tantibonda,তাঁতিবন্দ,23.951214,89.439810,coordinates,https://www.openstreetmap.org/node/9705295960
+9501,office,Hoyzor Santipur Sobed Ali Mozior Udden Junior High School,,,,,Santhia,সাঁথিয়া,Khetupara,ক্ষেতুপাড়া,23.964117,89.475350,coordinates,https://www.openstreetmap.org/node/9705295962
+9502,office,Ichamati High School,,,,,Pabna Sadar,পাবনা সদর,,,24.016568,89.240174,coordinates,https://www.openstreetmap.org/node/9705203290
+9503,office,Ishwardi Govt College,,,,,Ishwardi,ঈশ্বরদী,,,24.128945,89.074615,coordinates,https://www.openstreetmap.org/way/539650574
+9504,office,Ishwardi Govt. College,,,,,Ishwardi,ঈশ্বরদী,,,24.128283,89.073582,coordinates,https://www.openstreetmap.org/node/5221600654
+9505,office,Ishwardi Upozilla Complex,ঈশ্বরদী উপজেলা পরিষদ,,,,Ishwardi,ঈশ্বরদী,,,24.123074,89.059700,coordinates,https://www.openstreetmap.org/node/5221706475
+9506,office,Islam Ganti High School,,,,ঢাকা - পাবনা মহাসড়ক,Pabna Sadar,পাবনা সদর,Dapunia,দাপুনিয়া,24.080366,89.173871,coordinates,https://www.openstreetmap.org/way/928265217
+9507,office,Jagir Hossain Academy,,,,,Pabna Sadar,পাবনা সদর,,,24.004007,89.234541,coordinates,https://www.openstreetmap.org/node/9705192970
+9508,office,Jahanara Kanchon Smrity High School,,,,,Sujanagar,সুজানগর,Tantibonda,তাঁতিবন্দ,23.961590,89.469218,coordinates,https://www.openstreetmap.org/node/9705295961
+9509,office,Kadim Malonchi High School,,,,,Sujanagar,সুজানগর,Sagorkandi,সাগরকান্দি,23.889014,89.607565,coordinates,https://www.openstreetmap.org/node/9705295540
+9510,office,Kadoa Junior High School,,,,,Sujanagar,সুজানগর,Satbaria,সাতবাড়ীয়া,23.894133,89.453167,coordinates,https://www.openstreetmap.org/node/9705354305
+9511,office,Kaira Bari Bahu Mukhi High School,,,,,Atgharia,আটঘরিয়া,Debottar,দেবোত্তর,24.079175,89.273580,coordinates,https://www.openstreetmap.org/node/9705227505
+9512,office,Kamalpur High School,,,,,Sujanagar,সুজানগর,Hatkhali,হাটখালী,23.861128,89.539930,coordinates,https://www.openstreetmap.org/node/9705354299
+9513,office,Kashinathpur Abdul Latif High School,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.964085,89.603783,coordinates,https://www.openstreetmap.org/node/9705293754
+9514,office,Kashinathpur Abdul Latif High School,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.965925,89.599411,coordinates,https://www.openstreetmap.org/node/9705293755
+9515,office,Kawsar Teaching House,,,https://facebook.com/md.k.a.feroze,"Kawsar Alam Road, Bera",Bera,বেড়া,,,24.078194,89.632771,coordinates,https://www.openstreetmap.org/node/7418824195
+9516,office,Kazir Hat High School,,,,,Bera,বেড়া,Masumdia,মাসুমদিয়া,23.881535,89.662626,coordinates,https://www.openstreetmap.org/node/9705293759
+9517,office,Khalil Pur High School,,,,,Sujanagar,সুজানগর,Sagorkandi,সাগরকান্দি,23.837165,89.573209,coordinates,https://www.openstreetmap.org/node/9705354294
+9518,office,Khanpura High School,,,,,Bera,বেড়া,Ruppur,রূপপুর,23.893854,89.654926,coordinates,https://www.openstreetmap.org/node/9705293758
+9519,office,Koladi High School,,,,,Pabna Sadar,পাবনা সদর,Bharara,ভাঁড়ারা,23.974589,89.346668,coordinates,https://www.openstreetmap.org/node/9705227513
+9520,office,Lakshmipur High School,,,,,Atgharia,আটঘরিয়া,Laxshmipur,লক্ষীপুর,24.048219,89.398489,coordinates,https://www.openstreetmap.org/node/9705227509
+9521,office,Malifa Habibar Rahman Multilateral High School,,,,,Sujanagar,সুজানগর,Nazirganj,নাজিরগঞ্জ,23.857816,89.479099,coordinates,https://www.openstreetmap.org/node/9705354300
+9522,office,Malonchi High School,,,,,Pabna Sadar,পাবনা সদর,Malanchi,মালঞ্চি,24.029092,89.268252,coordinates,https://www.openstreetmap.org/node/9705203293
+9523,office,Manikhat High School,,,,,Sujanagar,সুজানগর,Satbaria,সাতবাড়ীয়া,23.888886,89.472673,coordinates,https://www.openstreetmap.org/node/9705354304
+9524,office,Markajul Huda Al-islami Madrasha,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.035411,89.221862,coordinates,https://www.openstreetmap.org/node/13239564432
+9525,office,Masundia Bhawani Pur High School,,,,,Bera,বেড়া,Ruppur,রূপপুর,23.884968,89.627225,coordinates,https://www.openstreetmap.org/node/9705293762
+9526,office,Mathura Pur High School,,,,,Sujanagar,সুজানগর,,,23.941378,89.424405,coordinates,https://www.openstreetmap.org/node/9705295959
+9527,office,Millennium Star School,,,,"Haspital Road, Bera",Bera,বেড়া,,,24.076501,89.613716,coordinates,https://www.openstreetmap.org/node/7466373458
+9528,office,Mohim Chandra Jubilee High School,,,,,Pabna Sadar,পাবনা সদর,,,24.005799,89.240893,coordinates,https://www.openstreetmap.org/node/9705203291
+9529,office,Natunbazar High School,,,,,Pabna Sadar,পাবনা সদর,Chartarapur,চরতারাপুর,23.949857,89.371409,coordinates,https://www.openstreetmap.org/node/9705295956
+9530,office,Noldaha Govt Primary School,,,,,Pabna Sadar,পাবনা সদর,Bharara,ভাঁড়ারা,23.985951,89.311594,coordinates,https://www.openstreetmap.org/node/9705227512
+9531,office,Nowsher Mondol High School,,,,,Pabna Sadar,পাবনা সদর,Chartarapur,চরতারাপুর,23.955663,89.388187,coordinates,https://www.openstreetmap.org/node/9705250761
+9532,office,Nuruddinpur Junior High School,,,,,Sujanagar,সুজানগর,Hatkhali,হাটখালী,23.854369,89.531796,coordinates,https://www.openstreetmap.org/node/9705354298
+9533,office,Pabna College,,,,,Pabna Sadar,পাবনা সদর,,,24.006846,89.236564,coordinates,https://www.openstreetmap.org/node/5221821252
+9534,office,Pabna Gopal Chandra Institute,,,,,Pabna Sadar,পাবনা সদর,,,23.998734,89.230588,coordinates,https://www.openstreetmap.org/node/9705192969
+9535,office,Pabna Polytechnic,,,,,Pabna Sadar,পাবনা সদর,Malanchi,মালঞ্চি,24.019060,89.241378,coordinates,https://www.openstreetmap.org/way/539676132
+9536,office,Pabna Technical Training Center (PTTC),,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.010746,89.269232,coordinates,https://www.openstreetmap.org/way/530737574
+9537,office,Pabna Town Girls High School,,,,,Pabna Sadar,পাবনা সদর,,,24.005073,89.235261,coordinates,https://www.openstreetmap.org/node/9705192971
+9538,office,Pabna Zilla School,,,,,Pabna Sadar,পাবনা সদর,,,24.002248,89.233201,coordinates,https://www.openstreetmap.org/node/5221821260
+9539,office,"Police Lines School, Pabna",,,https://plscpabna.edu.bd/,,Pabna Sadar,পাবনা সদর,,,23.999633,89.229934,coordinates,https://www.openstreetmap.org/node/9705192968
+9540,office,Rainbow International School,,,,,Pabna Sadar,পাবনা সদর,,,24.014092,89.238837,coordinates,https://www.openstreetmap.org/node/9705192974
+9541,office,Raipur Girls High School,,,,,Sujanagar,সুজানগর,Manikhat,মানিকহাট,23.866636,89.472565,coordinates,https://www.openstreetmap.org/node/9705354301
+9542,office,Ratangonj Multilateral High School,,,,,Sujanagar,সুজানগর,Sagorkandi,সাগরকান্দি,23.867317,89.620778,coordinates,https://www.openstreetmap.org/node/9705293761
+9543,office,Ruppur High School,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.049214,89.195464,coordinates,https://www.openstreetmap.org/node/9705203296
+9544,office,Sadullapur High School,,,,,Pabna Sadar,পাবনা সদর,Sadullahpur,সাদুল্লাপুর,23.964727,89.385013,coordinates,https://www.openstreetmap.org/node/9705227516
+9545,office,Sagarkandi Reaz Uddin High School,,,,,Sujanagar,সুজানগর,Sagorkandi,সাগরকান্দি,23.853625,89.602469,coordinates,https://www.openstreetmap.org/node/9705354293
+9546,office,Satbaria High School,,,,,Sujanagar,সুজানগর,Satbaria,সাতবাড়ীয়া,23.886843,89.440257,coordinates,https://www.openstreetmap.org/node/9705354302
+9547,office,Satbaria High School,,,,,Sujanagar,সুজানগর,Satbaria,সাতবাড়ীয়া,23.886163,89.441437,coordinates,https://www.openstreetmap.org/node/9705354303
+9548,office,Shahid Dulal Pilot Girls High School,,,,,Sujanagar,সুজানগর,,,23.941836,89.407849,coordinates,https://www.openstreetmap.org/node/9705295958
+9549,office,Shahid Rafiz Uddin High School,,,,,Pabna Sadar,পাবনা সদর,Dapunia,দাপুনিয়া,24.061520,89.183541,coordinates,https://www.openstreetmap.org/node/9705203297
+9550,office,Shahida Jalil Junior Girls High School,,,,,Sujanagar,সুজানগর,Nazirganj,নাজিরগঞ্জ,23.839306,89.530832,coordinates,https://www.openstreetmap.org/node/9705354295
+9551,office,"Sundarban couriers, Pabna",,,,,Pabna Sadar,পাবনা সদর,,,24.008818,89.237360,coordinates,https://www.openstreetmap.org/node/5164409921
+9552,office,Talent Kinder Garden & High School,,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.078909,89.619467,coordinates,https://www.openstreetmap.org/node/7466384895
+9553,office,Tarabaria JM Govt Primary School,,,,,Pabna Sadar,পাবনা সদর,Chartarapur,চরতারাপুর,23.951087,89.395818,coordinates,https://www.openstreetmap.org/node/9705250760
+9554,office,Teachers Traning College,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.014560,89.277927,coordinates,https://www.openstreetmap.org/way/530737455
+9555,office,TEBUNIA WASIM PATSHALA,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.069571,89.207092,coordinates,https://www.openstreetmap.org/node/9705203303
+9556,office,Technical School and College,,,,,Pabna Sadar,পাবনা সদর,,,23.998623,89.236006,coordinates,https://www.openstreetmap.org/way/923588299
+9557,office,Udaypur High School,,,,,Sujanagar,সুজানগর,Nazirganj,নাজিরগঞ্জ,23.847533,89.506311,coordinates,https://www.openstreetmap.org/node/9705354296
+9558,office,পাবনা পল্লী বিদ্যুৎ,পাবনা পল্লী বিদ্যুৎ,,,"Bera Thana Road, Bera",Bera,বেড়া,,,24.081659,89.630942,coordinates,https://www.openstreetmap.org/node/7462606109
+9559,office,পিন্টু আহমেদ কেজি স্কুল,পিন্টু আহমেদ কেজি স্কুল,,,"Kawsar Alam Road, Bera",Bera,বেড়া,,,24.077928,89.632571,coordinates,https://www.openstreetmap.org/node/7452500685
+9560,office,বেড়া ঘাট শ্রমিক ইউনিয়ন,বেড়া ঘাট শ্রমিক ইউনিয়ন,,,"Dakbanglo Ghat Road, Bera",Bera,বেড়া,,,24.080243,89.634880,coordinates,https://www.openstreetmap.org/node/7462516564
+9561,office,৪ নং ওয়ার্ড আওয়ামীলীগ কার্যালয়,৪ নং ওয়ার্ড আওয়ামীলীগ কার্যালয়,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080369,89.631911,coordinates,https://www.openstreetmap.org/node/7444542317
+9562,other,Chinakhora Bazar Public Toilet,,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.962591,89.495525,coordinates,https://www.openstreetmap.org/node/5149389615
+9563,pharmacy,Adil Pharmacy,,,,,Ishwardi,ঈশ্বরদী,,,24.127133,89.070852,coordinates,https://www.openstreetmap.org/node/9770423017
+9564,pharmacy,Al Ehsan Drug House,,,,,Ishwardi,ঈশ্বরদী,,,24.127337,89.070794,coordinates,https://www.openstreetmap.org/node/9770418112
+9565,pharmacy,Al Hera Pharmacy,,,,,Ishwardi,ঈশ্বরদী,,,24.127433,89.070842,coordinates,https://www.openstreetmap.org/node/9770418109
+9566,pharmacy,Anis Pharmacy,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080361,89.631804,coordinates,https://www.openstreetmap.org/node/7444540826
+9567,pharmacy,Aziz Pharmacy,,,,,Ishwardi,ঈশ্বরদী,,,24.127513,89.070860,coordinates,https://www.openstreetmap.org/node/9770418106
+9568,pharmacy,Bismillah Pharmacy,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080362,89.632721,coordinates,https://www.openstreetmap.org/node/7452548371
+9569,pharmacy,Biswas Medical Hall,,,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.167100,89.140617,coordinates,https://www.openstreetmap.org/node/5153235816
+9570,pharmacy,Fatema Drug House,,,,,Ishwardi,ঈশ্বরদী,,,24.127417,89.070831,coordinates,https://www.openstreetmap.org/node/9770418110
+9571,pharmacy,Hasan Drug House,,,,,Ishwardi,ঈশ্বরদী,,,24.127160,89.070861,coordinates,https://www.openstreetmap.org/node/9770418116
+9572,pharmacy,Himel Phamacy,,,,,Ishwardi,ঈশ্বরদী,,,24.127221,89.070890,coordinates,https://www.openstreetmap.org/node/9770418114
+9573,pharmacy,Jahid Drug House,,,,,Ishwardi,ঈশ্বরদী,,,24.127169,89.070748,coordinates,https://www.openstreetmap.org/node/9770423019
+9574,pharmacy,Jnanada Pharmacy,,,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.167630,89.141047,coordinates,https://www.openstreetmap.org/node/5153232510
+9575,pharmacy,Kobir Pharmacy,,,,,Ishwardi,ঈশ্বরদী,,,24.127360,89.070807,coordinates,https://www.openstreetmap.org/node/9770418111
+9576,pharmacy,Kustia Drug House,,,,,Ishwardi,ঈশ্বরদী,,,24.127192,89.070873,coordinates,https://www.openstreetmap.org/node/9770418115
+9577,pharmacy,Ma Pharmacy,,,,,Ishwardi,ঈশ্বরদী,,,24.127304,89.070779,coordinates,https://www.openstreetmap.org/node/9770418113
+9578,pharmacy,Mamun Drug House,,,,,Ishwardi,ঈশ্বরদী,,,24.127454,89.070850,coordinates,https://www.openstreetmap.org/node/9770418108
+9579,pharmacy,New Uttam Pharmacy,,,,,Pabna Sadar,পাবনা সদর,Malanchi,মালঞ্চি,24.025885,89.246494,coordinates,https://www.openstreetmap.org/node/5153079489
+9580,pharmacy,Nihal Pharmacy,,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.963972,89.543552,coordinates,https://www.openstreetmap.org/node/5149373003
+9581,pharmacy,Sarkar Pharmacy,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080147,89.633555,coordinates,https://www.openstreetmap.org/way/524585412
+9582,pharmacy,Shamim Drug House,,,,,Ishwardi,ঈশ্বরদী,,,24.127547,89.070880,coordinates,https://www.openstreetmap.org/node/9770418105
+9583,pharmacy,Siddique Homeo Hall সিদ্দিক হোমিও হলের,Siddique Homeo Hall সিদ্দিক হোমিও হলের,,,,Pabna Sadar,পাবনা সদর,Gayeshpur,গয়েশপুর,24.024015,89.299070,coordinates,https://www.openstreetmap.org/way/530268949
+9584,pharmacy,Sumi Pharmacy সুমী ফার্মেসী,Sumi Pharmacy সুমী ফার্মেসী,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.966179,89.561986,coordinates,https://www.openstreetmap.org/node/5149359729
+9585,pharmacy,Sumon Pharmacy,,,,,Ishwardi,ঈশ্বরদী,,,24.127485,89.070848,coordinates,https://www.openstreetmap.org/node/9770418107
+9586,pharmacy,Tania Medical Hall তানিয়া মেডিকেল হলের,Tania Medical Hall তানিয়া মেডিকেল হলের,,,,Bera,বেড়া,,,24.076126,89.609451,coordinates,https://www.openstreetmap.org/node/5149063637
+9587,pharmacy,Tuhin Homeo Hall তুহিন হোমিও হলের,Tuhin Homeo Hall তুহিন হোমিও হলের,,,,Pabna Sadar,পাবনা সদর,Malanchi,মালঞ্চি,24.024107,89.246607,coordinates,https://www.openstreetmap.org/node/5153079815
+9588,pharmacy,মাহিয়া ফার্মেসী,মাহিয়া ফার্মেসী,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080475,89.632132,coordinates,https://www.openstreetmap.org/way/524585689
+9589,pitch,New Basketball Ground of PCC,,,,,Pabna Sadar,পাবনা সদর,Gayeshpur,গয়েশপুর,24.022832,89.295134,coordinates,https://www.openstreetmap.org/way/1283834866
+9590,pitch,New Basketball Ground of PCC,,,,,Pabna Sadar,পাবনা সদর,Gayeshpur,গয়েশপুর,24.023090,89.295023,coordinates,https://www.openstreetmap.org/way/1284828108
+9591,pitch,Tennis Court of PCC,,,,,Pabna Sadar,পাবনা সদর,Gayeshpur,গয়েশপুর,24.023520,89.296185,coordinates,https://www.openstreetmap.org/way/1283834867
+9592,playground,"Adarsha High School, Kaitola Playground",,,,,Bera,বেড়া,Koitola,কৈটোলা,24.014245,89.647186,coordinates,https://www.openstreetmap.org/way/1463060321
+9593,playground,"Central Field, PUST",,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.013640,89.278563,coordinates,https://www.openstreetmap.org/way/1218682208
+9594,playground,Edward College Playground,,,,,Pabna Sadar,পাবনা সদর,,,24.011355,89.238995,coordinates,https://www.openstreetmap.org/way/226405496
+9595,playground,Punduria Playground,,,,,Santhia,সাঁথিয়া,Karamja,করমজা,24.034294,89.595592,coordinates,https://www.openstreetmap.org/way/1319275090
+9596,playground,Uttar Baghoil Playground,উত্তর বাঘইল খেলার মাঠ,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.102421,89.061970,coordinates,https://www.openstreetmap.org/way/475582116
+9597,playground,আসনা মাঠ,আসনা মাঠ,,,,Ishwardi,ঈশ্বরদী,Sara,সাঁড়া,24.161226,89.023678,coordinates,https://www.openstreetmap.org/node/5221864487
+9598,playground,ফরিদপুর খেলার মাঠ,ফরিদপুর খেলার মাঠ,,,,Faridpur,ফরিদপুর,Banwarinagar,বনওয়ারীনগর,24.157970,89.447018,coordinates,https://www.openstreetmap.org/way/560605905
+9599,playground,হাই স্কুল খেলার মাঠ,হাই স্কুল খেলার মাঠ,,,,Faridpur,ফরিদপুর,Banwarinagar,বনওয়ারীনগর,24.157239,89.448889,coordinates,https://www.openstreetmap.org/way/560607337
+9600,power_plant,Bera 70 MW Peaking Power Plant,,,,"Brishalika, Bera",Bera,বেড়া,,,24.090088,89.617878,coordinates,https://www.openstreetmap.org/way/798377655
+9601,power_plant,Ruppur Nuclear Power Plant,রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.065068,89.044571,coordinates,https://www.openstreetmap.org/way/530960829
+9602,power_substation,Bhangura,,,,,Bhangura,ভাঙ্গুড়া,,,24.211695,89.374775,coordinates,https://www.openstreetmap.org/way/1382266268
+9603,power_substation,Ishurdi,,,,,Ishwardi,ঈশ্বরদী,Silimpur,ছলিমপুর,24.097266,89.084474,coordinates,https://www.openstreetmap.org/way/148155161
+9604,power_substation,Pabna,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.024268,89.234312,coordinates,https://www.openstreetmap.org/way/148142829
+9605,restaurant,Anando Sweets,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.957616,89.607970,coordinates,https://www.openstreetmap.org/node/5149351719
+9606,restaurant,Ashan Sweets Store আসান মিষ্টান্ন ভান্ডার,Ashan Sweets Store আসান মিষ্টান্ন ভান্ডার,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.965920,89.562161,coordinates,https://www.openstreetmap.org/node/5149359728
+9607,restaurant,Atithi Hotel and Restarurent,,,,,Ishwardi,ঈশ্বরদী,Silimpur,ছলিমপুর,24.086153,89.085313,coordinates,https://www.openstreetmap.org/way/530959978
+9608,restaurant,Bagan Barir Misti বাগান বাড়ির মিষ্টি,Bagan Barir Misti বাগান বাড়ির মিষ্টি,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.962770,89.602266,coordinates,https://www.openstreetmap.org/node/5149141558
+9609,restaurant,Boishakhi Sweets and Restaurant,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080233,89.633332,coordinates,https://www.openstreetmap.org/way/524585403
+9610,restaurant,Bondhu Restora & Sweets,,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.961558,89.495953,coordinates,https://www.openstreetmap.org/node/5149385651
+9611,restaurant,Cafe De Al-baik,,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.086417,89.048166,coordinates,https://www.openstreetmap.org/node/5160592864
+9612,restaurant,College Canteen,,,,,Pabna Sadar,পাবনা সদর,Malanchi,মালঞ্চি,24.017114,89.242527,coordinates,https://www.openstreetmap.org/way/539676128
+9613,restaurant,Godhuli Sweets & Restaurant,,,,"Dhaka - Pabna Hwy, Bera",Bera,বেড়া,,,24.076221,89.609357,coordinates,https://www.openstreetmap.org/node/7466322275
+9614,restaurant,Hasina Bread & Biscuit Factory হাসিনা ব্রেড ও বিস্কুট ফ্যাক্টরি,Hasina Bread & Biscuit Factory হাসিনা ব্রেড ও বিস্কুট ফ্যাক্টরি,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.959005,89.606644,coordinates,https://www.openstreetmap.org/node/5149179895
+9615,restaurant,Hot n Fresh Restaurant,,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.072016,89.052710,coordinates,https://www.openstreetmap.org/node/5154733357
+9616,restaurant,Islam Hotel & Restaurent,,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.033000,89.414608,coordinates,https://www.openstreetmap.org/node/5149456119
+9617,restaurant,Maa Hotel & Restaurant মা হোটেল এন্ড রেঁস্তোরা,Maa Hotel & Restaurant মা হোটেল এন্ড রেঁস্তোরা,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007252,89.257007,coordinates,https://www.openstreetmap.org/node/5153050502
+9618,restaurant,New Ghosh Sweets & Restaurent,,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,23.996695,89.473651,coordinates,https://www.openstreetmap.org/node/5149429716
+9619,restaurant,New Islamia Hotel & Restaurent,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007680,89.258398,coordinates,https://www.openstreetmap.org/node/5153049945
+9620,restaurant,Pabna Doi Ghor,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.071890,89.207988,coordinates,https://www.openstreetmap.org/node/5153093993
+9621,restaurant,Shera Food World,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.027442,89.240285,coordinates,https://www.openstreetmap.org/node/5153080349
+9622,restaurant,Sonar Bangla Hotel & Restaurent,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007182,89.257599,coordinates,https://www.openstreetmap.org/node/5153050458
+9623,restaurant,Talha Sweets & Restaurent,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007646,89.258877,coordinates,https://www.openstreetmap.org/node/5153047006
+9624,restaurant,Vai Vai Hotel and Restaurant,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.081038,89.633760,coordinates,https://www.openstreetmap.org/way/524585543
+9625,restaurant,কাদের বিরিয়ানী,কাদের বিরিয়ানী,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.033036,89.414729,coordinates,https://www.openstreetmap.org/node/5149439839
+9626,restaurant,ঝাউবন সুইটস এন্ড রেস্টুরেন্ট,ঝাউবন সুইটস এন্ড রেস্টুরেন্ট,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080143,89.633780,coordinates,https://www.openstreetmap.org/node/7462573830
+9627,restaurant,বাগানবাড়ি সুইটস এন্ড রেস্টুরেন্ট,বাগানবাড়ি সুইটস এন্ড রেস্টুরেন্ট,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.082481,89.621583,coordinates,https://www.openstreetmap.org/node/7462663302
+9628,restaurant,হাজী বিরানি হাউজ,হাজী বিরানি হাউজ,,,,Ishwardi,ঈশ্বরদী,Dashuria,দাশুরিয়া,24.112148,89.121414,coordinates,https://www.openstreetmap.org/node/5153226490
+9629,shop,"Aarong Dairy, Ataikula Chilling Center",,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.033962,89.424067,coordinates,https://www.openstreetmap.org/node/5149449269
+9630,shop,"Aarong Dairy, Bera-New Chilling Center",,,,,Santhia,সাঁথিয়া,Karamja,করমজা,24.083326,89.601389,coordinates,https://www.openstreetmap.org/way/530198472
+9631,shop,"Aarong Dairy, Chenakhara Chilling Center",,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.961300,89.495503,coordinates,https://www.openstreetmap.org/node/5149379644
+9632,shop,"Aarong Dairy, Tabunia Chilling Center",,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.071887,89.207171,coordinates,https://www.openstreetmap.org/way/530744846
+9633,shop,Abdul Momin Store,,,,"Kawsar Alam Road, Shomvupur",Bera,বেড়া,,,24.078719,89.632539,coordinates,https://www.openstreetmap.org/node/7452504895
+9634,shop,Al Amin Store,,,,"Dakbanglo Ghat Road, Bera",Bera,বেড়া,,,24.080118,89.634703,coordinates,https://www.openstreetmap.org/node/7462517623
+9635,shop,AL-AMIN SUPER MARKET আওয়ামী লীগ-আমিন সুপার মার্কেট,AL-AMIN SUPER MARKET আওয়ামী লীগ-আমিন সুপার মার্কেট,,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.163187,89.140353,coordinates,https://www.openstreetmap.org/node/5153232570
+9636,shop,Allahr Dan Beej Vandar,,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.962638,89.494653,coordinates,https://www.openstreetmap.org/node/5149409944
+9637,shop,Alok Shop অলক দোকান,Alok Shop অলক দোকান,,,,Ishwardi,ঈশ্বরদী,Sara,সাঁড়া,24.134652,89.057564,coordinates,https://www.openstreetmap.org/node/5160531756
+9638,shop,ALOK TARANGO BIPONI 2,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.961435,89.603295,coordinates,https://www.openstreetmap.org/node/5149158313
+9639,shop,Apon Digigtal Studio,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080373,89.632387,coordinates,https://www.openstreetmap.org/node/7466445398
+9640,shop,Asiakair Co.,,,,,Ishwardi,ঈশ্বরদী,,,24.128105,89.076711,coordinates,https://www.openstreetmap.org/node/5620310151
+9641,shop,Ayesha Complex,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.959403,89.605328,coordinates,https://www.openstreetmap.org/way/530219133
+9642,shop,Banalata Sweets & Bakery,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007482,89.258264,coordinates,https://www.openstreetmap.org/node/5153045246
+9643,shop,"Bangladesh Enterprise, Muladuli Bazar, Ishwardi.",,,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.167132,89.142541,coordinates,https://www.openstreetmap.org/node/5153234725
+9644,shop,"Biplob Traders, Muladuli, Ishwardi, Pabna.",,,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.167636,89.142337,coordinates,https://www.openstreetmap.org/node/5153234726
+9645,shop,Biswas Garments Shop বিশ্বাস গার্মেন্টস দোকান,Biswas Garments Shop বিশ্বাস গার্মেন্টস দোকান,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.961115,89.495646,coordinates,https://www.openstreetmap.org/node/5149385349
+9646,shop,Bondhu Telecom বন্ধু টেলি,Bondhu Telecom বন্ধু টেলি,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.955876,89.520212,coordinates,https://www.openstreetmap.org/node/5149378801
+9647,shop,Bonogram Market বনগ্রাম বাজার,Bonogram Market বনগ্রাম বাজার,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,23.996219,89.474378,coordinates,https://www.openstreetmap.org/node/5149426170
+9648,shop,Chairman Super Market,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.960119,89.603200,coordinates,https://www.openstreetmap.org/way/530218547
+9649,shop,Chaiti Hardware Shop,,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.962300,89.495836,coordinates,https://www.openstreetmap.org/node/5149388528
+9650,shop,"Charhamkuria Kali Mandir, Dhaka - Rajshahi Hwy, Natore",,,,,Chatmohar,চাটমোহর,Handial,হান্ডিয়াল,24.351600,89.319870,coordinates,https://www.openstreetmap.org/node/10917716742
+9651,shop,Chowdhury Bajaj Corner,,,,"Bera Thana Road, Bera",Bera,বেড়া,,,24.082405,89.622995,coordinates,https://www.openstreetmap.org/node/7444373550
+9652,shop,Chowdhury Bajaj Service Center,,,,"Bera Thana Road, Bera",Bera,বেড়া,,,24.082304,89.623117,coordinates,https://www.openstreetmap.org/node/7444447085
+9653,shop,Chowdhury Gift Corner,,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.082402,89.621870,coordinates,https://www.openstreetmap.org/node/7444364883
+9654,shop,Dilu Tea Store,,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.088081,89.047502,coordinates,https://www.openstreetmap.org/node/5160586066
+9655,shop,Duabai Hardware,,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.961967,89.494328,coordinates,https://www.openstreetmap.org/node/5149398224
+9656,shop,Durgapur Furniture দুর্গাপুর আসবাবপত্র,Durgapur Furniture দুর্গাপুর আসবাবপত্র,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.964290,89.543734,coordinates,https://www.openstreetmap.org/node/5149370704
+9657,shop,Dutta Store দত্ত স্টোর,Dutta Store দত্ত স্টোর,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.032076,89.411821,coordinates,https://www.openstreetmap.org/node/5149459901
+9658,shop,Elahi Market এলাহী বাজার,Elahi Market এলাহী বাজার,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.961047,89.603778,coordinates,https://www.openstreetmap.org/node/5149160305
+9659,shop,Fakir Plaza,,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.077732,89.618985,coordinates,https://www.openstreetmap.org/node/7452380229
+9660,shop,Freelancerdesh,,,https://moon-doll.com/,"Dhaka - Pabna Highway, Pabna",Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,23.996542,89.473751,coordinates,https://www.openstreetmap.org/node/5149427793
+9661,shop,Gaffar Plaza,,,,,Ishwardi,ঈশ্বরদী,Dashuria,দাশুরিয়া,24.111323,89.123567,coordinates,https://www.openstreetmap.org/way/530760144
+9662,shop,Glossary Shop শব্দকোষ দোকান,Glossary Shop শব্দকোষ দোকান,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.074408,89.061392,coordinates,https://www.openstreetmap.org/node/5154730115
+9663,shop,Gorib Store,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.028039,89.237280,coordinates,https://www.openstreetmap.org/node/5153083313
+9664,shop,Hannan Store হান্নান স্টোর,Hannan Store হান্নান স্টোর,,,,Pabna Sadar,পাবনা সদর,Malanchi,মালঞ্চি,24.025959,89.246092,coordinates,https://www.openstreetmap.org/node/5153069295
+9666,shop,Helal Chicken & meat Shop,,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.964902,89.543343,coordinates,https://www.openstreetmap.org/node/5149370021
+9667,shop,Hello Bangladesh,,,,,Ishwardi,ঈশ্বরদী,Dashuria,দাশুরিয়া,24.110698,89.123375,coordinates,https://www.openstreetmap.org/node/5153224698
+9668,shop,Hossain Brothers Shoping Complex,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.960669,89.605521,coordinates,https://www.openstreetmap.org/node/5149165039
+9669,shop,Ibrahim Store,,,,"Kawsar Alam Road, Shomvupur",Bera,বেড়া,,,24.078337,89.632573,coordinates,https://www.openstreetmap.org/node/7452500686
+9670,shop,Jahan Servicing Center,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.006508,89.260568,coordinates,https://www.openstreetmap.org/way/530737645
+9671,shop,Jahnara Telecom,,,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.087790,89.048366,coordinates,https://www.openstreetmap.org/node/5160589869
+9672,shop,Janani Cosmetics জননী প্রসাধনী,Janani Cosmetics জননী প্রসাধনী,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.962439,89.495853,coordinates,https://www.openstreetmap.org/node/5149389574
+9673,shop,Jui Network & Photostat জুই নেটওয়ার্ক & ফটোস্ট্যাস্ট,Jui Network & Photostat জুই নেটওয়ার্ক & ফটোস্ট্যাস্ট,,,,Pabna Sadar,পাবনা সদর,Malanchi,মালঞ্চি,24.025180,89.246937,coordinates,https://www.openstreetmap.org/node/5153079879
+9674,shop,Kab Plaza কা'ব প্লাজা,Kab Plaza কা'ব প্লাজা,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.960330,89.605409,coordinates,https://www.openstreetmap.org/node/5149168423
+9675,shop,Kabir Dairy Shop,,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.964158,89.543313,coordinates,https://www.openstreetmap.org/node/5149372649
+9676,shop,Kachabazar,,,,,Pabna Sadar,পাবনা সদর,,,24.005088,89.239929,coordinates,https://www.openstreetmap.org/node/4384876925
+9677,shop,Khaja General Store খাজা জেনারেল স্টোর,Khaja General Store খাজা জেনারেল স্টোর,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.958058,89.606044,coordinates,https://www.openstreetmap.org/node/5149345897
+9678,shop,Khan Varaities Store,,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.032792,89.414235,coordinates,https://www.openstreetmap.org/node/5149457551
+9679,shop,kholil tea stall খলিল চায়ের দোকান,kholil tea stall খলিল চায়ের দোকান,,,,Ishwardi,ঈশ্বরদী,,,24.133213,89.059641,coordinates,https://www.openstreetmap.org/node/5160533781
+9680,shop,Lipi Store লিপি স্টোর,Lipi Store লিপি স্টোর,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.961783,89.495762,coordinates,https://www.openstreetmap.org/node/5149388721
+9681,shop,Liton Tea Stall,লিটন টি স্টল,,,,Ishwardi,ঈশ্বরদী,,,24.132621,89.061309,coordinates,https://www.openstreetmap.org/node/5160537781
+9682,shop,M.Islam poultry feed & chicks,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.071818,89.208214,coordinates,https://www.openstreetmap.org/node/5153094835
+9683,shop,M/S Jewel Furniture এম / এস জুয়েল আসবাবপত্র,M/S Jewel Furniture এম / এস জুয়েল আসবাবপত্র,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.964679,89.601113,coordinates,https://www.openstreetmap.org/way/530210397
+9684,shop,M/S Sonai Store এম / এস সোনাই স্টোর,M/S Sonai Store এম / এস সোনাই স্টোর,,,,Pabna Sadar,পাবনা সদর,Gayeshpur,গয়েশপুর,24.023146,89.297908,coordinates,https://www.openstreetmap.org/node/5153024122
+9685,shop,M/S. Mahbub Enterprise মাইক্রোসফট. মাহবুব এন্টারপ্রাইজ,M/S. Mahbub Enterprise মাইক্রোসফট. মাহবুব এন্টারপ্রাইজ,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.071682,89.207867,coordinates,https://www.openstreetmap.org/node/5153093974
+9686,shop,M/S.KHAN ELECTRONICS,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.072199,89.206958,coordinates,https://www.openstreetmap.org/node/5153102949
+9687,shop,Ma Electric and Solar,,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,23.996972,89.472804,coordinates,https://www.openstreetmap.org/node/5149432898
+9688,shop,Ma Electronics মা ইলেকট্রনিক্স,Ma Electronics মা ইলেকট্রনিক্স,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.966435,89.561955,coordinates,https://www.openstreetmap.org/node/5149365616
+9689,shop,Ma Plaza,মা প্লাজা,,,,Ishwardi,ঈশ্বরদী,Sahapur,সাহাপুর,24.075949,89.068444,coordinates,https://www.openstreetmap.org/node/5154734168
+9690,shop,Maa General Store মা জেনারেল স্টোর,Maa General Store মা জেনারেল স্টোর,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007267,89.258685,coordinates,https://www.openstreetmap.org/node/5153042087
+9691,shop,mart Bike Security,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.032212,89.226562,coordinates,https://www.openstreetmap.org/node/5153085273
+9692,shop,Mim Store মীম স্টোর,Mim Store মীম স্টোর,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.961604,89.495783,coordinates,https://www.openstreetmap.org/node/5149386122
+9693,shop,Mintu Store মিন্টু স্টোর,Mintu Store মিন্টু স্টোর,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.072237,89.208275,coordinates,https://www.openstreetmap.org/node/5153098504
+9694,shop,Modren Electronic & Computer,,,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.166596,89.142008,coordinates,https://www.openstreetmap.org/node/5153232459
+9695,shop,Molla Super Market মোল্লা সুপার মার্কেট,Molla Super Market মোল্লা সুপার মার্কেট,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,23.996545,89.472778,coordinates,https://www.openstreetmap.org/node/5149432504
+9696,shop,Mollah Battery,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.958481,89.607224,coordinates,https://www.openstreetmap.org/node/5149340416
+9697,shop,Momin Store মোমিন স্টোর,Momin Store মোমিন স্টোর,,,,Pabna Sadar,পাবনা সদর,Gayeshpur,গয়েশপুর,24.022441,89.297305,coordinates,https://www.openstreetmap.org/node/5153002379
+9698,shop,Monika Store মনিকা স্টোর,Monika Store মনিকা স্টোর,,,,Ishwardi,ঈশ্বরদী,,,24.123549,89.063634,coordinates,https://www.openstreetmap.org/node/5160547145
+9699,shop,Mostakim Cloth Store মোস্তাকিম কাপড়ের দোকান,Mostakim Cloth Store মোস্তাকিম কাপড়ের দোকান,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.962654,89.495877,coordinates,https://www.openstreetmap.org/node/5149389929
+9700,shop,Mou electronics মৌ ইলেকট্রনিক্স,Mou electronics মৌ ইলেকট্রনিক্স,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.960557,89.603978,coordinates,https://www.openstreetmap.org/node/5149162723
+9701,shop,Mridha Traders মৃধা ব্যবসায়ীরা,Mridha Traders মৃধা ব্যবসায়ীরা,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.961284,89.604322,coordinates,https://www.openstreetmap.org/node/5149161849
+9702,shop,Ms: Likot And Son,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.072304,89.207425,coordinates,https://www.openstreetmap.org/node/5153098509
+9703,shop,Murad Store,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080122,89.633846,coordinates,https://www.openstreetmap.org/node/7462583831
+9704,shop,Need Departmental Store & Need Elictronics,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.961251,89.603784,coordinates,https://www.openstreetmap.org/node/5149158314
+9705,shop,Neoron Computer,,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.077761,89.618928,coordinates,https://www.openstreetmap.org/node/7462843886
+9706,shop,Plabon Phone,,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.964170,89.543438,coordinates,https://www.openstreetmap.org/node/5149373589
+9707,shop,Plabon Seed,,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.954191,89.524036,coordinates,https://www.openstreetmap.org/node/5149376729
+9708,shop,Raja Cosmetics রাজা প্রসাধনী,Raja Cosmetics রাজা প্রসাধনী,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.961916,89.495652,coordinates,https://www.openstreetmap.org/node/5149388739
+9709,shop,Rana Motor Enterprise,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007159,89.256465,coordinates,https://www.openstreetmap.org/node/5153051774
+9710,shop,Ranju Cloth,,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.964664,89.543214,coordinates,https://www.openstreetmap.org/node/5149370032
+9711,shop,Ratan Servicing Center রতন পরিসেবা কেন্দ্র,Ratan Servicing Center রতন পরিসেবা কেন্দ্র,,,,Pabna Sadar,পাবনা সদর,,,24.018598,89.252153,coordinates,https://www.openstreetmap.org/way/530742426
+9712,shop,Regal Furniture,,,,"Bera Thana Road, Bera",Bera,বেড়া,,,24.082320,89.622902,coordinates,https://www.openstreetmap.org/node/7444405921
+9713,shop,Renu Uncommon Electronic রেনু বিরল ইলেক্ট্রনিক,Renu Uncommon Electronic রেনু বিরল ইলেক্ট্রনিক,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.072100,89.207143,coordinates,https://www.openstreetmap.org/node/5153095889
+9714,shop,Ripon shoes kashinatpur Shoe Store,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.962053,89.602392,coordinates,https://www.openstreetmap.org/node/5149145845
+9715,shop,Rita Varaities,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.960760,89.603856,coordinates,https://www.openstreetmap.org/node/5149152475
+9716,shop,Rony General Store রনি জেনারেল স্টোর,Rony General Store রনি জেনারেল স্টোর,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.958586,89.606323,coordinates,https://www.openstreetmap.org/node/5149176637
+9717,shop,Ruma Traders,,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.009359,89.472025,coordinates,https://www.openstreetmap.org/node/5149437258
+9718,shop,Sahin Cosmetics & Bag House,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.962947,89.603042,coordinates,https://www.openstreetmap.org/node/5149142816
+9719,shop,Santo Ganarel Store,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.958651,89.607653,coordinates,https://www.openstreetmap.org/node/5149187455
+9720,shop,Sanva Electronics,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.070434,89.207993,coordinates,https://www.openstreetmap.org/node/5153091226
+9721,shop,Sarkar Traders সরকার ব্যবসায়ীরা,Sarkar Traders সরকার ব্যবসায়ীরা,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.032100,89.411137,coordinates,https://www.openstreetmap.org/node/5149462225
+9722,shop,SATTO AND SONS,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.962086,89.603062,coordinates,https://www.openstreetmap.org/node/5149143818
+9723,shop,Satu Hardware সতু হার্ডওয়্যারের,Satu Hardware সতু হার্ডওয়্যারের,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.961605,89.603427,coordinates,https://www.openstreetmap.org/node/5149156332
+9724,shop,Shahin Store,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080372,89.632458,coordinates,https://www.openstreetmap.org/node/7452517497
+9725,shop,Shakib7425421,,muhammadsagor92@gmail.com,,Pabna - Sujanagar Road,Sujanagar,সুজানগর,Nazirganj,নাজিরগঞ্জ,23.846315,89.525348,coordinates,https://www.openstreetmap.org/node/13697724501
+9726,shop,Shamim Electric,,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,23.996567,89.473337,coordinates,https://www.openstreetmap.org/node/5149432482
+9727,shop,Shamim Store শামীম স্টোর,Shamim Store শামীম স্টোর,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.032925,89.413711,coordinates,https://www.openstreetmap.org/node/5149459459
+9728,shop,Sharif Kitnashok Bitan,,,,,Ishwardi,ঈশ্বরদী,Dashuria,দাশুরিয়া,24.109959,89.124933,coordinates,https://www.openstreetmap.org/node/5153220961
+9729,shop,Shopping mall,,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.076055,89.198382,coordinates,https://www.openstreetmap.org/node/5153111331
+9730,shop,Shuvo Varieties Store শুভ বৈচিত্র্যের স্টোর,Shuvo Varieties Store শুভ বৈচিত্র্যের স্টোর,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007309,89.256369,coordinates,https://www.openstreetmap.org/node/5153051001
+9731,shop,Sidhu store,,,,,Ishwardi,ঈশ্বরদী,,,24.131948,89.060058,coordinates,https://www.openstreetmap.org/node/5160536214
+9732,shop,Singer Showroom,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.958439,89.606768,coordinates,https://www.openstreetmap.org/node/5149182198
+9733,shop,SK Varieties Store এস কে বৈচিত্র্যের স্টোর,SK Varieties Store এস কে বৈচিত্র্যের স্টোর,,,,Ishwardi,ঈশ্বরদী,Silimpur,ছলিমপুর,24.086068,89.085165,coordinates,https://www.openstreetmap.org/node/5154729667
+9734,shop,Smart Zone স্মার্ট জোন,Smart Zone স্মার্ট জোন,,,,Ishwardi,ঈশ্বরদী,Dashuria,দাশুরিয়া,24.110772,89.123212,coordinates,https://www.openstreetmap.org/node/5153223757
+9735,shop,Sobuj Store সবুজ স্টোর,Sobuj Store সবুজ স্টোর,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.033089,89.414347,coordinates,https://www.openstreetmap.org/node/5149456586
+9736,shop,Sugandha Super Market সুগন্ধা সুপার মার্কেট,Sugandha Super Market সুগন্ধা সুপার মার্কেট,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.961913,89.494546,coordinates,https://www.openstreetmap.org/node/5149391689
+9737,shop,"Tabunia Bazar, Kendrio Moshjid, Market",,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.071048,89.207653,coordinates,https://www.openstreetmap.org/node/5153092613
+9738,shop,Tasin Hosiery,,,,"Dakbanglo Road, Bera",Bera,বেড়া,,,24.080357,89.632348,coordinates,https://www.openstreetmap.org/node/7452518302
+9739,shop,Tornima Store,,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.964057,89.543616,coordinates,https://www.openstreetmap.org/node/5149373609
+9740,shop,Torun bostro bitan,,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.960815,89.602840,coordinates,https://www.openstreetmap.org/node/5149162385
+9741,shop,Vai Vai Store ভাই ভাই স্টোর,Vai Vai Store ভাই ভাই স্টোর,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.958605,89.606852,coordinates,https://www.openstreetmap.org/node/5149177816
+9742,shop,Vai Vai Store ভাই ভাই স্টোর,Vai Vai Store ভাই ভাই স্টোর,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007248,89.258876,coordinates,https://www.openstreetmap.org/node/5153042059
+9743,shop,Vigo Electronics,,,,"Bera Thana Road, Bera",Bera,বেড়া,,,24.082330,89.622833,coordinates,https://www.openstreetmap.org/node/7444428576
+9744,shop,Workshop R ওয়ার্কশপ আর,Workshop R ওয়ার্কশপ আর,,,,Santhia,সাঁথিয়া,Khetupara,ক্ষেতুপাড়া,23.960568,89.504178,coordinates,https://www.openstreetmap.org/node/5149378931
+9745,shop,Yeakub Automobile Workshop হিসেবে ইয়াকুব অটোমোবাইল ওয়ার্কশপ,Yeakub Automobile Workshop হিসেবে ইয়াকুব অটোমোবাইল ওয়ার্কশপ,,,,Pabna Sadar,পাবনা সদর,,,24.014563,89.252942,coordinates,https://www.openstreetmap.org/way/530742019
+9746,shop,কাশিনাথপুর করতোয়া কুরিয়ার এন্ড পার্সেল সার্ভিস,কাশিনাথপুর করতোয়া কুরিয়ার এন্ড পার্সেল সার্ভিস,,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.963206,89.602549,coordinates,https://www.openstreetmap.org/node/5149141829
+9747,shop,কে. এম. সাখাওয়াত প্লাজা,কে. এম. সাখাওয়াত প্লাজা,,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.070443,89.207905,coordinates,https://www.openstreetmap.org/node/5153090357
+9748,shop,তপন স্টোর,তপন স্টোর,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.006608,89.260969,coordinates,https://www.openstreetmap.org/node/5153038832
+9749,shop,পিতা -মাতা স্টোর,পিতা -মাতা স্টোর,,,"চৌরাস্তা মোড়, Faridpur Bazar, Pabna",Faridpur,ফরিদপুর,,,24.159149,89.447275,coordinates,https://www.openstreetmap.org/node/5201890172
+9750,shop,মা ভ্যারাইটিজ স্টোর,মা ভ্যারাইটিজ স্টোর,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.006814,89.256303,coordinates,https://www.openstreetmap.org/way/530739927
+9751,shop,লাম ইয়া স্টোর,লাম ইয়া স্টোর,,,,Pabna Sadar,পাবনা সদর,,,24.011457,89.255457,coordinates,https://www.openstreetmap.org/node/5153062672
+9752,shop,লোকমান চা,লোকমান চা,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.033140,89.415733,coordinates,https://www.openstreetmap.org/node/5149453944
+9753,shop,শম্ভু স্টোর,শম্ভু স্টোর,,,,Ishwardi,ঈশ্বরদী,Dashuria,দাশুরিয়া,24.109560,89.125846,coordinates,https://www.openstreetmap.org/node/5153199200
+9754,shop,সুমা ষ্টোর,সুমা ষ্টোর,,,,Pabna Sadar,পাবনা সদর,Ataikula,আতাইকুলা,24.034646,89.383045,coordinates,https://www.openstreetmap.org/node/5149465655
+9755,theatre,Kobi Bonde Ali mia Muktomonchpo,,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.013522,89.277704,coordinates,https://www.openstreetmap.org/way/1374211728
+9756,townhall,মুক্তমঞ্চ,মুক্তমঞ্চ,,,,Pabna Sadar,পাবনা সদর,,,24.006157,89.235807,coordinates,https://www.openstreetmap.org/node/5221821253
+9757,workshop,Uzzal Studio,,,,"Bera Bazar Road, Bera",Bera,বেড়া,,,24.082416,89.621749,coordinates,https://www.openstreetmap.org/node/7466827296

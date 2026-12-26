@@ -1,0 +1,433 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+13743,mosque,"HABIBPUR PURBO PARA JAME MOSJID, Mosque",,,Pirganj,পীরগঞ্জ,Kabilpur,কাবিলপুর,25.308770,89.344165,coordinates,https://www.openstreetmap.org/node/13033784106
+13922,heritage_site,তাজহাট জমিদার বাড়ি,তাজহাট জমিদার বাড়ি,রংপুর সদর,,,,,25.725306,89.279889,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13923,heritage_site,লালবিবির কবর,লালবিবির কবর,রংপুর সদর,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.695194,89.278333,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13924,heritage_site,চাপড়াকোট মাউন্ড,চাপড়াকোট মাউন্ড,বদরগঞ্জ,Badarganj,বদরগঞ্জ,Radhanagar,রাধানগর,25.726528,88.980806,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13925,heritage_site,ফুলচৌকি মসজিদ,ফুলচৌকি মসজিদ,মিঠাপুকুর ময়েনপুর,Mithapukur,মিঠাপুকুর,Moyenpur,ময়েনপুর,25.587333,89.168528,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13926,heritage_site,বড় মসজিদ (মিঠাপুকুর মসজিদ),বড় মসজিদ (মিঠাপুকুর মসজিদ),মিঠাপুকুর দুর্গাপুর,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.578222,89.269722,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13927,heritage_site,বাগদুয়ার মাউন্ড,বাগদুয়ার মাউন্ড,মিঠাপুকুর উদয়পুর,Mithapukur,মিঠাপুকুর,Mgopalpur,গোপালপুর,25.529444,89.242694,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13928,mosque,মিঠাপুকুর তিন কাতারের মসজিদ,মিঠাপুকুর তিন কাতারের মসজিদ,মিঠাপুকুর উপজেলা থেকে অর্ধ কি.মি. উত্তর পশ্চিমে রংপুর -মিঠাপুকুর সড়কের পাশে এ মসজিদ অবস্থিত,Mithapukur,মিঠাপুকুর,,,,,source,https://rangpur.gov.bd/pages/tourist-spot/মিঠাপুকুর-তিন-কাতারের-মসজিদ-ba0912-69770077c4774958d7bd5744
+13929,heritage_site,কাটাদুয়ার/বাগদুয়ার দরগাহ,কাটাদুয়ার/বাগদুয়ার দরগাহ,পীরগঞ্জ,Pirganj,পীরগঞ্জ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13930,heritage_site,শাহ ইসমাইল গাজীর দরগাহ,শাহ ইসমাইল গাজীর দরগাহ,পীরগঞ্জ বড় দরগাহ,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.505861,89.289417,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13931,church,Paul's Prayers Centre Bangladesh,,Badarganj,Badarganj,বদরগঞ্জ,Damodorpur,দামোদরপুর,25.670059,89.039745,coordinates,https://www.openstreetmap.org/node/13360696010
+13932,heritage_site,Badarganj Shahid Minar,বদরগঞ্জ শহিদ মিনার,"Rangpur-Badarganj Rd., Badarganj",Badarganj,বদরগঞ্জ,,,25.672796,89.055306,coordinates,https://www.openstreetmap.org/node/13355878090
+13933,heritage_site,College Gate,কলেজ গেট,,,,,,25.768252,89.218751,coordinates,https://www.openstreetmap.org/node/11288396619
+13934,heritage_site,Independence Memorial (স্বাধীনতা স্মারক),Independence Memorial (স্বাধীনতা স্মারক),,,,,,25.715910,89.261713,coordinates,https://www.openstreetmap.org/way/746604881
+13935,heritage_site,"Lalbag Square, Historical landmark",,,,,,,25.724844,89.254748,coordinates,https://www.openstreetmap.org/node/13063245088
+13936,heritage_site,Main Gate,মেইন গেট,,,,,,25.769143,89.218754,coordinates,https://www.openstreetmap.org/node/11288396618
+13937,heritage_site,Mulatol Pakar matha,,,,,,,25.741354,89.246135,coordinates,https://www.openstreetmap.org/node/4327638233
+13938,heritage_site,Paira Chattar,পায়রা চত্বর,,,,,,25.750512,89.254453,coordinates,https://www.openstreetmap.org/node/1950914184
+13939,heritage_site,"Puratan Chouputhi, Historical landmark",,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.811065,89.006130,coordinates,https://www.openstreetmap.org/node/13096291433
+13940,heritage_site,Rongpur,,Md jins,,,,,25.735217,89.249259,coordinates,https://www.openstreetmap.org/node/6906371024
+13941,heritage_site,School Gate,স্কুল গেট,,,,,,25.769495,89.218761,coordinates,https://www.openstreetmap.org/node/11288396620
+13942,heritage_site,Shahid Abu Sayed Square,শহীদ আবু সাঈদ চত্বর,,,,,,25.749206,89.259208,coordinates,https://www.openstreetmap.org/node/12089990582
+13943,heritage_site,Shapla Chattar,শাপলা চত্বর,,,,,,25.740429,89.254329,coordinates,https://www.openstreetmap.org/node/4210855686
+13944,heritage_site,Shat Matha,সাত মাথা,,,,,,25.734130,89.287139,coordinates,https://www.openstreetmap.org/way/540938700
+13945,heritage_site,Tajhat Zomidar Bari,,,,,,,25.725369,89.279880,coordinates,https://www.openstreetmap.org/way/1041069014
+13946,heritage_site,ইটাকুমারী জমিদারবাড়ি,ইটাকুমারী জমিদারবাড়ি,রংপুর শহরতলী থেকে ৭ কিঃমিঃ দূরে,,,,,,,source,https://rangpur.gov.bd/pages/tourist-spot/ইটাকুমারী-জমিদারবাড়ি-5a7ed0-69770077c4774958d7bd5745
+13947,heritage_site,কুন্ডি এবং বাতাসন (পরগনার দুর্গ প্রাচীর),কুন্ডি এবং বাতাসন (পরগনার দুর্গ প্রাচীর),,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13948,heritage_site,দেওয়ানবাড়ির জমিদারবাড়ি,দেওয়ানবাড়ির জমিদারবাড়ি,রংপুর শহরের দেওয়ানবাড়ি রোডে অবস্থিত,,,,,,,source,https://rangpur.gov.bd/pages/tourist-spot/দেওয়ানবাড়ির-জমিদারবাড়ি-2e3e00-69770077c4774958d7bd5747
+13949,heritage_site,মহিয়সী রমণী বেগম রোকেয়ার বাড়ি ও তদসংলগ্ন প্রাচীন মসজিদ,মহিয়সী রমণী বেগম রোকেয়ার বাড়ি ও তদসংলগ্ন প্রাচীন মসজিদ,বাড়ি ভিত্তি কাঠামো প্রাচীন মসজিদের ভগ্নাংশ,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.666806,89.300167,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4f24a854b7e8462e956ab7bc5555745f.pdf
+13950,library,Central Library,,Rangpur,,,,,25.715354,89.259219,coordinates,https://www.openstreetmap.org/way/540650775
+13951,library,"Miraz Library, Library",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.535205,89.283814,coordinates,https://www.openstreetmap.org/node/13039171768
+13952,library,Rangpur Public Library Public Library,,,,,,,25.753832,89.250666,coordinates,https://www.openstreetmap.org/way/450765251
+13953,mosque,2nd Gate Mosque,,,,,,,25.711975,89.260001,coordinates,https://www.openstreetmap.org/way/540648115
+13954,mosque,"Abiram Nurpur Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.633268,89.264162,coordinates,https://www.openstreetmap.org/node/13052044644
+13955,mosque,"Adorsho Changmari Baitul Aman Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Gongachora,গংগাচড়া,25.844284,89.253367,coordinates,https://www.openstreetmap.org/node/13081694733
+13956,mosque,Afan Ullah High School,,,,,,,25.730920,89.288484,coordinates,https://www.openstreetmap.org/way/524617845
+13957,mosque,"Agriculture Research Masjid, Mosque",,,,,,,25.720082,89.261366,coordinates,https://www.openstreetmap.org/node/13061661393
+13958,mosque,Ahlehadith,,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.421647,89.312842,coordinates,https://www.openstreetmap.org/way/535558124
+13959,mosque,"Ahmadiyya Muslim Jamat, Mahigonj",,"Tax Dighirpar (Kosaituli), Pirgacha Road, Rangpur",,,,,25.720556,89.300816,coordinates,https://www.openstreetmap.org/node/7427469445
+13960,mosque,"Ajampur Fakir Para Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Kabilpur,কাবিলপুর,25.305482,89.326765,coordinates,https://www.openstreetmap.org/node/13028312800
+13961,mosque,"Ajampur Gachupara Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Kabilpur,কাবিলপুর,25.302731,89.330497,coordinates,https://www.openstreetmap.org/node/13028323053
+13962,mosque,"Ajampur Madhyapara Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Kabilpur,কাবিলপুর,25.307714,89.334612,coordinates,https://www.openstreetmap.org/node/13028308611
+13963,mosque,"Al - Falah West 24th Hazari Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.803722,89.232015,coordinates,https://www.openstreetmap.org/node/13081659837
+13964,mosque,"Al-Haramain Jame Mashjid, Mosque",,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.512305,89.284954,coordinates,https://www.openstreetmap.org/node/13039122085
+13965,mosque,"Alamgir Jame Mosque, Mosque",,,,,,,25.740549,89.250968,coordinates,https://www.openstreetmap.org/node/13077899434
+13966,mosque,"Alamnagar Colony Jame Masjid, Mosque",,,,,,,25.734288,89.259401,coordinates,https://www.openstreetmap.org/node/13070694183
+13967,mosque,"Alamnagar Nurani Jame Mosjid, Mosque",,,,,,,25.741561,89.256477,coordinates,https://www.openstreetmap.org/node/13070605800
+13968,mosque,"Alhaj Nagar Jame Masjid, Mosque",,,,,,,25.712302,89.255396,coordinates,https://www.openstreetmap.org/node/13061638400
+13969,mosque,"Alhaz Taraf Uddin Baitun Noor Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.866587,89.254806,coordinates,https://www.openstreetmap.org/node/13084270583
+13970,mosque,ama Masjid bisamaila বিশমাইল জামে মসজিদ,ama Masjid bisamaila বিশমাইল জামে মসজিদ,,Pirganj,পীরগঞ্জ,Shanerhat,শানেরহাট,25.476932,89.293565,coordinates,https://www.openstreetmap.org/way/536262525
+13971,mosque,"Amershair Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.821217,89.242390,coordinates,https://www.openstreetmap.org/node/13081661322
+13972,mosque,"Anur Bazar Forkania Mosjid, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.857621,89.256259,coordinates,https://www.openstreetmap.org/node/13081671758
+13973,mosque,Anwara Jame Masjid,,,,,,,25.762749,89.234013,coordinates,https://www.openstreetmap.org/way/456333509
+13974,mosque,AR Rahman Jame Mosque,,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.415527,89.318085,coordinates,https://www.openstreetmap.org/node/13031330352
+13975,mosque,arshana Mor Jame Mosjid দর্শনা মোর জামে মসজিদ,arshana Mor Jame Mosjid দর্শনা মোর জামে মসজিদ,,Rangpur Sadar,রংপুর সদর,Dorshona,দর্শানা,25.716073,89.246364,coordinates,https://www.openstreetmap.org/way/536328712
+13976,mosque,"Ashrafia Jame Masjid, Mosque",,,,,,,25.740492,89.253311,coordinates,https://www.openstreetmap.org/node/13077932884
+13977,mosque,Ashratpur Chawkbazar Jame Mosque,,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.718376,89.265164,coordinates,https://www.openstreetmap.org/way/496768474
+13978,mosque,"Ashratpur Cotpara Jame Masjid, Mosque",,,,,,,25.707542,89.257300,coordinates,https://www.openstreetmap.org/node/13061635964
+13979,mosque,Ashratpur Jame Masjid,,,,,,,25.710019,89.259736,coordinates,https://www.openstreetmap.org/way/457036254
+13980,mosque,"Azompur Paschimpara New Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Kabilpur,কাবিলপুর,25.309884,89.330957,coordinates,https://www.openstreetmap.org/node/13028336906
+13981,mosque,Babu Kha Paschimpara Jame Masjid,,,,,,,25.732195,89.238931,coordinates,https://www.openstreetmap.org/way/536332557
+13982,mosque,Badarganj Model Mosque and Islamic Cultural Center,বদরগঞ্জ মডেল মস্ক অ্যান্ড ইসলামিক কালচারাল সেন্টের,"Madhyapara Highway, Badarganj",Badarganj,বদরগঞ্জ,,,25.667115,89.048344,coordinates,https://www.openstreetmap.org/way/1456585090
+13983,mosque,Baily Bridge Bazar Moshjid বেইলী ব্রিজ বাজার মসজিদ,Baily Bridge Bazar Moshjid বেইলী ব্রিজ বাজার মসজিদ,,Kaunia,কাউনিয়া,Shahidbag,শহীদবাগ,25.765998,89.379243,coordinates,https://www.openstreetmap.org/way/540949154
+13984,mosque,"Baitul Aman Jame Masjid, Mosque",,,,,,,25.760251,89.231711,coordinates,https://www.openstreetmap.org/node/13075808741
+13985,mosque,Baitul Aman Jame Mosque,বাইতুল আমান জামে মসজিদ,,Badarganj,বদরগঞ্জ,,,25.668593,89.053543,coordinates,https://www.openstreetmap.org/node/13116320634
+13986,mosque,Baitul Aman Jame-Mosjid,,,,,,,25.734419,89.254418,coordinates,https://www.openstreetmap.org/way/449540186
+13987,mosque,"Baitul Anam Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.812009,89.240630,coordinates,https://www.openstreetmap.org/node/13084277925
+13988,mosque,"Baitul Aqsa Jame-e Masque, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.608767,89.265902,coordinates,https://www.openstreetmap.org/node/13052002091
+13989,mosque,"Baitul Azim Jame Masjid, Mosque",,,,,,,25.741860,89.233098,coordinates,https://www.openstreetmap.org/node/13065148594
+13990,mosque,"Baitul Kalam Jame Masjid, Mosque",,,,,,,25.731328,89.251463,coordinates,https://www.openstreetmap.org/node/13077955162
+13991,mosque,"Baitul Mamur Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.741825,89.240416,coordinates,https://www.openstreetmap.org/node/13077912894
+13992,mosque,"Baitul Mukarram Jame Mosjid, Mosque",,,,,,,25.732838,89.254884,coordinates,https://www.openstreetmap.org/node/13070651698
+13993,mosque,Baitul Najat Jama Masjid বায়তুল নাজাত জামা মসজিদ,Baitul Najat Jama Masjid বায়তুল নাজাত জামা মসজিদ,,,,,,25.714615,89.245586,coordinates,https://www.openstreetmap.org/way/536322814
+13994,mosque,"Baitul Noor Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.736738,89.237036,coordinates,https://www.openstreetmap.org/node/13070634569
+13995,mosque,"Baitul Romjan Jame Mosjid, Mosque",,,,,,,25.769396,89.234285,coordinates,https://www.openstreetmap.org/node/13084251139
+13996,mosque,"Baitun Noor Jame Masjid, East Kursha (Dangapara), Mosque",,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.813241,89.006393,coordinates,https://www.openstreetmap.org/node/13096254955
+13997,mosque,"Baitun Nur Zame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.787271,89.213693,coordinates,https://www.openstreetmap.org/node/13094308297
+13998,mosque,"Baitur Rahman Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.694140,89.270868,coordinates,https://www.openstreetmap.org/node/13056088625
+13999,mosque,Bala Para Railway Gate Waktia Masjid,,,Rangpur Sadar,রংপুর সদর,Dorshona,দর্শানা,25.721986,89.242846,coordinates,https://www.openstreetmap.org/way/536329324
+14000,mosque,"Bala Para Railway Gate Waktia Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Dorshona,দর্শানা,25.722364,89.242962,coordinates,https://www.openstreetmap.org/node/13063223294
+14001,mosque,"Balapara 20 M. W. Jame Mosjid, Mosque",,,,,,,25.723586,89.243530,coordinates,https://www.openstreetmap.org/node/13063275343
+14002,mosque,"Balapara Eidgha, Mosque",,,,,,,25.724326,89.245986,coordinates,https://www.openstreetmap.org/node/13063260616
+14003,mosque,Baldipukur Masjid বলদী পুকুর জামে মসজিদ,Baldipukur Masjid বলদী পুকুর জামে মসজিদ,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.636756,89.269875,coordinates,https://www.openstreetmap.org/way/536289962
+14004,mosque,"Bamondhigi Jame Masjid, Mosque",,,Taraganj,তারাগঞ্জ,Ikorchali,ইকরচালী,25.811177,89.085788,coordinates,https://www.openstreetmap.org/node/13100366258
+14005,mosque,"Banani Jame Masjid, Mosque",,,,,,,25.760754,89.230077,coordinates,https://www.openstreetmap.org/node/13065122869
+14006,mosque,"Banani Jame Masjid, Mosque",,,,,,,25.731651,89.256310,coordinates,https://www.openstreetmap.org/node/13070658740
+14007,mosque,Banani Mosjid Dhap,,,,,,,25.764241,89.235683,coordinates,https://www.openstreetmap.org/way/448539250
+14008,mosque,"Baniapara Jame Mosjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.730417,89.235186,coordinates,https://www.openstreetmap.org/node/13063237183
+14009,mosque,Bara Darga Hazrath Sahzalal (R) Jame Maszid,,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.505714,89.289415,coordinates,https://www.openstreetmap.org/way/536263386
+14010,mosque,"Bara Mirzapur Dakshinpara Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.516341,89.283165,coordinates,https://www.openstreetmap.org/node/13039182628
+14011,mosque,"Barai Para Dotala Jame Moszid, Mosque",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.459053,89.290693,coordinates,https://www.openstreetmap.org/node/13039135069
+14012,mosque,"Baratir Jame Mosjid, Mosque",,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.811448,89.042211,coordinates,https://www.openstreetmap.org/node/13096293597
+14013,mosque,Baro Aolia Jame Masjid,,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.701704,89.263530,coordinates,https://www.openstreetmap.org/way/536317246
+14014,mosque,"Batasan Durgapur Battala Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Ranipukur,রাণীপুকুর,25.622972,89.259618,coordinates,https://www.openstreetmap.org/node/13052063088
+14015,mosque,"Batasan Durgapur Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.613242,89.265148,coordinates,https://www.openstreetmap.org/node/13052067847
+14016,mosque,bawai para jame masjid,,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.785050,89.210992,coordinates,https://www.openstreetmap.org/way/536581863
+14017,mosque,"Baytul Aman Central Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.790911,89.209739,coordinates,https://www.openstreetmap.org/node/13094343933
+14018,mosque,"Baytul Aman Jame Mosjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.776264,89.222534,coordinates,https://www.openstreetmap.org/node/13086723382
+14019,mosque,"BBB-1 Mosque PDB, Mosque",,,,,,,25.740543,89.255792,coordinates,https://www.openstreetmap.org/node/13070607489
+14020,mosque,"Beltoli Mosque, Mosque",,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.811801,89.030872,coordinates,https://www.openstreetmap.org/node/13096310741
+14021,mosque,"Bhanga Jame Masjid, Mosque",,,,,,,25.751941,89.253727,coordinates,https://www.openstreetmap.org/node/13068646798
+14022,mosque,"Binodpur Baitul Mamur Jame Mosjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Dorshona,দর্শানা,25.723015,89.237913,coordinates,https://www.openstreetmap.org/node/13063335872
+14023,mosque,"Binodpur Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Dorshona,দর্শানা,25.716961,89.239785,coordinates,https://www.openstreetmap.org/node/13063287702
+14024,mosque,Bokultola Jannatbag Hafijia Madrasa,,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.740748,89.243523,coordinates,https://www.openstreetmap.org/node/4327678388
+14025,mosque,"Boldipukur Oviramnurpur, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.633717,89.264242,coordinates,https://www.openstreetmap.org/node/13052072634
+14026,mosque,"Borkotia Jame Masjid, Mosque",,,,,,,25.736361,89.258163,coordinates,https://www.openstreetmap.org/node/13070650347
+14027,mosque,"Boro Mojidpur Baitus Salam Jame Mosque, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.389797,89.319255,coordinates,https://www.openstreetmap.org/node/13031323467
+14028,mosque,"Boro Rajarampur Jame Mosque, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.393292,89.320511,coordinates,https://www.openstreetmap.org/node/13031326443
+14029,mosque,"Borodorgah Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.506982,89.288404,coordinates,https://www.openstreetmap.org/node/13039206662
+14030,mosque,"Borodorgah Makimpur Jame Masjid Pirganj, Mosque",,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.500680,89.288184,coordinates,https://www.openstreetmap.org/node/13039199089
+14031,mosque,"BRAC Branch Office, Social services organization",,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.810894,89.018605,coordinates,https://www.openstreetmap.org/node/13100452107
+14032,mosque,"BTC Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Kabilpur,কাবিলপুর,25.306559,89.340640,coordinates,https://www.openstreetmap.org/node/13028335408
+14033,mosque,Buitul Hamd Jame Masjid,,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.614464,89.268339,coordinates,https://www.openstreetmap.org/way/536280384
+14034,mosque,"Buitul Hamid Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.614543,89.268344,coordinates,https://www.openstreetmap.org/node/13052072633
+14035,mosque,"Burir Hat Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.818117,89.237661,coordinates,https://www.openstreetmap.org/node/13084290713
+14036,mosque,"Burirhat Farm Shahi Mosque, Mosque",,,Gangachara,গংগাচড়া,Gongachora,গংগাচড়া,25.820998,89.235403,coordinates,https://www.openstreetmap.org/node/13081672589
+14037,mosque,Bus Stand Jame Moszid,,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.417155,89.316198,coordinates,https://www.openstreetmap.org/way/535555045
+14038,mosque,Cantonment Public School & College Mosque,,,,,,,25.763915,89.229507,coordinates,https://www.openstreetmap.org/way/439404782
+14039,mosque,Central BusTerminal Jame Masjid কেন্দ্রীয় বাস টার্মিনাল জামে মসজিদ,Central BusTerminal Jame Masjid কেন্দ্রীয় বাস টার্মিনাল জামে মসজিদ,,,,,,25.743894,89.231335,coordinates,https://www.openstreetmap.org/way/536335914
+14040,mosque,"Central Eid Ghah Sathibari, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.546251,89.279194,coordinates,https://www.openstreetmap.org/node/13045433606
+14041,mosque,"Central Jail Jame Masjid, Mosque",,,,,,,25.767080,89.229777,coordinates,https://www.openstreetmap.org/node/13084277924
+14042,mosque,Central Mosque,,,,,,,25.717182,89.259175,coordinates,https://www.openstreetmap.org/way/540654423
+14043,mosque,"Central Road Ahale Hadis Masjid, Mosque",,,,,,,25.750375,89.256442,coordinates,https://www.openstreetmap.org/node/13068571150
+14044,mosque,"Chabbish Hajari Jame Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.794588,89.234124,coordinates,https://www.openstreetmap.org/node/13081674016
+14045,mosque,Chackbazar Jabaikhana Jame Masjid,,Rangpur,,,,,25.732840,89.283791,coordinates,https://www.openstreetmap.org/way/524120773
+14046,mosque,"Chairman Para Jame Mosjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.701103,89.270258,coordinates,https://www.openstreetmap.org/node/13056083502
+14047,mosque,"Chaksolagari Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Kabilpur,কাবিলপুর,25.311302,89.339104,coordinates,https://www.openstreetmap.org/node/13028308329
+14048,mosque,"Chhota Mirzapur Sarkarpara Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.507693,89.285173,coordinates,https://www.openstreetmap.org/node/13039205343
+14049,mosque,"Chikli Bazar Jame Masjid, Mosque",,,Taraganj,তারাগঞ্জ,Alampur,আলমপুর,25.797043,88.957241,coordinates,https://www.openstreetmap.org/node/13103570884
+14050,mosque,"Choto Mirzapur Maddhopara Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.509987,89.283083,coordinates,https://www.openstreetmap.org/node/13039187378
+14051,mosque,"Circuit House Lane Jame Mosque, Mosque",,,,,,,25.758524,89.238940,coordinates,https://www.openstreetmap.org/node/13075733199
+14052,mosque,"Cobbis Hajari Jame Mosjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.799830,89.234802,coordinates,https://www.openstreetmap.org/node/13081671024
+14053,mosque,"College Para Baitul Hasan Jame Masjid, Mosque",,,,,,,25.721776,89.247587,coordinates,https://www.openstreetmap.org/node/13063275342
+14054,mosque,Cotton Research Centre Jame Mosque,,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.705006,89.263903,coordinates,https://www.openstreetmap.org/node/13056060172
+14055,mosque,"Court Mosque, Mosque",,,,,,,25.755207,89.244005,coordinates,https://www.openstreetmap.org/node/13075782919
+14056,mosque,Dakshin Ganeshpur Baitul Noor Jame Masjid,,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.736780,89.236897,coordinates,https://www.openstreetmap.org/way/536332709
+14057,mosque,"Dakshin Gupttapara Jama Masjid, Mosque",,,,,,,25.743892,89.255423,coordinates,https://www.openstreetmap.org/node/13070662031
+14058,mosque,"Damodarpur Balapara, Mosque",,,,,,,25.751691,89.253386,coordinates,https://www.openstreetmap.org/node/13077923653
+14059,mosque,"Darshana Mor Jame Mosjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Dorshona,দর্শানা,25.715970,89.246335,coordinates,https://www.openstreetmap.org/node/13063234881
+14060,mosque,"Darul Aksa Hafizia Madrasha, Mosque",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.806443,89.230998,coordinates,https://www.openstreetmap.org/node/13081666532
+14061,mosque,"Darussalam Jame Mosjid, Mosque",,,,,,,25.769402,89.238129,coordinates,https://www.openstreetmap.org/node/13084202958
+14062,mosque,"Dasarpara Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.476838,89.287782,coordinates,https://www.openstreetmap.org/node/13039201331
+14063,mosque,"Dhaap Kamar Para Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.787269,89.236389,coordinates,https://www.openstreetmap.org/node/13084209743
+14064,mosque,"Dhap Akramia Jame mosjid, Mosque",,,,,,,25.757195,89.233378,coordinates,https://www.openstreetmap.org/node/13075811802
+14065,mosque,Dhap Char tala Masjid,,,,,,,25.761528,89.235932,coordinates,https://www.openstreetmap.org/way/446479672
+14066,mosque,"Dhap Hazipara Jame Mosjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.771718,89.229271,coordinates,https://www.openstreetmap.org/node/13094249020
+14067,mosque,"Dhap Kellabond Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.772308,89.225717,coordinates,https://www.openstreetmap.org/node/13086713192
+14068,mosque,Dhap Kotki Paara Mosque,,,,,,,25.757206,89.233235,coordinates,https://www.openstreetmap.org/way/447867268
+14069,mosque,"Dhap Kotki Paara Mosque, Mosque",,,,,,,25.757029,89.233121,coordinates,https://www.openstreetmap.org/node/13075812406
+14070,mosque,"Dhap Shimulbag Jame Masjid, Mosque",,,,,,,25.765375,89.236539,coordinates,https://www.openstreetmap.org/node/13077890391
+14071,mosque,"Dharmadas Kobirajpara Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.688800,89.275960,coordinates,https://www.openstreetmap.org/node/13056051576
+14072,mosque,"Dharmadas West Laksman Para Nurani Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.685927,89.261520,coordinates,https://www.openstreetmap.org/node/13061695630
+14073,mosque,Dhokhigonj Jame Masjid,,,,,,,25.738504,89.276659,coordinates,https://www.openstreetmap.org/way/524070196
+14074,mosque,"Dholar Bazar Jame Mosjid, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.573839,89.269845,coordinates,https://www.openstreetmap.org/node/13045554643
+14075,mosque,"Dighlatari Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Gojoghonta,গজঘন্টা,25.834841,89.262560,coordinates,https://www.openstreetmap.org/node/13084271210
+14076,mosque,"Dobarpara Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.633625,89.277093,coordinates,https://www.openstreetmap.org/node/13056060325
+14077,mosque,Dolapara baitus sala Jame Masjid,,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.736390,89.232930,coordinates,https://www.openstreetmap.org/node/13063273767
+14078,mosque,"Dolapara Jame Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.700758,89.274156,coordinates,https://www.openstreetmap.org/node/13056095175
+14079,mosque,"Dolapara Jame Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.735645,89.232851,coordinates,https://www.openstreetmap.org/node/13063273655
+14080,mosque,"Duglachari Latibpur Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.537599,89.284744,coordinates,https://www.openstreetmap.org/node/13048112104
+14081,mosque,"Dulhapur Jame Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.553402,89.280291,coordinates,https://www.openstreetmap.org/node/13045452257
+14082,mosque,"Durgapur Central Jam-e Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.532587,89.287833,coordinates,https://www.openstreetmap.org/node/13048100253
+14083,mosque,"Easine Monowara Jame Masjid, Mosque",,,,,,,25.751688,89.233198,coordinates,https://www.openstreetmap.org/node/13075811318
+14084,mosque,"Ghoshpur Central Cemetery Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Shanerhat,শানেরহাট,25.481508,89.299985,coordinates,https://www.openstreetmap.org/node/13037240909
+14085,mosque,"Ghoshpur Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Shanerhat,শানেরহাট,25.474571,89.298359,coordinates,https://www.openstreetmap.org/node/13037194663
+14086,mosque,"Goalu Natun Para Baitul Aman Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.815117,89.227943,coordinates,https://www.openstreetmap.org/node/13081651384
+14087,mosque,Godasimla Jame Masjid,,,Pirgachha,পীরগাছা,Kollyani,কল্যাণী,25.734855,89.308440,coordinates,https://www.openstreetmap.org/way/524123327
+14088,mosque,"Godown Mosque, Mosque",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.417139,89.313774,coordinates,https://www.openstreetmap.org/node/13037207383
+14089,mosque,"Golden Sun Public School, School",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.570146,89.276642,coordinates,https://www.openstreetmap.org/node/13048086589
+14090,mosque,"Gonopurta Waqtia Masjid, Mosque",,,,,,,25.765381,89.232002,coordinates,https://www.openstreetmap.org/node/13068573611
+14091,mosque,"Guptopara Wakf Jame Masjid, Mosque",,,,,,,25.744135,89.257226,coordinates,https://www.openstreetmap.org/node/13070628854
+14092,mosque,"Habibia Jame Mosque, Mosque",,,,,,,25.736107,89.252973,coordinates,https://www.openstreetmap.org/node/13077940388
+14093,mosque,"Habu Balarghat Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.847665,89.258282,coordinates,https://www.openstreetmap.org/node/13081688298
+14094,mosque,"Habu Baniapara Waktia Mosque, Mosque",,,Gangachara,গংগাচড়া,Gojoghonta,গজঘন্টা,25.833695,89.255711,coordinates,https://www.openstreetmap.org/node/13081673258
+14095,mosque,"Habu Tatipara Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Gojoghonta,গজঘন্টা,25.842616,89.263299,coordinates,https://www.openstreetmap.org/node/13084251135
+14096,mosque,"Hajipara jame mosjid, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.609589,89.270873,coordinates,https://www.openstreetmap.org/node/13056059025
+14097,mosque,"Hariharpur Paschimpara Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.592145,89.283978,coordinates,https://www.openstreetmap.org/node/13052034688
+14098,mosque,Harkali Fakir Para Jame Masjid,,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.810260,89.122745,coordinates,https://www.openstreetmap.org/node/13098200484
+14099,mosque,"Hetompur Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.611744,89.272820,coordinates,https://www.openstreetmap.org/node/13056037817
+14100,mosque,"Ikarchali Jame Masjid, Mosque",,,Taraganj,তারাগঞ্জ,Ikorchali,ইকরচালী,25.810900,89.070197,coordinates,https://www.openstreetmap.org/node/13100435503
+14101,mosque,Islambag Jame Masjid,,,,,,,25.755143,89.231122,coordinates,https://www.openstreetmap.org/way/536568928
+14102,mosque,"Islambag Jame Mosjid, Mosque",,,,,,,25.755023,89.231210,coordinates,https://www.openstreetmap.org/node/13065149853
+14103,mosque,"Islampur (Damdama) Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.678314,89.273177,coordinates,https://www.openstreetmap.org/node/13052049819
+14104,mosque,Islampur Jame Mosjid,,,,,,,25.759175,89.251104,coordinates,https://www.openstreetmap.org/way/452514304
+14105,mosque,"Islampur Poura Jame mosque, Mosque",,,,,,,25.756980,89.251237,coordinates,https://www.openstreetmap.org/node/13068623489
+14106,mosque,"Jagannathpur Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.352449,89.339188,coordinates,https://www.openstreetmap.org/node/13033809347
+14107,mosque,Jaigir Bus Stand Mosque,,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.613582,89.270045,coordinates,https://www.openstreetmap.org/way/536280172
+14108,mosque,Jama Masjid Laldighi লালদিঘী জামে মসজিদ,Jama Masjid Laldighi লালদিঘী জামে মসজিদ,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.441978,89.300459,coordinates,https://www.openstreetmap.org/way/535558461
+14109,mosque,Jama Masjid sukanacauki শুকানচৌকি জামে মসজিদ,Jama Masjid sukanacauki শুকানচৌকি জামে মসজিদ,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.454741,89.297565,coordinates,https://www.openstreetmap.org/way/535558505
+14110,mosque,"Jamal uddin mashjid, Mosque",,,,,,,25.753300,89.230341,coordinates,https://www.openstreetmap.org/node/13065189511
+14111,mosque,"Jamtola Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.617162,89.261447,coordinates,https://www.openstreetmap.org/node/13052065421
+14112,mosque,"Jelepara Jame Masjid, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.861727,89.252409,coordinates,https://www.openstreetmap.org/node/13081679377
+14113,mosque,"Jhakuapara Jame Masjid (Bhanga Masjid), Mosque",,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.806476,89.036191,coordinates,https://www.openstreetmap.org/node/13100424269
+14114,mosque,"Joydeb Miah Para Mosque, Mosque",,,Gangachara,গংগাচড়া,Gojoghonta,গজঘন্টা,25.846866,89.265055,coordinates,https://www.openstreetmap.org/node/13084208393
+14115,mosque,"Jummapara Sadar Jame Masjid, Mosque",,,,,,,25.751779,89.255282,coordinates,https://www.openstreetmap.org/node/13068613165
+14116,mosque,Kadomtola Bajar Jame Masjid,কদমতলা বাজার জামে মসজিদ,"Pirganj, Rangpur",Pirganj,পীরগঞ্জ,Pachgachi,পাঁচগাছী,25.451813,89.381632,coordinates,https://www.openstreetmap.org/node/7422353029
+14117,mosque,Kala Bari Nurani Jame Masjid,,,Pirgachha,পীরগাছা,Kollyani,কল্যাণী,25.738456,89.309107,coordinates,https://www.openstreetmap.org/way/524123843
+14118,mosque,Kamal Kachna Jame Masjid,কামাল কাছনা জামে মসজিদ,,,,,,25.744547,89.262254,coordinates,https://www.openstreetmap.org/way/1312186773
+14119,mosque,"Kaowabari zame mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.558840,89.280163,coordinates,https://www.openstreetmap.org/node/13048075875
+14120,mosque,"Kashipur Jame Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.564882,89.273695,coordinates,https://www.openstreetmap.org/node/13045456244
+14121,mosque,"Katkipara Baitun Nur jame Masjid, Mosque",,,,,,,25.753940,89.234344,coordinates,https://www.openstreetmap.org/node/13075817331
+14122,mosque,"Kazi Para Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.560734,89.268343,coordinates,https://www.openstreetmap.org/node/13045525686
+14123,mosque,"Kazibari Masque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.571080,89.268714,coordinates,https://www.openstreetmap.org/node/13045434016
+14124,mosque,"Kellaband Mohammadia Jame Masjid, Mosque",,,,,,,25.769576,89.226957,coordinates,https://www.openstreetmap.org/node/13084269603
+14125,mosque,"Kellaband Puratan Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.778695,89.224215,coordinates,https://www.openstreetmap.org/node/13094299900
+14126,mosque,"Kellabond Sardarpara Baitus Salam Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.778844,89.229864,coordinates,https://www.openstreetmap.org/node/13081626425
+14127,mosque,"Kerani Para Jame Mosque, Mosque",,,,,,,25.755248,89.238648,coordinates,https://www.openstreetmap.org/node/13075799903
+14128,mosque,"Khalas Pir Bazar, Mosque",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.417188,89.315930,coordinates,https://www.openstreetmap.org/node/13031332943
+14129,mosque,"Khalifa Para Central Jame Masjid, Mosque",,,,,,,25.758756,89.229284,coordinates,https://www.openstreetmap.org/node/13065144187
+14130,mosque,"Khejmotpur Madhya Para Masjid Talha, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.376773,89.327772,coordinates,https://www.openstreetmap.org/node/13031316939
+14131,mosque,Kishan Himagar Jame Masjid,,,Rangpur Sadar,রংপুর সদর,Dorshona,দর্শানা,25.720317,89.244025,coordinates,https://www.openstreetmap.org/way/536329008
+14132,mosque,KOLAHATI MOSQUE,,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.538370,89.282147,coordinates,https://www.openstreetmap.org/node/5195400213
+14133,mosque,"Kote Ghagotpara Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.708135,89.251051,coordinates,https://www.openstreetmap.org/node/13063272467
+14134,mosque,Kutubdia Jame Moshjid,,Rangpur,,,,,25.737729,89.248413,coordinates,https://www.openstreetmap.org/node/4384885877
+14135,mosque,"Labbaik Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.816952,89.234346,coordinates,https://www.openstreetmap.org/node/13081679741
+14136,mosque,"Lahani Baitur Rahman Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.656407,89.267246,coordinates,https://www.openstreetmap.org/node/13052072721
+14137,mosque,"Lalbag Shahi Jame Mosjid, Mosque",,,,,,,25.724619,89.253875,coordinates,https://www.openstreetmap.org/node/13061680164
+14138,mosque,"Lalchandpur Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.814859,89.112995,coordinates,https://www.openstreetmap.org/node/13096231140
+14139,mosque,"Lalchandpur Paschimpara Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.813656,89.111544,coordinates,https://www.openstreetmap.org/node/13096240233
+14140,mosque,"Madarpur Uttorpara Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.370422,89.327154,coordinates,https://www.openstreetmap.org/node/13031292644
+14141,mosque,"Maderhat Jame Mosjid, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.365163,89.330189,coordinates,https://www.openstreetmap.org/node/13031292643
+14142,mosque,"Madinatul Jame Mosque, Mosque",,,,,,,25.708775,89.261526,coordinates,https://www.openstreetmap.org/node/13056072555
+14143,mosque,"Mahipur Farm Gate Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.863900,89.255552,coordinates,https://www.openstreetmap.org/node/13084199980
+14144,mosque,"Mahipur Madhyapara Jame Masjid, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.860575,89.255940,coordinates,https://www.openstreetmap.org/node/13081691179
+14145,mosque,"Makimpur Madhyapara Jame Mosque, Mosque",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.435568,89.306356,coordinates,https://www.openstreetmap.org/node/13037239478
+14146,mosque,"Mandrain Pakhi Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.858950,89.258831,coordinates,https://www.openstreetmap.org/node/13084291403
+14147,mosque,Marcus Mosjid Rangpur Khamarpara,,"Station Road, Rangpur",,,,,25.728355,89.257241,coordinates,https://www.openstreetmap.org/way/450699823
+14148,mosque,"Markaz Tablig Mosque, Mosque",,,,,,,25.728174,89.257341,coordinates,https://www.openstreetmap.org/node/13070679121
+14149,mosque,"Masjide Umor Ibn Abdul Aziz, Mosque",,,,,,,25.741016,89.247234,coordinates,https://www.openstreetmap.org/node/13077921170
+14150,mosque,"Master Para Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.744764,89.229540,coordinates,https://www.openstreetmap.org/node/13065140863
+14151,mosque,Masua Para Mosque,,,,,,,25.709374,89.261219,coordinates,https://www.openstreetmap.org/node/5195783282
+14152,mosque,"Maulvipara Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.809960,89.108531,coordinates,https://www.openstreetmap.org/node/13100419645
+14153,mosque,Medical mor jame Mosjid,,,,,,,25.765167,89.231749,coordinates,https://www.openstreetmap.org/way/447850238
+14154,mosque,"Milonpara Jame Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.705768,89.265862,coordinates,https://www.openstreetmap.org/node/13056066258
+14155,mosque,"Mithapukur Bazar Jame Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.569535,89.275833,coordinates,https://www.openstreetmap.org/node/13048100262
+14156,mosque,"Mithapukur Model Mosque And Islamic Cultural Center, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.570055,89.273711,coordinates,https://www.openstreetmap.org/node/13045510559
+14157,mosque,Mithapukur Upazila Mosque,,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.570875,89.273148,coordinates,https://www.openstreetmap.org/node/5195441211
+14158,mosque,"Mithapukur Upazila Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.570710,89.273292,coordinates,https://www.openstreetmap.org/node/13045436132
+14159,mosque,"Moddhopara Jame Moshjid, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.404413,89.317152,coordinates,https://www.openstreetmap.org/node/13031308735
+14160,mosque,"Mogholer Bagh Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.684784,89.278698,coordinates,https://www.openstreetmap.org/node/13056057719
+14161,mosque,"Mohammadiya Jame Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.535515,89.283452,coordinates,https://www.openstreetmap.org/node/13039188586
+14162,mosque,"Mohipur Central Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.867493,89.251743,coordinates,https://www.openstreetmap.org/node/13081695227
+14163,mosque,"Mohipur Madhyapara Jame Masjid, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.865478,89.254185,coordinates,https://www.openstreetmap.org/node/13081704665
+14164,mosque,"Mohipur Noor E Chattar Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.867027,89.254859,coordinates,https://www.openstreetmap.org/node/13084277654
+14165,mosque,"Mondol Para Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.667235,89.273842,coordinates,https://www.openstreetmap.org/node/13056094303
+14166,mosque,"Mondolpara Jame Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.551894,89.286429,coordinates,https://www.openstreetmap.org/node/13048149530
+14167,mosque,Mosque and Madrasha,,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.800368,89.190284,coordinates,https://www.openstreetmap.org/way/536607570
+14168,mosque,"Mulapara Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,25.808307,89.149677,coordinates,https://www.openstreetmap.org/node/13086654755
+14169,mosque,Murgi Khamar Mosjid,,,,,,,25.727605,89.254962,coordinates,https://www.openstreetmap.org/way/450700358
+14170,mosque,"Murshidabadi Ansaria Darbar Sharif, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.784590,89.210544,coordinates,https://www.openstreetmap.org/node/13086654292
+14171,mosque,"Muslimpara Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.690675,89.272509,coordinates,https://www.openstreetmap.org/node/13056061544
+14172,mosque,Nachnia Jame Masjid,,,,,,,25.734968,89.292162,coordinates,https://www.openstreetmap.org/way/524121802
+14173,mosque,"Namahat Waqtia Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,25.811684,89.145065,coordinates,https://www.openstreetmap.org/node/13094337441
+14174,mosque,"Nayapara Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.554981,89.277795,coordinates,https://www.openstreetmap.org/node/13045483450
+14175,mosque,"New Shenpara Jame Masjid, Mosque",,,,,,,25.742571,89.251045,coordinates,https://www.openstreetmap.org/node/13077936488
+14176,mosque,"Niamot Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.785603,89.232447,coordinates,https://www.openstreetmap.org/node/13081655475
+14177,mosque,"Niamot pakar Matha c.t corporation Rongpur Bangladesh, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.778203,89.235351,coordinates,https://www.openstreetmap.org/node/13084286719
+14178,mosque,"Nischintopur purano moshjid, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.608655,89.272556,coordinates,https://www.openstreetmap.org/node/13056050894
+14179,mosque,Notun Bazar Jame Masjid,নতুন বাজার জামে মসজিদ,"Notun Bazar, Badarganj",Badarganj,বদরগঞ্জ,Damodorpur,দামোদরপুর,25.673763,89.053478,coordinates,https://www.openstreetmap.org/node/13356178131
+14180,mosque,Nur Amina Jame Masjid,,"Mouvasha Rd, Rangpur",,,,,25.751230,89.269556,coordinates,https://www.openstreetmap.org/node/4115077699
+14181,mosque,"Nur Jannat Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.704825,89.259718,coordinates,https://www.openstreetmap.org/node/13061658244
+14182,mosque,"Osmanpur Khiarpara Jame Mosque, Mosque",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.416250,89.314811,coordinates,https://www.openstreetmap.org/node/13031329833
+14183,mosque,"Osmanpur Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.418170,89.320363,coordinates,https://www.openstreetmap.org/node/13033797014
+14184,mosque,"Paglapir Central Jame Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,25.810748,89.146418,coordinates,https://www.openstreetmap.org/node/13098211427
+14185,mosque,Paglapir Jame Masjid পাগলাপীর জামে মসজিদ,Paglapir Jame Masjid পাগলাপীর জামে মসজিদ,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,25.810885,89.146389,coordinates,https://www.openstreetmap.org/way/536621296
+14186,mosque,"Paglapir Model Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,25.806586,89.155796,coordinates,https://www.openstreetmap.org/node/13086730147
+14187,mosque,"Pairaband Hariharpur Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Kafrikhal,কাফ্রিখাল,25.592729,89.284735,coordinates,https://www.openstreetmap.org/node/13052044633
+14188,mosque,Pakar Matha Jame Mosjid,,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.776418,89.233973,coordinates,https://www.openstreetmap.org/way/453995224
+14189,mosque,"Palli Vidyut Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,25.811397,89.139799,coordinates,https://www.openstreetmap.org/node/13098248303
+14190,mosque,Parjatan Mosque পর্যটন মসজিদ,Parjatan Mosque পর্যটন মসজিদ,,,,,,25.748405,89.231333,coordinates,https://www.openstreetmap.org/way/536337685
+14191,mosque,Park Mor Masjid পার্ক মোর মসজিদ,Park Mor Masjid পার্ক মোর মসজিদ,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.680682,89.272949,coordinates,https://www.openstreetmap.org/way/536307588
+14192,mosque,"Paschim Jummapara Jame Mosque, Mosque",,,,,,,25.756548,89.252539,coordinates,https://www.openstreetmap.org/node/13068664667
+14193,mosque,Paschim Khasbagh Jame Masjid,,,,,,,25.735672,89.281827,coordinates,https://www.openstreetmap.org/way/524085067
+14194,mosque,Paschim Para Jame Mosque,পশ্চিম পাড়া-জামে মসজিদ,,Badarganj,বদরগঞ্জ,Modhupur,মধুপুর,25.682776,89.060827,coordinates,https://www.openstreetmap.org/node/13362889958
+14195,mosque,"Pirganj Bazar Moszid, Mosque",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.417193,89.311377,coordinates,https://www.openstreetmap.org/node/13037116376
+14196,mosque,"Pirganj Hospital Jame Mosque, Mosque",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.417288,89.310659,coordinates,https://www.openstreetmap.org/node/13037182825
+14197,mosque,"Polash Market Jame Masjid, Mosque",,,,,,,25.738577,89.256993,coordinates,https://www.openstreetmap.org/node/13070648177
+14198,mosque,Police Line Jame Mosjid,,,,,,,25.754144,89.249363,coordinates,https://www.openstreetmap.org/way/451065208
+14199,mosque,"Police Line Jame Mosque, Mosque",,,,,,,25.754156,89.249124,coordinates,https://www.openstreetmap.org/node/13068583598
+14200,mosque,Police Training Centre Jame Masjid,,,,,,,25.745951,89.231989,coordinates,https://www.openstreetmap.org/way/536336054
+14201,mosque,"Police Training Centre Jame Masjid, Mosque",,,,,,,25.745891,89.231851,coordinates,https://www.openstreetmap.org/node/13075777890
+14202,mosque,Pora Jamertol Moor Moszid,,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.426423,89.309902,coordinates,https://www.openstreetmap.org/way/535558303
+14203,mosque,Poschim Khashbag Rohomotia Jame Masjid,,,,,,,25.742174,89.279658,coordinates,https://www.openstreetmap.org/way/1292839742
+14204,mosque,Professor Para Jame Mosque,প্রফেসরপাড়া জামে মসজিদ,"Professorpara Rd, Badarganj",Badarganj,বদরগঞ্জ,,,25.670683,89.058871,coordinates,https://www.openstreetmap.org/node/13355906901
+14205,mosque,"Puraton Bazar Jame Mosjid, Mosque",,,,,,,25.750458,89.253355,coordinates,https://www.openstreetmap.org/node/13077952118
+14206,mosque,"Puraton Chaupothi Jame Mosque, Mosque",,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.810984,89.005595,coordinates,https://www.openstreetmap.org/node/13103520862
+14207,mosque,"Purbo Ghagotpara Jame Masjid, Mosque",,,,,,,25.710339,89.253942,coordinates,https://www.openstreetmap.org/node/13063243585
+14208,mosque,"Purvo oviram doctor para nurani jame mosjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.807474,89.226071,coordinates,https://www.openstreetmap.org/node/13081664535
+14209,mosque,"Rahmania Mosjid O Forkania Madrasa, Mosque",,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.741810,89.237008,coordinates,https://www.openstreetmap.org/node/13077912183
+14210,mosque,"Railway Mosque, Mosque",,,,,,,25.728611,89.264440,coordinates,https://www.openstreetmap.org/node/13070664756
+14211,mosque,"Rampura mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.554354,89.287648,coordinates,https://www.openstreetmap.org/node/13048151270
+14212,mosque,Rangpur Betar Mosjid,,,,,,,25.762178,89.239035,coordinates,https://www.openstreetmap.org/way/448557560
+14213,mosque,Rangpur Medical College & Hospital Jame Masjid,,Medical Road,,,,,25.769584,89.231334,coordinates,https://www.openstreetmap.org/way/439405025
+14214,mosque,"Rangpur Medical College and Hospital, Hospital",,,,,,,25.766960,89.231645,coordinates,https://www.openstreetmap.org/node/13086735311
+14215,mosque,"Rangpur Zilla School Mosque, Mosque",,,,,,,25.757720,89.242185,coordinates,https://www.openstreetmap.org/node/13068592911
+14216,mosque,"Rashidpur Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.584905,89.264139,coordinates,https://www.openstreetmap.org/node/13051971076
+14217,mosque,"Rashidpur Purbapara Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.587305,89.268549,coordinates,https://www.openstreetmap.org/node/13051965473
+14218,mosque,"RCMC Jame Masjid, Mosque",,,,,,,25.767841,89.234842,coordinates,https://www.openstreetmap.org/node/13084269191
+14219,mosque,"RDA Mosque, Mosque",,,Taraganj,তারাগঞ্জ,Ikorchali,ইকরচালী,25.811909,89.056589,coordinates,https://www.openstreetmap.org/node/13096254958
+14220,mosque,Rore Mamur Jame Masjid,,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.706084,89.263060,coordinates,https://www.openstreetmap.org/way/536317684
+14221,mosque,"Salaipur Munshi Para Eidga Math, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.638566,89.275669,coordinates,https://www.openstreetmap.org/node/13056007768
+14222,mosque,"Salaipur Uttarpara Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.638967,89.277815,coordinates,https://www.openstreetmap.org/node/13056062919
+14223,mosque,"Salaipura Moddho Para mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.632749,89.280636,coordinates,https://www.openstreetmap.org/node/13056062781
+14224,mosque,"Santibag Jame Mosque, Mosque",,,,,,,25.726385,89.252302,coordinates,https://www.openstreetmap.org/node/13063179549
+14225,mosque,"Sarkartari Puratan Jame Masjid, Mosque",,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,25.855931,89.252725,coordinates,https://www.openstreetmap.org/node/13081647476
+14226,mosque,"Sarkerpara Jame Moshjid, Shathibari Horipur, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.530188,89.282554,coordinates,https://www.openstreetmap.org/node/13039152384
+14227,mosque,"Satgara Central Jame Mosque, Mosque",,,,,,,25.749240,89.228288,coordinates,https://www.openstreetmap.org/node/13065144715
+14228,mosque,Satmatha Jame Masjid,,Rangpur,,,,,25.734040,89.286530,coordinates,https://www.openstreetmap.org/way/524103066
+14229,mosque,"Sayed Chottor Masjid Rangpur, Mosque",,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.680630,89.272943,coordinates,https://www.openstreetmap.org/node/13061616183
+14230,mosque,Senpara Mosjid,,,,,,,25.745916,89.251602,coordinates,https://www.openstreetmap.org/way/452082415
+14231,mosque,Shaheed Samad Jame mosjid,শহীদ সামাদ জামে মসজিদ,"Rangpur-Dinajpur Highway, Rangpur Cantonment Rangpur",,,,,25.769808,89.219010,coordinates,https://www.openstreetmap.org/node/11287710273
+14232,mosque,"Shalyshah Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.811198,89.112069,coordinates,https://www.openstreetmap.org/node/13100428676
+14233,mosque,"Shantipara Baitun Nur Jame Mosjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.739031,89.237752,coordinates,https://www.openstreetmap.org/node/13075759042
+14234,mosque,"Shantipur Jame Mosjid, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.515376,89.292300,coordinates,https://www.openstreetmap.org/node/13045393500
+14235,mosque,"Shathibari High School Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.534778,89.282798,coordinates,https://www.openstreetmap.org/node/13039170940
+14236,mosque,"Shathibari Pollibudyut Mosque, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.528035,89.284718,coordinates,https://www.openstreetmap.org/node/13039206874
+14237,mosque,Shatibari College Mosque,,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.537332,89.284591,coordinates,https://www.openstreetmap.org/way/536265415
+14238,mosque,Shotibari High School Mosque,,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.534918,89.282927,coordinates,https://www.openstreetmap.org/node/5195396777
+14239,mosque,Siddikia Bissho Islam Mission Jame Masjid,,,,,,,25.748609,89.231552,coordinates,https://www.openstreetmap.org/way/536339397
+14240,mosque,"Sinha Cold Storage Waktia Masjid, Mosque",,,Taraganj,তারাগঞ্জ,Ikorchali,ইকরচালী,25.809466,89.085801,coordinates,https://www.openstreetmap.org/node/13100449526
+14241,mosque,"South Habu Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Gojoghonta,গজঘন্টা,25.829308,89.254138,coordinates,https://www.openstreetmap.org/node/13084284606
+14242,mosque,"South Hajipur Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.811708,89.105974,coordinates,https://www.openstreetmap.org/node/13096234589
+14243,mosque,"South Kellaband Nurani Jame Masjid, Mosque",,,,,,,25.767901,89.225085,coordinates,https://www.openstreetmap.org/node/13084246951
+14244,mosque,South Mulatol Jamia Mosque,,,,,,,25.742380,89.246305,coordinates,https://www.openstreetmap.org/way/434844903
+14245,mosque,Staff Quarter Mosjid,,,,,,,25.762950,89.238023,coordinates,https://www.openstreetmap.org/way/450767053
+14246,mosque,"Staff Quarters Jame Masjid, Mosque",,,,,,,25.762410,89.237442,coordinates,https://www.openstreetmap.org/node/13077917829
+14247,mosque,"Sutrapur Central Jame Mosque, Mosque",,,Rangpur Sadar,রংপুর সদর,Dorshona,দর্শানা,25.714032,89.241985,coordinates,https://www.openstreetmap.org/node/13063273790
+14248,mosque,"T.M.S.S. Mosque, Mosque",,,,,,,25.713043,89.250641,coordinates,https://www.openstreetmap.org/node/13063274281
+14249,mosque,Tajhat Baitul Huda Jame Masjid তাজহাট বাইতুল হুদা জামে মসজিদ,Tajhat Baitul Huda Jame Masjid তাজহাট বাইতুল হুদা জামে মসজিদ,,,,,,25.726557,89.277964,coordinates,https://www.openstreetmap.org/way/540937518
+14250,mosque,Tajhat Earshad Nagar Jame Masjid,,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.721166,89.271249,coordinates,https://www.openstreetmap.org/way/540663215
+14251,mosque,Taltola Jame Masjid,তালতলা জামে মসজিদ,,Rangpur Sadar,রংপুর সদর,Topodhan,তপোধন,25.753902,89.273340,coordinates,https://www.openstreetmap.org/node/4115063545
+14252,mosque,"Taluk Habu Central Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Gojoghonta,গজঘন্টা,25.835750,89.258139,coordinates,https://www.openstreetmap.org/node/13081680446
+14253,mosque,"Taluk Habu Kharuvaj Bil Jame Mosque, Mosque",,,Gangachara,গংগাচড়া,Gojoghonta,গজঘন্টা,25.841683,89.258054,coordinates,https://www.openstreetmap.org/node/13081700605
+14254,mosque,Tameri Masjid,তামেরী মসজিদ,"Rangpur - Badarganj Rd, Badarganj",Badarganj,বদরগঞ্জ,,,25.669379,89.052461,coordinates,https://www.openstreetmap.org/node/13358468935
+14255,mosque,"Taqwa Jame Mosque, Mosque",,,,,,,25.759497,89.242804,coordinates,https://www.openstreetmap.org/node/13068645702
+14256,mosque,"Taraf Mouza Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.511781,89.288114,coordinates,https://www.openstreetmap.org/node/13045434216
+14257,mosque,Taraganj Choupathy Jame Masjid তারাগঞ্জ চৌপথি জামে মসজিদ,Taraganj Choupathy Jame Masjid তারাগঞ্জ চৌপথি জামে মসজিদ,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.811530,89.010379,coordinates,https://www.openstreetmap.org/way/536824071
+14258,mosque,Taraganj Chowpati Jame Masjid,,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.811525,89.010570,coordinates,https://www.openstreetmap.org/node/13096259783
+14259,mosque,"Taragonj Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.673184,89.272606,coordinates,https://www.openstreetmap.org/node/13052056369
+14260,mosque,"Thikadar Para Nur Jame Masjid, Mosque",,,,,,,25.736268,89.256325,coordinates,https://www.openstreetmap.org/node/13070667604
+14261,mosque,Tin Matha Jame Mosjid,,,,,,,25.738218,89.279230,coordinates,https://www.openstreetmap.org/way/1292829755
+14262,mosque,"Tularam Mozidpur Old Mosque, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.401628,89.315272,coordinates,https://www.openstreetmap.org/node/13031323651
+14263,mosque,"Upazila Model Mosque and Islamic Cultural Center, Mosque",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.443160,89.298895,coordinates,https://www.openstreetmap.org/node/13039162228
+14264,mosque,Upazila Parishad Jame Masjid উপজেলা পরিষদ জামে মসজিদ,Upazila Parishad Jame Masjid উপজেলা পরিষদ জামে মসজিদ,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.774743,89.223922,coordinates,https://www.openstreetmap.org/node/5197571124
+14265,mosque,"Upazila Parishad Mosque, Pirganj",,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.418603,89.309521,coordinates,https://www.openstreetmap.org/node/13037218342
+14266,mosque,Upzilla Parisad Central Mosque,,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.811005,89.020283,coordinates,https://www.openstreetmap.org/way/536823510
+14267,mosque,"Uttam Betar Para Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.784270,89.213691,coordinates,https://www.openstreetmap.org/node/13086712321
+14268,mosque,"Uttam Hazirhat Central Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.797437,89.191794,coordinates,https://www.openstreetmap.org/node/13086740124
+14269,mosque,"Uttar Kellabondh Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.782463,89.222317,coordinates,https://www.openstreetmap.org/node/13094349675
+14270,mosque,"Uttar Kobaru Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.823863,89.247132,coordinates,https://www.openstreetmap.org/node/13084242098
+14271,mosque,"Vishwanathpur Munshitari Jame Masjid, Mosque",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.670274,89.266835,coordinates,https://www.openstreetmap.org/node/13052048427
+14272,mosque,"Vogobanpur Keranipara Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.495829,89.293738,coordinates,https://www.openstreetmap.org/node/13037240910
+14273,mosque,Waiktia Masjid,,,,,,,25.723313,89.273805,coordinates,https://www.openstreetmap.org/way/540937222
+14274,mosque,"Waktia Masjid, Mosque",,,,,,,25.724833,89.249859,coordinates,https://www.openstreetmap.org/node/13063265668
+14275,mosque,"Wazirpur Jame Masjid, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.408231,89.326825,coordinates,https://www.openstreetmap.org/node/13033809636
+14276,mosque,কাচারি জামে মসজিদ(শঠিবাড়ি),কাচারি জামে মসজিদ(শঠিবাড়ি),,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.541347,89.282524,coordinates,https://www.openstreetmap.org/way/536271569
+14277,mosque,কালা বারী মিয়া বারী জামে মসজিদ,কালা বারী মিয়া বারী জামে মসজিদ,,Pirgachha,পীরগাছা,Kollyani,কল্যাণী,25.737320,89.305732,coordinates,https://www.openstreetmap.org/way/524122776
+14278,mosque,তাল তলা জামে মসজিদ,তাল তলা জামে মসজিদ,,Kaunia,কাউনিয়া,Balapara,বালাপাড়া,25.773186,89.429207,coordinates,https://www.openstreetmap.org/node/5232103038
+14279,mosque,ধর্মদাস সরদারপাড়া জামে মসজিদ,ধর্মদাস সরদারপাড়া জামে মসজিদ,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.687060,89.269282,coordinates,https://www.openstreetmap.org/way/536310957
+14280,mosque,ধাপ সাতগাড়া বাইতুল মুকাররাম মডেল কামিল মাদরাসা মসজিদ,ধাপ সাতগাড়া বাইতুল মুকাররাম মডেল কামিল মাদরাসা মসজিদ,Rangpur,,,,,25.759539,89.227350,coordinates,https://www.openstreetmap.org/way/685903665
+14282,mosque,বাতাসন ফতেপুর জামে মসজিদ,বাতাসন ফতেপুর জামে মসজিদ,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.605097,89.266637,coordinates,https://www.openstreetmap.org/way/536277693
+14283,mosque,ব্রি মসজিদ,ব্রি মসজিদ,,Rangpur Sadar,রংপুর সদর,Tampat,তামপাট,25.696325,89.266798,coordinates,https://www.openstreetmap.org/way/536315273
+14284,mosque,মসজিদ (মুহাম্মদি),মসজিদ (মুহাম্মদি),,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.535852,89.283497,coordinates,https://www.openstreetmap.org/node/5195399801
+14285,mosque,শঠিবাড়ি জামে মসজিদ,শঠিবাড়ি জামে মসজিদ,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.537913,89.282035,coordinates,https://www.openstreetmap.org/way/536266336
+14286,museum,রংপুর প্রত্নতাত্ত্বিক জাদুঘর,রংপুর প্রত্নতাত্ত্বিক জাদুঘর,"তাজহাট জমিদার বাড়ি, রংপুর",,,,,,,source,https://archaeology.gov.bd/pages/static-pages/6922e0fd933eb65569e29704
+14287,museum,শাশত বাংলা (মুক্তিযুদ্ধ জাদুঘর),শাশত বাংলা (মুক্তিযুদ্ধ জাদুঘর),রংপুর সেনানিবাসের সম্মুখস্থ চৌরাস্তা থেকে অর্ধ কিঃমিঃ দূরে ধাপ কটকী পাড়া রোডে এ জাদুঘরটি অবস্থিত,,,,,,,source,https://rangpur.gov.bd/pages/tourist-spot/শাশত-বাংলা-মুক্তিযুদ্ধ-জাদুঘর-b1551e-69770077c4774958d7bd5742
+14288,other,Ashratpur Eidgah আশরতপুর ঈদগাহ,Ashratpur Eidgah আশরতপুর ঈদগাহ,,,,,,25.716189,89.264758,coordinates,https://www.openstreetmap.org/way/540659150
+14289,other,Badarganj Central Eidgah,বদরগঞ্জ কেন্দ্রীয় ঈদগাহ্ মাঠ,"Eidgah Road, Badarganj",Badarganj,বদরগঞ্জ,,,25.678158,89.055176,coordinates,https://www.openstreetmap.org/way/1456585122
+14290,other,"Bara Mirzapur Central Eidgah Ground, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.516541,89.283517,coordinates,https://www.openstreetmap.org/node/13039212448
+14291,other,"Binodpur Eidgah and Jame Masjid, Mosque",,,Rangpur Sadar,রংপুর সদর,Dorshona,দর্শানা,25.720445,89.240486,coordinates,https://www.openstreetmap.org/node/13063275369
+14292,other,"Burirhat Central Eidgah Maidan, Religious destination",,,Gangachara,গংগাচড়া,Gongachora,গংগাচড়া,25.819116,89.235022,coordinates,https://www.openstreetmap.org/node/13081655736
+14293,other,"Chhot Ghola Pa Kata Eidgah Ground, Mosque",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.390690,89.332479,coordinates,https://www.openstreetmap.org/node/13033811659
+14294,other,Dhap Horishova,,,,,,,25.757997,89.234319,coordinates,https://www.openstreetmap.org/node/3052268290
+14295,other,Dosh Mouja Sadullapur Eidgah,দশমৌজা সাদুল্যাপুর ঈদগাহ,"Pirganj, Rangpur",Pirganj,পীরগঞ্জ,Pachgachi,পাঁচগাছী,25.452313,89.378570,coordinates,https://www.openstreetmap.org/way/793593725
+14296,other,"Eidgah Field, Mosque",,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.498726,89.290779,coordinates,https://www.openstreetmap.org/node/13037239430
+14297,other,Hazrat Shah Ismail Ghazi (R) shrine,,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,25.505852,89.289427,coordinates,https://www.openstreetmap.org/way/536263230
+14298,other,"Madarpur Eid ga math, Religious destination",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.360659,89.329944,coordinates,https://www.openstreetmap.org/node/13031316665
+14299,other,Nekarpara Eidgah math,,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.725297,89.218484,coordinates,https://www.openstreetmap.org/node/10292793109
+14300,other,Pagla Baba (Rh) Majar Sharif,পাগলাপীর বাবার মাজার,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,25.811674,89.146795,coordinates,https://www.openstreetmap.org/node/5197919011
+14301,other,"Shanthipur Central Eidgah Ground, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.516609,89.287554,coordinates,https://www.openstreetmap.org/node/13048100747
+14302,other,"Shantipur Eidgah Field, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.510733,89.294783,coordinates,https://www.openstreetmap.org/node/13045451105
+14303,other,"Shathibari Durgapur Central Eidgah Ground, Mosque",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.531089,89.285887,coordinates,https://www.openstreetmap.org/node/13048101060
+14304,other,কেন্দ্রীয় ঈদগা ময়দান,কেন্দ্রীয় ঈদগা ময়দান,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.565624,89.275341,coordinates,https://www.openstreetmap.org/way/536272005
+14305,other,কেরামতিয়া মসজিদ ও মাজার,কেরামতিয়া মসজিদ ও মাজার,রংপুরের জিরোপয়েন্টের কাছারি বাজার এলাকা থেকে মাত্র ১০০ গজ দক্ষিণে মুন্সিপাড়া,,,,,,,source,https://rangpur.gov.bd/pages/tourist-spot/কেরামতিয়া-মসজিদ-ও-মাজার-6c9cbe-69770076c4774958d7bd5731
+14306,park,Collectorate Eid Gah Field,,"Rangpur college Road, Rangpur",,,,,25.757648,89.246232,coordinates,https://www.openstreetmap.org/way/180096908
+14307,park,Ghagot Er Par,,,Rangpur Sadar,রংপুর সদর,Rajendrapur,রাজেন্দ্রপুর,25.751288,89.202043,coordinates,https://www.openstreetmap.org/way/180086692
+14308,park,Park more,,,,,,,25.716560,89.262773,coordinates,https://www.openstreetmap.org/way/540659629
+14309,park,Shahapur Play Ground,,,Badarganj,বদরগঞ্জ,Damodorpur,দামোদরপুর,25.675244,89.050562,coordinates,https://www.openstreetmap.org/way/1161159266
+14310,park,Shirin Park,,"Burirhat Road, Rangpur",,,,,25.769319,89.234486,coordinates,https://www.openstreetmap.org/node/3432736963
+14311,park,Surovi Uddan,,,,,,,25.755314,89.247067,coordinates,https://www.openstreetmap.org/way/180085020
+14312,park,trjo,,,,,,,25.762040,89.242805,coordinates,https://www.openstreetmap.org/node/12495430359
+14313,stadium,Rangpur Stadium,,,,,,,25.759178,89.249730,coordinates,https://www.openstreetmap.org/way/180021453
+14314,temple,Adarsha para mondir Temple,,,,,,,25.737739,89.254483,coordinates,https://www.openstreetmap.org/node/4464868233
+14315,temple,"Baba Loknath Temple, Hindu temple",,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.812701,88.994376,coordinates,https://www.openstreetmap.org/node/13096231756
+14316,temple,"Bara Rajarampur Central Temple, Hindu temple",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.395670,89.313914,coordinates,https://www.openstreetmap.org/node/13031334470
+14317,temple,"Bro Mijapur Soner para Mondir, Hindu temple",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.521739,89.280783,coordinates,https://www.openstreetmap.org/node/13039179346
+14318,temple,"Burirahat Buri Mandir, Hindu temple",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.818248,89.238170,coordinates,https://www.openstreetmap.org/node/13084280136
+14319,temple,"Chabbish Hazari Shiv Mandir, Hindu temple",,,Rangpur Sadar,রংপুর সদর,Porshuram,পরশুরাম,25.797217,89.239656,coordinates,https://www.openstreetmap.org/node/13084268029
+14320,temple,"Charakbari Mandir, Hindu temple",,,,,,,25.748340,89.226572,coordinates,https://www.openstreetmap.org/node/13065169357
+14321,temple,"Goswami Mohakali Mondir, Hindu temple",,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.810869,89.127286,coordinates,https://www.openstreetmap.org/node/13098237403
+14322,temple,"Guptapara Mondir, Hindu temple",,,,,,,25.745390,89.256260,coordinates,https://www.openstreetmap.org/node/13070650191
+14323,temple,"Hanuman Temple, Rangpur Honumantala",,,,,,,25.757793,89.249984,coordinates,https://www.openstreetmap.org/way/451059063
+14324,temple,"Hari Mandir, Hindu temple",,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.811341,89.117166,coordinates,https://www.openstreetmap.org/node/13098213971
+14325,temple,"Harkali Varantal Durga Temple, Hindu temple",,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,25.808310,89.131634,coordinates,https://www.openstreetmap.org/node/13098242213
+14326,temple,"Jagannathpur Kali Mandir, Hindu temple",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.348365,89.341554,coordinates,https://www.openstreetmap.org/node/13028275136
+14327,temple,"JOY TARA TAMPLE, Hindu temple",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.524614,89.295004,coordinates,https://www.openstreetmap.org/node/13048094297
+14328,temple,Kali Mondir,,,,,,,25.708855,89.261147,coordinates,https://www.openstreetmap.org/node/5195785032
+14329,temple,"Kanthali Mata Par Sarvajanin Durga Mandir, Hindu temple",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.523357,89.295830,coordinates,https://www.openstreetmap.org/node/13048076873
+14330,temple,"Shantipur Durga Mandir, Hindu temple",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.513938,89.291459,coordinates,https://www.openstreetmap.org/node/13045449620
+14331,temple,"Shathibari Central Mahaswasan Temple, Hindu temple",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.535950,89.284236,coordinates,https://www.openstreetmap.org/node/13048149531
+14332,temple,"Shathibari Universal Central Durga Temple, Hindu temple",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.540118,89.283285,coordinates,https://www.openstreetmap.org/node/13048101079
+14333,temple,"Shiva and Mansadevi Temple, Hindu temple",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.513052,89.291871,coordinates,https://www.openstreetmap.org/node/13045444449
+14334,temple,"Shree Shree Maa Kali Temple, Hindu temple",,,,,,,25.708776,89.261108,coordinates,https://www.openstreetmap.org/node/13061675523
+14335,temple,"Shri Sri Durga Kali and Barwari Temple Shathibari, Hindu temple",,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.534886,89.282393,coordinates,https://www.openstreetmap.org/node/13039198878
+14336,temple,"Shwashan Ghat, Hindu temple",,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,25.809542,89.133306,coordinates,https://www.openstreetmap.org/node/13098240036
+14337,temple,Sosan Kali Mandir,শ্মশান কালি মন্দির,"Eidgah Road, Badarganj",Badarganj,বদরগঞ্জ,,,25.680249,89.054316,coordinates,https://www.openstreetmap.org/node/13358469105
+14338,temple,"Sri Sri Korunamoyee Kalibari, Hindu temple",,,,,,,25.750141,89.254339,coordinates,https://www.openstreetmap.org/node/13077936489
+14339,temple,"Sweeper Colony Durga Temple, Hindu temple",,,,,,,25.751571,89.251288,coordinates,https://www.openstreetmap.org/node/13077951040
+14340,temple,"Taraganj Public Shri Shri Durga Mandir, Hindu temple",,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.664638,89.272762,coordinates,https://www.openstreetmap.org/node/13052072630
+14341,temple,"Thakur Para Durga Mandir, Hindu temple",,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.812122,89.127959,coordinates,https://www.openstreetmap.org/node/13096240232
+14342,temple,"Ujirpur Public Kali Temple, Hindu temple",,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.411779,89.322018,coordinates,https://www.openstreetmap.org/node/13031332942
+14343,temple,Yogipara Kali Temple,যোগিপাড়া কালী মন্দির,,Badarganj,বদরগঞ্জ,Damodorpur,দামোদরপুর,25.669549,89.036728,coordinates,https://www.openstreetmap.org/node/13360696022
+14344,temple,কালীবাড়ী মন্দির মিঠাপুকুর,কালীবাড়ী মন্দির মিঠাপুকুর,"মিঠাপুকুর, রংপুর, Rangpur to Dhaka Road, Mithapukur, Rangpur",Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.573083,89.274805,coordinates,https://www.openstreetmap.org/way/809918425
+14345,temple,মিঠাপুকুর কেন্দ্রিয় পূজা মন্দির,মিঠাপুকুর কেন্দ্রিয় পূজা মন্দির,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.569806,89.274112,coordinates,https://www.openstreetmap.org/node/5195442854
+14346,temple,শঠিবাড়ি কেন্দ্রিয় শসান মন্দির,শঠিবাড়ি কেন্দ্রিয় শসান মন্দির,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.535988,89.284178,coordinates,https://www.openstreetmap.org/way/536265250
+14347,temple,শঠিবাড়ি সর্বজনীন কেন্দ্রিয় দূর্গা মন্দির,শঠিবাড়ি সর্বজনীন কেন্দ্রিয় দূর্গা মন্দির,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.540321,89.283365,coordinates,https://www.openstreetmap.org/node/5195433386
+14348,tourist_attraction,Rangpur Zoo,,,,,,,25.755711,89.251912,coordinates,https://www.openstreetmap.org/way/180096424
+14349,tourist_attraction,Vinno Jogot,ভিন্ন জগৎ,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.828653,89.110401,coordinates,https://www.openstreetmap.org/way/442755504
+14350,tourist_attraction,টাউন হল,টাউন হল,রংপুরের জিরোপয়েন্টের কাছারি বাজার এলাকায় অবস্থিত,,,,,,,source,https://rangpur.gov.bd/pages/tourist-spot/টাউন-হল-8559db-69770077c4774958d7bd5739
+14351,tourist_attraction,ভিন্নজগত,ভিন্নজগত,রংপুর শহর থেকে প্রায় ১১ কিলোমিটার দূরে অবস্থিত,,,,,,,source,https://rangpur.gov.bd/pages/tourist-spot/ভিন্নজগত-121a91-69770076c4774958d7bd56cd
+14352,tourist_attraction,রংপুর কারমাইকেল কলেজ,রংপুর কারমাইকেল কলেজ,রংপুর শহরে অবস্থিত,,,,,,,source,https://rangpur.gov.bd/pages/tourist-spot/রংপুর-কারমাইকেল-কলেজ-ef04ee-69770077c4774958d7bd5746
+14353,tourist_attraction,রংপুর চিড়িয়াখানা,রংপুর চিড়িয়াখানা,রংপুর শহরতলীতে,,,,,,,source,https://rangpur.gov.bd/pages/tourist-spot/রংপুর-চিড়িয়াখানা-fccf00-69770077c4774958d7bd5743

@@ -1,0 +1,20 @@
+﻿source_id,category,name,bn_name,phone,email,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+348,airport,Ishwardi Airport,ঈশ্বরদী বিমানবন্দর,,apmishurdi@caab.gov.bd,,Lalpur,লালপুর,Iswardi,ঈশ্বরদী,24.155166,89.048362,coordinates,
+349,bus_terminal,"A. J. R parcel, A.J.R Transport agency, Dhaka - Natore Hwy, Natore",,,,,Natore Sadar,নাটোর সদর,,,24.411801,89.002003,coordinates,https://www.openstreetmap.org/node/10839407210
+350,bus_terminal,"Babu honda workshop, Natore Station Bypass Bus Stand, Rajshahi - Dhaka Hwy, Natore",,,,,Natore Sadar,নাটোর সদর,Tebaria,তেবাড়িয়া,24.405917,88.954864,coordinates,https://www.openstreetmap.org/node/10806861758
+351,bus_terminal,"Gajipur bill autogas station, Rajshahi - Dhaka Hwy, Natore",,,,,Natore Sadar,নাটোর সদর,Luxmipurkholabaria,লক্ষীপুর খোলাবাড়িয়া,24.381659,89.040819,coordinates,https://www.openstreetmap.org/node/10846105312
+352,bus_terminal,Kaliganj,কালিগঞ্জ,,,,Singra,সিংড়া,Chhatardighi,ছাতারদিঘী,24.644722,89.119689,coordinates,https://www.openstreetmap.org/node/5219720023
+353,bus_terminal,Natore New Bus Terminal,,,,,Natore Sadar,নাটোর সদর,Barahorispur,বড়হরিশপুর,24.410170,89.010309,coordinates,https://www.openstreetmap.org/way/401781404
+354,bus_terminal,Old Bus Terminal,,,,,Natore Sadar,নাটোর সদর,,,24.414486,88.997147,coordinates,https://www.openstreetmap.org/way/1490214924
+355,bus_terminal,"Singra Central Bus Terminal, Bogra - Natore Highway, Singra, Natore",,,,,Singra,সিংড়া,,,24.500239,89.144170,coordinates,https://www.openstreetmap.org/node/10901148213
+356,bus_terminal,গুরুদাসপুর বাস স্ট্যান্ড,গুরুদাসপুর বাস স্ট্যান্ড,,,,Gurudaspur,গুরুদাসপুর,,,24.367371,89.234312,coordinates,https://www.openstreetmap.org/node/5222046028
+357,other,"Kadim Chilan Hwy Bus Stop, Rajshahi - Pabna Hwy, Natore",,,,,Lalpur,লালপুর,Kadimchilan,কদিমচিলান,24.245198,89.097476,coordinates,https://www.openstreetmap.org/node/10880640136
+358,other,"Kaligonj Bus Stop, Rajshahi - Bogra Hwy, Singra, Natore",,,,"Singra, 6450",Singra,সিংড়া,,,24.500260,89.143851,coordinates,https://www.openstreetmap.org/way/560972934
+359,railway_station,Abdulpur Junction,আব্দুলপুর জংশন,,,,Lalpur,লালপুর,Chongdhupoil,চংধুপইল,24.259873,88.971789,coordinates,https://www.openstreetmap.org/node/1472122431
+360,railway_station,"Azim Nagar Railway Station, Gopalpur, Natore",,,,,Lalpur,লালপুর,,,24.206105,89.006322,coordinates,https://www.openstreetmap.org/node/10925899530
+361,railway_station,Basudebpur Station,,,,"Basudebpur, Natore, 6402",Naldanga,নলডাঙ্গা,Biprobelghoria,বিপ্রবেলঘড়িয়া,24.470117,88.962906,coordinates,https://www.openstreetmap.org/node/10025650490
+362,railway_station,"Birkutsa Railway Station, Durlabhpur, Natore",,,,,Naldanga,নলডাঙ্গা,Khajura,খাজুরা,24.559302,88.964359,coordinates,https://www.openstreetmap.org/node/10796542501
+363,railway_station,Ishwardi Bypass,ঈশ্বরদী বাইপাস,,,,Lalpur,লালপুর,Arjunpur,অর্জুনপুর বরমহাটী,24.155064,89.057497,coordinates,https://www.openstreetmap.org/node/2571409241
+364,railway_station,Madhnogor Railway Station,,,,,Naldanga,নলডাঙ্গা,Madhnagar,মাধনগর,24.535602,88.961935,coordinates,https://www.openstreetmap.org/node/10796613077
+365,railway_station,Majhgram Juncton,মাঝগ্রাম জংশন,,,,Lalpur,লালপুর,Duaria,দুয়ারিয়া,24.162717,89.094023,coordinates,https://www.openstreetmap.org/node/6018702589
+366,railway_station,Natore Railway Station,নাটোর রেলওয়ে স্টেশন,66923,,Natore,Natore Sadar,নাটোর সদর,,,24.410813,88.966590,coordinates,

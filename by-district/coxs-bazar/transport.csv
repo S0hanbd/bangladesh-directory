@@ -1,0 +1,20 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+216,land_port,Teknaf Land Port,টেকনাফ স্থলবন্দর,,,,,Teknaf,টেকনাফ,,,,,source,https://blpa.gov.bd/pages/office-contents/6922d89c933eb65569df920e
+217,airport,Cox's Bazar Airport,কক্সবাজার বিমানবন্দর,+880 2333346980,dcox@caab.gov.bd,,,Coxs Bazar Sadar,কক্সবাজার সদর,Khurushkhul,খুরুশকুল,21.456287,91.962920,coordinates,
+218,bus_terminal,Chakaria municipal bus terminal চকরিয়া পৌর বাস টার্মিনাল,Chakaria municipal bus terminal চকরিয়া পৌর বাস টার্মিনাল,,,,,Chakaria,চকরিয়া,,,21.755532,92.076404,coordinates,https://www.openstreetmap.org/way/529369775
+219,bus_terminal,Cox's Bazar Central Bus Terminal,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426990,92.003957,coordinates,https://www.openstreetmap.org/way/28953286
+220,ferry_ghat,Jetty 6,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.448154,91.972480,coordinates,https://www.openstreetmap.org/node/540053558
+221,ferry_ghat,Kastura Ghat (Ferry Terminal),,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.446207,91.973558,coordinates,https://www.openstreetmap.org/node/1801399269
+222,ferry_ghat,Keary Sindbad,,,,,,Teknaf,টেকনাফ,Hnila,হ্নীলা,20.920267,92.268466,coordinates,https://www.openstreetmap.org/node/477242841
+223,ferry_ghat,ShahPorir Dwip Ferry Terminal,,,,,,Teknaf,টেকনাফ,Subrang,সাবরাং,20.768396,92.336338,coordinates,https://www.openstreetmap.org/node/368385475
+224,ferry_ghat,Waiting Room,,,,,,Kutubdia,কুতুবদিয়া,Uttar Dhurung,উত্তর ধুরুং,21.886001,91.894384,coordinates,https://www.openstreetmap.org/node/7396531987
+225,other,BRTC Cox's Bazar Bus Depot,বিআরটিসি কক্সবাজার বাস ডিপো,,,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+226,railway_station,Chakaria,চকরিয়া,,,,,Chakaria,চকরিয়া,Saharbil,শাহারবিল,21.755980,92.042780,coordinates,https://www.openstreetmap.org/node/14480680297
+227,railway_station,Cox's Bazar Railway Station,কক্সবাজার রেলওয়ে স্টেশন,,,https://eticket.railway.gov.bd/,"Chittagong, 4700",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.429361,92.015037,coordinates,https://www.openstreetmap.org/node/11393830116
+228,railway_station,Dulahazara,ডুলহাজারা,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.674810,92.073320,coordinates,https://www.openstreetmap.org/node/14480680296
+229,railway_station,Harbang,হারবাং,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.850140,92.047830,coordinates,https://www.openstreetmap.org/node/14480680299
+230,railway_station,Islamabad,ইসলামাবাদ,,,,,Eidgaon,ঈদগাঁও,Islamabad,ইসলামাবাদ,21.563420,92.053580,coordinates,https://www.openstreetmap.org/node/14480680295
+231,railway_station,Ramu,রামু,,,,,Ramu,রামু,Fotekharkul,ফতেখাঁরকুল,21.422190,92.095250,coordinates,https://www.openstreetmap.org/node/14480680294
+232,river_port,Cox's Bazar (Kasturaghat) River Port,কক্সবাজার (কস্তুরাঘাট) নদী বন্দর,,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+233,river_port,Teknaf River Port,টেকনাফ নদী বন্দর,,,,,Teknaf,টেকনাফ,,,,,text,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+234,sea_port,Matarbari Deep Sea Port,মাতারবাড়ি গভীর সমুদ্র বন্দর,,,,,Maheshkhali,মহেশখালী,Dhalghata,ধলঘাটা,21.703747,91.888482,coordinates,https://www.openstreetmap.org/way/931940947

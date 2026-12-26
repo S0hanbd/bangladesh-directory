@@ -1,0 +1,29 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+618,bus_terminal,Bus station (to Khulna),,Pirojpur Sadar,পিরোজপুর সদর,,,22.570698,89.971601,coordinates,https://www.openstreetmap.org/node/6833670085
+619,bus_terminal,Kawkhali Bus Stand,কাউখালী বাসস্ট্যান্ড,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.620969,90.063822,coordinates,https://www.openstreetmap.org/node/2873924324
+620,bus_terminal,Mathbaria Bus Stand,মঠবাড়িয়া বাস স্ট্যান্ড,Mathbaria,মঠবাড়ীয়া,Mathbaria,মঠবাড়িয়া,22.292902,89.955257,coordinates,https://www.openstreetmap.org/node/3382226995
+621,bus_terminal,Parerhat Bus Stand,পাড়েরহাট বাসস্ট্যান্ড,Indurkani,ইন্দুরকানী,Parerhat,পাড়েরহাট,22.514291,89.993923,coordinates,https://www.openstreetmap.org/node/3495873506
+622,bus_terminal,Pirojpur Bus Terminal,,Pirojpur Sadar,পিরোজপুর সদর,,,22.570566,89.978684,coordinates,https://www.openstreetmap.org/node/5024147283
+623,bus_terminal,স্বরূপকাঠী বাস স্টেশন,স্বরূপকাঠী বাস স্টেশন,Nesarabad (Swarupkathi),নেছারাবাদ,,,22.749920,90.098259,coordinates,https://www.openstreetmap.org/node/7274044851
+624,ferry_ghat,Amrajuri Ferry Terminal,আআমরাজুরী ফেরীঘাট,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.642994,90.074755,coordinates,https://www.openstreetmap.org/node/2864591219
+625,ferry_ghat,Bekutia Ferry Ghat,বেকুটিয়া ফেরীঘাট,Kawkhali,কাউখালী,Chirapara,চিরাপাড়া,22.575113,90.033552,coordinates,https://www.openstreetmap.org/node/2392704716
+626,ferry_ghat,Bhandaria Launch Terminal,ভাণ্ডারিয়া লঞ্চঘাট,Bhandaria,ভান্ডারিয়া,Vandaria Sadar,ভান্ডারিয়া সদর,22.489879,90.061229,coordinates,https://www.openstreetmap.org/node/3379469079
+627,ferry_ghat,Chorkhali Ferry Terminal,চরখালী ফেরীঘাট,Bhandaria,ভান্ডারিয়া,Nodmulla,নদমূলা শিয়ালকাঠী,22.492242,89.992050,coordinates,https://www.openstreetmap.org/node/2392727183
+628,ferry_ghat,Chorkhali Lauch Terminal,চরখালী লঞ্চঘাট,Bhandaria,ভান্ডারিয়া,Nodmulla,নদমূলা শিয়ালকাঠী,22.490638,89.999799,coordinates,https://www.openstreetmap.org/node/3383693429
+629,ferry_ghat,Hularhat Launch Terminal,হুলারহাট লঞ্চ ঘাট,Pirojpur Sadar,পিরোজপুর সদর,Shariktola,শরিকতলা,22.599663,90.014538,coordinates,https://www.openstreetmap.org/node/3290102201
+630,ferry_ghat,Hularhat Steemer Terminal,হুলারহাট ষ্টীমার ঘাট,Pirojpur Sadar,পিরোজপুর সদর,Shariktola,শরিকতলা,22.599012,90.014897,coordinates,https://www.openstreetmap.org/node/3290102200
+631,ferry_ghat,Indurhat Launch Terminal,ইন্দেরহাট লঞ্চ ঘাট,Nesarabad (Swarupkathi),নেছারাবাদ,Sohagdal,সোহাগদল,22.747053,90.090112,coordinates,https://www.openstreetmap.org/node/3371395219
+632,ferry_ghat,Kaukhali Launch Ghat,কাউখালী ষ্টীমারঘাট,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.631508,90.058824,coordinates,https://www.openstreetmap.org/node/2867740471
+633,ferry_ghat,Kawkhali Launch Terminal,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.631944,90.059191,coordinates,https://www.openstreetmap.org/node/2867740470
+634,ferry_ghat,Nanduhar Boat Terminal,নান্দুহার লঞ্চ ঘাট,Nesarabad (Swarupkathi),নেছারাবাদ,Sutiakathi,সুটিয়াকাঠী,22.771211,90.104678,coordinates,https://www.openstreetmap.org/node/3384057563
+635,ferry_ghat,Pirojpur Old Ferry Ghatt,,Pirojpur Sadar,পিরোজপুর সদর,,,22.579643,89.962859,coordinates,https://www.openstreetmap.org/node/5738165990
+636,ferry_ghat,Rajbari Lounch Terminal,,Nesarabad (Swarupkathi),নেছারাবাদ,Guarekha,গুয়ারেখা,22.684088,90.067413,coordinates,https://www.openstreetmap.org/way/543850084
+637,ferry_ghat,Sonakur Kheya Ghat,সোনাকুর খেয়াঘাট,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.632526,90.053320,coordinates,https://www.openstreetmap.org/node/2869610545
+638,ferry_ghat,Swarupkati Launch Terminal,স্বরূপকাঠী লঞ্চ ঘাট,Nesarabad (Swarupkathi),নেছারাবাদ,,,22.750213,90.097231,coordinates,https://www.openstreetmap.org/node/3384077388
+639,ferry_ghat,Swarupkati Old launch Terminal,স্বরূপকাঠী পুরাতন লঞ্চঘাট,Nesarabad (Swarupkathi),নেছারাবাদ,,,22.747748,90.095869,coordinates,https://www.openstreetmap.org/node/3063104223
+640,ferry_ghat,Togra Ferry Terminal,টগরা ফেরীঘাট,Indurkani,ইন্দুরকানী,Parerhat,পাড়েরহাট,22.498637,89.981220,coordinates,https://www.openstreetmap.org/node/8506513017
+641,ferry_ghat,Tushkhali Launch Terminal,তুষখালী লঞ্চঘাট,Mathbaria,মঠবাড়ীয়া,Tuskhali,তুষখালী,22.363333,89.935139,coordinates,https://www.openstreetmap.org/node/3383693282
+642,ferry_ghat,Uttar Bazaar Kheyaghat,উত্তর বাজার খেয়াঘাট,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.628940,90.057554,coordinates,https://www.openstreetmap.org/node/2869610530
+643,ferry_ghat,কাউখালী ফেরী ঘাট,কাউখালী ফেরী ঘাট,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.631159,90.058547,coordinates,https://www.openstreetmap.org/node/12100986064
+644,ferry_ghat,বেকুটিয়া ফেরিঘাট রোড,বেকুটিয়া ফেরিঘাট রোড,Pirojpur Sadar,পিরোজপুর সদর,Shariktola,শরিকতলা,22.584487,90.026122,coordinates,https://www.openstreetmap.org/node/2430266633
+645,ferry_ghat,সোনাকুর ফেরী ঘাট,সোনাকুর ফেরী ঘাট,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.634438,90.054892,coordinates,https://www.openstreetmap.org/node/12100986065

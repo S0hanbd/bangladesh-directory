@@ -1,0 +1,13 @@
+﻿source_id,category,name,bn_name,phone,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+376,land_port,Sonamasjid Land Port,সোনা মসজিদ স্থলবন্দর,,Shibganj,শিবগঞ্জ,Shahabajpur,শাহাবাজপুর,24.842087,88.146030,coordinates,
+377,bus_terminal,Chapai Nawabganj Bus Station,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,24.588396,88.285835,coordinates,https://www.openstreetmap.org/way/528308973
+378,bus_terminal,Chapai Nawabganj Pouro Truck Terminal Parking,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,24.569785,88.303920,coordinates,https://www.openstreetmap.org/way/528304945
+379,bus_terminal,Dhaka Bus Station,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,24.599035,88.277826,coordinates,https://www.openstreetmap.org/way/528319082
+380,bus_terminal,Gatelock Bus Terminal-2,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,24.591504,88.282288,coordinates,https://www.openstreetmap.org/way/528312077
+381,bus_terminal,Nawabganj Truck Station,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,24.598942,88.278270,coordinates,https://www.openstreetmap.org/way/528318636
+382,bus_terminal,"Ranihati Bus Stand, Nawabganj - Shibganj Rd, Moharajpur",,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Ranihati,রানীহাটি,24.610041,88.214586,coordinates,https://www.openstreetmap.org/way/1149586676
+383,bus_terminal,Truck terminal,,,Shibganj,শিবগঞ্জ,Shahabajpur,শাহাবাজপুর,24.800477,88.143213,coordinates,https://www.openstreetmap.org/way/529347408
+384,railway_station,Amnura Bypass,আমনুরা বাইপাস,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Jhilim,ঝিলিম,24.615130,88.395512,coordinates,https://www.openstreetmap.org/node/6307971044
+385,railway_station,Amnura Junction,আমনুরা জংশন,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Jhilim,ঝিলিম,24.627282,88.398806,coordinates,https://www.openstreetmap.org/node/1131722598
+386,railway_station,Chapai Nababganj,চাঁপাইনবাবগঞ্জ,55205,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,24.598890,88.280407,coordinates,
+387,railway_station,Rohanpur Railway Station,রহনপুর রেলওয়ে ষ্টেশন,74013,Gomastapur,গোমস্তাপুর,,,24.820454,88.319461,coordinates,

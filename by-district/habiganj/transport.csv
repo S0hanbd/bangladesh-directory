@@ -1,0 +1,19 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+758,land_port,Balla Land Port,বাল্লা স্থলবন্দর,,,Chunarughat,চুনারুঘাট,,,,,source,https://blpa.gov.bd/pages/office-contents/6922d89b933eb65569df9197
+759,bus_terminal,Baksair Bus Stand,,,,Madhabpur,মাধবপুর,Andiura,আন্দিউড়া,24.122798,91.315234,coordinates,https://www.openstreetmap.org/node/5172414441
+760,bus_terminal,Habiganj Main Bus Station,হবিগঞ্জ প্রধান বাস স্ট্যান্ড,,,Habiganj Sadar,হবিগঞ্জ সদর,Gopaya,গোপায়া,24.368064,91.411303,coordinates,https://www.openstreetmap.org/way/430724522
+761,bus_terminal,Madhabpur Bus Stand,,,,Madhabpur,মাধবপুর,,,24.096183,91.290285,coordinates,https://www.openstreetmap.org/node/5172559577
+762,bus_terminal,Notun Bridge Point,,,,Chunarughat,চুনারুঘাট,Ubahata,উবাহাটা,24.267327,91.477063,coordinates,https://www.openstreetmap.org/node/7092859780
+763,bus_terminal,Ratanpur Bus Stand,,,,Madhabpur,মাধবপুর,Noapara,নোয়াপাড়া,24.198364,91.351157,coordinates,https://www.openstreetmap.org/node/5172392814
+764,ferry_ghat,Baniachang Ferry Terminal,,,,Baniachong,বানিয়াচং,Baniachong North East,বানিয়াচং উত্তর পূর্ব,24.536500,91.354296,coordinates,https://www.openstreetmap.org/node/6656728332
+765,other,Aushkandi Bus Stop,,,"Dhaka-Sylhet Highway, Habiganj",Nabiganj,নবীগঞ্জ,Aushkandi,আউশকান্দি,24.591410,91.601743,coordinates,https://www.openstreetmap.org/node/5168627800
+766,other,Rustom Pur Toll Plaza Bus Stop,,,,Nabiganj,নবীগঞ্জ,Debparra,দেবপাড়া,24.572538,91.602652,coordinates,https://www.openstreetmap.org/node/5168635276
+767,other,Sayastaganja Old Market bus stop,শায়স্তাগঞ্জ পুরান বাজার বাস স্টপ,,,Chunarughat,চুনারুঘাট,Ubahata,উবাহাটা,24.272680,91.472989,coordinates,https://www.openstreetmap.org/node/7092859781
+768,other,Shaistaganj Hwy Bus Stop,,,,Chunarughat,চুনারুঘাট,Ubahata,উবাহাটা,24.267273,91.475922,coordinates,https://www.openstreetmap.org/node/5170968276
+769,railway_station,Balla,বাল্লা,,,Chunarughat,চুনারুঘাট,Gazipur,গাজীপুর,24.084813,91.593387,coordinates,https://www.openstreetmap.org/node/1472729172
+770,railway_station,Harashpur,হরষপুর,,,Madhabpur,মাধবপুর,Dharmaghar,ধর্মঘর,24.017093,91.310613,coordinates,https://www.openstreetmap.org/node/399602849
+771,railway_station,Mantala,মনতলা,,,Madhabpur,মাধবপুর,Bahara,বহরা,24.069397,91.345048,coordinates,https://www.openstreetmap.org/node/399602847
+772,railway_station,Noapara Train Station,নোয়াপাড়া,,,Madhabpur,মাধবপুর,Noapara,নোয়াপাড়া,24.180762,91.356710,coordinates,https://www.openstreetmap.org/node/5876122517
+773,railway_station,Rathnapur,রথনাপুর,,,Chunarughat,চুনারুঘাট,Ubahata,উবাহাটা,24.276422,91.485599,coordinates,https://www.openstreetmap.org/node/399602811
+774,railway_station,Shahaji Bazar,শাহজি বাজার,,,Chunarughat,চুনারুঘাট,Shankhala,শানখলা,24.253205,91.382114,coordinates,https://www.openstreetmap.org/node/2571998660
+775,railway_station,Shaistaganj Junction,শায়েস্তাগঞ্জ জংশন,56646,,Shayestaganj,শায়েস্তাগঞ্জ,,,24.278345,91.449872,coordinates,

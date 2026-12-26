@@ -1,0 +1,234 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+5432,digital_centre,Fulki Union Digital Centre,ফুলকি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Basail,বাসাইল,Fulki,ফুলকি,,,source,https://fulkiup.tangail.gov.bd/
+5433,digital_centre,Habla Union Digital Centre,হাবলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Basail,বাসাইল,Habla,হাবলা,,,source,https://hablaup.tangail.gov.bd/
+5434,digital_centre,Kanchanpur Union Digital Centre,কাঞ্চনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Basail,বাসাইল,Kanchanpur,কাঞ্চনপুর,,,source,https://kanchanpurup.tangail.gov.bd/
+5435,digital_centre,Kashil Union Digital Centre,কাশিল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Basail,বাসাইল,Kashil,কাশিল,,,source,https://kashilup.tangail.gov.bd/
+5436,digital_centre,Kauljani Union Digital Centre,কাউলজানী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Basail,বাসাইল,Kauljani,কাউলজানী,,,source,https://kauljaniup.tangail.gov.bd/
+5437,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.basail.tangail.gov.bd/,,Basail,বাসাইল,,,,,source,https://pbs.basail.tangail.gov.bd/
+5438,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বাসাইল","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বাসাইল",01769-401925,,https://pbs.tangail.gov.bd/,,Basail,বাসাইল,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5439,post_office,Basail Post Office,,,,,Basail.Tangail,Basail,বাসাইল,Basail,বাসাইল,24.232175,90.050643,coordinates,https://www.openstreetmap.org/node/7457587486
+5440,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.basail.tangail.gov.bd/,,Basail,বাসাইল,,,,,source,https://post.basail.tangail.gov.bd/
+5441,water_office,জনস্বাস্হ্য প্রকৌশল অধিদপ্তর,জনস্বাস্হ্য প্রকৌশল অধিদপ্তর,,,https://dphe.basail.tangail.gov.bd/,,Basail,বাসাইল,,,,,source,https://dphe.basail.tangail.gov.bd/
+5442,digital_centre,Aloa Union Digital Centre,আলোয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhuanpur,ভুয়াপুর,Aloa,আলোয়া,,,source,https://aloaup.tangail.gov.bd/
+5443,digital_centre,Arjuna Union Digital Centre,অর্জুনা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhuanpur,ভুয়াপুর,Arjuna,অর্জুনা,,,source,https://arjunaup.tangail.gov.bd/
+5444,digital_centre,Falda Union Digital Centre,ফলদা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhuanpur,ভুয়াপুর,Falda,ফলদা,,,source,https://faldaup.tangail.gov.bd/
+5445,digital_centre,Gabshara Union Digital Centre,গাবসারা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhuanpur,ভুয়াপুর,Gabshara,গাবসারা,,,source,https://gabsharaup.tangail.gov.bd/
+5446,digital_centre,Gobindashi Union Digital Centre,গোবিন্দাসী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,,,source,https://gobindashiup.tangail.gov.bd/
+5447,digital_centre,Nikrail Union Digital Centre,নিকরাইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,,,source,https://nikrailup.tangail.gov.bd/
+5448,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.bhuapur.tangail.gov.bd/,,Bhuanpur,ভুয়াপুর,,,,,source,https://pbs.bhuapur.tangail.gov.bd/
+5449,post_office,Bhuapur,,,,,,Bhuanpur,ভুয়াপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5450,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.bhuapur.tangail.gov.bd/,,Bhuanpur,ভুয়াপুর,,,,,source,https://dphe.bhuapur.tangail.gov.bd/
+5451,digital_centre,Atia Union Digital Centre,আটিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,,,source,https://atiaup.tangail.gov.bd/
+5452,digital_centre,Deuli Union Digital Centre,দেউলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Delduar,দেলদুয়ার,Deuli,দেউলী,,,source,https://deuliup.tangail.gov.bd/
+5453,digital_centre,Dubail Union Digital Centre,ডুবাইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,,,source,https://dubailup.tangail.gov.bd/
+5454,digital_centre,Elasin Union Digital Centre,এলাসিন ইউনিয়ন ডিজিটাল সেন্টার,,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,,,source,https://elasinup.tangail.gov.bd/
+5455,digital_centre,Fazilhati Union Digital Centre,ফাজিলহাটি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Delduar,দেলদুয়ার,Fazilhati,ফাজিলহাটি,,,source,https://fazilhatiup.tangail.gov.bd/
+5456,digital_centre,Lauhati Union Digital Centre,লাউহাটি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Delduar,দেলদুয়ার,Lauhati,লাউহাটি,,,source,https://lauhatiup.tangail.gov.bd/
+5457,digital_centre,Patharail Union Digital Centre,পাথরাইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Delduar,দেলদুয়ার,Patharail,পাথরাইল,,,source,https://patharailup.tangail.gov.bd/
+5458,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.delduar.tangail.gov.bd/,,Delduar,দেলদুয়ার,,,,,source,https://pbs.delduar.tangail.gov.bd/
+5459,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, দেলদুয়ার","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, দেলদুয়ার",01769-401918,,https://pbs.tangail.gov.bd/,,Delduar,দেলদুয়ার,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5460,post_office,Delduar,,,,,,Delduar,দেলদুয়ার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5461,post_office,Elasin,,,,,,Delduar,দেলদুয়ার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5462,post_office,Hinga Nagar,,,,,,Delduar,দেলদুয়ার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5463,post_office,Jangalia,,,,,,Delduar,দেলদুয়ার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5464,post_office,Lowhati,,,,,,Delduar,দেলদুয়ার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5465,post_office,Patharail,,,,,,Delduar,দেলদুয়ার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5466,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.delduar.tangail.gov.bd/,,Delduar,দেলদুয়ার,,,,,source,https://post.delduar.tangail.gov.bd/
+5467,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.delduar.tangail.gov.bd/,,Delduar,দেলদুয়ার,,,,,source,https://dphe.delduar.tangail.gov.bd/
+5468,digital_centre,Anehola Union Digital Centre,আনেহলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,,,source,https://aneholaup.tangail.gov.bd/
+5469,digital_centre,Deopara Union Digital Centre,দেওপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Deopara,দেওপাড়া,,,source,https://deoparaup.tangail.gov.bd/
+5470,digital_centre,Deulabari Union Digital Centre,দেউলাবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,,,source,https://deulabariup.tangail.gov.bd/
+5471,digital_centre,Dhalapara Union Digital Centre,ধলাপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Dhalapara,ধলাপাড়া,,,source,https://dhalaparaup.tangail.gov.bd/
+5472,digital_centre,Digar Union Digital Centre,দিগড় ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,,,source,https://digarup.tangail.gov.bd/
+5473,digital_centre,Dighalkandia Union Digital Centre,দিঘলকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Dighalkandia,দিঘলকান্দি,,,source,https://dighalkandiaup.tangail.gov.bd/
+5474,digital_centre,Ghatail Union Digital Centre,ঘাটাইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Ghatail,ঘাটাইল,,,source,https://ghatailup.tangail.gov.bd/
+5475,digital_centre,Jamuria Union Digital Centre,জামুরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,,,source,https://jamuriaup.tangail.gov.bd/
+5476,digital_centre,Lokerpara Union Digital Centre,লোকেরপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Lokerpara,লোকেরপাড়া,,,source,https://lokerparaup.tangail.gov.bd/
+5477,digital_centre,Rasulpur Union Digital Centre,রসুলপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Ghatail,ঘাটাইল,Rasulpur,রসুলপুর,,,source,https://rasulpurup.tangail.gov.bd/
+5478,electricity_office,বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড,বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড,,,https://pdb.ghatail.tangail.gov.bd/,,Ghatail,ঘাটাইল,,,,,source,https://pdb.ghatail.tangail.gov.bd/
+5479,post_office,D. Pakutia,,,,,,Ghatail,ঘাটাইল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5480,post_office,Dhalapara,,,,,,Ghatail,ঘাটাইল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5481,post_office,Ghatial,,,,,,Ghatail,ঘাটাইল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5482,post_office,Lohani,,,,,,Ghatail,ঘাটাইল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5483,post_office,Zahidganj,,,,,,Ghatail,ঘাটাইল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5484,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.ghatail.tangail.gov.bd/,,Ghatail,ঘাটাইল,,,,,source,https://post.ghatail.tangail.gov.bd/
+5485,water_office,উপজেলা জনস্বাস্থ্য ও প্রকৌশলী,উপজেলা জনস্বাস্থ্য ও প্রকৌশলী,,sae.tan.gha@dphe.gov,https://dphe.ghatail.tangail.gov.bd/,,Ghatail,ঘাটাইল,,,,,source,https://dphe.ghatail.tangail.gov.bd/pages/static-pages/6995de9935ce18e1c07af1c8
+5486,digital_centre,Alamnagor Union Digital Centre,আলমনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gopalpur,গোপালপুর,Alamnagor,আলমনগর,,,source,https://alamnagorup.tangail.gov.bd/
+5487,digital_centre,Dhopakandi Union Digital Centre,ধোপাকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gopalpur,গোপালপুর,Dhopakandi,ধোপাকান্দি,,,source,https://dhopakandiup.tangail.gov.bd/
+5488,digital_centre,Hadera Union Digital Centre,হাদিরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gopalpur,গোপালপুর,Hadera,হাদিরা,,,source,https://haderaup.tangail.gov.bd/
+5489,digital_centre,Hemnagor Union Digital Centre,হেমনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gopalpur,গোপালপুর,Hemnagor,হেমনগর,,,source,https://hemnagorup.tangail.gov.bd/
+5490,digital_centre,Jhawail Union Digital Centre,ঝাওয়াইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gopalpur,গোপালপুর,Jhawail,ঝাওয়াইল,,,source,https://jhawailup.tangail.gov.bd/
+5491,digital_centre,Mirzapur Union Digital Centre,মির্জাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gopalpur,গোপালপুর,Mirzapur,মির্জাপুর,,,source,https://mirzapurup.tangail.gov.bd/
+5492,digital_centre,Nagdashimla Union Digital Centre,নগদাশিমলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gopalpur,গোপালপুর,Nagdashimla,নগদাশিমলা,,,source,https://nagdashimlaup.tangail.gov.bd/
+5493,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,02997757630,dgm.gopa@gmail.com,https://pbs.gopalpur.tangail.gov.bd/,,Gopalpur,গোপালপুর,,,,,source,https://pbs.gopalpur.tangail.gov.bd/pages/static-pages/6995bee835ce18e1c079fc9d
+5494,post_office,Gopalpur,,,,,,Gopalpur,গোপালপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5495,post_office,Hemnagar,,,,,,Gopalpur,গোপালপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5496,post_office,Jhowail,,,,,,Gopalpur,গোপালপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5497,digital_centre,Alokdia Union Digital Centre,আলোকদিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madhupur,মধুপুর,Alokdia,আলোকদিয়া,,,source,https://alokdiaup.tangail.gov.bd/
+5498,digital_centre,Aronkhola Union Digital Centre,অরণখোলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,,,source,https://aronkholaup.tangail.gov.bd/
+5499,digital_centre,Aushnara Union Digital Centre,আউশনারা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madhupur,মধুপুর,Aushnara,আউশনারা,,,source,https://aushnaraup.tangail.gov.bd/
+5500,digital_centre,Golabari Union Digital Centre,গোলাবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,,,source,https://golabariup.tangail.gov.bd/
+5501,digital_centre,Mirjabari Union Digital Centre,মির্জাবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madhupur,মধুপুর,Mirjabari,মির্জাবাড়ী,,,source,https://mirjabariup.tangail.gov.bd/
+5502,digital_centre,Sholakuri Union Digital Centre,শোলাকুড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madhupur,মধুপুর,Sholakuri,শোলাকুড়ি,,,source,https://sholakuriup.tangail.gov.bd/
+5503,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.madhupur.tangail.gov.bd/,,Madhupur,মধুপুর,,,,,source,https://pbs.madhupur.tangail.gov.bd/
+5504,post_office,Dhobari,,,,,,Madhupur,মধুপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5505,post_office,Madhupur Post office,,,,,,Madhupur,মধুপুর,,,24.605678,90.026851,coordinates,https://www.openstreetmap.org/way/1464204983
+5506,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.madhupur.tangail.gov.bd/,,Madhupur,মধুপুর,,,,,source,https://post.madhupur.tangail.gov.bd/
+5507,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.madhupur.tangail.gov.bd/,,Madhupur,মধুপুর,,,,,source,https://dphe.madhupur.tangail.gov.bd/
+5508,digital_centre,Ajgana Union Digital Centre,আজগানা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Ajgana,আজগানা,,,source,https://ajganaup.tangail.gov.bd/
+5509,digital_centre,Anaitara Union Digital Centre,আনাইতারা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Anaitara,আনাইতারা,,,source,https://anaitaraup.tangail.gov.bd/
+5510,digital_centre,Bahuria Union Digital Centre,বহুরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Bahuria,বহুরিয়া,,,source,https://bahuriaup.tangail.gov.bd/
+5511,digital_centre,Banail Union Digital Centre,বানাইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Banail,বানাইল,,,source,https://banailup.tangail.gov.bd/
+5512,digital_centre,Baora Union Digital Centre,ভাওড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Baora,ভাওড়া,,,source,https://baoraup.tangail.gov.bd/
+5513,digital_centre,Bastail Union Digital Centre,বাঁশতৈল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Bastail,বাঁশতৈল,,,source,https://bastailup.tangail.gov.bd/
+5514,digital_centre,Fatepur Union Digital Centre,ফতেপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Fatepur,ফতেপুর,,,source,https://fatepurup.tangail.gov.bd/
+5515,digital_centre,Gorai Union Digital Centre,গোড়াই ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,,,source,https://goraiup.tangail.gov.bd/
+5516,digital_centre,Jamurki Union Digital Centre,জামুর্কী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,,,source,https://jamurkiup.tangail.gov.bd/
+5517,digital_centre,Latifpur Union Digital Centre,লতিফপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,,,source,https://latifpurup.tangail.gov.bd/
+5518,digital_centre,Mahera Union Digital Centre,মহেড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Mahera,মহেড়া,,,source,https://maheraup.tangail.gov.bd/
+5519,digital_centre,Tarafpur Union Digital Centre,তরফপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Tarafpur,তরফপুর,,,source,https://tarafpurup.tangail.gov.bd/
+5520,digital_centre,Warshi Union Digital Centre,ওয়ার্শী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mirzapur,মির্জাপুর,Warshi,ওয়ার্শী,,,source,https://warshiup.tangail.gov.bd/
+5521,electricity_office,"উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস, মির্জাপুর, টাঙ্গাইল","উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস, মির্জাপুর, টাঙ্গাইল",,,https://pbs.mirzapur.tangail.gov.bd/,,Mirzapur,মির্জাপুর,,,,,source,https://pbs.mirzapur.tangail.gov.bd/
+5522,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, মির্জাপুর","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, মির্জাপুর",01769-401909,,https://pbs.tangail.gov.bd/,,Mirzapur,মির্জাপুর,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5523,post_office,Gorai,,,,,,Mirzapur,মির্জাপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5524,post_office,Jarmuki,,,,,,Mirzapur,মির্জাপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5525,post_office,M.C. College,,,,,,Mirzapur,মির্জাপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5526,post_office,Mirzapur,,,,,,Mirzapur,মির্জাপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5527,post_office,Mohera,,,,,,Mirzapur,মির্জাপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5528,post_office,Warri paikpara,,,,,,Mirzapur,মির্জাপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5529,post_office,"উপজেলা পোস্ট অফিস, মির্জাপুর, টাঙ্গাইল","উপজেলা পোস্ট অফিস, মির্জাপুর, টাঙ্গাইল",,,https://post.mirzapur.tangail.gov.bd/,,Mirzapur,মির্জাপুর,,,,,source,https://post.mirzapur.tangail.gov.bd/
+5530,water_office,"উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস, মির্জাপুর, টাঙ্গাইল","উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস, মির্জাপুর, টাঙ্গাইল",,,https://dphe.mirzapur.tangail.gov.bd/,,Mirzapur,মির্জাপুর,,,,,source,https://dphe.mirzapur.tangail.gov.bd/
+5531,digital_centre,Bekrah Atgram Union Digital Centre,বেকরা আটগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,,,source,https://bekrahatgramup.tangail.gov.bd/
+5532,digital_centre,Bhadra Union Digital Centre,ভাদ্রা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,,,source,https://bhadraup.tangail.gov.bd/
+5533,digital_centre,Bharra Union Digital Centre,ভারড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Bharra,ভারড়া,,,source,https://bharraup.tangail.gov.bd/
+5534,digital_centre,Dhuburia Union Digital Centre,ধুবড়িয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,,,source,https://dhuburiaup.tangail.gov.bd/
+5535,digital_centre,Doptior Union Digital Centre,দপ্তিয়র ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Doptior,দপ্তিয়র,,,source,https://doptiorup.tangail.gov.bd/
+5536,digital_centre,Goyhata Union Digital Centre,গয়হাটা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Goyhata,গয়হাটা,,,source,https://goyhataup.tangail.gov.bd/
+5537,digital_centre,Mamudnagor Union Digital Centre,মামুদনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Mamudnagor,মামুদনগর,,,source,https://mamudnagorup.tangail.gov.bd/
+5538,digital_centre,Mokna Union Digital Centre,মোকনা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Mokna,মোকনা,,,source,https://moknaup.tangail.gov.bd/
+5539,digital_centre,Nagorpur Union Digital Centre,নাগরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,,,source,https://nagorpurup.tangail.gov.bd/
+5540,digital_centre,Pakutia Union Digital Centre,পাকুটিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Pakutia,পাকুটিয়া,,,source,https://pakutiaup.tangail.gov.bd/
+5541,digital_centre,Sahabathpur Union Digital Centre,সহবতপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,,,source,https://sahabathpurup.tangail.gov.bd/
+5542,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, নাগরপুর","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, নাগরপুর",01769-401919,,https://pbs.tangail.gov.bd/,,Nagarpur,নাগরপুর,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5543,post_office,Dhuburia,,,,,,Nagarpur,নাগরপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5544,post_office,Kashkawlia,,,,,,Nagarpur,নাগরপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5545,post_office,Nagarpur,,,,,,Nagarpur,নাগরপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5546,post_office,Salimabad,,,,,,Nagarpur,নাগরপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5547,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.nagarpur.tangail.gov.bd/,,Nagarpur,নাগরপুর,,,,,source,https://post.nagarpur.tangail.gov.bd/
+5548,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,,,https://dphe.nagarpur.tangail.gov.bd/,,Nagarpur,নাগরপুর,,,,,source,https://dphe.nagarpur.tangail.gov.bd/
+5549,digital_centre,Baharatoil Union Digital Centre,বহেড়াতৈল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sakhipur,সখিপুর,Baharatoil,বহেড়াতৈল,,,source,https://baharatoilup.tangail.gov.bd/
+5550,digital_centre,Dariapur Union Digital Centre,দরিয়াপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sakhipur,সখিপুর,Dariapur,দরিয়াপুর,,,source,https://dariapurup.tangail.gov.bd/
+5551,digital_centre,Gajaria Union Digital Centre,গজারিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sakhipur,সখিপুর,Gajaria,গজারিয়া,,,source,https://gajariaup.tangail.gov.bd/
+5552,digital_centre,Hatibandha Union Digital Centre,হাতীবান্ধা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sakhipur,সখিপুর,Hatibandha,হাতীবান্ধা,,,source,https://hatibandhaup.tangail.gov.bd/
+5553,digital_centre,Jaduppur Union Digital Centre,যাদবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sakhipur,সখিপুর,Jaduppur,যাদবপুর,,,source,https://jaduppurup.tangail.gov.bd/
+5554,digital_centre,Kakrajan Union Digital Centre,কাকড়াজান ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sakhipur,সখিপুর,Kakrajan,কাকড়াজান,,,source,https://kakrajanup.tangail.gov.bd/
+5555,digital_centre,Kalia Union Digital Centre,কালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sakhipur,সখিপুর,Kalia,কালিয়া,,,source,https://kaliaup.tangail.gov.bd/
+5556,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, সখিপুর","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, সখিপুর",01769-401917,,https://pbs.tangail.gov.bd/,,Sakhipur,সখিপুর,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5557,post_office,Kochua,,,,,,Sakhipur,সখিপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5558,post_office,Sakhipur,,,,,,Sakhipur,সখিপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5559,digital_centre,Baghil Union Digital Centre,বাঘিল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Baghil,বাঘিল,,,source,https://baghilup.tangail.gov.bd/
+5560,digital_centre,Dyenna Union Digital Centre,দাইন্যা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Dyenna,দাইন্যা,,,source,https://dyennaup.tangail.gov.bd/
+5561,digital_centre,Gala Union Digital Centre,গালা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,,,source,https://galaup.tangail.gov.bd/
+5562,digital_centre,Gharinda Union Digital Centre,ঘারিন্দা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,,,source,https://gharindaup.tangail.gov.bd/
+5563,digital_centre,Hugra Union Digital Centre,হুগড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Hugra,হুগড়া,,,source,https://hugraup.tangail.gov.bd/
+5564,digital_centre,Kakua Union Digital Centre,কাকুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Kakua,কাকুয়া,,,source,https://kakuaup.tangail.gov.bd/
+5565,digital_centre,Karatia Union Digital Centre,করটিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,,,source,https://karatiaup.tangail.gov.bd/
+5566,digital_centre,Katuli Union Digital Centre,কাতুলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Katuli,কাতুলী,,,source,https://katuliup.tangail.gov.bd/
+5567,digital_centre,Mahamudnagar Union Digital Centre,মাহমুদনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Mahamudnagar,মাহমুদনগর,,,source,https://mahamudnagarup.tangail.gov.bd/
+5568,digital_centre,Mogra Union Digital Centre,মগড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Mogra,মগড়া,,,source,https://mograup.tangail.gov.bd/
+5569,digital_centre,Porabari Union Digital Centre,পোড়াবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Porabari,পোড়াবাড়ী,,,source,https://porabariup.tangail.gov.bd/
+5570,digital_centre,Silimpur Union Digital Centre,ছিলিমপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Silimpur,ছিলিমপুর,,,source,https://silimpurup.tangail.gov.bd/
+5571,post_office,Kagmari,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5572,post_office,Korotia,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5573,post_office,Purabari,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5574,post_office,Santosh,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5575,post_office,Tangail Sadar,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5576,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, টাঙ্গাইল সদর","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, টাঙ্গাইল সদর",,,https://dphe.tangailsadar.tangail.gov.bd/,,Tangail Sadar,টাঙ্গাইল সদর,,,,,source,https://dphe.tangailsadar.tangail.gov.bd/
+5577,digital_centre,Balla Union Digital Centre,বল্লা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Balla,বল্লা,,,source,https://ballaup.tangail.gov.bd/
+5578,digital_centre,Bangra Union Digital Centre,বাংড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,,,source,https://bangraup.tangail.gov.bd/
+5579,digital_centre,Birbashinda Union Digital Centre,বীরবাসিন্দা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Birbashinda,বীরবাসিন্দা,,,source,https://birbashindaup.tangail.gov.bd/
+5580,digital_centre,Durgapur Union Digital Centre,দুর্গাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Durgapur,দুর্গাপুর,,,source,https://durgapurup.tangail.gov.bd/
+5581,digital_centre,Gohaliabari Union Digital Centre,গোহালিয়াবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,,,source,https://gohaliabariup.tangail.gov.bd/
+5582,digital_centre,Kokdahara Union Digital Centre,কোকডহরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Kokdahara,কোকডহরা,,,source,https://kokdaharaup.tangail.gov.bd/
+5583,digital_centre,Nagbari Union Digital Centre,নাগবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Nagbari,নাগবাড়ী,,,source,https://nagbariup.tangail.gov.bd/
+5584,digital_centre,Narandia Union Digital Centre,নারান্দিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,,,source,https://narandiaup.tangail.gov.bd/
+5585,digital_centre,Parkhi Union Digital Centre,পারখী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Parkhi,পারখী,,,source,https://parkhiup.tangail.gov.bd/
+5586,digital_centre,Salla Union Digital Centre,সল্লা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Salla,সল্লা,,,source,https://sallaup.tangail.gov.bd/
+5587,digital_centre,Shahadebpur Union Digital Centre,সহদেবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalihati,কালিহাতী,Shahadebpur,সহদেবপুর,,,source,https://shahadebpurup.tangail.gov.bd/
+5588,electricity_office,"বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড, কালিহাতি, টাঙ্গাইল","বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড, কালিহাতি, টাঙ্গাইল",01793350355,,https://pdb.kalihati.tangail.gov.bd/,,Kalihati,কালিহাতী,,,,,source,https://pdb.kalihati.tangail.gov.bd/pages/static-pages/6995b35d35ce18e1c079854c
+5589,post_office,Ballabazar,,,,,,Kalihati,কালিহাতী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5590,post_office,Elinga,,,,,,Kalihati,কালিহাতী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5591,post_office,"Kalihati Post Office, Post office",,,,,,Kalihati,কালিহাতী,,,24.391897,89.995083,coordinates,https://www.openstreetmap.org/node/12404584614
+5592,post_office,Nagarbari,,,,,,Kalihati,কালিহাতী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5593,post_office,Nagarbari SO,,,,,,Kalihati,কালিহাতী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5594,post_office,Nagbari,,,,,,Kalihati,কালিহাতী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5595,post_office,Palisha,,,,,,Kalihati,কালিহাতী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5596,post_office,Rajafair,,,,,,Kalihati,কালিহাতী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+5597,post_office,"পোস্ট অফিস, কালিহাতি, টাঙ্গাইল","পোস্ট অফিস, কালিহাতি, টাঙ্গাইল",,,https://post.kalihati.tangail.gov.bd/,,Kalihati,কালিহাতী,,,,,source,https://post.kalihati.tangail.gov.bd/
+5598,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,gaziur.rahaman21@gmail.com,https://dphe.kalihati.tangail.gov.bd/,,Kalihati,কালিহাতী,,,,,source,https://dphe.kalihati.tangail.gov.bd/pages/static-pages/6995e33a35ce18e1c07b3d94
+5599,digital_centre,Birtara Union Digital Centre,বীরতারা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dhanbari,ধনবাড়ী,Birtara,বীরতারা,,,source,https://birtaraup.tangail.gov.bd/
+5600,digital_centre,Bolibodrow Union Digital Centre,বলিভদ্র ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dhanbari,ধনবাড়ী,Bolibodrow,বলিভদ্র,,,source,https://bolibodrowup.tangail.gov.bd/
+5601,digital_centre,Dhopakhali Union Digital Centre,ধোপাখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,,,source,https://dhopakhaliup.tangail.gov.bd/
+5602,digital_centre,Jadunathpur Union Digital Centre,যদুনাথপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dhanbari,ধনবাড়ী,Jadunathpur,যদুনাথপুর,,,source,https://jadunathpurup.tangail.gov.bd/
+5603,digital_centre,Mushuddi Union Digital Centre,মুশুদ্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dhanbari,ধনবাড়ী,Mushuddi,মুশুদ্দি,,,source,https://mushuddiup.tangail.gov.bd/
+5604,digital_centre,Paiska Union Digital Centre,পাইস্কা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dhanbari,ধনবাড়ী,Paiska,পাইস্কা,,,source,https://paiskaup.tangail.gov.bd/
+5605,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.dhanbari.tangail.gov.bd/,,Dhanbari,ধনবাড়ী,,,,,source,https://pbs.dhanbari.tangail.gov.bd/
+5606,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.dhanbari.tangail.gov.bd/,,Dhanbari,ধনবাড়ী,,,,,source,https://post.dhanbari.tangail.gov.bd/
+5607,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.dhanbari.tangail.gov.bd/,,Dhanbari,ধনবাড়ী,,,,,source,https://dphe.dhanbari.tangail.gov.bd/
+5608,electricity_office,"Tangail Palli Bidyut Samity, Corporate office",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.246612,89.934349,coordinates,https://www.openstreetmap.org/node/12390068253
+5609,electricity_office,Tangail PBS,টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি,01769404006,tng.pbs@gmail.com,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e33235ce18e1c07b3a15
+5610,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - ইনডোর উপকেন্দ্র কাম পবিস গ্রাহক সেবা কেন্দ্র, চারাবাড়ী","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - ইনডোর উপকেন্দ্র কাম পবিস গ্রাহক সেবা কেন্দ্র, চারাবাড়ী",01769-401905,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5611,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - ইনডোর উপকেন্দ্র কাম পবিস গ্রাহক সেবা কেন্দ্র, ধুবুরিয়া","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - ইনডোর উপকেন্দ্র কাম পবিস গ্রাহক সেবা কেন্দ্র, ধুবুরিয়া",01769-402738,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5612,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - ইনডোর উপকেন্দ্র কাম পবিস গ্রাহক সেবা কেন্দ্র, নগর ভাদগ্রাম","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - ইনডোর উপকেন্দ্র কাম পবিস গ্রাহক সেবা কেন্দ্র, নগর ভাদগ্রাম",01769-401914,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5613,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, এলাসিন","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, এলাসিন",01769-401920,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5614,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, এলেঙ্গা","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, এলেঙ্গা",01769-401906,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5615,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কাউলজানী","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কাউলজানী",01769-401908,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5616,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কামারপাড়া","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কামারপাড়া",01769-402107,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5617,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কালমেঘা","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কালমেঘা",01769-407283,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5618,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কুইজবাড়ী","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কুইজবাড়ী",01769-401907,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5619,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কূর্নী","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, কূর্নী",01769-401912,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5620,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, খাটিয়ারহাট","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, খাটিয়ারহাট",01769-404006,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5621,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, গয়হাটা","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, গয়হাটা",01769-407285,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5622,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, গোড়াই","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, গোড়াই",01769-401910,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5623,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, ঘুনিপাড়া","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, ঘুনিপাড়া",01769-401923,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5624,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, চৌহালী","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, চৌহালী",01769-401924,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5625,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, ছিলিমপুর","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, ছিলিমপুর",01769-402576,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5626,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, জামুর্কী","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, জামুর্কী",01769-401911,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5627,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, জোকারচর","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, জোকারচর",01769-401904,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5628,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, তক্তারচালা","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, তক্তারচালা",01769-407282,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5629,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, দপ্তিয়র","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, দপ্তিয়র",01769-407286,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5630,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, দেউলী","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, দেউলী",01777-784453,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5631,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পটল বাজার","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পটল বাজার",01704-100839,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5632,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পাকুটিয়া","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পাকুটিয়া",01769-401922,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5633,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পাথরঘাটা","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পাথরঘাটা",01769-401916,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5634,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পাথরাইল","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পাথরাইল",01769-402106,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5635,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পারবহুলী (গোলচত্ত্বর)","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পারবহুলী (গোলচত্ত্বর)",01769-402736,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5636,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পালিমা বাজার","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, পালিমা বাজার",01769-402575,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5637,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বল্লা","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বল্লা",01769-401903,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5638,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বাঁশতৈলী","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বাঁশতৈলী",01769-401915,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5639,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বাঐখোলা","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বাঐখোলা",01769-402105,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5640,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বেতুয়া","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, বেতুয়া",01704-100840,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5641,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, ভাড়রা","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, ভাড়রা",01769-407284,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5642,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, ভাবখন্ড","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, ভাবখন্ড",01769-401913,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5643,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, লাউহাটি","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, লাউহাটি",01769-401921,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5644,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, শিবপুর","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, শিবপুর",01704-108813,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5645,electricity_office,"টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, সদর দপ্তর","টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি - পবিস গ্রাহক সেবা কেন্দ্র, সদর দপ্তর",01769-401902,,https://pbs.tangail.gov.bd/,,,,,,,,source,https://pbs.tangail.gov.bd/pages/static-pages/6995e34a35ce18e1c07b4446
+5646,electricity_office,"বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড, টাঙ্গাইল","বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড, টাঙ্গাইল",,,https://reb.tangail.gov.bd/,,,,,,,,source,https://reb.tangail.gov.bd/
+5647,electricity_office,বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড,বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড,,,https://pdb.tangail.gov.bd/,,,,,,,,source,https://pdb.tangail.gov.bd/
+5648,post_office,"Bagbari Post Office, Post office",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.461089,89.846702,coordinates,https://www.openstreetmap.org/node/12632621813
+5649,post_office,Bhatkuda post office,,,,,,Dhanbari,ধনবাড়ী,Paiska,পাইস্কা,24.680358,89.922552,coordinates,https://www.openstreetmap.org/node/6355859892
+5650,post_office,"Cadet College Post Office, Post office",,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.089134,90.172407,coordinates,https://www.openstreetmap.org/node/12373509127
+5651,post_office,Dewhata Post Office,,,,,,Mirzapur,মির্জাপুর,,,24.097030,90.117861,coordinates,https://www.openstreetmap.org/node/5119103379
+5652,post_office,"Dhanbari Post Office, Post office",,,,,,Dhanbari,ধনবাড়ী,,,24.677807,89.950927,coordinates,https://www.openstreetmap.org/node/12640193179
+5653,post_office,Elasin Sub Post Office-1913,,,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.137281,89.898414,coordinates,https://www.openstreetmap.org/node/12592899974
+5654,post_office,"Gobindashi Post Office–1960, Post office",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.449157,89.826933,coordinates,https://www.openstreetmap.org/node/12632655881
+5655,post_office,"Jamurki Post Office, Post office",,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.147199,90.018427,coordinates,https://www.openstreetmap.org/node/12376078260
+5656,post_office,Kakrajan post office,,,,,,Sakhipur,সখিপুর,Kakrajan,কাকড়াজান,24.376283,90.101253,coordinates,https://www.openstreetmap.org/node/7559965884
+5657,post_office,Nabagram Post Office,,,,,"Hemnagar Road, Tangail",Gopalpur,গোপালপুর,Alamnagor,আলমনগর,24.572050,89.886036,coordinates,https://www.openstreetmap.org/node/3941939679
+5658,post_office,"Office of the Deputy Post Master, Post office",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249588,89.926179,coordinates,https://www.openstreetmap.org/node/12390067194
+5659,post_office,"Ramkrisnobari Post Office, Post office",,,,,,Dhanbari,ধনবাড়ী,,,24.708015,89.947470,coordinates,https://www.openstreetmap.org/node/12640349966
+5660,post_office,Ratnabarish Post Office,,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.558061,89.995921,coordinates,https://www.openstreetmap.org/node/12406958372
+5661,post_office,"Tangail Head Post Office, Post office",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251893,89.917224,coordinates,https://www.openstreetmap.org/node/12615579995
+5662,post_office,ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়,ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়,0299-7753302,dpmgtangail1900@gmail.com,https://post.tangail.gov.bd/,,,,,,,,source,https://post.tangail.gov.bd/pages/static-pages/6995becf35ce18e1c079f1df
+5663,telecom_office,"বিটিসিএল, টাঙ্গাইল","বিটিসিএল, টাঙ্গাইল","02997751111, 029977 51100",detangail@gmail.com,https://btcl.tangail.gov.bd/,,,,,,,,source,https://btcl.tangail.gov.bd/pages/static-pages/6995e33835ce18e1c07b3cba
+5664,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, টাঙ্গাইল বিভাগ","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, টাঙ্গাইল বিভাগ",,ee.tangail@dphe.gov.bd,https://dphe.tangail.gov.bd/,,,,,,,,source,https://dphe.tangail.gov.bd/pages/static-pages/6995ae3335ce18e1c0795b37

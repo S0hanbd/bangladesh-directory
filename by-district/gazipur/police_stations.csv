@@ -1,0 +1,19 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+527,thana,Kaliganj Thana,কালীগঞ্জ থানা,01320092480,,,,Kaliganj,কালীগঞ্জ,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+528,thana,Kaliakair Thana,কালিয়াকৈর থানা,01320092402,,,,Kaliakair,কালিয়াকৈর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+529,thana,Kapasia Thana,কাপাসিয়া থানা,01320092454,,,,Kapasia,কাপাসিয়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+530,thana,Sreepur Thana,শ্রীপুর থানা,01320092428,,,,Sreepur,শ্রীপুর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+531,highway_police,Mawna Highway Police Station,মাওনা হাইওয়ে থানা,01320182787,,https://www.highwaypolice.gov.bd,,Sreepur,শ্রীপুর,,,24.217231,90.413739,coordinates,https://www.highwaypolice.gov.bd/%e0%a6%ab%e0%a7%8b%e0%a6%a8%e0%a6%ac%e0%a7%81%e0%a6%95/
+532,highway_police,Salna Highway Police Station,সালনা হাইওয়ে থানা,01320182839,,https://www.highwaypolice.gov.bd,,Gazipur Sadar,গাজীপুর সদর,Konabari,কোনাবাড়ী,24.005151,90.337820,coordinates,https://www.highwaypolice.gov.bd/%e0%a6%ab%e0%a7%8b%e0%a6%a8%e0%a6%ac%e0%a7%81%e0%a6%95/
+533,police_office,Gazipur District Police Control Room,,01320093298,,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+534,police_office,Gazipur Metropolitan Police Control Room,,01320072998,,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+535,river_police,Tongi River Police Outpost,টঙ্গী নৌ ফাঁড়ি,01320164134,,,থানা: টঙ্গী,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+536,thana,Bason Thana,,01320070561,gmp.oc.bason@police.gov.bd,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+537,thana,Gacha Thana,,01320070672,gmp.oc.gacha@police.gov.bd,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+538,thana,Gazipur Sadar Thana,,01320070532,gmp.oc.sadar@police.gov.bd,,,,,,,23.999952,90.419749,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+539,thana,Joydebpur Thana,,01320092376,,,,,,,,24.002580,90.420102,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+540,thana,Kasimpur Thana,,01320070619,gmp.oc.kashimpur@police.gov.bd,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+541,thana,Konabari Thana,,01320070590,gmp.oc.konabari@police.gov.bd,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+542,thana,Pubail Thana,,01320070701,gmp.oc.pubail@police.gov.bd,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+543,thana,Tongi East Thana,,01320070730,gmp.oc.tongieast@police.gov.bd,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+544,thana,Tongi West Thana,,01320070759,gmp.oc.tongiwest@police.gov.bd,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx

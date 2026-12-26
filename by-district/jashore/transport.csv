@@ -1,0 +1,31 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+400,airport,Jashore Airport,যশোর বিমানবন্দর,+880 421 64033,apmjessore@caab.gov.bd,,,Jashore Sadar,যশোর সদর,Arabpur,আরবপুর,23.184579,89.158755,coordinates,
+401,bus_terminal,Benapole Bus Station,,,,,,Sharsha,শার্শা,Benapole,বেনাপোল,23.051645,88.931647,coordinates,https://www.openstreetmap.org/node/4392203889
+402,bus_terminal,Benapole Truck Terminal,,,,,"Benapole, 7431",Sharsha,শার্শা,,,23.039064,88.892836,coordinates,https://www.openstreetmap.org/way/161136368
+403,bus_terminal,Bosundiar Mor Bus Station,,,,,,Jashore Sadar,যশোর সদর,Basundia,বসুন্দিয়া,23.116859,89.353184,coordinates,https://www.openstreetmap.org/node/5187822327
+404,bus_terminal,Dhaka Bus Stand,,,,,,Chaugachha,চৌগাছা,,,23.261649,89.023139,coordinates,https://www.openstreetmap.org/way/1300078742
+405,bus_terminal,Jessore Inter District Bus Terminal,,,,,,Jashore Sadar,যশোর সদর,,,23.144441,89.215367,coordinates,https://www.openstreetmap.org/node/5213761421
+406,bus_terminal,Jessore Old Bus Terminal যশোর পুরাতন বাস টার্মিনাল,Jessore Old Bus Terminal যশোর পুরাতন বাস টার্মিনাল,,,,"Jessore, 7400",Jashore Sadar,যশোর সদর,,,23.159616,89.223483,coordinates,https://www.openstreetmap.org/way/535178579
+407,bus_terminal,Keshabpur Thana Bus Stand,,,,,,Keshabpur,কেশবপুর,,,22.904410,89.219874,coordinates,https://www.openstreetmap.org/node/3721534556
+408,bus_terminal,Landport bus station,,,,,,Sharsha,শার্শা,,,23.038940,88.886196,coordinates,https://www.openstreetmap.org/way/532656518
+409,bus_terminal,New Market Truck Stand নিউ মার্কেট ট্রাক স্ট্যান্ড,New Market Truck Stand নিউ মার্কেট ট্রাক স্ট্যান্ড,,,,,Jashore Sadar,যশোর সদর,Upasahar,উপশহর,23.179363,89.213746,coordinates,https://www.openstreetmap.org/way/533295618
+410,bus_terminal,Noapara Track Terminal নওয়াপাড়া ট্রাক টারমিনাল,Noapara Track Terminal নওয়াপাড়া ট্রাক টারমিনাল,,,,,Abhaynagar,অভয়নগর,,,23.058354,89.377443,coordinates,https://www.openstreetmap.org/way/534848888
+411,bus_terminal,Truck Stand,,,,,"Dhaka Road, Jessore, 7400",Jashore Sadar,যশোর সদর,Upasahar,উপশহর,23.179316,89.213980,coordinates,https://www.openstreetmap.org/node/3711624155
+412,ferry_ghat,ভাটপাড়া ফেরিঘাট,ভাটপাড়া ফেরিঘাট,,,,,Abhaynagar,অভয়নগর,Baghutia,বাঘুটিয়া,23.009401,89.447250,coordinates,https://www.openstreetmap.org/node/6191433093
+413,land_port,Benapole Land Port,বেনাপোল স্থলবন্দর,02477795601,benapolelandport@gmail.com,https://benapole.blpa.gov.bd,,Sharsha,শার্শা,,,23.041228,88.892851,coordinates,
+414,railway_station,Benapole,বেনাপোল,75501,,,,Sharsha,শার্শা,,,23.043099,88.902778,coordinates,
+415,railway_station,Chengutia,চেঙ্গুটিয়া,,,,,Abhaynagar,অভয়নগর,,,23.075818,89.365781,coordinates,https://www.openstreetmap.org/node/6344065728
+416,railway_station,Gadkhali,গদখালী,,,,,Jhikargachha,ঝিকরগাছা,Nabharan,নাভারন,23.068692,89.048408,coordinates,https://www.openstreetmap.org/node/6271860535
+417,railway_station,Jessore Cantonment Railway Station,যশোর সেনানিবাস রেলওয়ে স্টেশন,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.189108,89.183913,coordinates,https://www.openstreetmap.org/way/533133078
+418,railway_station,Jhikargachha,ঝিকরগাছা,,,,,Jhikargachha,ঝিকরগাছা,,,23.099474,89.100877,coordinates,https://www.openstreetmap.org/relation/8159201
+419,railway_station,Meherullah Nagar,মেহেরুল্লাহ নগর,,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.216695,89.164027,coordinates,https://www.openstreetmap.org/node/6239171268
+420,railway_station,Navaron,নাভারন,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.055823,88.993940,coordinates,https://www.openstreetmap.org/way/532668184
+421,railway_station,Noapara Railway Station,নওয়াপাড়া রেলওয়ে স্টেশন,,,,,Abhaynagar,অভয়নগর,,,23.033193,89.395300,coordinates,https://www.openstreetmap.org/way/534845794
+422,railway_station,Rupdia,রূপদিয়া,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.125403,89.286669,coordinates,https://www.openstreetmap.org/node/6055101547
+423,railway_station,Singia Railway Station,সিঙ্গিয়া,,,,,Jashore Sadar,যশোর সদর,Basundia,বসুন্দিয়া,23.121606,89.346618,coordinates,https://www.openstreetmap.org/node/5187825081
+424,railway_station,Taltolar Hat Old Station,তালতলার হাট পুরান স্টেশন,,,,,Abhaynagar,অভয়নগর,Chalishia,চলিশিয়া,23.012510,89.412536,coordinates,https://www.openstreetmap.org/node/6346634281
+425,railway_station,জামদিয়া,জামদিয়া,,,,,Bagharpara,বাঘারপাড়া,Jamdia,জামদিয়া,23.161054,89.377449,coordinates,https://www.openstreetmap.org/node/8737709421
+426,railway_station,ধোপাখোলা,ধোপাখোলা,,,,,Jashore Sadar,যশোর সদর,Arabpur,আরবপুর,23.137995,89.161420,coordinates,https://www.openstreetmap.org/node/7517325608
+427,railway_station,পদ্মবিলা জংশন,পদ্মবিলা জংশন,,,,,Bagharpara,বাঘারপাড়া,Basuari,বাসুয়াড়ী,23.146714,89.348861,coordinates,https://www.openstreetmap.org/node/8737709422
+428,railway_station,যশোর জংশন,যশোর জংশন,65019,,,,Jashore Sadar,যশোর সদর,,,23.154097,89.208888,coordinates,
+429,river_port,Nowapara River Port,নওয়াপাড়া নদী বন্দর,,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

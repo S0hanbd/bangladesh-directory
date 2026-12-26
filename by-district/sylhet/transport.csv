@@ -1,0 +1,36 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+709,land_port,Sheola Land Port,শেওলা স্থলবন্দর,,,,"শেওলা, বিয়ানীবাজার, সিলেট",Beanibazar,বিয়ানীবাজার,,,,,source,https://blpa.gov.bd/pages/office-contents/6922d89b933eb65569df9174
+710,land_port,Bholaganj Land Port,ভোলাগঞ্জ স্থলবন্দর,,,,"ভোলাগঞ্জ স্থলবন্দর, কোম্পানীগঞ্জ উপজেলা, সিলেট",Companiganj,কোম্পানীগঞ্জ,,,,,source,https://blpa.gov.bd/pages/office-contents/695fac5aa31054345f10620a
+711,airport,Osmani International Airport,ওসমানী আন্তর্জাতিক বিমানবন্দর,+880 821 714243,apmsylhet@caab.gov.bd,,,Sylhet Sadar,সিলেট সদর,Khadimnagar,খাদিমনগর,24.963800,91.862500,coordinates,
+712,bus_terminal,Bager Sorok Bus Stand,,,,,,Gowainghat,গোয়াইনঘাট,Alirgaon,আলীরগাঁও,25.032972,92.076158,coordinates,https://www.openstreetmap.org/node/5156469123
+713,bus_terminal,Bus Station,,,,,,,,,,24.880268,91.863650,coordinates,https://www.openstreetmap.org/node/5160271937
+714,bus_terminal,Bus to Jaflong,,,,,,,,,,24.893356,91.885553,coordinates,https://www.openstreetmap.org/node/6597953585
+715,bus_terminal,Bus to Sylhet,,,,,,Gowainghat,গোয়াইনঘাট,Purba Jaflong,পূর্ব জাফলং,25.171475,92.019455,coordinates,https://www.openstreetmap.org/node/6598618485
+716,bus_terminal,Dighirpar Bus Stand,,,,,,Jaintapur,জৈন্তাপুর,Darbast,দরবস্ত,25.050883,92.098862,coordinates,https://www.openstreetmap.org/node/5156480614
+717,bus_terminal,Jaintapur Bus Station,,,,,,Jaintapur,জৈন্তাপুর,Jaintapur,জৈন্তাপুর,25.134798,92.122181,coordinates,https://www.openstreetmap.org/node/5158228114
+718,bus_terminal,Kodomtoli Bus Terminal,,,,,"Kodomtoli, Sylhet",,,,,24.882694,91.871794,coordinates,https://www.openstreetmap.org/way/1288012001
+719,bus_terminal,Kumargoan Bus Stand,,,,,,Sylhet Sadar,সিলেট সদর,Tukerbazar,টুকেরবাজার,24.912291,91.828201,coordinates,https://www.openstreetmap.org/node/9804693480
+720,bus_terminal,Sarighat,,,,,,Gowainghat,গোয়াইনঘাট,Alirgaon,আলীরগাঁও,25.089201,92.117663,coordinates,https://www.openstreetmap.org/node/5156581224
+721,bus_terminal,Sarighat Bus Station,,,,,,Gowainghat,গোয়াইনঘাট,Alirgaon,আলীরগাঁও,25.088693,92.117274,coordinates,https://www.openstreetmap.org/node/5156578186
+722,bus_terminal,SGFL Market Bus Stand,,,,,,Jaintapur,জৈন্তাপুর,Chiknagul,চিকনাগুল,24.967547,92.026239,coordinates,https://www.openstreetmap.org/node/5156361721
+723,bus_terminal,Sukrobari Bazar Bus Stand,,,,,,Jaintapur,জৈন্তাপুর,Chiknagul,চিকনাগুল,24.947483,92.001812,coordinates,https://www.openstreetmap.org/node/5154898344
+724,bus_terminal,Sylhet Kodomttoli Bus Terminal,কদমতলি Kadamtali,,,,,,,,,24.882303,91.870937,coordinates,https://www.openstreetmap.org/way/662300081
+725,bus_terminal,Tilagarh,,,,,,,,,,24.896186,91.900159,coordinates,https://www.openstreetmap.org/node/359364677
+726,bus_terminal,to sarighat(lala khal),,,,,,,,,,24.892830,91.878344,coordinates,https://www.openstreetmap.org/node/6833723185
+727,ferry_ghat,Bohor Gram Ferry Port,,,,,,Golapganj,গোলাপগঞ্জ,Budhbaribazar,বুধবারীবাজার,24.837455,92.082018,coordinates,https://www.openstreetmap.org/node/4954742481
+728,ferry_ghat,Shikpur Ferry Port,,,,,,Golapganj,গোলাপগঞ্জ,,,24.838431,92.081056,coordinates,https://www.openstreetmap.org/node/4954754117
+729,other,BRTC Sylhet Bus Depot,বিআরটিসি সিলেট বাস ডিপো,,,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+730,other,Chiknagul Bus Stop,,,,,,Jaintapur,জৈন্তাপুর,Chiknagul,চিকনাগুল,24.960233,92.013771,coordinates,https://www.openstreetmap.org/node/5154906525
+731,other,Horipur Bus Stop,,,,,,Jaintapur,জৈন্তাপুর,Fatehpur,ফতেপুর,24.990332,92.043189,coordinates,https://www.openstreetmap.org/node/5156423597
+732,other,Ramda Bus Stop,,,,,"সিলেট-বিয়ানীবাজার মহাসড়ক, Sylhet",Beanibazar,বিয়ানীবাজার,Alinagar,আলীনগর,24.887910,92.105465,coordinates,https://www.openstreetmap.org/way/1287932482
+733,other,Roshidpur Bus Stop,,,,,,Dakkhin Surma,দক্ষিণ সুরমা,Lalabazar,লালাবাজার,24.810593,91.791991,coordinates,https://www.openstreetmap.org/node/5162601463
+734,other,Sarighat Bus Stop,,,,,,Jaintapur,জৈন্তাপুর,Nijpat,নিজপাট,25.096642,92.117323,coordinates,https://www.openstreetmap.org/node/5156650643
+735,other,Tajpur Bus Stop,,,,,,Osmaninagar,ওসমানী নগর,Tazpur,তাজপুর,24.722983,91.753131,coordinates,https://www.openstreetmap.org/node/5166961257
+736,other,দরবস্ত বাস স্টপ,দরবস্ত বাস স্টপ,,,,,Jaintapur,জৈন্তাপুর,Darbast,দরবস্ত,25.066784,92.110154,coordinates,https://www.openstreetmap.org/node/5156573650
+737,railway_station,Fenchuganj,ফেঞ্চুগঞ্জ,,,,,Fenchuganj,ফেঞ্চুগঞ্জ,Fenchuganj,ফেঞ্চুগঞ্জ,24.697664,91.943377,coordinates,https://www.openstreetmap.org/node/1472157676
+738,railway_station,Khazanchigaon,খাজাঞ্চিগাঁও,,,,,Bishwanath,বিশ্বনাথ,Khajanchi,খাজাঞ্চী,24.877301,91.770414,coordinates,https://www.openstreetmap.org/node/9846228732
+739,railway_station,Maijgaon,মাইজগাঁও,,,,,Fenchuganj,ফেঞ্চুগঞ্জ,Maijgaon,মাইজগাঁও,24.686185,91.951553,coordinates,https://www.openstreetmap.org/node/2571513622
+740,railway_station,Moghlabazar,মোগলাবাজার,,,,,Dakkhin Surma,দক্ষিণ সুরমা,Moglabazar,মোগলাবাজার,24.797604,91.910159,coordinates,https://www.openstreetmap.org/node/9846277254
+741,railway_station,Satpur Halt,সৎপুর,,,,,Bishwanath,বিশ্বনাথ,Lamakazi,লামাকাজী,24.916502,91.702589,coordinates,https://www.openstreetmap.org/node/9846228649
+742,railway_station,Sylhet Railway Station,সিলেট রেলওয়ে স্টেশন,"716061, 717036, 716051, 713990",,,,,,,,24.881761,91.867988,coordinates,
+786,railway_station,Afzalabad,আফজালাবাদ,,,,,Bishwanath,বিশ্বনাথ,Lamakazi,লামাকাজী,24.923680,91.688518,coordinates,https://www.openstreetmap.org/node/9846228629

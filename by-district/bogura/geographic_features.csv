@@ -1,0 +1,73 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+714,artwork,বগুড়া জজকোর্ট মোড়,বগুড়া জজকোর্ট মোড়,,Bogura Sadar,বগুড়া সদর,,,24.847094,89.375822,coordinates,https://www.openstreetmap.org/way/641839805
+715,canal,Bogura Paschim Khal,বগুড়া পশ্চিম খাল,,Shajahanpur,শাজাহানপুর,,,24.806943,89.378216,coordinates,https://www.openstreetmap.org/way/875031126
+716,canal,Bogura Western Canal,বগুড়া পশ্চিম খাল,,Shajahanpur,শাজাহানপুর,,,24.817677,89.375841,coordinates,https://www.openstreetmap.org/way/911123520
+717,canal,Girail - Narhatta Canal,গিরাইল - নারহট্ট খাঁড়ী,,Kahaloo,কাহালু,Kahaloo,কাহালু,24.849361,89.255922,coordinates,https://www.openstreetmap.org/way/937462334
+718,canal,Guliarpara - Nohorapara Canal,গুলিয়ারপাড়া - নহরাপাড়া খাঁড়ী,,Kahaloo,কাহালু,Birkedar,বীরকেদার,24.848049,89.211897,coordinates,https://www.openstreetmap.org/way/932790754
+719,canal,Guliarpara chhoto Khari,গুলিয়ারপাড়া ছোট খাঁড়ী,,Kahaloo,কাহালু,Birkedar,বীরকেদার,24.837089,89.206890,coordinates,https://www.openstreetmap.org/way/937471656
+720,canal,Mohishbathan Chhoto Khari,মহিষবাথান ছোট খাঁড়ী,,Kahaloo,কাহালু,Birkedar,বীরকেদার,24.840058,89.206056,coordinates,https://www.openstreetmap.org/way/937471502
+721,canal,Shubil Canal,সুবিল খাল,,Bogura Sadar,বগুড়া সদর,Noongola,নুনগোলা,24.910136,89.314328,coordinates,https://www.openstreetmap.org/way/243668354
+722,canal,Talora-Kahaloo Canal,তালোড়া-কাহালু বড় খাঁড়ী,,Kahaloo,কাহালু,Kahaloo,কাহালু,24.836100,89.233233,coordinates,https://www.openstreetmap.org/way/932783600
+723,canal,Tepur Khal,টেপুর খাল,,Dhunat,ধুনট,Nimgachi,নিমগাছি,24.776541,89.498196,coordinates,https://www.openstreetmap.org/way/1267582370
+724,river,Bengali River,বাঙ্গালী নদী,,Gabtali,গাবতলী,Durgahata,দুর্গাহাটা,24.857320,89.493219,coordinates,https://www.openstreetmap.org/way/254529547
+725,river,Bhadrabati River,ভদ্রবতি নদী,,Sherpur,শেরপুর,Kusumbi,কুসুম্বী,24.652810,89.339825,coordinates,https://www.openstreetmap.org/way/1298272261
+726,river,Ichamoti River,,,Gabtali,গাবতলী,Nepaltali,নেপালতলী,24.904823,89.465228,coordinates,https://www.openstreetmap.org/way/1313422271
+727,river,Ichhamoti River,ইছামতি নদী,,Dhunat,ধুনট,Gopalnagar,১গোপালনগর,24.615136,89.579023,coordinates,https://www.openstreetmap.org/way/518526801
+728,river,Karatoya River,করতোয়া নদী,,Shibganj,শিবগঞ্জ,,,24.996237,89.330665,coordinates,https://www.openstreetmap.org/way/243696543
+729,river,Nagor River,নাগর নদী,,Kahaloo,কাহালু,Kalai,কালাই,24.906180,89.236601,coordinates,https://www.openstreetmap.org/way/704357499
+730,river,করতোয়া নদী,করতোয়া নদী,,Sherpur,শেরপুর,Garidaha,গাড়িদহ,24.683696,89.436248,coordinates,https://www.openstreetmap.org/way/370585411
+731,river,টেপুর খাল,টেপুর খাল,,Gabtali,গাবতলী,Baliadighi,বালিয়া দিঘী,24.798108,89.514139,coordinates,https://www.openstreetmap.org/way/1267582371
+732,water_body,Al-Hajj Moyez Miyar Pukur,,,Bogura Sadar,বগুড়া সদর,Nishindara,নিশিন্দারা,24.862056,89.363741,coordinates,https://www.openstreetmap.org/way/243665857
+733,water_body,Alamdighi pond,,,Adamdighi,আদমদিঘি,Adamdighi,আদমদিঘি,24.819971,89.038496,coordinates,https://www.openstreetmap.org/way/529605045
+734,water_body,Armor Center Lake,,,Shajahanpur,শাজাহানপুর,Majhira,মাঝিড়া,24.765034,89.395631,coordinates,https://www.openstreetmap.org/way/369639847
+735,water_body,Azolla Lake,,,Shajahanpur,শাজাহানপুর,,,24.826104,89.358148,coordinates,https://www.openstreetmap.org/way/238522651
+736,water_body,BARI Pond,বিরি পুকুর,,Bogura Sadar,বগুড়া সদর,Fapore,ফাঁপোর,24.841944,89.364774,coordinates,https://www.openstreetmap.org/way/636776915
+737,water_body,Besar Pond,,,Shibganj,শিবগঞ্জ,Buriganj,বুড়িগঞ্জ,24.989489,89.246897,coordinates,https://www.openstreetmap.org/way/653926418
+738,water_body,Bhiyerpokor Pond,,,Shibganj,শিবগঞ্জ,Atmul,আটমূল,25.012435,89.257190,coordinates,https://www.openstreetmap.org/way/655895143
+739,water_body,Bil,বিল,,Bogura Sadar,বগুড়া সদর,Gokul,গোকুল,24.943342,89.333641,coordinates,https://www.openstreetmap.org/way/965070515
+740,water_body,Changghara Pond,,,Shibganj,শিবগঞ্জ,Buriganj,বুড়িগঞ্জ,24.995010,89.242958,coordinates,https://www.openstreetmap.org/way/653926008
+741,water_body,Cheragari,চেরাগাড়ি,,Adamdighi,আদমদিঘি,Chapapur,চাঁপাপুর,24.744353,89.089747,coordinates,https://www.openstreetmap.org/way/1538002830
+742,water_body,Daridaha High School Pond,,"Daridaha Fashitola, Bogra",Shibganj,শিবগঞ্জ,Moidanhatta,ময়দানহাট্টা,25.093928,89.331978,coordinates,https://www.openstreetmap.org/way/467769533
+743,water_body,Edward Park Pond,,"Gohail Road, Bogra",Bogura Sadar,বগুড়া সদর,,,24.847321,89.370707,coordinates,https://www.openstreetmap.org/way/434800468
+744,water_body,Faysal's Pond,,,Adamdighi,আদমদিঘি,Nasaratpur,নশরতপুর,24.809883,89.075474,coordinates,https://www.openstreetmap.org/way/838924874
+745,water_body,Ghashekumri Pond,,,Sherpur,শেরপুর,Garidaha,গাড়িদহ,24.686627,89.410274,coordinates,https://www.openstreetmap.org/way/529897038
+746,water_body,Jogopara Pukur,জগোপাড়া পুকুর,,Kahaloo,কাহালু,Birkedar,বীরকেদার,24.842831,89.213606,coordinates,https://www.openstreetmap.org/way/937825098
+747,water_body,Kalidaha Bil,কালিদহ বিল,,Bogura Sadar,বগুড়া সদর,Namuja,নামুজা,24.958391,89.333946,coordinates,https://www.openstreetmap.org/way/965066511
+748,water_body,Karatoa River,,,Bogura Sadar,বগুড়া সদর,Shabgram,সাবগ্রাম,24.851663,89.375147,coordinates,https://www.openstreetmap.org/way/1283549850
+749,water_body,Karatoya,,,Bogura Sadar,বগুড়া সদর,Rajapur,রাজাপুর,24.886874,89.371573,coordinates,https://www.openstreetmap.org/way/631660437
+750,water_body,Karatoya,,,Bogura Sadar,বগুড়া সদর,Sekherkola,শেখেরকোলা,24.927228,89.357183,coordinates,https://www.openstreetmap.org/way/1484104178
+751,water_body,Karatoya,,,Shibganj,শিবগঞ্জ,Raynagar,রায়নগর,24.969739,89.351471,coordinates,https://www.openstreetmap.org/way/1484104180
+752,water_body,Karatoya River,করতোয়া নদী,,Bogura Sadar,বগুড়া সদর,Shabgram,সাবগ্রাম,24.848455,89.377332,coordinates,https://www.openstreetmap.org/way/776555458
+753,water_body,Karatoya River,করতোয়া নদী,,Bogura Sadar,বগুড়া সদর,Shabgram,সাবগ্রাম,24.844840,89.380365,coordinates,https://www.openstreetmap.org/way/1014358324
+754,water_body,Karatoya River,করতোয়া নদী,,Bogura Sadar,বগুড়া সদর,Shabgram,সাবগ্রাম,24.843140,89.383044,coordinates,https://www.openstreetmap.org/way/1015314543
+755,water_body,Mattri sorobor,,,Gabtali,গাবতলী,Nepaltali,নেপালতলী,24.914527,89.485921,coordinates,https://www.openstreetmap.org/way/878063278
+756,water_body,Momo Inn Pond,,,Bogura Sadar,বগুড়া সদর,Gokul,গোকুল,24.901469,89.358617,coordinates,https://www.openstreetmap.org/way/866146354
+757,water_body,Naruli Mosque Pond,,,Bogura Sadar,বগুড়া সদর,Shabgram,সাবগ্রাম,24.852852,89.386290,coordinates,https://www.openstreetmap.org/way/636776916
+758,water_body,Poddo Pasha,,,Bogura Sadar,বগুড়া সদর,Fapore,ফাঁপোর,24.825175,89.352841,coordinates,https://www.openstreetmap.org/way/772674331
+759,water_body,Poddo Pukur,পদ্ম পুকুর,,Kahaloo,কাহালু,Birkedar,বীরকেদার,24.847360,89.210272,coordinates,https://www.openstreetmap.org/way/934458015
+760,water_body,Polytechnic Institute Pond,পলিটেকনিক ইন্সটিটিউট পুকুর,,Shajahanpur,শাজাহানপুর,,,24.824529,89.375713,coordinates,https://www.openstreetmap.org/way/934325512
+761,water_body,Pond of Tipu,,,Shibganj,শিবগঞ্জ,Buriganj,বুড়িগঞ্জ,24.993645,89.248900,coordinates,https://www.openstreetmap.org/way/653758499
+762,water_body,Raja pukur,,,Shajahanpur,শাজাহানপুর,Aria,আড়িয়া,24.723975,89.397383,coordinates,https://www.openstreetmap.org/way/529890675
+763,water_body,Rajargari Canal,,,Shibganj,শিবগঞ্জ,Buriganj,বুড়িগঞ্জ,24.991380,89.248247,coordinates,https://www.openstreetmap.org/way/653924147
+764,water_body,RDA POND,,,Sherpur,শেরপুর,Garidaha,গাড়িদহ,24.704137,89.396113,coordinates,https://www.openstreetmap.org/way/529894242
+765,water_body,Sangra Bil,সাংড়া বিল,,Bogura Sadar,বগুড়া সদর,Namuja,নামুজা,24.938107,89.310229,coordinates,https://www.openstreetmap.org/way/965068367
+766,water_body,Shibsagar,শিবসাগর,,Shibganj,শিবগঞ্জ,Deuly,দেউলি,25.061594,89.407615,coordinates,https://www.openstreetmap.org/way/1349906871
+767,water_body,Shilkour Dighi,শিলকৌর দীঘি,,Kahaloo,কাহালু,Narhatta,নারহট্ট,24.871434,89.246933,coordinates,https://www.openstreetmap.org/way/937462979
+768,water_body,subil canal,,,Bogura Sadar,বগুড়া সদর,Noongola,নুনগোলা,24.910079,89.314321,coordinates,https://www.openstreetmap.org/way/1484096287
+769,water_body,subil canal area,,,Bogura Sadar,বগুড়া সদর,Nishindara,নিশিন্দারা,24.880140,89.356381,coordinates,https://www.openstreetmap.org/way/1484096285
+770,water_body,Sultan pukur,,,Bogura Sadar,বগুড়া সদর,Shabgram,সাবগ্রাম,24.855700,89.380942,coordinates,https://www.openstreetmap.org/way/626395857
+771,water_body,Taldighi,তালদীঘি,,Kahaloo,কাহালু,Kahaloo,কাহালু,24.833955,89.227015,coordinates,https://www.openstreetmap.org/way/938081039
+772,water_body,Upazila Parishad Pond,,,Dhunat,ধুনট,,,24.684088,89.540060,coordinates,https://www.openstreetmap.org/way/1159830437
+773,water_body,Upazila Parishad Pond,,,Nandigram,নন্দিগ্রাম,,,24.647619,89.250968,coordinates,https://www.openstreetmap.org/way/1285907434
+774,water_body,Vadoshar Pond,,,Shibganj,শিবগঞ্জ,Buriganj,বুড়িগঞ্জ,24.992098,89.249992,coordinates,https://www.openstreetmap.org/way/653734198
+775,water_body,wanderland pond,,,Bogura Sadar,বগুড়া সদর,Fapore,ফাঁপোর,24.839243,89.366648,coordinates,https://www.openstreetmap.org/way/627809375
+776,water_body,কালেচকি বিল,কালেচকি বিল,,Gabtali,গাবতলী,Baliadighi,বালিয়া দিঘী,24.790007,89.502913,coordinates,https://www.openstreetmap.org/way/1267694601
+777,water_body,কুজো গাড়ি,কুজো গাড়ি,,Shajahanpur,শাজাহানপুর,Kharna,খরনা,24.724985,89.351148,coordinates,https://www.openstreetmap.org/way/1160793874
+778,water_body,চৌধরানি পুকুর,চৌধরানি পুকুর,,Shajahanpur,শাজাহানপুর,Kharna,খরনা,24.725486,89.347139,coordinates,https://www.openstreetmap.org/way/1160795255
+779,water_body,ছায়া পুকুর,ছায়া পুকুর,,Shajahanpur,শাজাহানপুর,Kharna,খরনা,24.724702,89.359083,coordinates,https://www.openstreetmap.org/way/1160395604
+780,water_body,তালপুকুর,তালপুকুর,,Bogura Sadar,বগুড়া সদর,Fapore,ফাঁপোর,24.839565,89.355745,coordinates,https://www.openstreetmap.org/way/1149748722
+781,water_body,দীঘিনালা,দীঘিনালা,,Kahaloo,কাহালু,Durgapur,দূর্গাপুর,24.810483,89.215456,coordinates,https://www.openstreetmap.org/way/937822298
+782,water_body,নয়াপুকুর,নয়াপুকুর,,Kahaloo,কাহালু,Birkedar,বীরকেদার,24.842140,89.203735,coordinates,https://www.openstreetmap.org/way/937469795
+783,water_body,শহর দীঘি,শহর দীঘি,,Bogura Sadar,বগুড়া সদর,Fapore,ফাঁপোর,24.836559,89.333424,coordinates,https://www.openstreetmap.org/way/1011166113
+784,water_body,শিংরা গাড়ি,শিংরা গাড়ি,,Shajahanpur,শাজাহানপুর,Kharna,খরনা,24.722186,89.349849,coordinates,https://www.openstreetmap.org/way/1160794027
+785,waterfall,Rajargari Pond,,,Shibganj,শিবগঞ্জ,Buriganj,বুড়িগঞ্জ,24.992584,89.247916,coordinates,https://www.openstreetmap.org/node/6165428517

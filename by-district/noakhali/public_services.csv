@@ -1,0 +1,167 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+598,digital_centre,Ashwadia Union Digital Centre,অশ্বদিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Ashwadia,অশ্বদিয়া,,,source,https://ashwadiaup.noakhali.gov.bd/
+599,digital_centre,Aujbalia Union Digital Centre,এওজবালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Aujbalia,এওজবালিয়া,,,source,https://aujbaliaup.noakhali.gov.bd/
+600,digital_centre,Binodpur Union Digital Centre,বিনোদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Binodpur,বিনোদপুর,,,source,https://binodpurup.noakhali.gov.bd/
+601,digital_centre,Charmatua Union Digital Centre,চরমটুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Charmatua,চরমটুয়া,,,source,https://charmatuaup.noakhali.gov.bd/
+602,digital_centre,Dadpur Union Digital Centre,দাদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Dadpur,দাদপুর,,,source,https://dadpurup.noakhali.gov.bd/
+603,digital_centre,Dharmapur Union Digital Centre,ধর্মপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Dharmapur,ধর্মপুর,,,source,https://dharmapurup.noakhali.gov.bd/
+604,digital_centre,Kadirhanif Union Digital Centre,কাদির হানিফ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Kadirhanif,কাদির হানিফ,,,source,https://kadirhanifup.noakhali.gov.bd/
+605,digital_centre,Kaladara Union Digital Centre,কালাদরপ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Kaladara,কালাদরপ,,,source,https://kaladarapup.noakhali.gov.bd/
+606,digital_centre,Newajpur Union Digital Centre,নিয়াজপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Newajpur,নিয়াজপুর,,,source,https://newajpurup.noakhali.gov.bd/
+607,digital_centre,Noakhali Union Digital Centre,নোয়াখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Noakhali,নোয়াখালী,,,source,https://noakhaliup.noakhali.gov.bd/
+608,digital_centre,Noannoi Union Digital Centre,নোয়ান্নই ইউনিয়ন ডিজিটাল সেন্টার,,,,,Noakhali Sadar,নোয়াখালী সদর,Noannoi,নোয়ান্নই,,,source,https://noannoiup.noakhali.gov.bd/
+609,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.sadar.noakhali.gov.bd/,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://pbs.sadar.noakhali.gov.bd/
+610,post_office,Chaprashir Hat,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+611,post_office,Char Jabbar,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+612,post_office,Charam Tua,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+613,post_office,Din Monir Hat,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+614,post_office,Kabirhat,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+615,post_office,Khalifar Hat,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+616,post_office,Mriddarhat,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+617,post_office,Noakhali College,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+618,post_office,Noakhali Sadar,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+619,post_office,Pak Kishoreganj,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+620,post_office,Sonapur,,,,,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+621,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.sadar.noakhali.gov.bd/,,Noakhali Sadar,নোয়াখালী সদর,,,,,source,https://dphe.sadar.noakhali.gov.bd/
+622,digital_centre,Charelahi Union Digital Centre,চরএলাহী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Companiganj,কোম্পানীগঞ্জ,Charelahi,চরএলাহী,,,source,https://charelahiup.noakhali.gov.bd/
+623,digital_centre,Charfakira Union Digital Centre,চরফকিরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Companiganj,কোম্পানীগঞ্জ,Charfakira,চরফকিরা,,,source,https://charfakiraup.noakhali.gov.bd/
+624,digital_centre,Charhazari Union Digital Centre,চরহাজারী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Companiganj,কোম্পানীগঞ্জ,Charhazari,চরহাজারী,,,source,https://charhazariup.noakhali.gov.bd/
+625,digital_centre,Charkakra Union Digital Centre,চরকাঁকড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Companiganj,কোম্পানীগঞ্জ,Charkakra,চরকাঁকড়া,,,source,https://charkakraup.noakhali.gov.bd/
+626,digital_centre,Charparboti Union Digital Centre,চরপার্বতী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Companiganj,কোম্পানীগঞ্জ,Charparboti,চরপার্বতী,,,source,https://charparbotiup.noakhali.gov.bd/
+627,digital_centre,Musapur Union Digital Centre,মুসাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Companiganj,কোম্পানীগঞ্জ,Musapur,মুসাপুর,,,source,https://musapurup.noakhali.gov.bd/
+628,digital_centre,Rampur Union Digital Centre,রামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Companiganj,কোম্পানীগঞ্জ,Rampur,রামপুর,,,source,https://rampurup.noakhali.gov.bd/
+629,digital_centre,Sirajpur Union Digital Centre,সিরাজপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Companiganj,কোম্পানীগঞ্জ,Sirajpur,সিরাজপুর,,,source,https://sirajpurup.noakhali.gov.bd/
+630,electricity_office,উপজেলা পল্লীবিদ্যুৎ সমিতি অফিস,উপজেলা পল্লীবিদ্যুৎ সমিতি অফিস,,,https://pbs.companiganj.noakhali.gov.bd/,,Companiganj,কোম্পানীগঞ্জ,,,,,source,https://pbs.companiganj.noakhali.gov.bd/
+631,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.companiganj.noakhali.gov.bd/,,Companiganj,কোম্পানীগঞ্জ,,,,,source,https://post.companiganj.noakhali.gov.bd/
+632,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.companiganj.noakhali.gov.bd/,,Companiganj,কোম্পানীগঞ্জ,,,,,source,https://dphe.companiganj.noakhali.gov.bd/
+633,digital_centre,Alyearpur Union Digital Centre,আলাইয়ারপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Alyearpur,আলাইয়ারপুর,,,source,https://alyearpurup.noakhali.gov.bd/
+634,digital_centre,Amanullapur Union Digital Centre,আমানউল্ল্যাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Amanullapur,আমানউল্ল্যাপুর,,,source,https://amanullapurup.noakhali.gov.bd/
+635,digital_centre,Chayani Union Digital Centre,ছয়ানী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Chayani,ছয়ানী,,,source,https://chayaniup.noakhali.gov.bd/
+636,digital_centre,Eklashpur Union Digital Centre,একলাশপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Eklashpur,একলাশপুর,,,source,https://eklashpurup.noakhali.gov.bd/
+637,digital_centre,Gopalpur Union Digital Centre,গোপালপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Gopalpur,গোপালপুর,,,source,https://gopalpurup.noakhali.gov.bd/
+638,digital_centre,Hajipur Union Digital Centre,হাজীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Hajipur,হাজীপুর,,,source,https://hajipurup.noakhali.gov.bd/
+639,digital_centre,Jirtali Union Digital Centre,জিরতলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Jirtali,জিরতলী,,,source,https://jirtaliup.noakhali.gov.bd/
+640,digital_centre,Kadirpur Union Digital Centre,কাদিরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Kadirpur,কাদিরপুর,,,source,https://kadirpurup.noakhali.gov.bd/
+641,digital_centre,Kutubpur Union Digital Centre,কুতবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Kutubpur,কুতবপুর,,,source,https://kutubpurup.noakhali.gov.bd/
+642,digital_centre,Mirwarishpur Union Digital Centre,মিরওয়ারিশপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Mirwarishpur,মিরওয়ারিশপুর,,,source,https://mirwarishpurup.noakhali.gov.bd/
+643,digital_centre,Rajganj Union Digital Centre,রাজগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Rajganj,রাজগঞ্জ,,,source,https://rajganjup.noakhali.gov.bd/
+644,digital_centre,Rasulpur Union Digital Centre,রসুলপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Rasulpur,রসুলপুর,,,source,https://rasulpurup.noakhali.gov.bd/
+645,digital_centre,Sharifpur Union Digital Centre,শরীফপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Begumganj,বেগমগঞ্জ,Sharifpur,শরীফপুর,,,source,https://sharifpurup.noakhali.gov.bd/
+646,post_office,Alaiarpur,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+647,post_office,Amisha Para,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+648,post_office,Banglabazar,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+649,post_office,Bazra,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+650,post_office,Begumganj,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+651,post_office,Bhabani Jibanpur,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+652,post_office,Choumohani,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+653,post_office,Dauti,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+654,post_office,Durgapur,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+655,post_office,Gopalpur,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+656,post_office,Jamidar Hat,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+657,post_office,Joyag,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+658,post_office,Joynarayanpur,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+659,post_office,Khalafat Bazar,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+660,post_office,Khalishpur,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+661,post_office,Maheshganj,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+662,post_office,Mir Owarishpur,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+663,post_office,Nadona,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+664,post_office,Nandiapara,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+665,post_office,Oachhekpur,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+666,post_office,Rajganj,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+667,post_office,Sonaimuri,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+668,post_office,Tangirpar,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+669,post_office,Thanar Hat,,,,,,Begumganj,বেগমগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+670,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.begumganj.noakhali.gov.bd/,,Begumganj,বেগমগঞ্জ,,,,,source,https://dphe.begumganj.noakhali.gov.bd/
+671,digital_centre,Burirchar Union Digital Centre,বুড়িরচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Hatiya,হাতিয়া,Burirchar,বুড়িরচর,,,source,https://burircharup.noakhali.gov.bd/
+672,digital_centre,Charishwar Union Digital Centre,চরঈশ্বর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Hatiya,হাতিয়া,Charishwar,চরঈশ্বর,,,source,https://charishwarup.noakhali.gov.bd/
+673,digital_centre,Nolchira Union Digital Centre,নলচিরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Hatiya,হাতিয়া,Nolchira,নলচিরা,,,source,https://nolchiraup.noakhali.gov.bd/
+674,digital_centre,Sonadiya Union Digital Centre,সোনাদিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Hatiya,হাতিয়া,Sonadiya,সোনাদিয়া,,,source,https://sonadiyaup.noakhali.gov.bd/
+675,digital_centre,Sukhchar Union Digital Centre,সুখচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Hatiya,হাতিয়া,Sukhchar,সুখচর,,,source,https://sukhcharup.noakhali.gov.bd/
+676,digital_centre,Tomoroddi Union Digital Centre,তমরদ্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Hatiya,হাতিয়া,Tomoroddi,তমরদ্দি,,,source,https://tomoroddiup.noakhali.gov.bd/
+677,post_office,Afazia,,,,,,Hatiya,হাতিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+678,post_office,Hatiya,,,,,,Hatiya,হাতিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+679,post_office,Tamoraddi,,,,,,Hatiya,হাতিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+680,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.hatia.noakhali.gov.bd/,,Hatiya,হাতিয়া,,,,,source,https://dphe.hatia.noakhali.gov.bd/
+681,digital_centre,Charaman Ullah Union Digital Centre,চরআমান উল্যা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Subarnachar,সুবর্ণচর,Charaman Ullah,চরআমান উল্যা,,,source,https://charamanullahup.noakhali.gov.bd/
+682,digital_centre,Charbata Union Digital Centre,চরবাটা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Subarnachar,সুবর্ণচর,Charbata,চরবাটা,,,source,https://charbataup.noakhali.gov.bd/
+683,digital_centre,Charclerk Union Digital Centre,চরক্লার্ক ইউনিয়ন ডিজিটাল সেন্টার,,,,,Subarnachar,সুবর্ণচর,Charclerk,চরক্লার্ক,,,source,https://charclerkup.noakhali.gov.bd/
+684,digital_centre,Charjabbar Union Digital Centre,চরজাব্বার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Subarnachar,সুবর্ণচর,Charjabbar,চরজাব্বার,,,source,https://charjabbarup.noakhali.gov.bd/
+685,digital_centre,Charjubilee Union Digital Centre,চরজুবলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Subarnachar,সুবর্ণচর,Charjubilee,চরজুবলী,,,source,https://charjubileeup.noakhali.gov.bd/
+686,digital_centre,Charwapda Union Digital Centre,চরওয়াপদা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Subarnachar,সুবর্ণচর,Charwapda,চরওয়াপদা,,,source,https://charwapdaup.noakhali.gov.bd/
+687,digital_centre,East Charbata Union Digital Centre,পূর্ব চরবাটা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Subarnachar,সুবর্ণচর,East Charbata,পূর্ব চরবাটা,,,source,https://eastcharbataup.noakhali.gov.bd/
+688,digital_centre,Mohammadpur Union Digital Centre,মোহাম্মদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Subarnachar,সুবর্ণচর,Mohammadpur,মোহাম্মদপুর,,,source,https://mohammadpurup.noakhali.gov.bd/
+689,electricity_office,উপজেলা পল্লী বিদ্যুৎ অফিস,উপজেলা পল্লী বিদ্যুৎ অফিস,,,https://pbs.subarnachar.noakhali.gov.bd/,,Subarnachar,সুবর্ণচর,,,,,source,https://pbs.subarnachar.noakhali.gov.bd/
+690,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.subarnachar.noakhali.gov.bd/,,Subarnachar,সুবর্ণচর,,,,,source,https://post.subarnachar.noakhali.gov.bd/
+691,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.subarnachar.noakhali.gov.bd/,,Subarnachar,সুবর্ণচর,,,,,source,https://dphe.subarnachar.noakhali.gov.bd/
+692,digital_centre,Batoiya Union Digital Centre,বাটইয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kabirhat,কবিরহাট,Batoiya,বাটইয়া,,,source,https://batoiyaup.noakhali.gov.bd/
+693,digital_centre,Chaprashirhat Union Digital Centre,চাপরাশিরহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kabirhat,কবিরহাট,Chaprashirhat,চাপরাশিরহাট,,,source,https://chaprashirhatup.noakhali.gov.bd/
+694,digital_centre,Dhanshalik Union Digital Centre,ধানশালিক ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kabirhat,কবিরহাট,Dhanshalik,ধানশালিক,,,source,https://dhanshalikup.noakhali.gov.bd/
+695,digital_centre,Dhanshiri Union Digital Centre,ধানসিঁড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kabirhat,কবিরহাট,Dhanshiri,ধানসিঁড়ি,,,source,https://dhanshiriup.noakhali.gov.bd/
+696,digital_centre,Ghoshbag Union Digital Centre,ঘোষবাগ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kabirhat,কবিরহাট,Ghoshbag,ঘোষবাগ,,,source,https://ghoshbagup.noakhali.gov.bd/
+697,digital_centre,Narottampur Union Digital Centre,নরোত্তমপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kabirhat,কবিরহাট,Narottampur,নরোত্তমপুর,,,source,https://narottampurup1.noakhali.gov.bd/
+698,digital_centre,Sundalpur Union Digital Centre,সুন্দলপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kabirhat,কবিরহাট,Sundalpur,সুন্দলপুর,,,source,https://sundalpurup.noakhali.gov.bd/
+699,electricity_office,উপজেলা পল্লীবিদ্যুৎ সমিতি অফিস,উপজেলা পল্লীবিদ্যুৎ সমিতি অফিস,,,https://pbs.kabirhat.noakhali.gov.bd/,,Kabirhat,কবিরহাট,,,,,source,https://pbs.kabirhat.noakhali.gov.bd/
+700,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.kabirhat.noakhali.gov.bd/,,Kabirhat,কবিরহাট,,,,,source,https://post.kabirhat.noakhali.gov.bd/
+701,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.kabirhat.noakhali.gov.bd/,,Kabirhat,কবিরহাট,,,,,source,https://dphe.kabirhat.noakhali.gov.bd/
+702,digital_centre,Arjuntala Union Digital Centre,অর্জুনতলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Senbag,সেনবাগ,Arjuntala,অর্জুনতলা,,,source,https://arjuntalaup.noakhali.gov.bd/
+703,digital_centre,Bejbagh Union Digital Centre,বিজবাগ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Senbag,সেনবাগ,Bejbagh,বিজবাগ,,,source,https://bejbaghup.noakhali.gov.bd/
+704,digital_centre,Chhatarpaia Union Digital Centre,ছাতারপাইয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Senbag,সেনবাগ,Chhatarpaia,ছাতারপাইয়া,,,source,https://chhatarpaiaup.noakhali.gov.bd/
+705,digital_centre,Dumurua Union Digital Centre,ডুমুরুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Senbag,সেনবাগ,Dumurua,ডুমুরুয়া,,,source,https://dumuruaup.noakhali.gov.bd/
+706,digital_centre,Kabilpur Union Digital Centre,কাবিলপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Senbag,সেনবাগ,Kabilpur,কাবিলপুর,,,source,https://kabilpurup.noakhali.gov.bd/
+707,digital_centre,Kadra Union Digital Centre,কাদরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Senbag,সেনবাগ,Kadra,কাদরা,,,source,https://kadraup.noakhali.gov.bd/
+708,digital_centre,Kesharpar Union Digital Centre,কেশরপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Senbag,সেনবাগ,Kesharpar,কেশরপাড়া,,,source,https://kesharparup.noakhali.gov.bd/
+709,digital_centre,Mohammadpur Union Digital Centre,মোহাম্মদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Senbag,সেনবাগ,Mohammadpur,মোহাম্মদপুর,,,source,https://mohammadpurup7.noakhali.gov.bd/
+710,digital_centre,Nabipur Union Digital Centre,নবীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Senbag,সেনবাগ,Nabipur,নবীপুর,,,source,https://nabipurup.noakhali.gov.bd/
+711,post_office,Beezbag,,,,,,Senbag,সেনবাগ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+712,post_office,Chatarpaia,,,,,,Senbag,সেনবাগ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+713,post_office,Kallyandi,,,,,,Senbag,সেনবাগ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+714,post_office,Kankirhat,,,,,,Senbag,সেনবাগ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+715,post_office,Senbag,,,,,,Senbag,সেনবাগ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+716,post_office,T.P. Lamua,,,,,,Senbag,সেনবাগ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+717,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.senbug.noakhali.gov.bd/,,Senbag,সেনবাগ,,,,,source,https://dphe.senbug.noakhali.gov.bd/
+718,digital_centre,Badalkot Union Digital Centre,বাদলকোট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chatkhil,চাটখিল,Badalkot,বাদলকোট,,,source,https://badalkotup.noakhali.gov.bd/
+719,digital_centre,Hat-Pukuria Ghatlabag Union Digital Centre,হাট-পুকুরিয়া ঘাটলাবাগ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chatkhil,চাটখিল,Hat-Pukuria Ghatlabag,হাট-পুকুরিয়া ঘাটলাবাগ,,,source,https://hatpukuriaghatlabagup.noakhali.gov.bd/
+720,digital_centre,Khilpara Union Digital Centre,খিলপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chatkhil,চাটখিল,Khilpara,খিলপাড়া,,,source,https://khilparaup.noakhali.gov.bd/
+721,digital_centre,Mohammadpur Union Digital Centre,মোহাম্মদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chatkhil,চাটখিল,Mohammadpur,মোহাম্মদপুর,,,source,https://mohammadpuru5p.noakhali.gov.bd/
+722,digital_centre,Noakhala Union Digital Centre,নোয়াখলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chatkhil,চাটখিল,Noakhala,নোয়াখলা,,,source,https://noakhalaup.noakhali.gov.bd/
+723,digital_centre,Panchgaon Union Digital Centre,পাঁচগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chatkhil,চাটখিল,Panchgaon,পাঁচগাঁও,,,source,https://panchgaonup.noakhali.gov.bd/
+724,digital_centre,Porokote Union Digital Centre,পরকোট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chatkhil,চাটখিল,Porokote,পরকোট,,,source,https://porokoteup.noakhali.gov.bd/
+725,digital_centre,Ramnarayanpur Union Digital Centre,রামনারায়নপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chatkhil,চাটখিল,Ramnarayanpur,রামনারায়নপুর,,,source,https://ramnarayanpurup.noakhali.gov.bd/
+726,digital_centre,Sahapur Union Digital Centre,সাহাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chatkhil,চাটখিল,Sahapur,সাহাপুর,,,source,https://sahapurup.noakhali.gov.bd/
+727,electricity_office,"চাটখিল জোনাল অফিস, নোয়াখালী পল্লী বিদ্যুৎ সমিতি","চাটখিল জোনাল অফিস, নোয়াখালী পল্লী বিদ্যুৎ সমিতি",,,https://pbs.chatkhil.noakhali.gov.bd/,,Chatkhil,চাটখিল,,,,,source,https://pbs.chatkhil.noakhali.gov.bd/
+728,post_office,Bansa Bazar,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+729,post_office,Bodalcourt,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+730,post_office,Chatkhil,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+731,post_office,Dosh Gharia,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+732,post_office,Karihati,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+733,post_office,Khilpara,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+734,post_office,Palla,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+735,post_office,Rezzakpur,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+736,post_office,Sahapur,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+737,post_office,Sampara,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+738,post_office,Shingbahura,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+739,post_office,Solla,,,,,,Chatkhil,চাটখিল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+740,water_office,"উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস, চাটখিল","উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস, চাটখিল",,md.faruqhossendphe@gmail.com,https://dphe.chatkhil.noakhali.gov.bd/,,Chatkhil,চাটখিল,,,,,source,https://dphe.chatkhil.noakhali.gov.bd/pages/static-pages/6990f37835ce18e1c072e231
+741,digital_centre,Ambarnagor Union Digital Centre,অম্বরনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Ambarnagor,অম্বরনগর,,,source,https://ambarnagorup.noakhali.gov.bd/
+742,digital_centre,Amishapara Union Digital Centre,আমিশাপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Amishapara,আমিশাপাড়া,,,source,https://amishaparaup.noakhali.gov.bd/
+743,digital_centre,Bajra Union Digital Centre,বজরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Bajra,বজরা,,,source,https://bajraup.noakhali.gov.bd/
+744,digital_centre,Barogaon Union Digital Centre,বারগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Barogaon,বারগাঁও,,,source,https://barogaonup.noakhali.gov.bd/
+745,digital_centre,Chashirhat Union Digital Centre,চাষীরহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Chashirhat,চাষীরহাট,,,source,https://chashirhatup.noakhali.gov.bd/
+746,digital_centre,Deoti Union Digital Centre,দেওটি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Deoti,দেওটি,,,source,https://deotiup.noakhali.gov.bd/
+747,digital_centre,Joyag Union Digital Centre,জয়াগ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Joyag,জয়াগ,,,source,https://joyagup.noakhali.gov.bd/
+748,digital_centre,Nateshwar Union Digital Centre,নাটেশ্বর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Nateshwar,নাটেশ্বর,,,source,https://nateshwarup.noakhali.gov.bd/
+749,digital_centre,Nodona Union Digital Centre,নদনা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Nodona,নদনা,,,source,https://nodonaup.noakhali.gov.bd/
+750,digital_centre,Sonapur Union Digital Centre,সোনাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sonaimuri,সোনাইমুড়ী,Sonapur,সোনাপুর,,,source,https://sonapurup.noakhali.gov.bd/
+751,post_office,Basur Hat,,,,,,Sonaimuri,সোনাইমুড়ী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+752,post_office,Charhajari,,,,,,Sonaimuri,সোনাইমুড়ী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+753,electricity_office,Noakhali PBS,"নোয়াখালী পল্লী বিদ্যুৎ সমিতি, নোয়াখালী",01769404022,gm.noa.pbs@gmail.com,https://pbs.noakhali.gov.bd/,,,,,,,,source,https://pbs.noakhali.gov.bd/pages/static-pages/6990f84b35ce18e1c0731358
+754,electricity_office,"বিদ্যুৎ উন্নয়ন বোর্ড, নোয়াখালী","বিদ্যুৎ উন্নয়ন বোর্ড, নোয়াখালী",,,https://pdb.noakhali.gov.bd/,,,,,,,,source,https://pdb.noakhali.gov.bd/
+755,gas_office,বাখরাবাদ গ্যাস ডিস্ট্রিবিউশন কোম্পানী লিমিটেড - নোয়াখালী অফিস,বাখরাবাদ গ্যাস ডিস্ট্রিবিউশন কোম্পানী লিমিটেড - নোয়াখালী অফিস,01711405172,es_noa@bgdcl.gov.bd,https://bgdcl.gov.bd/,ইসলামিয়া রোড,,,,,,,source,https://bgdcl.gov.bd/pages/static-pages/6922e036933eb65569e26057
+756,post_office,Chowmuhani Post Office,,,,,,Begumganj,বেগমগঞ্জ,,,22.944588,91.119904,coordinates,https://www.openstreetmap.org/node/8342818055
+757,post_office,Maheshgonj,মহেশগঞ্জ,,,,"Kashipur Bazar Road, Sonaimuri",Sonaimuri,সোনাইমুড়ী,Barogaon,বারগাঁও,23.017108,91.151295,coordinates,https://www.openstreetmap.org/node/6661651906
+758,post_office,Noakhali Post Office,,,,,,Noakhali Sadar,নোয়াখালী সদর,Kadirhanif,কাদির হানিফ,22.869153,91.097201,coordinates,https://www.openstreetmap.org/node/8487598905
+759,post_office,"ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, নোয়াখালী বিভাগ, নোয়াখালী","ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, নোয়াখালী বিভাগ, নোয়াখালী",,,https://post.noakhali.gov.bd/,,,,,,,,source,https://post.noakhali.gov.bd/
+760,post_office,নতুন সুখচর পোস্ট অফিস,নতুন সুখচর পোস্ট অফিস,,,,,Hatiya,হাতিয়া,Jahajmara,জাহাজমারা,22.119596,91.059436,coordinates,https://www.openstreetmap.org/node/9152869284
+761,telecom_office,"বিটিসিএল, নোয়াখালী","বিটিসিএল, নোয়াখালী",,,https://btcl.noakhali.gov.bd/,,,,,,,,source,https://btcl.noakhali.gov.bd/
+762,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, নোয়াখালী","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, নোয়াখালী",023344-91397,ee.noakhali@dphe.gov.bd,https://dphe.noakhali.gov.bd/,নির্বাহী প্রকৌশলীর কার্যালয় জনস্বাস্থ্য প্রকৌশল অধি,,,,,,,source,https://dphe.noakhali.gov.bd/pages/static-pages/6990e63c35ce18e1c07263f7
+763,water_office,"সিনিয়র কেমিস্টের কার্যালয়, জনস্বাস্থ্য প্রকৌশল অধিদপ্তর আঞ্চলিক পানি পরীক্ষাগার, নোয়াখালী","সিনিয়র কেমিস্টের কার্যালয়, জনস্বাস্থ্য প্রকৌশল অধিদপ্তর আঞ্চলিক পানি পরীক্ষাগার, নোয়াখালী",+8802334433610,"wqmsc_noakhalizonallab@yahoo.com, srchemist.noakhali@dphe.gov.bd",https://dphezonallab.noakhali.gov.bd/,,,,,,,,source,https://dphezonallab.noakhali.gov.bd/pages/static-pages/6991130135ce18e1c073997d

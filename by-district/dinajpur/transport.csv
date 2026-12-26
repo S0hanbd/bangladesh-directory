@@ -1,0 +1,28 @@
+﻿source_id,category,name,bn_name,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1193,land_port,Hili Land Port,হিলি স্থলবন্দর,,,Hakimpur,হাকিমপুর,,,,,source,https://blpa.gov.bd/pages/office-contents/6922d89d933eb65569df93c9
+1194,bus_terminal,BRTC Bus Depot,বিআরটিসি বাস ডিপো,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.645881,88.646015,coordinates,https://www.openstreetmap.org/way/540604639
+1195,bus_terminal,Bus Terminal,,,,Parbatipur,পার্বতীপুর,,,25.666852,88.914750,coordinates,https://www.openstreetmap.org/node/3037417003
+1196,bus_terminal,DINAJPUR BUS TERMINAL,দিনাজপুর বাস টার্মিনাল,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.644688,88.647883,coordinates,https://www.openstreetmap.org/way/526456965
+1197,bus_terminal,Ghoraghat Bus Terminal,,,,Ghoraghat,ঘোড়াঘাট,,,25.241235,89.278682,coordinates,https://www.openstreetmap.org/node/5222617716
+1198,bus_terminal,Nawabgonj,,,,Nababganj,নবাবগঞ্জ,Daudpur,দাউদপুর,25.399106,89.114542,coordinates,https://www.openstreetmap.org/node/4734064921
+1199,bus_terminal,Phulbari Local Bus Station ফুলবাড়ীর স্থানীয় বাস স্টেশন,Phulbari Local Bus Station ফুলবাড়ীর স্থানীয় বাস স্টেশন,,,Fulbari,ফুলবাড়ী,Shibnagor,শিবনগর,25.499876,88.949903,coordinates,https://www.openstreetmap.org/node/5225871603
+1200,bus_terminal,Ranigonj Bus Stand,,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.298918,89.219554,coordinates,https://www.openstreetmap.org/node/5222641875
+1201,ferry_ghat,foot ferry,,,,Dinajpur Sadar,দিনাজপুর সদর,Sundorbon,সুন্দরবন,25.739931,88.740366,coordinates,https://www.openstreetmap.org/node/5127854072
+1202,ferry_ghat,pedestrian ferry,,,,Dinajpur Sadar,দিনাজপুর সদর,Fazilpur,ফাজিলপুর,25.694758,88.726450,coordinates,https://www.openstreetmap.org/node/5154770240
+1203,other,Bhaduria Bazar Bus Stop,,,,Nababganj,নবাবগঞ্জ,Bhaduria,ভাদুরিয়া,25.328508,89.144480,coordinates,https://www.openstreetmap.org/node/5222653503
+1204,other,BRTC Dinajpur Bus Depot,বিআরটিসি দিনাজপুর বাস ডিপো,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+1205,other,Lokal Bus Stop,,,,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.392035,88.990848,coordinates,https://www.openstreetmap.org/node/3537627068
+1206,other,হিলি স্থানীয় বাস স্টপ,হিলি স্থানীয় বাস স্টপ,,,Birampur,বিরামপুর,,,25.390375,88.991162,coordinates,https://www.openstreetmap.org/node/3537625909
+1207,railway_station,Bhowanipur Railway Station,ভবানীপুর রেলওয়ে স্টেশন,,,Parbatipur,পার্বতীপুর,Habra,হাবড়া,25.586359,88.939848,coordinates,https://www.openstreetmap.org/node/1472108863
+1208,railway_station,Birampur rail station,বিরামপুর রেলওয়ে স্টেশন,,5266,Birampur,বিরামপুর,Poliproyagpur,পলিপ্রয়াগপুর,25.397926,88.994002,coordinates,https://www.openstreetmap.org/node/3537382505
+1209,railway_station,Birol,বিরল,,,Birol,বিরল,Birol,বিরল,25.635259,88.539119,coordinates,https://www.openstreetmap.org/node/4958430927
+1210,railway_station,Chirirbandar,চিরিরবন্দর,,,Chirirbandar,চিরিরবন্দর,Abdulpur,আব্দুলপুর,25.645879,88.775841,coordinates,https://www.openstreetmap.org/node/2571296118
+1211,railway_station,Dinajpur,দিনাজপুর,,Dinajpur,Dinajpur Sadar,দিনাজপুর সদর,,,25.625070,88.632788,coordinates,https://www.openstreetmap.org/node/3941919938
+1212,railway_station,Fulbari,ফুলবাড়ী,,,Fulbari,ফুলবাড়ী,,,25.495430,88.968885,coordinates,https://www.openstreetmap.org/node/5209720258
+1213,railway_station,Hili Railway Station,হিলি,,হিলি,Hakimpur,হাকিমপুর,,,25.277513,89.006992,coordinates,https://www.openstreetmap.org/node/1472108324
+1214,railway_station,Kanchan,কাঞ্চন,,,Birol,বিরল,Bijora,বিজোড়া,25.623539,88.599753,coordinates,https://www.openstreetmap.org/node/4958430808
+1215,railway_station,Kholahati,খোলাহাটী,,,Parbatipur,পার্বতীপুর,Polashbari,পলাশবাড়ী,25.656449,88.974947,coordinates,https://www.openstreetmap.org/node/2570858033
+1216,railway_station,Parbatipur Junction,পার্বতীপুর জংশন,,,Parbatipur,পার্বতীপুর,,,25.653216,88.915503,coordinates,https://www.openstreetmap.org/node/2509314541
+1217,railway_station,Sultanpur School Railway Station,সুলতানপুর স্কুল রেলওয়ে স্টেশন,,,Bochaganj,বোচাগঞ্জ,Nafanagar,নাফানগর,25.822972,88.403704,coordinates,https://www.openstreetmap.org/node/13447752620
+1218,railway_station,কাউগাঁ,কাউগাঁ,,,Chirirbandar,চিরিরবন্দর,Auliapukur,আউলিয়াপুকুর,25.619038,88.706212,coordinates,https://www.openstreetmap.org/way/527112992
+1219,railway_station,সেতাবগঞ্জ রেল ষ্টেশন,সেতাবগঞ্জ রেল ষ্টেশন,,,Bochaganj,বোচাগঞ্জ,,,25.800636,88.459361,coordinates,https://www.openstreetmap.org/node/7757193547

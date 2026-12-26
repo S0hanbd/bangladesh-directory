@@ -1,0 +1,62 @@
+﻿source_id,category,name,bn_name,phone,email,website,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+3632,digital_centre,Basanda Union Digital Centre,বাসন্ডা ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Basanda,বাসন্ডা,,,source,https://basandaup.jhalakathi.gov.bd/
+3633,digital_centre,Binoykati Union Digital Centre,বিনয়কাঠী ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Binoykati,বিনয়কাঠী,,,source,https://binoykatiup.jhalakathi.gov.bd/
+3634,digital_centre,Gabharamchandrapur Union Digital Centre,গাভারামচন্দ্রপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Gabharamchandrapur,গাভারামচন্দ্রপুর,,,source,https://gabharamchandrapurup.jhalakathi.gov.bd/
+3635,digital_centre,Gabkhandhansiri Union Digital Centre,গাবখান ধানসিঁড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Gabkhandhansiri,গাবখান ধানসিঁড়ি,,,source,https://gabkhandhansiriup.jhalakathi.gov.bd/
+3636,digital_centre,Keora Union Digital Centre,কেওড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Keora,কেওড়া,,,source,https://keoraup.jhalakathi.gov.bd/
+3637,digital_centre,Kirtipasha Union Digital Centre,কীর্তিপাশা ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Kirtipasha,কীর্তিপাশা,,,source,https://kirtipashaup.jhalakathi.gov.bd/
+3638,digital_centre,Nabagram Union Digital Centre,নবগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Nabagram,নবগ্রাম,,,source,https://nabagramup.jhalakathi.gov.bd/
+3639,digital_centre,Nathullabad Union Digital Centre,নথুলল্লাবাদ ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Nathullabad,নথুলল্লাবাদ,,,source,https://nathullabadup.jhalakathi.gov.bd/
+3640,digital_centre,Ponabalia Union Digital Centre,পোনাবালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Ponabalia,পোনাবালিয়া,,,source,https://ponabaliaup.jhalakathi.gov.bd/
+3641,digital_centre,Sekherhat Union Digital Centre,শেখেরহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,Jhalokathi Sadar,ঝালকাঠি সদর,Sekherhat,শেখেরহাট,,,source,https://sekherhatup.jhalakathi.gov.bd/
+3642,post_office,Baukathi,,,,,Jhalokathi Sadar,ঝালকাঠি সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3643,post_office,Gabha,,,,,Jhalokathi Sadar,ঝালকাঠি সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3644,post_office,Jhalokathi Sadar,,,,,Jhalokathi Sadar,ঝালকাঠি সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3645,post_office,Nabagram,,,,,Jhalokathi Sadar,ঝালকাঠি সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3646,post_office,Shekherhat,,,,,Jhalokathi Sadar,ঝালকাঠি সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3647,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.sadar.jhalakathi.gov.bd/,Jhalokathi Sadar,ঝালকাঠি সদর,,,,,source,https://dphe.sadar.jhalakathi.gov.bd/
+3648,digital_centre,Amua Union Digital Centre,আমুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Kanthalia,কাঠালিয়া,Amua,আমুয়া,,,source,https://amuaup.jhalakathi.gov.bd/
+3649,digital_centre,Awrabunia Union Digital Centre,আওরাবুনিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Kanthalia,কাঠালিয়া,Awrabunia,আওরাবুনিয়া,,,source,https://awrabuniaup.jhalakathi.gov.bd/
+3650,digital_centre,Chenchrirampur Union Digital Centre,চেঁচরীরামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Kanthalia,কাঠালিয়া,Chenchrirampur,চেঁচরীরামপুর,,,source,https://chenchrirampurup.jhalakathi.gov.bd/
+3651,digital_centre,Kanthalia Union Digital Centre,কাঠালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Kanthalia,কাঠালিয়া,Kanthalia,কাঠালিয়া,,,source,https://kanthaliaup.jhalakathi.gov.bd/
+3652,digital_centre,Patikhalghata Union Digital Centre,পাটিখালঘাটা ইউনিয়ন ডিজিটাল সেন্টার,,,,Kanthalia,কাঠালিয়া,Patikhalghata,পাটিখালঘাটা,,,source,https://patikhalghataup.jhalakathi.gov.bd/
+3653,digital_centre,Shaulajalia Union Digital Centre,শৌলজালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Kanthalia,কাঠালিয়া,Shaulajalia,শৌলজালিয়া,,,source,https://shaulajaliaup.jhalakathi.gov.bd/
+3654,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - কাঠালিয়া বিদ্যুৎ সরবরাহ, ঝালকাঠি অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - কাঠালিয়া বিদ্যুৎ সরবরাহ, ঝালকাঠি অফিস","01700709974, +880-495-56016",re.kathalia@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,Kanthalia,কাঠালিয়া,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+3655,electricity_office,"কাঠালিয়া বিদ্যুৎ সরবরাহ, ওজোপাডিকো, কাঠালিয়া, ঝালকাঠি","কাঠালিয়া বিদ্যুৎ সরবরাহ, ওজোপাডিকো, কাঠালিয়া, ঝালকাঠি",,,https://wzpdcl.kathalia.jhalakathi.gov.bd/,Kanthalia,কাঠালিয়া,,,,,source,https://wzpdcl.kathalia.jhalakathi.gov.bd/
+3656,electricity_office,"কাঠালিয়া বিদ্যুৎ সরবরাহ, ওজোপাডিকো, কাঠালিয়া, ঝালকাঠি - সদর/ আউরা/ছোট কাঠালিয়া/ বান্ধাঘাটা/ জয়খালি/ বড় কাঠালিয়া/ বাসস্ট্যান্ড/ পশ্চিম আউরা/ সিকদার পাড়া/আকন পাড়া ইত্যাদি","কাঠালিয়া বিদ্যুৎ সরবরাহ, ওজোপাডিকো, কাঠালিয়া, ঝালকাঠি - সদর/ আউরা/ছোট কাঠালিয়া/ বান্ধাঘাটা/ জয়খালি/ বড় কাঠালিয়া/ বাসস্ট্যান্ড/ পশ্চিম আউরা/ সিকদার পাড়া/আকন পাড়া ইত্যাদি",,,https://wzpdcl.kathalia.jhalakathi.gov.bd/,Kanthalia,কাঠালিয়া,,,,,source,https://wzpdcl.kathalia.jhalakathi.gov.bd/pages/static-pages/69789b9335ce18e1c066f273
+3657,post_office,Amua,,,,,Kanthalia,কাঠালিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3658,post_office,Kathalia,,,,,Kanthalia,কাঠালিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3659,post_office,Niamatee,,,,,Kanthalia,কাঠালিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3660,post_office,Shoulajalia,,,,,Kanthalia,কাঠালিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3661,post_office,উপজেলা পোষ্ট অফিস,উপজেলা পোষ্ট অফিস,,,https://post.kathalia.jhalakathi.gov.bd/,Kanthalia,কাঠালিয়া,,,,,source,https://post.kathalia.jhalakathi.gov.bd/
+3662,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.kathalia.jhalakathi.gov.bd/,Kanthalia,কাঠালিয়া,,,,,source,https://dphe.kathalia.jhalakathi.gov.bd/
+3663,digital_centre,Bharabpasha Union Digital Centre,ভৈরবপাশা ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Bharabpasha,ভৈরবপাশা,,,source,https://bharabpashaup.jhalakathi.gov.bd/
+3664,digital_centre,Dapdapia Union Digital Centre,দপদপিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Dapdapia,দপদপিয়া,,,source,https://dapdapiaup.jhalakathi.gov.bd/
+3665,digital_centre,Kulkathi Union Digital Centre,কুলকাঠী ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Kulkathi,কুলকাঠী,,,source,https://kulkathiup.jhalakathi.gov.bd/
+3666,digital_centre,Kusanghal Union Digital Centre,কুশঙ্গল ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Kusanghal,কুশঙ্গল,,,source,https://kusanghalup.jhalakathi.gov.bd/
+3667,digital_centre,Magar Union Digital Centre,মগর ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Magar,মগর,,,source,https://magarup.jhalakathi.gov.bd/
+3668,digital_centre,Mollahat Union Digital Centre,মোল্লারহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Mollahat,মোল্লারহাট,,,source,https://mollahatup.jhalakathi.gov.bd/
+3669,digital_centre,Nachanmohal Union Digital Centre,নাচনমহল ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Nachanmohal,নাচনমহল,,,source,https://nachanmohalup.jhalakathi.gov.bd/
+3670,digital_centre,Ranapasha Union Digital Centre,রানাপাশা ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Ranapasha,রানাপাশা,,,source,https://ranapashaup.jhalakathi.gov.bd/
+3671,digital_centre,Siddhakati Union Digital Centre,সিদ্ধকাঠী ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Siddhakati,সিদ্ধকাঠী,,,source,https://siddhakatiup.jhalakathi.gov.bd/
+3672,digital_centre,Subidpur Union Digital Centre,সুবিদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Nalchhity,নলছিটি,Subidpur,সুবিদপুর,,,source,https://subidpurup.jhalakathi.gov.bd/
+3673,electricity_office,"নলসিটি বিদ্যুৎ সরবরাহ, ওজোপাডিকো, নলসিটি, ঝালকাঠি","নলসিটি বিদ্যুৎ সরবরাহ, ওজোপাডিকো, নলসিটি, ঝালকাঠি",,,https://wzpdcl.nalchity.jhalakathi.gov.bd/,Nalchhity,নলছিটি,,,,,source,https://wzpdcl.nalchity.jhalakathi.gov.bd/
+3674,post_office,Beerkathi,,,,,Nalchhity,নলছিটি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3675,post_office,Nalchhiti,,,,,Nalchhity,নলছিটি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3676,post_office,ডাক বিভাগ,ডাক বিভাগ,,,https://post.nalchity.jhalakathi.gov.bd/,Nalchhity,নলছিটি,,,,,source,https://post.nalchity.jhalakathi.gov.bd/
+3677,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,,,https://dphe.nalchity.jhalakathi.gov.bd/,Nalchhity,নলছিটি,,,,,source,https://dphe.nalchity.jhalakathi.gov.bd/
+3678,digital_centre,Baraia Union Digital Centre,বড়ইয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajapur,রাজাপুর,Baraia,বড়ইয়া,,,source,https://baraiaup.jhalakathi.gov.bd/
+3679,digital_centre,Galua Union Digital Centre,গালুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajapur,রাজাপুর,Galua,গালুয়া,,,source,https://galuaup.jhalakathi.gov.bd/
+3680,digital_centre,Mathbari Union Digital Centre,মঠবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajapur,রাজাপুর,Mathbari,মঠবাড়ী,,,source,https://mathbariup.jhalakathi.gov.bd/
+3681,digital_centre,Rajapur Union Digital Centre,রাজাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajapur,রাজাপুর,Rajapur,রাজাপুর,,,source,https://rajapurup.jhalakathi.gov.bd/
+3682,digital_centre,Saturia Union Digital Centre,সাতুরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajapur,রাজাপুর,Saturia,সাতুরিয়া,,,source,https://saturiaup.jhalakathi.gov.bd/
+3683,digital_centre,Suktagarh Union Digital Centre,শুক্তাগড় ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajapur,রাজাপুর,Suktagarh,শুক্তাগড়,,,source,https://suktagarhup.jhalakathi.gov.bd/
+3684,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.rajapur.jhalakathi.gov.bd/,Rajapur,রাজাপুর,,,,,source,https://pbs.rajapur.jhalakathi.gov.bd/
+3685,post_office,Rajapur Post Office,রাজাপুর পোস্ট অফিস,,,,Rajapur,রাজাপুর,Mathbari,মঠবাড়ী,22.571417,90.138106,coordinates,https://www.openstreetmap.org/node/3480033743
+3686,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,dpherajapur@gmail.com,https://dphe.rajapur.jhalakathi.gov.bd/,Rajapur,রাজাপুর,,,,,source,https://dphe.rajapur.jhalakathi.gov.bd/pages/static-pages/6978957535ce18e1c066976c
+3687,electricity_office,Jhalakati PBS,"ঝালকাঠি পল্লী বিদ্যুৎ সমিতি, ঝালকাঠি","01769401307, 01769401308",jhalpbs@gmail.com,https://pbs.jhalakathi.gov.bd/,,,,,,,source,https://pbs.jhalakathi.gov.bd/pages/static-pages/69789b9b35ce18e1c066f589
+3688,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - ঝালকাঠি বিদ্যুৎ সরবরাহ, ঝালকাঠি অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - ঝালকাঠি বিদ্যুৎ সরবরাহ, ঝালকাঠি অফিস","01700709964, +880-498-63230",xen.jhalokhati@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+3689,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - নলসিটি বিদ্যুৎ সরবরাহ, ঝালকাঠি অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - নলসিটি বিদ্যুৎ সরবরাহ, ঝালকাঠি অফিস","01700709971, +880-495-374139",re.nalcity@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+3690,post_office,"ঝালকাঠি প্রধান ডাকঘর, ঝালকাঠি","ঝালকাঠি প্রধান ডাকঘর, ঝালকাঠি",,,https://post.jhalakathi.gov.bd/,,,,,,,source,https://post.jhalakathi.gov.bd/
+3691,telecom_office,"বিটিসিএল, ঝালকাঠি","বিটিসিএল, ঝালকাঠি",02478876000,am3.barishal@btcl.gov.bd,https://btcl.jhalakathi.gov.bd/,,,,,,,source,https://btcl.jhalakathi.gov.bd/pages/static-pages/69789b7d35ce18e1c066e945
+3692,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, ঝালকাঠি","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, ঝালকাঠি",,ee.jhalokathi@dphe.gov.bd,https://dphe.jhalakathi.gov.bd/,,,,,,,source,https://dphe.jhalakathi.gov.bd/pages/static-pages/69789b7d35ce18e1c066e92c

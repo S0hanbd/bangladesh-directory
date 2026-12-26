@@ -1,0 +1,17 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+353,thana,Fakirhat Thana,ফকিরহাট থানা,01320141210,,Fakirhat,ফকিরহাট,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+354,thana,Mollahat Thana,মোল্লাহাট থানা,01320141236,,Mollahat,মোল্লাহাট,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+355,river_police,Dhansagar River Police Outpost,ধানসাগর নৌ ফাঁড়ি,01320166644,থানা: শরণখোলা,Sharankhola,শরণখোলা,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+356,thana,Sharankhola Thana,শরণখোলা থানা,01320141340,,Sharankhola,শরণখোলা,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+357,river_police,Sannyasi River Police Outpost,সন্যাসী নৌ ফাঁড়ী,01320166664,থানা: রামপাল,Rampal,রামপাল,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+358,thana,Rampal Thana,রামপাল থানা,01320141392,,Rampal,রামপাল,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+359,thana,Morelganj Thana,মোড়েলগঞ্জ থানা,01320141314,,Morelganj,মোড়েলগঞ্জ,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+360,thana,Kachua Thana,কচুয়া থানা,01320141288,,Kachua,কচুয়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+361,thana,Mongla Thana,মোংলা থানা,01320141366,,Mongla,মোংলা,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+362,thana,Chitalmari Thana,চিতলমারী থানা,01320141262,,Chitalmari,চিতলমারী,Charbaniri,চরবানিয়ারী,22.788002,89.877954,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+363,police_office,Bagerhat District Police Control Room,,01320142098,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+364,police_outpost,Tafalbari Police Outpost,,,,Sharankhola,শরণখোলা,,,22.262585,89.832560,coordinates,https://www.openstreetmap.org/node/5781733656
+365,river_police,Bagerhat Sadar River Police Outpost,বাগেরহাট সদর নৌ ফাঁড়ি,01320166634,থানা: সদর,Bagerhat Sadar,বাগেরহাট সদর,,,,,text,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+366,river_police,Chandpai River Police Station,চাঁদপাই নৌ থানা,01320166564,থানা: মংলা,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+367,river_police,Mongla River Police Outpost,মংলা নৌ ফাঁড়ি,01320166654,থানা: মংলা,Mongla,মোংলা,,,,,text,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+368,thana,Bagerhat Thana,,01320141184,,Bagerhat Sadar,বাগেরহাট সদর,,,22.661147,89.794496,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx

@@ -1,0 +1,29 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+590,bus_terminal,Bauphal Bus Stand,,,,,"Kagujir Pool Road, 8620",Bauphal,বাউফল,,,22.422751,90.542901,coordinates,https://www.openstreetmap.org/node/14058612401
+591,bus_terminal,Kuakata Bus Station,,,,,,Kalapara,কলাপাড়া,Latachapli,লতাচাপলী,21.814343,90.122888,coordinates,https://www.openstreetmap.org/node/2477819074
+592,bus_terminal,Lebukhali Bus Station,,,,,,Dumki,দুমকি,Labukhali,লেবুখালী,22.454352,90.341071,coordinates,https://www.openstreetmap.org/node/13460668747
+593,bus_terminal,Patuakhali Bus Terminal,,+8801710677143,,,,Patuakhali Sadar,পটুয়াখালী সদর,,,22.357035,90.318770,coordinates,https://www.openstreetmap.org/way/309266936
+594,bus_terminal,চান্দখালি বাস স্ট্যান্ড,চান্দখালি বাস স্ট্যান্ড,,,,,Mirzaganj,মির্জাগঞ্জ,Majidbaria,মজিদবাড়িয়া,22.249057,90.159174,coordinates,https://www.openstreetmap.org/node/5158331267
+595,bus_terminal,সুবিদখালী বাস স্ট্যান্ড,সুবিদখালী বাস স্ট্যান্ড,,,,,Mirzaganj,মির্জাগঞ্জ,Amragachia,আমড়াগাছিয়া,22.369576,90.220213,coordinates,https://www.openstreetmap.org/node/5154558836
+596,ferry_ghat,Awliapur Launch Ghat,,,,,,Dashmina,দশমিনা,Rangopaldi,রণগোপালদী,22.212195,90.531465,coordinates,https://www.openstreetmap.org/node/6090682473
+597,ferry_ghat,Boga Lanch Ghat,,,,,,Dumki,দুমকি,Muradia,মুরাদিয়া,22.427878,90.452378,coordinates,https://www.openstreetmap.org/node/3334807014
+598,ferry_ghat,Fatiker Kheyaghat,,,,,,Patuakhali Sadar,পটুয়াখালী সদর,,,22.364163,90.332129,coordinates,https://www.openstreetmap.org/node/5203595756
+599,ferry_ghat,Galachipa Khaya Ghat,,,,,,Galachipa,গলাচিপা,,,22.171876,90.406321,coordinates,https://www.openstreetmap.org/node/3164997016
+600,ferry_ghat,Kakrabunia Launch Terminal,,,,,Subidkhali Rd,Mirzaganj,মির্জাগঞ্জ,Kakrabunia,কাকড়াবুনিয়া,22.303175,90.197368,coordinates,https://www.openstreetmap.org/node/5158208746
+601,ferry_ghat,Khepupara Ferry Terminal,,,,,,Kalapara,কলাপাড়া,Nilgonj,নীলগঞ্জ,21.984773,90.218027,coordinates,https://www.openstreetmap.org/node/2477825205
+602,ferry_ghat,Koralia Speed Boat Ghat,,,,,,Rangabali,রাঙ্গাবালী,Chattobaisdia,ছোটবাইশদিয়া,22.024974,90.417373,coordinates,https://www.openstreetmap.org/node/6070806208
+603,ferry_ghat,Korolia Launch Terminal,,,,,,Rangabali,রাঙ্গাবালী,Chattobaisdia,ছোটবাইশদিয়া,22.028054,90.415390,coordinates,https://www.openstreetmap.org/node/6070806209
+604,ferry_ghat,Laukathi Khea Ghat,,,,,,Patuakhali Sadar,পটুয়াখালী সদর,,,22.365872,90.346804,coordinates,https://www.openstreetmap.org/node/5203699983
+605,ferry_ghat,Patabunia Launch Ghat,,,,,,Dumki,দুমকি,Angaria,আংগারিয়া,22.484765,90.381473,coordinates,https://www.openstreetmap.org/node/13447676366
+606,ferry_ghat,Patuabunia Ferry Terminal,,,,,,Dumki,দুমকি,Angaria,আংগারিয়া,22.484746,90.380331,coordinates,https://www.openstreetmap.org/node/13447676365
+607,ferry_ghat,Patuakhali Ferry GHat,,,,,,Patuakhali Sadar,পটুয়াখালী সদর,,,22.361460,90.350309,coordinates,https://www.openstreetmap.org/node/5917513026
+608,ferry_ghat,Patuakhali Launch Terminal,,,,,,Patuakhali Sadar,পটুয়াখালী সদর,,,22.358304,90.352316,coordinates,https://www.openstreetmap.org/way/510109763
+609,ferry_ghat,Patuakhali Launch Turminal,,,,,"Sadar Road, Patuakhali",Patuakhali Sadar,পটুয়াখালী সদর,,,22.360876,90.350822,coordinates,https://www.openstreetmap.org/node/3337487517
+610,ferry_ghat,Payra Kunjo Ferry Ghat,,,,,Patuakhali Sadar Upazila,Patuakhali Sadar,পটুয়াখালী সদর,Itbaria,ইটবাড়ীয়া,22.355628,90.269282,coordinates,https://www.openstreetmap.org/node/5211717236
+611,ferry_ghat,Rangabali Lonchghat,,,,,,Rangabali,রাঙ্গাবালী,Rangabali,রাঙ্গাবালী,21.948990,90.405783,coordinates,https://www.openstreetmap.org/node/5975842583
+612,other,Lions Cyclone Center Bus Stop,,,,,,Mirzaganj,মির্জাগঞ্জ,Madhabkhali,মাধবখালী,22.452302,90.259065,coordinates,https://www.openstreetmap.org/node/5154548692
+613,other,Mohishkata Bus Stop,,,,,,Mirzaganj,মির্জাগঞ্জ,Amragachia,আমড়াগাছিয়া,22.419566,90.247677,coordinates,https://www.openstreetmap.org/node/5154543559
+614,other,New Market Bus Stop,,,,,,Mirzaganj,মির্জাগঞ্জ,Madhabkhali,মাধবখালী,22.437945,90.255173,coordinates,https://www.openstreetmap.org/node/5154549089
+615,other,বদরপুর বাস স্টপ,বদরপুর বাস স্টপ,,,,,Patuakhali Sadar,পটুয়াখালী সদর,Badarpur,বদরপুর,22.423697,90.331276,coordinates,https://www.openstreetmap.org/node/5185439025
+616,river_port,Patuakhali River Port,পটুয়াখালী নদী বন্দর,,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+617,sea_port,Payra Port,পায়রা বন্দর,+8809610202222,payraport@ppa.gov.bd,http://www.ppa.gov.bd,"কলাপাড়া, পটুয়াখালী-৮৬৫০",Kalapara,কলাপাড়া,Lalua,লালুয়া,21.950118,90.293027,coordinates,

@@ -1,0 +1,5 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+85,bus_terminal,Bus Parking Lot,,"Rangamati - Kaptai Link Road, Rangamati, 4500",Rangamati Sadar,রাঙ্গামাটি সদর,,,22.613128,92.164730,coordinates,https://www.openstreetmap.org/way/1383820210
+86,bus_terminal,kaptai Bus station,,চট্টগ্রাম-কাপ্তাই মহাসড়ক,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.498252,92.218776,coordinates,https://www.openstreetmap.org/node/7395352869
+87,bus_terminal,কাপ্তাই বাস স্টেশন,কাপ্তাই বাস স্টেশন,"চট্টগ্রাম-কাপ্তাই মহাসড়ক, চট্টগ্রাম - কাপ্তাই রোড, Kaptai",Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.499469,92.215361,coordinates,https://www.openstreetmap.org/node/7395352868
+88,ferry_ghat,Jetty Ghat জেটি ঘাট,Jetty Ghat জেটি ঘাট,,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.498322,92.219962,coordinates,https://www.openstreetmap.org/node/5162418129

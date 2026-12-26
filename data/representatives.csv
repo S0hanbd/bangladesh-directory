@@ -1,0 +1,499 @@
+﻿id,district_id,upazila_id,union_id,office_type,name,bn_name,designation,office,district,upazila,union_name,office_phone,email,source_url
+1,1,7,,municipality,Ahammed Mofasser,আহাম্মেদ মোফাচ্ছের,Administrator,"Homna Pourashava, Cumilla",Cumilla,Homna,,+880802554216,homnapourasava@lgd.gov.bd,https://ps.homna.comilla.gov.bd/pages/officers
+2,1,,,parliament,DR. Khandaker Mosharraf Hossain,"ড, খন্দকার মোশাররফ হোসেন",Member of Parliament,"Bangladesh Parliament, Cumilla-1",Cumilla,,,,cumilla.1@parliament.gov.bd,https://www.parliament.gov.bd/
+3,1,,,parliament,Md Mobasher Alam Bhuiyan,মোঃ মোবাশ্বের আলম ভুঁইয়া,Member of Parliament,"Bangladesh Parliament, Cumilla-10",Cumilla,,,,cumilla.10@parliament.gov.bd,https://www.parliament.gov.bd/
+4,1,,,parliament,Syed Abdullah Mohammed Taher,সৈয়দ আবদুল্লাহ মোহাম্মদ তাহের,Member of Parliament,"Bangladesh Parliament, Cumilla-11",Cumilla,,,,cumilla.11@parliament.gov.bd,https://www.parliament.gov.bd/
+5,1,,,parliament,Md Salim Bhuiyan,মোঃ সেলিম ভূইয়া,Member of Parliament,"Bangladesh Parliament, Cumilla-2",Cumilla,,,,cumilla.2@parliament.gov.bd,https://www.parliament.gov.bd/
+6,1,,,parliament,Kazi Shah Mofazzal Houssain (Kaikobad),কাজী শাহ মোফাজ্জাল হোসাইন (কায়কোবাদ),Member of Parliament,"Bangladesh Parliament, Cumilla-3",Cumilla,,,,cumilla.3@parliament.gov.bd,https://www.parliament.gov.bd/
+7,1,,,parliament,Md. Abul Hasnat,মোঃ আবুল হাসনাত,Member of Parliament,"Bangladesh Parliament, Cumilla-4",Cumilla,,,,cumilla.4@parliament.gov.bd,https://www.parliament.gov.bd/
+8,1,,,parliament,Md Jashim Uddin,মোঃ জসীম উদ্দিন,Member of Parliament,"Bangladesh Parliament, Cumilla-5",Cumilla,,,,cumilla.5@parliament.gov.bd,https://www.parliament.gov.bd/
+9,1,,,parliament,Md Manirul Haque Chowdhury,মোঃ মনিরুল হক চৌধুরী,Member of Parliament,"Bangladesh Parliament, Cumilla-6",Cumilla,,,,cumilla.6@parliament.gov.bd,https://www.parliament.gov.bd/
+10,1,,,parliament,Atikul Alam,আতিকুল আলম,Member of Parliament,"Bangladesh Parliament, Cumilla-7",Cumilla,,,,cumilla.7@parliament.gov.bd,https://www.parliament.gov.bd/
+11,1,,,parliament,Zakaria Taher,জাকারিয়া তাহের,Member of Parliament,"Bangladesh Parliament, Cumilla-8",Cumilla,,,,cumilla.8@parliament.gov.bd,https://www.parliament.gov.bd/
+12,1,,,parliament,Md Abul Kalam,মোঃ আবুল কালাম,Member of Parliament,"Bangladesh Parliament, Cumilla-9",Cumilla,,,,cumilla.9@parliament.gov.bd,https://www.parliament.gov.bd/
+13,1,,,city_corporation,Md Yousuf Mollah,মোঃ ইউসুফ মোল্লা,Administrator,Cumilla City Corporation,Cumilla,,,,,https://cocc.portal.gov.bd/pages/static-pages/6922dd29933eb65569e13bdf
+14,2,,,parliament,Munshi Rafiqul Alam,মুন্সী রফিকুল আলম,Member of Parliament,"Bangladesh Parliament, Feni-1",Feni,,,,feni.1@parliament.gov.bd,https://www.parliament.gov.bd/
+15,2,,,parliament,Joynal Abdin,জয়নাল আবদিন,Member of Parliament,"Bangladesh Parliament, Feni-2",Feni,,,,feni.2@parliament.gov.bd,https://www.parliament.gov.bd/
+16,2,,,parliament,Abdul Awal Mintoo,আবদুল আউয়াল মিন্টু,Member of Parliament,"Bangladesh Parliament, Feni-3",Feni,,,,feni.3@parliament.gov.bd,https://www.parliament.gov.bd/
+17,2,,,municipality,Nuruddin Muhammad Shibli Noman,নূরুদ্দীন মুহাম্মদ শিবলী নোমান,Administrator,Feni Pourashava,Feni,,,033174737,,https://pourashava.feni.gov.bd/pages/officers
+18,3,29,,municipality,Tapashi Rabeya,তাপসী রাবেয়া,"Poura Administrator & Upazila Nirbahi Officer, Akhaura",Akhaura Municipality,Brahmanbaria,Akhaura,,02334432751,unoakhaura@mopa.gov.bd,https://pourashava.akhaura.brahmanbaria.gov.bd/pages/officers
+19,3,,,parliament,M. A. Hannan,"এম, এ, হান্নান",Member of Parliament,"Bangladesh Parliament, Brahmanbaria-1",Brahmanbaria,,,,brahmanbaria.1@parliament.gov.bd,https://www.parliament.gov.bd/
+20,3,,,parliament,Rumeen Farhana,রুমিন ফারহানা,Member of Parliament,"Bangladesh Parliament, Brahmanbaria-2",Brahmanbaria,,,,brahmanbaria.2@parliament.gov.bd,https://www.parliament.gov.bd/
+21,3,,,parliament,Md. Khaled Hossain Mahboob,মোঃ খালেদ হোসেন মাহবুব,Member of Parliament,"Bangladesh Parliament, Brahmanbaria-3",Brahmanbaria,,,,brahmanbaria.3@parliament.gov.bd,https://www.parliament.gov.bd/
+22,3,,,parliament,Mushfiqur Rahman,মুশফিকুর রহমান,Member of Parliament,"Bangladesh Parliament, Brahmanbaria-4",Brahmanbaria,,,,brahmanbaria.4@parliament.gov.bd,https://www.parliament.gov.bd/
+23,3,,,parliament,Md Abdul Mannan,মোঃ আবদুল মান্নান,Member of Parliament,"Bangladesh Parliament, Brahmanbaria-5",Brahmanbaria,,,,brahmanbaria.5@parliament.gov.bd,https://www.parliament.gov.bd/
+24,3,,,parliament,Md. Zonayed Abdur Rahim Saki,মোঃ জোনায়েদ আব্দুর রহিম সাকি,Member of Parliament,"Bangladesh Parliament, Brahmanbaria-6",Brahmanbaria,,,,brahmanbaria.6@parliament.gov.bd,https://www.parliament.gov.bd/
+25,4,,,parliament,Dipen Dewan,দীপেন দেওয়ান,Member of Parliament,"Bangladesh Parliament, Rangamati",Rangamati,,,,rangamati@parliament.gov.bd,https://www.parliament.gov.bd/
+26,5,45,,municipality,Md. Kayesur Rahman,মো. কায়েসুর রহমান,Administrator,"Chowmuhani Pourashava, Begumganj, Noakhali",Noakhali,Begumganj,,,,https://pschowmuhani.begumganj.noakhali.gov.bd/
+27,5,,,parliament,A M Mahbub Uddin Khokon,এ এম মাহবুব উদ্দিন,Member of Parliament,"Bangladesh Parliament, Noakhali-1",Noakhali,,,,noakhali.1@parliament.gov.bd,https://www.parliament.gov.bd/
+28,5,,,parliament,Zainul Abdin Farroque,জয়নুল আবদিন ফারুক,Member of Parliament,"Bangladesh Parliament, Noakhali-2",Noakhali,,,,noakhali.2@parliament.gov.bd,https://www.parliament.gov.bd/
+29,5,,,parliament,Md. Barkat Ullah Bulu,মোঃ বরকত উল্লাহ বুলু,Member of Parliament,"Bangladesh Parliament, Noakhali-3",Noakhali,,,,noakhali.3@parliament.gov.bd,https://www.parliament.gov.bd/
+30,5,,,parliament,Md Shahjahan,মোঃ শাহজাহান,Member of Parliament,"Bangladesh Parliament, Noakhali-4",Noakhali,,,,noakhali.4@parliament.gov.bd,https://www.parliament.gov.bd/
+31,5,,,parliament,Mohammed Fakrul Islam,মোহাম্মদ ফখরুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Noakhali-5",Noakhali,,,,noakhali.5@parliament.gov.bd,https://www.parliament.gov.bd/
+32,5,,,parliament,Abdul Hannan Masud,আবদুল হান্নান মাসউদ,Member of Parliament,"Bangladesh Parliament, Noakhali-6",Noakhali,,,,noakhali.6@parliament.gov.bd,https://www.parliament.gov.bd/
+33,5,,,municipality,Md.Masudur Rahman,মোঃ মাসুদুর রহমান,Administrator,Basurhat pourashava,Noakhali,,,02334494388,,https://basurhatps.noakhali.gov.bd/pages/officers
+34,6,,,parliament,A N M Ehsanul Hoque Milon,আ ন ম এহছানুল হক মিলন,Member of Parliament,"Bangladesh Parliament, Chandpur-1",Chandpur,,,,chandpur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+35,6,,,parliament,Md Jalal Uddin,মোঃ জালাল উদ্দিন,Member of Parliament,"Bangladesh Parliament, Chandpur-2",Chandpur,,,,chandpur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+36,6,,,parliament,Sk Farid Ahmed,শেখ ফরিদ আহম্মেদ,Member of Parliament,"Bangladesh Parliament, Chandpur-3",Chandpur,,,,chandpur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+37,6,,,parliament,Md Abdul Hannan,মোঃ আবদুল হান্নান,Member of Parliament,"Bangladesh Parliament, Chandpur-4",Chandpur,,,,chandpur.4@parliament.gov.bd,https://www.parliament.gov.bd/
+38,6,,,parliament,Md Maminul Haque,মোঃ মমিনুল হক,Member of Parliament,"Bangladesh Parliament, Chandpur-5",Chandpur,,,,chandpur.5@parliament.gov.bd,https://www.parliament.gov.bd/
+39,6,,,municipality,Debashish Chowdhury,দেবাশীষ চৌধুরী,Administrator,Chandpur Paurashava,Chandpur,,,,,https://ps.chandpur.gov.bd/
+40,7,,,parliament,Md. Shahadat Hossain,মোঃ শাহাদাত হোসেন,Member of Parliament,"Bangladesh Parliament, Laxmipur-1",Lakshmipur,,,,,https://www.parliament.gov.bd/
+41,7,,,parliament,Md Abul Khair Bhuiyan,মোঃ আবুল খায়ের ভূঁইয়া,Member of Parliament,"Bangladesh Parliament, Laxmipur-2",Lakshmipur,,,,laxmipur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+42,7,,,parliament,Md. Shahiduddin Chowdhury Anee,মোঃ শহীদউদ্দীন চৌধুরী এ্যানি,Member of Parliament,"Bangladesh Parliament, Laxmipur-3",Lakshmipur,,,,laxmipur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+43,7,,,parliament,A.B.M. Ashraf Uddin (Nizan),এ. বি. এম আশরাফ উদ্দিন (নিজান),Member of Parliament,"Bangladesh Parliament, Laxmipur-4",Lakshmipur,,,,laxmipur.4@parliament.gov.bd,https://www.parliament.gov.bd/
+44,8,68,,municipality,Farhanur Rahman,ফারহানুর রহমান,Administrator,Patiya Pourashava,Chattogram,Patiya,,,,https://pourashava.patiya.chittagong.gov.bd/
+45,8,70,,municipality,Mohammad Jamshedul Alam,মোহাম্মদ জামশেদুল আলম,Administrator & Uno Banskhali Pourashava,Banshkhali Pourashava Office,Chattogram,Banshkhali,,03037-56001,unobanshkhali@mopa.gov.bd,https://pourashava.banshkhali.chittagong.gov.bd/pages/officers
+46,8,73,,municipality,Md. Rajib Hossain,মোঃ রাজিব হোসেন,Administrator,Chandanaish Municipality,Chattogram,Chandanaish,,02334457665,unochandanaish@mopa.gov.bd,https://pourashava.chandanaish.chittagong.gov.bd/pages/officers
+47,8,77,,municipality,Md. Mozammel Haque Chowdhury,মোঃ মোজাম্মেল হক চৌধুরী,Administrator,"Fatikchhari Pourashava, Fatikchhari, Chattogram",Chattogram,Fatikchhari,,,,https://ps.fatikchhari.chittagong.gov.bd/pages/officers
+48,8,,,parliament,Nurul Amin,নুরুল আমিন,Member of Parliament,"Bangladesh Parliament, Chattogram-1",Chattogram,,,,chattogram.1@parliament.gov.bd,https://www.parliament.gov.bd/
+49,8,,,parliament,Sayeed Al Noman,সাঈদ আল নোমান,Member of Parliament,"Bangladesh Parliament, Chattogram-10",Chattogram,,,,chattogram.10@parliament.gov.bd,https://www.parliament.gov.bd/
+50,8,,,parliament,Amir Khosru Mahmud Chowdhury,আমির খসরু মাহমুদ চৌধুরী,Member of Parliament,"Bangladesh Parliament, Chattogram-11",Chattogram,,,,chattogram.11@parliament.gov.bd,https://www.parliament.gov.bd/
+51,8,,,parliament,Mohammed Enamul Hoque,মোহাম্মদ এনামুল হক,Member of Parliament,"Bangladesh Parliament, Chattogram-12",Chattogram,,,,chattogram.12@parliament.gov.bd,https://www.parliament.gov.bd/
+52,8,,,parliament,Sarwar Jamal Nizam,সরওয়ার জামাল নিজাম,Member of Parliament,"Bangladesh Parliament, Chattogram-13",Chattogram,,,,chattogram.13@parliament.gov.bd,https://www.parliament.gov.bd/
+53,8,,,parliament,Alhajj Jashim Uddin Ahammed,আলহাজ্ব জসীম উদ্দীন আহমেদ,Member of Parliament,"Bangladesh Parliament, Chattogram-14",Chattogram,,,,chattogram.14@parliament.gov.bd,https://www.parliament.gov.bd/
+54,8,,,parliament,Shahjahan Chowdhury,শাহজাহান চৌধুরী,Member of Parliament,"Bangladesh Parliament, Chattogram-15",Chattogram,,,,chattogram.15@parliament.gov.bd,https://www.parliament.gov.bd/
+55,8,,,parliament,Mohammad Zahirul Islam,মোহাম্মদ জহিরুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Chattogram-16",Chattogram,,,,chattogram.16@parliament.gov.bd,https://www.parliament.gov.bd/
+56,8,,,parliament,Sarowar Alamgir,সরোয়ার আলমগীর,Member of Parliament,"Bangladesh Parliament, Chattogram-2",Chattogram,,,,chattogram.2@parliament.gov.bd,https://www.parliament.gov.bd/
+57,8,,,parliament,Mostafa Kamal Pasha,মোস্তফা কামাল পাশা,Member of Parliament,"Bangladesh Parliament, Chattogram-3",Chattogram,,,,chattogram.3@parliament.gov.bd,https://www.parliament.gov.bd/
+58,8,,,parliament,Mir Mohammed Helal Uddin,মীর মোহাম্মদ হেলাল উদ্দীন,Member of Parliament,"Bangladesh Parliament, Chattogram-5",Chattogram,,,,chattogram.5@parliament.gov.bd,https://www.parliament.gov.bd/
+59,8,,,parliament,Gias Uddin Quader Chowdhury,গিয়াস উদ্দিন কাদের চৌধুরী,Member of Parliament,"Bangladesh Parliament, Chattogram-6",Chattogram,,,,chattogram.6@parliament.gov.bd,https://www.parliament.gov.bd/
+60,8,,,parliament,Humam Quader Chowdhury,হুমাম কাদের চৌধুরী,Member of Parliament,"Bangladesh Parliament, Chattogram-7",Chattogram,,,,chattogram.7@parliament.gov.bd,https://www.parliament.gov.bd/
+61,8,,,parliament,Mohammad Abu Sufian,মোহাম্মদ আবু সুফিয়ান,Member of Parliament,"Bangladesh Parliament, Chattogram-9",Chattogram,,,,chattogram.9@parliament.gov.bd,https://www.parliament.gov.bd/
+62,8,,,parliament,Ershad Ullah,এরশাদ উল্লাহ,Member of Parliament,"Bangladesh Parliament, Chittagong-8",Chattogram,,,,chattogram.8@parliament.gov.bd,https://www.parliament.gov.bd/
+63,8,,,city_corporation,Dr. Sahadat Hossain,ডাঃ শাহাদাত হোসেন,Administrator,Chittagong City Corporation,Chattogram,,,02333388802,mayor@ccc.gov.bd,https://ccc.gov.bd/pages/officers
+64,8,,,municipality,Diplomacyy Chakma,ডিপ্লোমেসি চাকমা,Administrator,Dohazari Pourashava,Chattogram,,,,,https://dohazariup.chittagong.gov.bd/pages/officers
+65,9,,,parliament,Salahuddin Ahmed,সালাহউদ্দিন আহমদ,Member of Parliament,"Bangladesh Parliament, Cox'sBazar-1",Cox's Bazar,,,,coxbazar.1@parliament.gov.bd,https://www.parliament.gov.bd/
+66,9,,,parliament,Alamgir Mohammed Mahfuz Ullah Farid,আলমগীর মুহাম্মদ মাহফুজ উল্লাহ ফরিদ,Member of Parliament,"Bangladesh Parliament, Cox'sBazar-2",Cox's Bazar,,,,coxbazar.2@parliament.gov.bd,https://www.parliament.gov.bd/
+67,9,,,parliament,Lutfur Rahman,লুৎফুর রহমান,Member of Parliament,"Bangladesh Parliament, Cox'sBazar-3",Cox's Bazar,,,,coxbazar.3@parliament.gov.bd,https://www.parliament.gov.bd/
+68,9,,,parliament,Shahjahan Chowdhury,শাহজাহান চৌধুরী,Member of Parliament,"Bangladesh Parliament, Cox'sBazar-4",Cox's Bazar,,,,coxsbazar.4@parliament.gov.bd,https://www.parliament.gov.bd/
+69,9,,,municipality,Md. Shamim Al Imran,মো: শামীম আল ইমরান,Administrator,Cox's Bazar Pourashava,Cox's Bazar,,,,,https://ps.coxsbazar.gov.bd/
+70,10,94,,municipality,Kazi Shamim,কাজী শামীম,Administrator,Ramgarh Municipality Office,Khagrachhari,Ramgarh,,,,https://ps.ramgarh.khagrachhari.gov.bd/pages/officers
+71,10,,,parliament,Abdul Wadud Bhuiyan,আবদুল ওয়াদুদ ভূঁঞা,Member of Parliament,"Bangladesh Parliament, Khagrachhari",Khagrachhari,,,,khagrachhari@parliament.gov.bd,https://www.parliament.gov.bd/
+72,11,101,,municipality,মোঃ মঈন উদ্দিন,মোঃ মঈন উদ্দিন,Administrator,"Lama Municipality, Bandarban Hill District",Bandarban,Lama,,036171029,unolama@mopa.gov.bd,https://ps.lama.bandarban.gov.bd/pages/officers
+73,11,,,parliament,Saching Prue,সাচিং প্রু,Member of Parliament,"Bangladesh Parliament, Bandarban",Bandarban,,,,bandarban@parliament.gov.bd,https://www.parliament.gov.bd/
+74,12,109,,municipality,Subrina Sharmin,সাবরিনা শারমিন,"Upazilla Nirbahi Officer & Administrator, Shahjadpur Pourashava","Pourosova, Shahjadpur, Sirajganj",Sirajganj,Shahjadpur,,0752764649,,https://pouro.shahjadpur.sirajganj.gov.bd/pages/officers
+75,12,,,parliament,Md.Salim Reza,মোঃ সেলিম রেজা,Member of Parliament,"Bangladesh Parliament, Sirajganj-1",Sirajganj,,,,sirajganj.1@parliament.gov.bd,https://www.parliament.gov.bd/
+76,12,,,parliament,Iqbal Hassan Mahmood,ইকবাল হাসান মাহ্‌মুদ,Member of Parliament,"Bangladesh Parliament, Sirajganj-2",Sirajganj,,,,sirajganj.2@parliament.gov.bd,https://www.parliament.gov.bd/
+77,12,,,parliament,Md. Aynul Haque,মোঃ আয়নুল হক,Member of Parliament,"Bangladesh Parliament, Sirajganj-3",Sirajganj,,,,,https://www.parliament.gov.bd/
+78,12,,,parliament,Md. Rafiqul Islam Khan,মোঃ রফিকুল ইসলাম খান,Member of Parliament,"Bangladesh Parliament, Sirajganj-4",Sirajganj,,,,sirajganj.4@parliament.gov.bd,https://www.parliament.gov.bd/
+79,12,,,parliament,Md. Amirul Islam Khan,মোঃ আমিরুল ইসলাম খান,Member of Parliament,"Bangladesh Parliament, Sirajganj-5",Sirajganj,,,,sirajganj.5@parliament.gov.bd,https://www.parliament.gov.bd/
+80,12,,,parliament,M. A. Muhit,"এম, এ, মুহিত",Member of Parliament,"Bangladesh Parliament, Sirajganj-6",Sirajganj,,,,sirajganj.6@parliament.gov.bd,https://www.parliament.gov.bd/
+81,13,115,,municipality,Nusrat Jahan,নুসরাত জাহান,Administrator,"Bhangura Municipality, Pabna",Pabna,Bhangura,,,,https://ps.bhangura.pabna.gov.bd/
+82,13,121,,municipality,Ummay Salma Khanun,উম্মে সালমা খানুন,Administrator,"Faridpur Pourashava, Pabna",Pabna,Faridpur,,,,https://ps.faridpur.pabna.gov.bd/
+83,13,,,parliament,Md. Shamsur Rahman Simul Biswas,মোঃ শামছুর রহমান শিমুল বিশ্বাস,Member of Parliament,"Bangladesh Parliament, Pabna 5",Pabna,,,,pabna.5@parliament.gov.bd,https://www.parliament.gov.bd/
+84,13,,,parliament,Muhammad Nazibur Rahman,মোহাম্মদ নাজিবুর রহমান,Member of Parliament,"Bangladesh Parliament, Pabna-1",Pabna,,,,pabna.1@parliament.gov.bd,https://www.parliament.gov.bd/
+85,13,,,parliament,A. K. M. Selim Reza Habib,"এ, কে, এম, সেলিম রেজা হাবিব",Member of Parliament,"Bangladesh Parliament, Pabna-2",Pabna,,,,pabna.2@parliament.gov.bd,https://www.parliament.gov.bd/
+86,13,,,parliament,Muhammad Ali Asgar,মুহাম্মাদ আলী আছগার,Member of Parliament,"Bangladesh Parliament, Pabna-3",Pabna,,,,pabna.3@parliament.gov.bd,https://www.parliament.gov.bd/
+87,13,,,parliament,Md. Abu Taleb Mondol,মোঃ আবু তালেব মন্ডল,Member of Parliament,"Bangladesh Parliament, Pabna-4",Pabna,,,,pabna.4@parliament.gov.bd,https://www.parliament.gov.bd/
+88,13,,,municipality,মোঃ খায়রুল ইসলাম,মোঃ খায়রুল ইসলাম,Administrator,"Pabna Pourashava, Pabna",Pabna,,,02588846039,,https://ps.pabna.gov.bd/pages/officers
+89,14,122,,municipality,Mst. Moliha Khanom,মোছাঃ মলিহা খানম,Administrator,Kahaloo Pourashava,Bogura,Kahaloo,,,,https://ps.kahaloo.bogra.gov.bd/pages/officers
+90,14,132,,municipality,Md. Syduzzaman Himu,মোঃ সাইদুজ্জামান হিমু,Administrator,"Office of The Sherpur Pourashava, Sherpur, Bogra",Bogura,Sherpur,,,,https://ps.sherpur.bogra.gov.bd/pages/officers
+91,14,,,parliament,Kazi Rafiqul Islam,কাজী রফিকুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Bogura-1",Bogura,,,,bogura.1@parliament.gov.bd,https://www.parliament.gov.bd/
+92,14,,,parliament,Mir Shahe Alam,মীর শাহে আলম,Member of Parliament,"Bangladesh Parliament, Bogura-2",Bogura,,,,bogura.2@parliament.gov.bd,https://www.parliament.gov.bd/
+93,14,,,parliament,Md. Abdul Mohit Talukder,মোঃ আব্দুল মহিত তালুকদার,Member of Parliament,"Bangladesh Parliament, Bogura-3",Bogura,,,,bogura.3@parliament.gov.bd,https://www.parliament.gov.bd/
+94,14,,,parliament,Md. Mosharrf Hossain,মোঃ মোশারফ হোসেন,Member of Parliament,"Bangladesh Parliament, Bogura-4",Bogura,,,,bogura.4@parliament.gov.bd,https://www.parliament.gov.bd/
+95,14,,,parliament,Golam Mohammad Siraj,গোলাম মোহাম্মদ সিরাজ,Member of Parliament,"Bangladesh Parliament, Bogura-5",Bogura,,,,bogura.5@parliament.gov.bd,https://www.parliament.gov.bd/
+96,14,,,parliament,Md Rezaul Karim Badsha,মোঃ রেজাউল করিম বাদশা,Member of Parliament,"Bangladesh Parliament, Bogura-6",Bogura,,,,bogura.6@parliament.gov.bd,https://www.parliament.gov.bd/
+97,14,,,parliament,Morshed Milton,মোরশেদ মিলটন,Member of Parliament,"Bangladesh Parliament, Bogura-7",Bogura,,,,bogura.7@parliament.gov.bd,https://www.parliament.gov.bd/
+98,15,134,,municipality,Md Ibnul Abedin,মো: ইবনুল আবেদীন,Administrator,Naohata Pourashava,Rajshahi,Paba,,02588800195,,https://naohataps.paba.rajshahi.gov.bd/pages/officers
+99,15,138,,municipality,Prosonjit Saha,প্রসনজিৎ সাহা,administrator and Assistant Commissioner (land),OFFICE OF THE PUTHIA PAURASHAVA,Rajshahi,Puthia,,,,https://ps.puthia.rajshahi.gov.bd/
+100,15,140,,municipality,Israt Jahan,ইসরাত জাহান,Administrator,Godagari municipal,Rajshahi,Godagari,,0247856007,unogodagari@mopa.gov.bd,https://pourashava.godagari.rajshahi.gov.bd/pages/officers
+101,15,,,parliament,Md. Mujibur Rahman,মোঃ মুজিবুর রহমান,Member of Parliament,"Bangladesh Parliament, Rajshahi-1",Rajshahi,,,,rajshahi.1@parliament.gov.bd,https://www.parliament.gov.bd/
+102,15,,,parliament,Md. Mizanur Rahman Minu,মোঃ মিজানুর রহমান মিনু,Member of Parliament,"Bangladesh Parliament, Rajshahi-2",Rajshahi,,,,rajshahi.2@parliament.gov.bd,https://www.parliament.gov.bd/
+103,15,,,parliament,Mohammad Shofiqul Haque Milon,মোঃ শফিকুল হক মিলন,Member of Parliament,"Bangladesh Parliament, Rajshahi-3",Rajshahi,,,,rajshahi.3@parliament.gov.bd,https://www.parliament.gov.bd/
+104,15,,,parliament,Md. Abdul Bari Sarder,মোঃ আব্দুল বারী সরদার,Member of Parliament,"Bangladesh Parliament, Rajshahi-4",Rajshahi,,,,rajshahi.4@parliament.gov.bd,https://www.parliament.gov.bd/
+105,15,,,parliament,Prof. Nazrul Islam,অধ্যাপক নজরুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Rajshahi-5",Rajshahi,,,,rajshahi.5@parliament.gov.bd,https://www.parliament.gov.bd/
+106,15,,,parliament,Md. Abu Sayed Chad,মোঃ আবু সাইদ চাঁদ,Member of Parliament,"Bangladesh Parliament, Rajshahi-6",Rajshahi,,,,rajshahi.6@parliament.gov.bd,https://www.parliament.gov.bd/
+107,15,,,city_corporation,Md. Mahfujur Rahman Riton,মোঃ মাহফুজুর রহমান রিটন,Administrator,Rajshahi City Corporation,Rajshahi,,,+8802588855504,,https://erajshahi.portal.gov.bd/pages/static-pages/6922e092933eb65569e27a19
+108,16,,,parliament,Farzana Sharmin,ফারজানা শারমীন,Member of Parliament,"Bangladesh Parliament, Natore-1",Natore,,,,natore.1@parliament.gov.bd,https://www.parliament.gov.bd/
+109,16,,,parliament,M. Ruhul Quddus Talukder Dulu,"এম, রুহুল কুদ্দুস তালুকদার দুলু",Member of Parliament,"Bangladesh Parliament, Natore-2",Natore,,,,natore.2@parliament.gov.bd,https://www.parliament.gov.bd/
+110,16,,,parliament,Md Anwar - ul - Islam,মোঃ আনোয়ারুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Natore-3",Natore,,,,natore.3@parliament.gov.bd,https://www.parliament.gov.bd/
+111,16,,,parliament,Md. Abdul Aziz,মোঃ আব্দুল আজিজ,Member of Parliament,"Bangladesh Parliament, Natore-4",Natore,,,,natore.4@parliament.gov.bd,https://www.parliament.gov.bd/
+112,17,152,,municipality,Zakir Munse,জাকির মুন্সী,Administrator,Khetlal Municipality,Joypurhat,Khetlal,,,,https://ps.khetlal.joypurhat.gov.bd/pages/officers
+113,17,,,parliament,Md Fazlur Rahman Sayed,মোঃ ফজলুর রহমান সাঈদ,Member of Parliament,"Bangladesh Parliament, Jaipurhat-1",Joypurhat,,,,jaipurhat.1@parliament.gov.bd,https://www.parliament.gov.bd/
+114,17,,,parliament,Md Abdul Bari,মোঃ আব্দুল বারী,Member of Parliament,"Bangladesh Parliament, Jaipurhat-2",Joypurhat,,,,jaipurhat.2@parliament.gov.bd,https://www.parliament.gov.bd/
+115,18,,,parliament,Md. Keramat Ali,মোঃ কেরামত আলী,Member of Parliament,"Bangladesh Parliament, ChapaiNawabganj-1",Chapainababganj,,,,,https://www.parliament.gov.bd/
+116,18,,,parliament,Md. Mizanur Rahman,মুঃ মিজানুর রহমান,Member of Parliament,"Bangladesh Parliament, ChapaiNawabganj-2",Chapainababganj,,,,chapainawabganj.2@parliament.gov.bd,https://www.parliament.gov.bd/
+117,18,,,parliament,Md. Nurul Islam,মোঃ নূরুল ইসলাম,Member of Parliament,"Bangladesh Parliament, ChapaiNawabganj-3",Chapainababganj,,,,,https://www.parliament.gov.bd/
+118,18,,,municipality,Ujjal Kumar Ghosh,উজ্জ্বল কুমার ঘোষ,Administrator,"Chapainawabganj Pourashava, Chapainawabganj",Chapainababganj,,,,,https://ps.chapainawabganj.gov.bd/
+119,19,,,parliament,Md. Mostafizur Rahman,মোঃ মোস্তাফিজুর রহমান,Member of Parliament,"Bangladesh Parliament, Naogaon-1",Naogaon,,,,naogaon.1@parliament.gov.bd,https://www.parliament.gov.bd/
+120,19,,,parliament,Md. Anamul Haque,মোঃ এনামুল হক,Member of Parliament,"Bangladesh Parliament, Naogaon-2",Naogaon,,,,naogaon.2@parliament.gov.bd,https://www.parliament.gov.bd/
+121,19,,,parliament,Md. Fazley Houda,মোঃ ফজলে হুদা,Member of Parliament,"Bangladesh Parliament, Naogaon-3",Naogaon,,,,naogaon.3@parliament.gov.bd,https://www.parliament.gov.bd/
+122,19,,,parliament,Ekramul Bari Tipu,ইকরামুল বারী টিপু,Member of Parliament,"Bangladesh Parliament, Naogaon-4",Naogaon,,,,naogaon.4@parliament.gov.bd,https://www.parliament.gov.bd/
+123,19,,,parliament,Md. Zahidul Islam Dhalu,মোঃ জাহিদুল ইসলাম ধলু,Member of Parliament,"Bangladesh Parliament, Naogaon-5",Naogaon,,,,naogaon.5@parliament.gov.bd,https://www.parliament.gov.bd/
+124,19,,,parliament,Sk. Md. Rejaul Islam,শেখ মোঃ রেজাউল ইসলাম,Member of Parliament,"Bangladesh Parliament, Naogaon-6",Naogaon,,,,naogaon.6@parliament.gov.bd,https://www.parliament.gov.bd/
+125,20,171,,municipality,Md. SAMRAT HOSSEN,মো. সম্রাট হোসেন,Administrator,"Manirampur Municipality, Jashore",Jashore,Manirampur,,0422778210,,https://mp.manirampur.jessore.gov.bd/pages/officers
+126,20,173,,municipality,Ishrat Jahan Mishu,ইশরাত জাহান মিশু,Administrator,BAGHERPARA POURASHAVA,Jashore,Bagharpara,,02477771921,,https://ps.bagherpara.jessore.gov.bd/pages/officers
+127,20,177,,municipality,Md. Rafiqul Hasan,মোঃ রফিকুল হাসান,Administrator,Jessore Municipality,Jashore,Jashore Sadar,,,,https://jp.sadar.jessore.gov.bd/pages/officers
+128,20,,,parliament,Muhammad Azizur Rahman,মুহাম্মাদ আজীজুর রহমান,Member of Parliament,"Bangladesh Parliament, Jashore-1",Jashore,,,,jashore.1@parliament.gov.bd,https://www.parliament.gov.bd/
+129,20,,,parliament,Mohammad Moslehuddin Farid,মোহাম্মদ মোসলেহউদ্দিন ফরিদ,Member of Parliament,"Bangladesh Parliament, Jashore-2",Jashore,,,,jashore.2@parliament.gov.bd,https://www.parliament.gov.bd/
+130,20,,,parliament,Aninda Islam Amit,অনিন্দ্য ইসলাম অমিত,Member of Parliament,"Bangladesh Parliament, Jashore-3",Jashore,,,,jashore.3@parliament.gov.bd,https://www.parliament.gov.bd/
+131,20,,,parliament,Md. Golam Rasul,মোঃ গোলাম রছুল,Member of Parliament,"Bangladesh Parliament, Jashore-4",Jashore,,,,jashore.4@parliament.gov.bd,https://www.parliament.gov.bd/
+132,20,,,parliament,Gazi Enamul Haque,গাজী এনামুল হক,Member of Parliament,"Bangladesh Parliament, Jashore-5",Jashore,,,,jashore.5@parliament.gov.bd,https://www.parliament.gov.bd/
+133,20,,,parliament,Md. Moktar Ali,মোঃ মোক্তার আলী,Member of Parliament,"Bangladesh Parliament, Jashore-6",Jashore,,,,jashore.6@parliament.gov.bd,https://www.parliament.gov.bd/
+134,21,,,parliament,Md. Izzatullah,মোঃ ইজ্জত উল্লাহ,Member of Parliament,"Bangladesh Parliament, Satkhira-1",Satkhira,,,,satkhira.1@parliament.gov.bd,https://www.parliament.gov.bd/
+135,21,,,parliament,Muhammad Abdul Khaleq,মুহাম্মাদ আব্দুল খালেক,Member of Parliament,"Bangladesh Parliament, Satkhira-2",Satkhira,,,,satkhira.2@parliament.gov.bd,https://www.parliament.gov.bd/
+136,21,,,parliament,Hafez Muhammad Rabiul Bashar,হাফেজ মুহাঃ রবিউল বাশার,Member of Parliament,"Bangladesh Parliament, Satkhira-3",Satkhira,,,,satkhira.3@parliament.gov.bd,https://www.parliament.gov.bd/
+137,21,,,parliament,G. M. Nazrul Islam,"জি, এম, নজরুল ইসলাম",Member of Parliament,"Bangladesh Parliament, Satkhira-4",Satkhira,,,,satkhira.4@parliament.gov.bd,https://www.parliament.gov.bd/
+138,22,,,parliament,Md. Tajuddin Khan,মোঃ তাজউদ্দীন খান,Member of Parliament,"Bangladesh Parliament, Meherpur-1",Meherpur,,,,meherpur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+139,22,,,parliament,Md. Nazmul Huda,মোঃ নাজমুল হুদা,Member of Parliament,"Bangladesh Parliament, Meherpur-2",Meherpur,,,,meherpur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+140,22,,,municipality,Md. Tarikul Islam,মোঃ তরিকুল ইসলাম,Administrator,"Meherpur Pourashava, Meherpur",Meherpur,,,,,https://pourasava.meherpur.gov.bd/
+141,23,,,parliament,Biswas Jahangir Alam,বিশ্বাস জাহাঙ্গীর আলম,Member of Parliament,"Bangladesh Parliament, Narail-1",Narail,,,,narail.1@parliament.gov.bd,https://www.parliament.gov.bd/
+142,23,,,parliament,Md. Ataur Rahman,মোঃ আতাউর রহমান,Member of Parliament,"Bangladesh Parliament, Narail-2",Narail,,,,narail.2@parliament.gov.bd,https://www.parliament.gov.bd/
+143,24,,,parliament,Md. Masud Parves,মোঃ মাসুদ পারভেজ,Member of Parliament,"Bangladesh Parliament, Chuadanga-1",Chuadanga,,,,chuadanga.1@parliament.gov.bd,https://www.parliament.gov.bd/
+144,24,,,parliament,Md. Ruhul Amin,মোঃ রুহুল আমিন,Member of Parliament,"Bangladesh Parliament, Chuadanga-2",Chuadanga,,,,chuadanga.2@parliament.gov.bd,https://www.parliament.gov.bd/
+145,25,,,parliament,Reza Ahammed,রেজা আহাম্মেদ,Member of Parliament,"Bangladesh Parliament, Kushtia-1",Kushtia,,,,kushtia.1@parliament.gov.bd,https://www.parliament.gov.bd/
+146,25,,,parliament,Md. Abdul Gafur,মোঃ আব্দুল গফুর,Member of Parliament,"Bangladesh Parliament, Kushtia-2",Kushtia,,,,kushtia.2@parliament.gov.bd,https://www.parliament.gov.bd/
+147,25,,,parliament,Md. Amir Hamza,মোঃ আমির হামজা,Member of Parliament,"Bangladesh Parliament, Kushtia-3",Kushtia,,,,kushtia.3@parliament.gov.bd,https://www.parliament.gov.bd/
+148,25,,,parliament,Md. Afjal Hossain,মোঃ আফজাল হোসেন,Member of Parliament,"Bangladesh Parliament, Kushtia-4",Kushtia,,,,kushtia.4@parliament.gov.bd,https://www.parliament.gov.bd/
+149,25,,,municipality,Afroz Shahin Khoshru,আফরোজ শাহীন খসরু,Administrator,Mirpur Pourashava,Kushtia,,,,unomirpur@mopa.gov.bd,https://pourashava.mirpur.kushtia.gov.bd/pages/officers
+150,25,,,municipality,Md. Mizanur Rahman,মোঃ মিজানুর রহমান,Administrator,Municipality Kushtia,Kushtia,,,,,https://municipality.kushtia.gov.bd/pages/officers
+151,26,,,parliament,Md. Monowar Hosen,মোঃ মনোয়ার হোসেন,Member of Parliament,"Bangladesh Parliament, Magura-1",Magura,,,,magura.1@parliament.gov.bd,https://www.parliament.gov.bd/
+152,26,,,parliament,Nitai Roy Chowdhury,নিতাই রায় চৌধুরী,Member of Parliament,"Bangladesh Parliament, Magura-2",Magura,,,,magura.2@parliament.gov.bd,https://www.parliament.gov.bd/
+153,27,,,parliament,Amir Azez Khan,আমীর এজাজ খান,Member of Parliament,"Bangladesh Parliament, Khulna-1",Khulna,,,,khulna.1@parliament.gov.bd,https://www.parliament.gov.bd/
+154,27,,,parliament,Sk. Zahangir Hossain Helal,শেখ জাহাঙ্গীর হুসাইন হেলাল,Member of Parliament,"Bangladesh Parliament, Khulna-2",Khulna,,,,khulna.2@parliament.gov.bd,https://www.parliament.gov.bd/
+155,27,,,parliament,Rakibul Islam,রকিবুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Khulna-3",Khulna,,,,khulna.3@parliament.gov.bd,https://www.parliament.gov.bd/
+156,27,,,parliament,SK Azizul Baree,এস কে আজিজুল বারী,Member of Parliament,"Bangladesh Parliament, Khulna-4",Khulna,,,,khulna.4@parliament.gov.bd,https://www.parliament.gov.bd/
+157,27,,,parliament,Mohammad Ali Asghar,মোহাম্মদ আলি আসগার,Member of Parliament,"Bangladesh Parliament, Khulna-5",Khulna,,,,khulna.5@parliament.gov.bd,https://www.parliament.gov.bd/
+158,27,,,parliament,Md. Abul Kalam Azad,মোঃ আবুল কালাম আজাদ,Member of Parliament,"Bangladesh Parliament, Khulna-6",Khulna,,,,khulna.6@parliament.gov.bd,https://www.parliament.gov.bd/
+159,27,,,city_corporation,নজরুল ইসলাম মঞ্জু,নজরুল ইসলাম মঞ্জু,Administrator,Khulna City Corporation,Khulna,,,02477725234,,https://khulnacity.gov.bd/pages/static-pages/6922dbb1933eb65569e0be3b
+160,27,,,municipality,ওয়াসিউজ্জামান চৌধুরী,ওয়াসিউজ্জামান চৌধুরী,Administrator,Paikgacha Pourashava,Khulna,,,,,https://pspaikgasa.khulna.gov.bd/pages/officers
+161,28,,,parliament,Md Moshiur Rahman Khan,মোঃ মশিউর রহমান খান,Member of Parliament,"Bangladesh Parliament, Bagerhat-1",Bagerhat,,,,bagerhat.1@parliament.gov.bd,https://www.parliament.gov.bd/
+162,28,,,parliament,Shaikh Monzurul Haque Rahad,শেখ মনজুরুল হক (রাহাদ),Member of Parliament,"Bangladesh Parliament, Bagerhat-2",Bagerhat,,,,bagerhat.2@parliament.gov.bd,https://www.parliament.gov.bd/
+163,28,,,parliament,Shaikh Faridul Islam,শেখ ফরিদুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Bagerhat-3",Bagerhat,,,,bagerhat.3@parliament.gov.bd,https://www.parliament.gov.bd/
+164,28,,,parliament,Md. Abdul Aleem,মোঃ আব্দুল আলীম,Member of Parliament,"Bangladesh Parliament, Bagerhat-4",Bagerhat,,,,bagerhat.4@parliament.gov.bd,https://www.parliament.gov.bd/
+165,29,228,,municipality,Md. Shamim Hossain,মোঃ শামীম হোসাইন,Administrator,"Kotchandpur Municipality, Jhenaidah",Jhenaidah,Kotchandpur,,,,https://pourashava.kotchandpur.jhenaidah.gov.bd/pages/officers
+166,29,229,,municipality,Md. Sajjad Hossen,মোঃ সাজ্জাদ হোসেন,Administrator,"Maheshpur Pourashava, Jhenaidah",Jhenaidah,Maheshpur,,,,https://ps.moheshpur.jhenaidah.gov.bd/pages/officers
+167,29,,,parliament,Md. Asaduzzaman,মোঃ আসাদুজ্জামান,Member of Parliament,"Bangladesh Parliament, Jhenaidah-1",Jhenaidah,,,,jhenaidah.1@parliament.gov.bd,https://www.parliament.gov.bd/
+168,29,,,parliament,Ali Azam Md. Abu Bakr,আলী আজম মোঃ আবু বকর,Member of Parliament,"Bangladesh Parliament, Jhenaidah-2",Jhenaidah,,,,jhenaidah.2@parliament.gov.bd,https://www.parliament.gov.bd/
+169,29,,,parliament,Md. Motiar Rahman,মোঃ মতিয়ার রহমান,Member of Parliament,"Bangladesh Parliament, Jhenaidah-3",Jhenaidah,,,,jhenaidah.3@parliament.gov.bd,https://www.parliament.gov.bd/
+170,29,,,parliament,Md. Abu Taleb,মোঃ আবু তালিব,Member of Parliament,"Bangladesh Parliament, Jhenaidah-4",Jhenaidah,,,,jhenaidah.4@parliament.gov.bd,https://www.parliament.gov.bd/
+171,30,,,parliament,Rafiqul Islam Jamal,রফিকুল ইসলাম জামাল,Member of Parliament,"Bangladesh Parliament, Jhalokathi-1",Jhalokati,,,,jhalokathi.1@parliament.gov.bd,https://www.parliament.gov.bd/
+172,30,,,parliament,Esrat Sultana Elen Bhutto,ইসরাত সুলতানা ইলেন ভূট্টো,Member of Parliament,"Bangladesh Parliament, Jhalokathi-2",Jhalokati,,,,jhalokathi.2@parliament.gov.bd,https://www.parliament.gov.bd/
+173,31,,,parliament,Altaf Hossain Choudhury,আলতাফ হোসেন চৌধুরী,Member of Parliament,"Bangladesh Parliament, Patuakhali-1",Patuakhali,,,,patuakhali.1@parliament.gov.bd,https://www.parliament.gov.bd/
+174,31,,,parliament,Md. Shafiqul Islam,মোঃ শফিকুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Patuakhali-2",Patuakhali,,,,patuakhali.2@parliament.gov.bd,https://www.parliament.gov.bd/
+175,31,,,parliament,Md. Nurul Haque,মোঃ নুরুল হক,Member of Parliament,"Bangladesh Parliament, Patuakhali-3",Patuakhali,,,,patuakhali.3@parliament.gov.bd,https://www.parliament.gov.bd/
+176,31,,,parliament,A B M Mosharrof Hossain,এ বি এম মোশাররফ হোসেন,Member of Parliament,"Bangladesh Parliament, Patuakhali-4",Patuakhali,,,,patuakhali.4@parliament.gov.bd,https://www.parliament.gov.bd/
+177,32,,,parliament,Masood Sayedee,মাসুদ সাঈদী,Member of Parliament,"Bangladesh Parliament, Pirojpur-1",Pirojpur,,,,pirojpur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+178,32,,,parliament,Ahammad Sohel Monzoor,আহম্মদ সোহেল মনজুর,Member of Parliament,"Bangladesh Parliament, Pirojpur-2",Pirojpur,,,,pirojpur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+179,32,,,parliament,Md. Ruhul Amin Dulal,মোঃ রুহুল আমীন দুলাল,Member of Parliament,"Bangladesh Parliament, Pirojpur-3",Pirojpur,,,,pirojpur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+180,33,,,parliament,Zahir uddin Swapon,জহির উদ্দিন স্বপন,Member of Parliament,"Bangladesh Parliament, Barishal-1",Barishal,,,,barishal.1@parliament.gov.bd,https://www.parliament.gov.bd/
+181,33,,,parliament,Sarder Sharfuddin Ahmed,সরদার সরফুদ্দিন আহমেদ,Member of Parliament,"Bangladesh Parliament, Barishal-2",Barishal,,,,barishal.2@parliament.gov.bd,https://www.parliament.gov.bd/
+182,33,,,parliament,Zainul Abedin,জয়নুল আবেদীন,Member of Parliament,"Bangladesh Parliament, Barishal-3",Barishal,,,,barishal.3@parliament.gov.bd,https://www.parliament.gov.bd/
+183,33,,,parliament,Md. Razib Ahsan,মোঃ রাজিব আহসান,Member of Parliament,"Bangladesh Parliament, Barishal-4",Barishal,,,,barishal.4@parliament.gov.bd,https://www.parliament.gov.bd/
+184,33,,,parliament,Md. Mazibar Rahman Sarwar,মোঃ মজিবর রহমান সরওয়ার,Member of Parliament,"Bangladesh Parliament, Barishal-5",Barishal,,,,barishal.5@parliament.gov.bd,https://www.parliament.gov.bd/
+185,33,,,parliament,Abul Hossain Khan,আবুল হোসেন খান,Member of Parliament,"Bangladesh Parliament, Barishal-6",Barishal,,,,barishal.6@parliament.gov.bd,https://www.parliament.gov.bd/
+186,33,,,city_corporation,এ্যাডভোকেট বিলকিস আক্তার জাহান শিরীন,এ্যাডভোকেট বিলকিস আক্তার জাহান শিরীন,Administrator,Barishal City Corporation,Barishal,,,,,https://barishalcity.gov.bd/
+187,34,262,,municipality,Abdul Matin Khan,আবদুল মতিন খান,Administrator,"Daulatkhan paurashava, Bhola",Bhola,Daulatkhan,,,,https://ps.doulatkhan.bhola.gov.bd/pages/officers
+188,34,265,,municipality,Mohammed Sifat bin Sadeque.,মোহাম্মদ সিফাত বিন সাদেক,Administrator,"Municipility, Lalmohan, Bhola",Bhola,Lalmohan,,,,https://municipility.lalmohan.bhola.gov.bd/pages/officers
+189,34,,,parliament,Andaleeve Rahman,আন্দালিভ রহমান,Member of Parliament,"Bangladesh Parliament, Bhola-1",Bhola,,,,bhola.1@parliament.gov.bd,https://www.parliament.gov.bd/
+190,34,,,parliament,Md . Hafiz Ibrahim,মোঃ হাফিজ ইব্রাহিম,Member of Parliament,"Bangladesh Parliament, Bhola-2",Bhola,,,,bhola.2@parliament.gov.bd,https://www.parliament.gov.bd/
+191,34,,,parliament,Hafiz Uddin Ahmad Bir Bikram,হাফিজ উদ্দিন আহমদ বীর বিক্রম,"Speaker, Member of Parliament","Bangladesh Parliament, Bhola-3",Bhola,,,,bhola.3@parliament.gov.bd,https://www.parliament.gov.bd/
+192,34,,,parliament,Mohammad Nurul Islam,মোহাম্মদ নূরুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Bhola-4",Bhola,,,,bhola.4@parliament.gov.bd,https://www.parliament.gov.bd/
+193,34,,,municipality,MD. Belal Hossain,মোঃ বেলাল হোসেন,Administrator,Bhola municipility,Bhola,,,,,https://municipility.bhola.gov.bd/pages/officers
+194,35,,,parliament,Md. Oli Ullah,মোঃ অলি উল্লাহ,Member of Parliament,"Bangladesh Parliament, Barguna-1",Barguna,,,,barguna.1@parliament.gov.bd,https://www.parliament.gov.bd/
+195,35,,,parliament,Nurul Islam Moni,নূরুল ইসলাম মনি,Member of Parliament,"Bangladesh Parliament, Barguna-2",Barguna,,,,barguna.2@parliament.gov.bd,https://www.parliament.gov.bd/
+196,36,,,parliament,Khandakar Abdul Muktadir,খন্দকার আবদুল মুক্তাদীর,Member of Parliament,"Bangladesh Parliament, Sylhet-1",Sylhet,,,,sylhet.1@parliament.gov.bd,https://www.parliament.gov.bd/
+197,36,,,parliament,Mst.Tahsina Rushdir,মোছাঃ তাহসিনা রুশদীর,Member of Parliament,"Bangladesh Parliament, Sylhet-2",Sylhet,,,,sylhet.2@parliament.gov.bd,https://www.parliament.gov.bd/
+198,36,,,parliament,Mohammed Abdul Malique,মোহাম্মদ আব্দুল মালিক,Member of Parliament,"Bangladesh Parliament, Sylhet-3",Sylhet,,,,sylhet.3@parliament.gov.bd,https://www.parliament.gov.bd/
+199,36,,,parliament,Ariful Haque Choudhury,আরিফুল হক চৌধুরী,Member of Parliament,"Bangladesh Parliament, Sylhet-4",Sylhet,,,,sylhet.4@parliament.gov.bd,https://www.parliament.gov.bd/
+200,36,,,parliament,Mohammed Abul Hasan,মোহাম্মদ আবুল হাসান,Member of Parliament,"Bangladesh Parliament, Sylhet-5",Sylhet,,,,sylhet.5@parliament.gov.bd,https://www.parliament.gov.bd/
+201,36,,,parliament,Emran Ahmed Chowdhury,এমরান আহমদ চৌধুরী,Member of Parliament,"Bangladesh Parliament, Sylhet-6",Sylhet,,,,sylhet.6@parliament.gov.bd,https://www.parliament.gov.bd/
+202,36,,,city_corporation,Abdul Quiyum Choudhury,আব্দুল কাইয়ুম চৌধুরী,Administrator,Sylhet City Corporation,Sylhet,,,02996643266,mayor@scc.gov.bd,https://scc.gov.bd/pages/officers
+203,37,,,parliament,Nasir Uddin Ahmed,নাসির উদ্দিন আহমেদ,Member of Parliament,"Bangladesh Parliament, Maulvibazar-1",Moulvibazar,,,,maulvibazar.1@parliament.gov.bd,https://www.parliament.gov.bd/
+204,37,,,parliament,Md Showkatul Islam,মোঃ শওকতুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Maulvibazar-2",Moulvibazar,,,,maulvibazar.2@parliament.gov.bd,https://www.parliament.gov.bd/
+205,37,,,parliament,Nasser Rahman,নাসের রহমান,Member of Parliament,"Bangladesh Parliament, Maulvibazar-3",Moulvibazar,,,,maulvibazar.3@parliament.gov.bd,https://www.parliament.gov.bd/
+206,37,,,parliament,Md Mujibur Rahman Choudhury,মোঃ মুজিবুর রহমান চৌধুরী,Member of Parliament,"Bangladesh Parliament, Maulvibazar-4",Moulvibazar,,,,maulvibazar.4@parliament.gov.bd,https://www.parliament.gov.bd/
+207,37,,,municipality,Tanvir Hossain,তানভীর হোসেন,Administrator,Moulvibazar Pourashava,Moulvibazar,,,,,https://ps.moulvibazar.gov.bd/pages/officers
+208,38,294,,municipality,Md Jashim Uddin chy,মোঃ জসিম উদ্দিন চৌঃ,Administrator,"Ajmiriganj Paurashava, Habiganj",Habiganj,Ajmiriganj,,,,https://ps.ajmiriganj.habiganj.gov.bd/
+209,38,,,parliament,Reza Kibria,রেজা কিবরিয়া,Member of Parliament,"Bangladesh Parliament, Habiganj-1",Habiganj,,,,habiganj.1@parliament.gov.bd,https://www.parliament.gov.bd/
+210,38,,,parliament,Abu Mansur Sakhawat Hassan,আবু মনসুর সাখাওয়াত হাসান,Member of Parliament,"Bangladesh Parliament, Habiganj-2",Habiganj,,,,habiganj.2@parliament.gov.bd,https://www.parliament.gov.bd/
+211,38,,,parliament,Alhaj Md. G.K. Gouse,আলহাজ্ব মোঃ জি কে গউছ,Member of Parliament,"Bangladesh Parliament, Habiganj-3",Habiganj,,,,habiganj.3@parliament.gov.bd,https://www.parliament.gov.bd/
+212,38,,,parliament,S.M. Faisal,"এস, এম, ফয়সল",Member of Parliament,"Bangladesh Parliament, Habiganj-4",Habiganj,,,,habiganj.4@parliament.gov.bd,https://www.parliament.gov.bd/
+213,39,,,parliament,Kamruzzaman Kamrul,কামরুজ্জামান কামরুল,Member of Parliament,"Bangladesh Parliament, Sunamganj-1",Sunamganj,,,,sunamganj.1@parliament.gov.bd,https://www.parliament.gov.bd/
+214,39,,,parliament,Md Nasir Chowdhury,মোঃ নাছির চৌধুরী,Member of Parliament,"Bangladesh Parliament, Sunamganj-2",Sunamganj,,,,sunamganj.2@parliament.gov.bd,https://www.parliament.gov.bd/
+215,39,,,parliament,Mohamed Koysor Ahmed,মোহাম্মদ কয়ছর আহমেদ,Member of Parliament,"Bangladesh Parliament, Sunamganj-3",Sunamganj,,,,sunamganj.3@parliament.gov.bd,https://www.parliament.gov.bd/
+216,39,,,parliament,Nurul Islam,নূরুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Sunamganj-4",Sunamganj,,,,sunamganj.4@parliament.gov.bd,https://www.parliament.gov.bd/
+217,39,,,parliament,Kalim Uddin Ahmed,কলিম উদ্দিন আহমেদ,Member of Parliament,"Bangladesh Parliament, Sunamganj-5",Sunamganj,,,,sunamganj.5@parliament.gov.bd,https://www.parliament.gov.bd/
+218,40,,,parliament,Khairul Kabir Khokon,খায়রুল কবির খোকন,Member of Parliament,"Bangladesh Parliament, Narsingdi-1",Narsingdi,,,,narsingdi.1@parliament.gov.bd,https://www.parliament.gov.bd/
+219,40,,,parliament,Dr. Abdul Moyeen Khan,"ড, আবদুল মঈন খান",Member of Parliament,"Bangladesh Parliament, Narsingdi-2",Narsingdi,,,,narsingdi.2@parliament.gov.bd,https://www.parliament.gov.bd/
+220,40,,,parliament,Monjur Elahi,মনজুর এলাহী,Member of Parliament,"Bangladesh Parliament, Narsingdi-3",Narsingdi,,,,narsingdi.3@parliament.gov.bd,https://www.parliament.gov.bd/
+221,40,,,parliament,Sardar Md. Sakhawat Husain,সরদার মোঃ সাখাওয়াত হোসেন,Member of Parliament,"Bangladesh Parliament, Narsingdi-4",Narsingdi,,,,narsingdi.4@parliament.gov.bd,https://www.parliament.gov.bd/
+222,40,,,parliament,Md Ashraf Uddin,মোঃ আশরাফ উদ্দিন,Member of Parliament,"Bangladesh Parliament, Narsingdi-5",Narsingdi,,,,narsingdi.5@parliament.gov.bd,https://www.parliament.gov.bd/
+223,41,321,,municipality,Md. Nahid Bhuiyan,মোঃ নাহিদ ভূঞা,Administrator,"Sreepur Pourashava, Gazipur",Gazipur,Sreepur,,,,https://pourashava.sreepur.gazipur.gov.bd/
+224,41,,,parliament,Md. Mazibur Rahman,মোঃ মজিবুর রহমান,Member of Parliament,"Bangladesh Parliament, Gazipur-1",Gazipur,,,,gazipur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+225,41,,,parliament,M Manjurul Karim Roni,এম মঞ্জুরুল করিম রনি,Member of Parliament,"Bangladesh Parliament, Gazipur-2",Gazipur,,,,gazipur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+226,41,,,parliament,S.M. Rafiqul Islam,"এস, এম, রফিকুল ইসলাম",Member of Parliament,"Bangladesh Parliament, Gazipur-3",Gazipur,,,,gazipur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+227,41,,,parliament,Salah Uddin,সালাহ উদ্দিন,Member of Parliament,"Bangladesh Parliament, Gazipur-4",Gazipur,,,,gazipur.4@parliament.gov.bd,https://www.parliament.gov.bd/
+228,41,,,parliament,A. K. M. Fazlul Haque Milan,"এ, কে, এম, ফজলুল হক মিলন",Member of Parliament,"Bangladesh Parliament, Gazipur-5",Gazipur,,,,gazipur.5@parliament.gov.bd,https://www.parliament.gov.bd/
+229,41,,,city_corporation,Md. Shawkat Hossain Sarkar,মোঃ শওকত হোসেন সরকার,Administrator,Gazipur City Corporation,Gazipur,,,,mayor@gcc.gov.bd,https://gcc.portal.gov.bd/pages/officers
+230,42,326,,municipality,Anindya Mondol,অনিন্দ্য মন্ডল,Administrator (IC) Bhedarganj Pourashava,"BHEDARGANJ MUNICIPALITY, SHARIATPUR",Shariatpur,Bhedarganj,,,unobhedarganj@mopa.gov.bd,https://pourashava.bhedarganj.shariatpur.gov.bd/pages/officers
+231,42,327,,municipality,Md Salahuddin Ayubi,মোঃ সালাহউদ্দিন আইয়ূবী,Administrator,"Office of the Damudya Pourashava, Damudya, Shariatpur",Shariatpur,Damudya,,,,https://pourashava.damudya.shariatpur.gov.bd/pages/officers
+232,42,,,parliament,Sayeed Ahmed,সাঈদ আহমেদ,Member of Parliament,"Bangladesh Parliament, Shariatpur-1",Shariatpur,,,,shariatpur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+233,42,,,parliament,Md. Shafiqur Rahman (Kiron),মোঃ সফিকুর রহমান (কিরন),Member of Parliament,"Bangladesh Parliament, Shariatpur-2",Shariatpur,,,,shariatpur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+234,42,,,parliament,Miah Nuruddin Ahmad Apu,মিয়া নুরুদ্দিন আহাম্মেদ অপু,Member of Parliament,"Bangladesh Parliament, Shariatpur-3",Shariatpur,,,,shariatpur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+235,43,,,parliament,Mustafizur Rahman Bhuiyan,মুস্তাফিজুর রহমান ভূঁইয়া,Member of Parliament,"Bangladesh Parliament, Narayanganj-1",Narayanganj,,,,narayanganj.1@parliament.gov.bd,https://www.parliament.gov.bd/
+236,43,,,parliament,Md Nazrul Islam Azad,মোঃ নজরুল ইসলাম আজাদ,Member of Parliament,"Bangladesh Parliament, Narayanganj-2",Narayanganj,,,,narayanganj.2@parliament.gov.bd,https://www.parliament.gov.bd/
+237,43,,,parliament,Azharul Islam Mannan,আজহারুল ইসলাম মান্নান,Member of Parliament,"Bangladesh Parliament, Narayanganj-3",Narayanganj,,,,narayanganj.3@parliament.gov.bd,https://www.parliament.gov.bd/
+238,43,,,parliament,Abdullah Al Amin,আব্দুল্লাহ আল আমিন,Member of Parliament,"Bangladesh Parliament, Narayanganj-4",Narayanganj,,,,narayanganj.4@parliament.gov.bd,https://www.parliament.gov.bd/
+239,43,,,parliament,Abul Kalam,আবুল কালাম,Member of Parliament,"Bangladesh Parliament, Narayanganj-5",Narayanganj,,,,narayanganj.5@parliament.gov.bd,https://www.parliament.gov.bd/
+240,43,,,city_corporation,Ad. Md. Sakhawat Hossain Khan,এ্যাড. মোঃ সাখাওয়াত হোসেন খান,Administrator,Narayanganj City Corporation,Narayanganj,,,+8802 224438430,administrator@ncc.gov.bd,https://ncc.gov.bd/pages/officers
+241,44,,,parliament,Faqir Mahbub Anam,ফকির মাহবুব আনাম,Member of Parliament,"Bangladesh Parliament, Tangail-1",Tangail,,,,tangail.1@parliament.gov.bd,https://www.parliament.gov.bd/
+242,44,,,parliament,Md. Abdus Salam Pintu,মোঃ আবদুস সালাম পিন্টু,Member of Parliament,"Bangladesh Parliament, Tangail-2",Tangail,,,,tangail.2@parliament.gov.bd,https://www.parliament.gov.bd/
+243,44,,,parliament,Md. Lutfor Rahman Khan Azad,মোঃ লুৎফর রহমান খান আজাদ,Member of Parliament,"Bangladesh Parliament, Tangail-3",Tangail,,,,tangail.3@parliament.gov.bd,https://www.parliament.gov.bd/
+244,44,,,parliament,Md. Lutfor Rahman,মোঃ লুৎফর রহমান,Member of Parliament,"Bangladesh Parliament, Tangail-4",Tangail,,,,tangail.4@parliament.gov.bd,https://www.parliament.gov.bd/
+245,44,,,parliament,Sultan Salauddin Tuku,সুলতান সালাউদ্দিন টুকু,Member of Parliament,"Bangladesh Parliament, Tangail-5",Tangail,,,,tangail.5@parliament.gov.bd,https://www.parliament.gov.bd/
+246,44,,,parliament,Md. Robiul Awal,মোঃ রবিউল আওয়াল,Member of Parliament,"Bangladesh Parliament, Tangail-6",Tangail,,,,tangail.6@parliament.gov.bd,https://www.parliament.gov.bd/
+247,44,,,parliament,Abul Kalam Azad Siddique,আবুল কালাম আজাদ সিদ্দিকী,Member of Parliament,"Bangladesh Parliament, Tangail-7",Tangail,,,,tangail.7@parliament.gov.bd,https://www.parliament.gov.bd/
+248,44,,,parliament,Ahmed Aazam Khan,আহমেদ আযম খান,Member of Parliament,"Bangladesh Parliament, Tangail-8",Tangail,,,,tangail.8@parliament.gov.bd,https://www.parliament.gov.bd/
+249,44,,,municipality,Md. Saiful Islam,,Administrator,"Tangail Pourashava, Tangail",Tangail,,,,,https://ps.tangail.gov.bd/
+250,45,,,parliament,Mohammad Mazharul Islam,মোহাম্মদ মাজহারুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Kishoreganj-1",Kishoreganj,,,,kishoreganj.1@parliament.gov.bd,https://www.parliament.gov.bd/
+251,45,,,parliament,Advocat Md. Jalal Uddin,এডভোকেট মোঃ জালাল উদ্দীন,Member of Parliament,"Bangladesh Parliament, Kishoreganj-2",Kishoreganj,,,,kishoreganj.2@parliament.gov.bd,https://www.parliament.gov.bd/
+252,45,,,parliament,Md. Fazlur Rahman,মোঃ ফজলুর রহমান,Member of Parliament,"Bangladesh Parliament, Kishoreganj-4",Kishoreganj,,,,kishoreganj.4@parliament.gov.bd,https://www.parliament.gov.bd/
+253,45,,,parliament,SK. Mozibur Rahman Iqbal,শেখ মজিবুর রহমান ইকবাল,Member of Parliament,"Bangladesh Parliament, Kishoreganj-5",Kishoreganj,,,,kishoreganj.5@parliament.gov.bd,https://www.parliament.gov.bd/
+254,45,,,parliament,Md. Shariful Alam,মোঃ শরীফুল আলম,Member of Parliament,"Bangladesh Parliament, Kishoreganj-6",Kishoreganj,,,,kishoreganj.6@parliament.gov.bd,https://www.parliament.gov.bd/
+255,46,,,parliament,S A Jinnah Kabir,এস এ জিন্নাহ কবীর,Member of Parliament,"Bangladesh Parliament, Manikganj-1",Manikganj,,,,manikganj.1@parliament.gov.bd,https://www.parliament.gov.bd/
+256,46,,,parliament,Moinul Islam Khan,মঈনুল ইসলাম খান,Member of Parliament,"Bangladesh Parliament, Manikganj-2",Manikganj,,,,manikganj.2@parliament.gov.bd,https://www.parliament.gov.bd/
+257,46,,,parliament,Afroza Khanam,আফরোজা খানম,Member of Parliament,"Bangladesh Parliament, Manikganj-3",Manikganj,,,,manikganj.3@parliament.gov.bd,https://www.parliament.gov.bd/
+258,47,,,parliament,Khondoker Abu Ashfaque,খোন্দকার আবু আশফাক,Member of Parliament,"Bangladesh Parliament, Dhaka-1",Dhaka,,,,dhaka.1@parliament.gov.bd,https://www.parliament.gov.bd/
+259,47,,,parliament,Shaikh Rabiul Alam,শেখ রবিউল আলম,Member of Parliament,"Bangladesh Parliament, Dhaka-10",Dhaka,,,,dhaka.10@parliament.gov.bd,https://www.parliament.gov.bd/
+260,47,,,parliament,Md. Nahid Islam,মোঃ নাহিদ ইসলাম,Member of Parliament,"Bangladesh Parliament, Dhaka-11",Dhaka,,,,dhaka.11@parliament.gov.bd,https://www.parliament.gov.bd/
+261,47,,,parliament,Md Saiful Alam,মোঃ সাইফুল আলম,Member of Parliament,"Bangladesh Parliament, Dhaka-12",Dhaka,,,,dhaka.12@parliament.gov.bd,https://www.parliament.gov.bd/
+262,47,,,parliament,Bobby Hajjaj,ববি হাজ্জাজ,Member of Parliament,"Bangladesh Parliament, Dhaka-13",Dhaka,,,,dhaka.13@parliament.gov.bd,https://www.parliament.gov.bd/
+263,47,,,parliament,Mir Ahmad Binquasem,মীর আহমাদ বিনকাসেম,Member of Parliament,"Bangladesh Parliament, Dhaka-14",Dhaka,,,,dhaka.14@parliament.gov.bd,https://www.parliament.gov.bd/
+264,47,,,parliament,Dr Md Shafiqur Rahman,ডাঃ মোঃ শফিকুর রহমান,"Leader of the Opposition, Member of Parliament","Bangladesh Parliament, Dhaka-15",Dhaka,,,,dhaka.15@parliament.gov.bd,https://www.parliament.gov.bd/
+265,47,,,parliament,Md Abdul Baten,মোঃ আব্দুল বাতেন,Member of Parliament,"Bangladesh Parliament, Dhaka-16",Dhaka,,,,dhaka.16@parliament.gov.bd,https://www.parliament.gov.bd/
+266,47,,,parliament,Tarique Rahman,তারেক রহমান,"Prime Minister, Member of Parliament","Bangladesh Parliament, Dhaka-17",Dhaka,,,,dhaka.17@parliament.gov.bd,https://www.parliament.gov.bd/
+267,47,,,parliament,S. M. Jahangir Hossain,"এস, এম, জাহাঙ্গীর হোসেন",Member of Parliament,"Bangladesh Parliament, Dhaka-18",Dhaka,,,,dhaka.18@parliament.gov.bd,https://www.parliament.gov.bd/
+268,47,,,parliament,Dewan Mohammod Salahuddin,দেওয়ান মোহাম্মদ সালাউদ্দিন,Member of Parliament,"Bangladesh Parliament, Dhaka-19",Dhaka,,,,dhaka.19@parliament.gov.bd,https://www.parliament.gov.bd/
+269,47,,,parliament,Md. Amanullah Aman,মোঃ আমানউল্লাহ আমান,Member of Parliament,"Bangladesh Parliament, Dhaka-2",Dhaka,,,,dhaka.2@parliament.gov.bd,https://www.parliament.gov.bd/
+270,47,,,parliament,Md Tamiz Uddin,মোঃ তমিজ উদ্দিন,Member of Parliament,"Bangladesh Parliament, Dhaka-20",Dhaka,,,,dhaka.20@parliament.gov.bd,https://www.parliament.gov.bd/
+271,47,,,parliament,Goyasawar Chandra Roy,গয়েশ্বর চন্দ্র রায়,Member of Parliament,"Bangladesh Parliament, Dhaka-3",Dhaka,,,,dhaka.3@parliament.gov.bd,https://www.parliament.gov.bd/
+272,47,,,parliament,Syed Joynul Abedin,সৈয়দ জয়নুল আবেদীন,Member of Parliament,"Bangladesh Parliament, Dhaka-4",Dhaka,,,,dhaka.4@parliament.gov.bd,https://www.parliament.gov.bd/
+273,47,,,parliament,Mohammed Kamal Hossain,মোহাম্মদ কামাল হোসেন,Member of Parliament,"Bangladesh Parliament, Dhaka-5",Dhaka,,,,dhaka.5@parliament.gov.bd,https://www.parliament.gov.bd/
+274,47,,,parliament,Ishraque Hossain,ইশরাক হোসেন,Member of Parliament,"Bangladesh Parliament, Dhaka-6",Dhaka,,,,dhaka.6@parliament.gov.bd,https://www.parliament.gov.bd/
+275,47,,,parliament,Hamidur Rahman,হামিদুর রহমান,Member of Parliament,"Bangladesh Parliament, Dhaka-7",Dhaka,,,,dhaka.7@parliament.gov.bd,https://www.parliament.gov.bd/
+276,47,,,parliament,Mirza Abbas Uddin Ahmed,মির্জা আব্বাস উদ্দিন আহমেদ,Member of Parliament,"Bangladesh Parliament, Dhaka-8",Dhaka,,,,dhaka.8@parliament.gov.bd,https://www.parliament.gov.bd/
+277,47,,,parliament,Habibur Rashid,হাবিবুর রশিদ,Member of Parliament,"Bangladesh Parliament, Dhaka-9",Dhaka,,,,dhaka.9@parliament.gov.bd,https://www.parliament.gov.bd/
+278,47,,,city_corporation,Md. Safiqul Islam Khan Milton,মোঃ শফিকুল ইসলাম খান মিল্টন,Administrator,Dhaka North City Corporation,Dhaka,,,+88 02 48811372,administrator@dncc.gov.bd,https://dncc.gov.bd/pages/officers
+279,47,,,city_corporation,Md. Abdus Salam,মোঃ আবদুস সালাম,Administrator,Dhaka South City Corporation,Dhaka,,,"02223383504, 02223383506",administrator@dscc.gov.bd,https://dscc.gov.bd/pages/officers
+280,48,,,parliament,Md. Abdullah,মোঃ আব্দুল্লাহ্,Member of Parliament,"Bangladesh Parliament, Munshiganj-1",Munshiganj,,,,munshiganj.1@parliament.gov.bd,https://www.parliament.gov.bd/
+281,48,,,parliament,Abdus Salam Azad,আব্দুস সালাম আজাদ,Member of Parliament,"Bangladesh Parliament, Munshiganj-2",Munshiganj,,,,munshiganj.2@parliament.gov.bd,https://www.parliament.gov.bd/
+282,48,,,parliament,Md. Quamruzzaman,মোঃ কামরুজ্জামান,Member of Parliament,"Bangladesh Parliament, Munshiganj-3",Munshiganj,,,,munshiganj.3@parliament.gov.bd,https://www.parliament.gov.bd/
+283,48,,,municipality,Mohammad Golam Mostafa,মোহাম্মদ গোলাম মোস্তফা,Administrator,"Mirkadim Paurashava, Munshiganj",Munshiganj,,,02997731422,,https://mirkadimps.munshiganj.gov.bd/pages/officers
+284,49,378,,municipality,Md. Rifatul Haque,মোঃ রিফাতুল হক,"Administrator, Pangsha Municipality & Upazila Nirbahi Officer, Pangsha, Rajbari","Pangsha Paurashava, Pangsha, Rajbari",Rajbari,Pangsha,,,unopangsa@mopa.gov.bd,https://pourashava.pangsa.rajbari.gov.bd/pages/officers
+285,49,,,parliament,Ali Newaz Mahmood Khyom,আলী নেওয়াজ মাহমুদ খৈয়ম,Member of Parliament,"Bangladesh Parliament, Rajbari-1",Rajbari,,,,rajbari.1@parliament.gov.bd,https://www.parliament.gov.bd/
+286,49,,,parliament,Md. Harun-Or- Rashid,মোঃ হারুন-অর-রশিদ,Member of Parliament,"Bangladesh Parliament, Rajbari-2",Rajbari,,,,rajbari.2@parliament.gov.bd,https://www.parliament.gov.bd/
+287,49,,,municipality,Kalyan Chowdhury,কল্যাণ চৌধুরী,Administrator,"Rajbari Pourashava, Rajbari",Rajbari,,,,,https://pourashava.rajbari.gov.bd/
+288,50,,,parliament,Sayed Uddin Ahmad Hanzala,সাইদ উদ্দিন আহমাদ হানজালা,Member of Parliament,"Bangladesh Parliament, Madaripur-1",Madaripur,,,,madaripur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+289,50,,,parliament,Md Jahander Ali Miha,মোঃ জাহান্দার আলী মিয়া,Member of Parliament,"Bangladesh Parliament, Madaripur-2",Madaripur,,,,madaripur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+290,50,,,parliament,Anisur Rahaman,আনিছুর রহমান,Member of Parliament,"Bangladesh Parliament, Madaripur-3",Madaripur,,,,madaripur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+291,51,385,,municipality,Rezwana Kabir,রেজওয়ানা কবির,"Administrator, Gopalganj Municipality",Gopalganj Pourashava,Gopalganj,Gopalganj Sadar,,,,https://ps.sadar.gopalganj.gov.bd/pages/officers
+292,51,388,,municipality,Saif-ul-Arefin,সাইফ-উল-আরেফীন,Administrator,Kotalipara Pourashava,Gopalganj,Kotalipara,,026651313,unokotalipara@mopa.gov.bd,https://ps.kotalipara.gopalganj.gov.bd/pages/officers
+293,51,,,parliament,Md. Salimuzzaman Molla,মোঃ সেলিমুজ্জামান মোল্যা,Member of Parliament,"Bangladesh Parliament, Gopalgonj-1",Gopalganj,,,,gopalgonj.1@parliament.gov.bd,https://www.parliament.gov.bd/
+294,51,,,parliament,K M Babor,কে এম বাবর,Member of Parliament,"Bangladesh Parliament, Gopalgonj-2",Gopalganj,,,,gopalgonj.2@parliament.gov.bd,https://www.parliament.gov.bd/
+295,51,,,parliament,S. M. Zilany,"এস, এম, জিলানী",Member of Parliament,"Bangladesh Parliament, Gopalgonj-3",Gopalganj,,,,gopalgonj.3@parliament.gov.bd,https://www.parliament.gov.bd/
+296,52,,,parliament,Md. Elias Molla,মোঃ ইলিয়াস মোল্লা,Member of Parliament,"Bangladesh Parliament, Faridpur-1",Faridpur,,,,faridpur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+297,52,,,parliament,Shama Obaed Islam,শামা ওবায়েদ ইসলাম,Member of Parliament,"Bangladesh Parliament, Faridpur-2",Faridpur,,,,faridpur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+298,52,,,parliament,Nayab Yusuf Ahmed,নায়াব ইউসুফ আহমেদ,Member of Parliament,"Bangladesh Parliament, Faridpur-3",Faridpur,,,,faridpur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+299,52,,,parliament,Md. Shohidul Islam,মোঃ শহিদুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Faridpur-4",Faridpur,,,,faridpur.4@parliament.gov.bd,https://www.parliament.gov.bd/
+300,53,,,parliament,Barrister Muhammad Nawshad Zamir,ব্যারিস্টার মুহাম্মদ নওশাদ জমির,Member of Parliament,"Bangladesh Parliament, Panchagarh-1",Panchagarh,,,,panchagarh.1@parliament.gov.bd,https://www.parliament.gov.bd/
+301,53,,,parliament,Forhad Hossain Azad,ফরহাদ হোসেন আজাদ,Member of Parliament,"Bangladesh Parliament, Panchagarh-2",Panchagarh,,,,panchagarh.2@parliament.gov.bd,https://www.parliament.gov.bd/
+302,54,406,,municipality,Md. Abdul-Al-Mamun Kawsar Shekh,মোঃ আব্দুল-আল-মামুন কাওসার শেখ,Administrator,Ghoraghat Municipality,Dinajpur,Ghoraghat,,0532856172,,https://pourashava.ghoraghat.dinajpur.gov.bd/pages/officers
+303,54,408,,municipality,Arafat Aman Aziz,আরাফাত আমান আজিজ,Administrator,"Parbatipur Pourashava, Dinajpur",Dinajpur,Parbatipur,,,unoparbatipur@mopa.gov.bd,https://ps.parbatipur.dinajpur.gov.bd/pages/officers
+304,54,413,,municipality,Geoarg Mittra Chakma,জর্জ মিত্র চাকমা,Administrator,Hakimpur (Hili) Municipality,Dinajpur,Hakimpur,,,,https://pourashava.hakimpur.dinajpur.gov.bd/
+305,54,,,parliament,Md Monjurul Islam,মোঃ মনজুরুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Dinajpur-1",Dinajpur,,,,dinajpur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+306,54,,,parliament,Md Sadique Reaz,মোঃ সাদিক রিয়াজ,Member of Parliament,"Bangladesh Parliament, Dinajpur-2",Dinajpur,,,,dinajpur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+307,54,,,parliament,Syed Jahangir Alam,সৈয়দ জাহাঙ্গীর আলম,Member of Parliament,"Bangladesh Parliament, Dinajpur-3",Dinajpur,,,,dinajpur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+308,54,,,parliament,Md Akhtaruzzaman Mia,মোঃ আখতারুজ্জামান মিয়া,Member of Parliament,"Bangladesh Parliament, Dinajpur-4",Dinajpur,,,,dinajpur.4@parliament.gov.bd,https://www.parliament.gov.bd/
+309,54,,,parliament,"A, Z, M, Rezwanul Haque","এ, জেড, এম, রেজওয়ানুল হক",Member of Parliament,"Bangladesh Parliament, Dinajpur-5",Dinajpur,,,,dinajpur.5@parliament.gov.bd,https://www.parliament.gov.bd/
+310,54,,,parliament,Abu Zafar Md. Zahid Hossain,আবু জাফর মোঃ জাহিদ হোসেন,Member of Parliament,"Bangladesh Parliament, Dinajpur-6",Dinajpur,,,,dinajpur.6@parliament.gov.bd,https://www.parliament.gov.bd/
+311,54,,,municipality,Shekh Hafizur Rahman,শেখ হাফিজুর রহমান,Administrator,"Dinajpur Pourashava, DInajpur",Dinajpur,,,,,https://ps.dinajpur.gov.bd/pages/officers
+312,55,,,parliament,Md Hasan Rajib Prodhan,মোঃ হাসান রাজীব প্রধান,Member of Parliament,"Bangladesh Parliament, Lalmonirhat-1",Lalmonirhat,,,,lalmonirhat.1@parliament.gov.bd,https://www.parliament.gov.bd/
+313,55,,,parliament,Md Rokon Uddin Babul,মোঃ রোকন উদ্দীন বাবুল,Member of Parliament,"Bangladesh Parliament, Lalmonirhat-2",Lalmonirhat,,,,lalmonirhat.2@parliament.gov.bd,https://www.parliament.gov.bd/
+314,55,,,parliament,Asadul Habib Dulu,আসাদুল হাবিব দুলু,Member of Parliament,"Bangladesh Parliament, Lalmonirhat-3",Lalmonirhat,,,,lalmonirhat.3@parliament.gov.bd,https://www.parliament.gov.bd/
+315,55,,,municipality,Mst. Afroza Khatun,মোছাঃ আফরোজা খাতুন,Administrator,"Lalmonirhat Municipality, Lalmonirhat",Lalmonirhat,,,02589986868,lalmonirhatpourasava@lgd.gov.bd,https://ps.lalmonirhat.gov.bd/pages/officers
+316,56,422,,municipality,Farah Fateha Takmila,ফারাহ ফাতেহা তাকমিলা,"UNO & Administrator, Saidpur Municipality.",Saidpur Municipality,Nilphamari,Saidpur,,02589956901,unosyedpur@mopa.gov.bd,https://pourashava.syedpur.nilphamari.gov.bd/pages/officers
+317,56,425,,municipality,জান্নাতুল ফেরদৌস হ্যাপি,জান্নাতুল ফেরদৌস হ্যাপি,Administrator,Jaldhaka Municipality,Nilphamari,Jaldhaka,,02-589959804,unojaldhaka@mopa.gov.bd,https://pourashava.jaldhaka.nilphamari.gov.bd/pages/officers
+318,56,,,parliament,Md Abdus Sattar,মোঃ আব্দুস সাত্তার,Member of Parliament,"Bangladesh Parliament, Nilphamari-1",Nilphamari,,,,nilphamari.1@parliament.gov.bd,https://www.parliament.gov.bd/
+319,56,,,parliament,Al Faruq Abdul Latif,আলফারুক আব্দুল লতীফ,Member of Parliament,"Bangladesh Parliament, Nilphamari-2",Nilphamari,,,,nilphamari.2@parliament.gov.bd,https://www.parliament.gov.bd/
+320,56,,,parliament,Obaidullah Salafi,ওবায়দুল্লাহ সালাফী,Member of Parliament,"Bangladesh Parliament, Nilphamari-3",Nilphamari,,,,nilphamari.3@parliament.gov.bd,https://www.parliament.gov.bd/
+321,56,,,parliament,Abdul Muntakim,আব্দুল মুনতাকিম,Member of Parliament,"Bangladesh Parliament, Nilphamari-4",Nilphamari,,,,nilphamari.4@parliament.gov.bd,https://www.parliament.gov.bd/
+322,56,,,municipality,Md. Saidul Islam,মোঃ সাইদুল ইসলাম,"Administrator, Nilphamari Municipality, Nilphamari.",Nilphamari Municipality,Nilphamari,,,,,https://pourashava.nilphamari.gov.bd/pages/officers
+323,57,432,,municipality,Sayeda Yeasmin Sultana,সৈয়দা ইয়াসমিন সুলতানা,Administrator,Office of The Gobindaganj Pourashava,Gaibandha,Gobindaganj,,,,https://ps.gobindaganj.gaibandha.gov.bd/pages/officers
+324,57,,,parliament,Md Mazedur Rahman,মোঃ মাজেদুর রহমান,Member of Parliament,"Bangladesh Parliament, Gaibandha-1",Gaibandha,,,,gaibandha.1@parliament.gov.bd,https://www.parliament.gov.bd/
+325,57,,,parliament,Md Abdul Karim,মোঃ আব্দুল করিম,Member of Parliament,"Bangladesh Parliament, Gaibandha-2",Gaibandha,,,,gaibandha.2@parliament.gov.bd,https://www.parliament.gov.bd/
+326,57,,,parliament,Abul Kausar Muhammad Nazrul Islam,আবুল কাওছার মোহাম্মদ নজরুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Gaibandha-3",Gaibandha,,,,gaibandha.3@parliament.gov.bd,https://www.parliament.gov.bd/
+327,57,,,parliament,Mohammad Shamim Kaiser,মোহাম্মদ শামীম কায়সার,Member of Parliament,"Bangladesh Parliament, Gaibandha-4",Gaibandha,,,,gaibandha.4@parliament.gov.bd,https://www.parliament.gov.bd/
+328,57,,,parliament,Md Abdul Wares,মোঃ আব্দুল ওয়ারেছ,Member of Parliament,"Bangladesh Parliament, Gaibandha-5",Gaibandha,,,,gaibandha.5@parliament.gov.bd,https://www.parliament.gov.bd/
+329,58,,,parliament,Mirza Faisal Amin,মির্জা ফয়সল আমীন,Member of Parliament,"Bangladesh Parliament, Thakurgaon-1",Thakurgaon,,,,,https://www.parliament.gov.bd/
+330,58,,,parliament,Md. Abdus Salam,মোঃ আব্দুস সালাম,Member of Parliament,"Bangladesh Parliament, Thakurgaon-2",Thakurgaon,,,,thakurgaon.2@parliament.gov.bd,https://www.parliament.gov.bd/
+331,58,,,parliament,Md Jahidur Rahaman,মোঃ জাহিদুর রহমান,Member of Parliament,"Bangladesh Parliament, Thakurgaon-3",Thakurgaon,,,,thakurgaon.3@parliament.gov.bd,https://www.parliament.gov.bd/
+332,59,445,,municipality,Abdullah Al Bakiul Bari,আব্দুল্লাহ্ আল বাকিউল বারী,Administrator,"Pirganj Pourashava, Rangpur",Rangpur,Pirganj,,,unopirganjrangpur@mopa.gov.bd,https://pourashava.pirgonj.rangpur.gov.bd/pages/officers
+333,59,446,,municipality,Ankon Paul,অংকন পাল,Administrator,Haragach Pourashava,Rangpur,Kaunia,,,,https://psharagacha.kaunia.rangpur.gov.bd/pages/officers
+334,59,,,parliament,Md Rayhan Shirazi,মোঃ রায়হান সিরাজী,Member of Parliament,"Bangladesh Parliament, Rangpur-1",Rangpur,,,,rangpur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+335,59,,,parliament,A T M Azharul Islam,এ টি এম আজহারুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Rangpur-2",Rangpur,,,,rangpur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+336,59,,,parliament,Md Mahbubur Rahman (Belal),মোঃ মাহবুবুর রহমান (বেলাল),Member of Parliament,"Bangladesh Parliament, Rangpur-3",Rangpur,,,,rangpur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+337,59,,,parliament,Akhter Hossen,আখতার হোসেন,Member of Parliament,"Bangladesh Parliament, Rangpur-4",Rangpur,,,,rangpur.4@parliament.gov.bd,https://www.parliament.gov.bd/
+338,59,,,parliament,Md Golam Rabbani,মোঃ গোলাম রব্বানী,Member of Parliament,"Bangladesh Parliament, Rangpur-5",Rangpur,,,,rangpur.5@parliament.gov.bd,https://www.parliament.gov.bd/
+339,59,,,parliament,Md Nurul Amin,মোঃ নুরুল আমীন,Member of Parliament,"Bangladesh Parliament, Rangpur-6",Rangpur,,,,speaker@parliament.gov.bd,https://www.parliament.gov.bd/
+340,59,,,city_corporation,Mahfuz Un Nabi Chowdhury,মাহফুজ উন নবী চৌধুরী,Administrator,Rangpur City Corporation,Rangpur,,,02588878278,administrator@rpcc.gov.bd,https://rpcc.gov.bd/pages/officers
+341,60,453,,municipality,এ. টি. এম. আরিফ,এ. টি. এম. আরিফ,Administrator,"Ulipur Paurashava, Ulipur, Kurigram",Kurigram,Ulipur,,,,https://pourashava.ulipur.kurigram.gov.bd/
+342,60,,,parliament,Md Anwarul Islam,মোঃ আনোয়ারুল ইসলাম,Member of Parliament,"Bangladesh Parliament, Kurigram-1",Kurigram,,,,kurigram.1@parliament.gov.bd,https://www.parliament.gov.bd/
+343,60,,,parliament,Atiqur Rahman Mujahid,আতিকুর রহমান মোজাহিদ,Member of Parliament,"Bangladesh Parliament, Kurigram-2",Kurigram,,,,kurigram.2@parliament.gov.bd,https://www.parliament.gov.bd/
+344,60,,,parliament,Md Mahbubul Alam,মোঃ মাহবুবুল আলম,Member of Parliament,"Bangladesh Parliament, Kurigram-3",Kurigram,,,,kurigram.3@parliament.gov.bd,https://www.parliament.gov.bd/
+345,60,,,parliament,Md Mostafizur Rahman,মোঃ মোস্তাফিজুর রহমান,Member of Parliament,"Bangladesh Parliament, Kurigram-4",Kurigram,,,,kurigram.4@parliament.gov.bd,https://www.parliament.gov.bd/
+346,60,,,municipality,Md Rockybul Hassan,মোঃ রকিবুল হাসান,Administrator,Kurigram Municipality,Kurigram,,,,,https://pourashava.kurigram.gov.bd/pages/officers
+347,61,,,parliament,Md. Rashedul Islam Rashed,মোঃ রাশেদুল ইসলাম রাশেদ,Member of Parliament,"Bangladesh Parliament, Sherpur-1",Sherpur,,,,sherpur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+348,61,,,parliament,Mohammed Fahim Chowdhury,মোহাম্মদ ফাহিম চৌধুরী,Member of Parliament,"Bangladesh Parliament, Sherpur-2",Sherpur,,,,sherpur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+349,61,,,parliament,Md. Mahmudul Hoque Rubel,মোঃ মাহমুদুল হক রুবেল,Member of Parliament,"Bangladesh Parliament, Sherpur-3",Sherpur,,,,,https://www.parliament.gov.bd/
+350,62,462,,municipality,শাওলিন নাহার,শাওলিন নাহার,Administrator,"ফুলবাড়ীয়া পৌরসভা, ময়মনসিংহ",Mymensingh,Fulbaria,,,,https://ps.fulbaria.mymensingh.gov.bd/
+351,62,465,,municipality,Krishna Chandra,কৃষ্ণ চন্দ্র,Administrator,Muktagacha Municipality,Mymensingh,Muktagachha,,0902875202,unomuktagacha@mopa.gov.bd,https://pourashava.muktagacha.mymensingh.gov.bd/pages/officers
+352,62,469,,municipality,Zannat,জান্নাত,Administrator,HALUAGHAT POURASHAVA,Mymensingh,Haluaghat,,,,https://ps.haluaghat.mymensingh.gov.bd/pages/officers
+353,62,470,,municipality,A.B.M. Kawsar Zaman,এ.বিএম কাউসার জামান,Administrator,"Gouripur Pourashava, Gouripur, Mymensingh",Mymensingh,Gouripur,,,,https://ps.gouripur.mymensingh.gov.bd/
+354,62,472,,municipality,মোঃ রিয়াদ হোসেন,মোঃ রিয়াদ হোসেন,Administrator,ISHWARGANJ POURASHAVA,Mymensingh,Ishwarganj,,,,https://ps.iswarganj.mymensingh.gov.bd/
+355,62,,,parliament,Mohammad Salman Omer,মোহাম্মদ সালমান ওমর,Member of Parliament,"Bangladesh Parliament, Mymensingh-1",Mymensingh,,,,mymensingh.1@parliament.gov.bd,https://www.parliament.gov.bd/
+356,62,,,parliament,Mohammed Akteruzzaman,মোহাম্মদ আক্তারুজ্জামান,Member of Parliament,"Bangladesh Parliament, Mymensingh-10",Mymensingh,,,,mymensingh.10@parliament.gov.bd,https://www.parliament.gov.bd/
+357,62,,,parliament,Fakhar Uddin Ahmed,ফখর উদ্দিন আহমেদ,Member of Parliament,"Bangladesh Parliament, Mymensingh-11",Mymensingh,,,,mymensingh.11@parliament.gov.bd,https://www.parliament.gov.bd/
+358,62,,,parliament,Mohammad Ullah,মুহাম্মদুল্লাহ,Member of Parliament,"Bangladesh Parliament, Mymensingh-2",Mymensingh,,,,mymensingh.2@parliament.gov.bd,https://www.parliament.gov.bd/
+359,62,,,parliament,M. Iqbal Hossain,এম ইকবাল হোসেইন,Member of Parliament,"Bangladesh Parliament, Mymensingh-3",Mymensingh,,,,mymensingh.3@parliament.gov.bd,https://www.parliament.gov.bd/
+360,62,,,parliament,Md. Abu Wahab Akanda Wahid,মোঃ আবু ওয়াহাব আকন্দ ওয়াহিদ,Member of Parliament,"Bangladesh Parliament, Mymensingh-4",Mymensingh,,,,mymensingh.4@parliament.gov.bd,https://www.parliament.gov.bd/
+361,62,,,parliament,Mohammed Zakir Hossain,মোহাম্মদ জাকির হোসেন,Member of Parliament,"Bangladesh Parliament, Mymensingh-5",Mymensingh,,,,mymensingh.5@parliament.gov.bd,https://www.parliament.gov.bd/
+362,62,,,parliament,Md. Quamrul Hassan,মোঃ কামরুল হাসান,Member of Parliament,"Bangladesh Parliament, Mymensingh-6",Mymensingh,,,,mymensingh.6@parliament.gov.bd,https://www.parliament.gov.bd/
+363,62,,,parliament,Dr. Md. Mahbubur Rahman,ডাঃ মোঃ মাহাবুবুর রহমান,Member of Parliament,"Bangladesh Parliament, Mymensingh-7",Mymensingh,,,,mymensingh.7@parliament.gov.bd,https://www.parliament.gov.bd/
+364,62,,,parliament,Luthfullahel Mazed,লুৎফুল্লাহেল মাজেদ,Member of Parliament,"Bangladesh Parliament, Mymensingh-8",Mymensingh,,,,mymensingh.8@parliament.gov.bd,https://www.parliament.gov.bd/
+365,62,,,parliament,Yasser Khan Choudhury,ইয়াসের খান চৌধুরী,Member of Parliament,"Bangladesh Parliament, Mymensingh-9",Mymensingh,,,,mymensingh.9@parliament.gov.bd,https://www.parliament.gov.bd/
+366,62,,,city_corporation,Md. Rukunuzzaman Rukon,মোঃ রুকুনোজ্জামান রোকন,Administrator,Mymensingh City Corporation,Mymensingh,,,,mayor@mcc.gov.bd,https://mcc.gov.bd/pages/officers
+367,63,476,,municipality,তাসনীম জাহান,মাহমুদা আক্তার জ্যোতি,Administrator,Hazrabari Pourashava,Jamalpur,Melandaha,,,,https://hazrabaripourashava.melandah.jamalpur.gov.bd/pages/officers
+368,63,,,parliament,M. Rashiduzzaman Millat,এম রশিদুজ্জামান মিল্লাত,Member of Parliament,"Bangladesh Parliament, Jamalpur-1",Jamalpur,,,,jamalpur.1@parliament.gov.bd,https://www.parliament.gov.bd/
+369,63,,,parliament,A . E. Sultan Mahmud Babu,"এ, ই, সুলতান মাহমুদ বাবু",Member of Parliament,"Bangladesh Parliament, Jamalpur-2",Jamalpur,,,,jamalpur.2@parliament.gov.bd,https://www.parliament.gov.bd/
+370,63,,,parliament,Md. Mustafizur Rahman Babul,মোঃ মোস্তাফিজুর রহমান বাবুল,Member of Parliament,"Bangladesh Parliament, Jamalpur-3",Jamalpur,,,,jamalpur.3@parliament.gov.bd,https://www.parliament.gov.bd/
+371,63,,,parliament,Md. Faridul Kabir Talukder,মোঃ ফরিদুল কবীর তালুকদার,Member of Parliament,"Bangladesh Parliament, Jamalpur-4",Jamalpur,,,,jamalpur.4@parliament.gov.bd,https://www.parliament.gov.bd/
+372,63,,,parliament,Shah Md. Wares Ali Mamun,শাহ মোঃ ওয়ারেছ আলী মামুন,Member of Parliament,"Bangladesh Parliament, Jamalpur-5",Jamalpur,,,,jamalpur.5@parliament.gov.bd,https://www.parliament.gov.bd/
+373,64,,,parliament,Barrister Kayser Kamal,ব্যারিষ্টার কায়সার কামাল,"Deputy Speaker, Member of Parliament","Bangladesh Parliament, Netrokona-1",Netrakona,,,,netrokona.1@parliament.gov.bd,https://www.parliament.gov.bd/
+374,64,,,parliament,Dr. Md. Anwarul Haque,ডাঃ মোঃ আনোয়ারুল হক,Member of Parliament,"Bangladesh Parliament, Netrokona-2",Netrakona,,,,netrokona.2@parliament.gov.bd,https://www.parliament.gov.bd/
+375,64,,,parliament,Rafiqul Islam Hilaly,রফিকুল ইসলাম হিলালী,Member of Parliament,"Bangladesh Parliament, Netrokona-3",Netrakona,,,,netrokona.3@parliament.gov.bd,https://www.parliament.gov.bd/
+376,64,,,parliament,Md Lutfozzaman Babar,মোঃ লুৎফুজ্জামান বাবর,Member of Parliament,"Bangladesh Parliament, Netrokona-4",Netrakona,,,,netrokona.4@parliament.gov.bd,https://www.parliament.gov.bd/
+377,64,,,parliament,Masum Mustafa,মাছুম মোস্তফা,Member of Parliament,"Bangladesh Parliament, Netrokona-5",Netrakona,,,,netrokona.5@parliament.gov.bd,https://www.parliament.gov.bd/
+378,,,,other,A M M Nasir Uddin,"এ, এম, এম, নাসির উদ্দিন",Chief Election Commissioner,Bangladesh Election Commission,,,,,,https://ecs.gov.bd/en/page/bio-data-of-honble-chief-election-commissioner-mr-a-m-m-nasir-uddin
+379,,,,other,Abdur Rahmanel Masud,আব্দুর রহমানেল মাছউদ,Election Commissioner,Bangladesh Election Commission,,,,,,https://ecs.gov.bd/en/page/bio-data-of-honble-election-commissioner-mr-abdur-rahmanel-masud
+380,,,,other,Tahmida Ahmad,তাহমিদা আহমদ,Election Commissioner,Bangladesh Election Commission,,,,,,https://ecs.gov.bd/en/page/bio-data-of-honble-election-commissioner-begum-tahmida-ahmad
+381,,,,other,Md. Anwarul Islam Sarker,মোঃ আনোয়ারুল ইসলাম সরকার,Election Commissioner,Bangladesh Election Commission,,,,,,https://ecs.gov.bd/en/page/biography-of-the-honble-election-commissioner-mr-md-anwarul-islam-sarker
+382,,,,other,Brigadier General Abul Fazal Md. Sanaullah (Retired),ব্রিগেডিয়ার জেনারেল আবুল ফজল মো: সানাউল্লাহ (অবসরপ্রাপ্ত),Election Commissioner,Bangladesh Election Commission,,,,,,https://ecs.gov.bd/en/page/bio-data-of-honble-election-commissioner-brig-gen-abul-fazal-md-sanaullah-retd
+383,,,,parliament,Selima Rahman,সেলিমা রহমান,Member of Parliament,"Bangladesh Parliament, Women Seat-1",,,,,,https://www.parliament.gov.bd/
+384,,,,parliament,Nilufar Chowdhury Moni,নিলোফার চৌধুরী মনি,Member of Parliament,"Bangladesh Parliament, Women Seat-10",,,,,,https://www.parliament.gov.bd/
+385,,,,parliament,Nipun Roy Chowdhury,নিপুন রায় চৌধুরী,Member of Parliament,"Bangladesh Parliament, Women Seat-11",,,,,,https://www.parliament.gov.bd/
+386,,,,parliament,Zeeba Amina Khan,জীবা আমিনা খান,Member of Parliament,"Bangladesh Parliament, Women Seat-12",,,,,,https://www.parliament.gov.bd/
+387,,,,parliament,Mahmuda Habiba,মাহ্‌মুদা হাবীবা,Member of Parliament,"Bangladesh Parliament, Women Seat-13",,,,,,https://www.parliament.gov.bd/
+388,,,,parliament,Mst. Sabira Sultana,মোছাঃ সাবিরা সুলতানা,Member of Parliament,"Bangladesh Parliament, Women Seat-14",,,,,,https://www.parliament.gov.bd/
+389,,,,parliament,Sunsila Jabrin,সানসিলা জেবরিন,Member of Parliament,"Bangladesh Parliament, Women Seat-15",,,,,,https://www.parliament.gov.bd/
+390,,,,parliament,Sanjida Islam,সানজিদা ইসলাম,Member of Parliament,"Bangladesh Parliament, Women Seat-16",,,,,,https://www.parliament.gov.bd/
+391,,,,parliament,Sultana Ahmed,সুলতানা আহমেদ,Member of Parliament,"Bangladesh Parliament, Women Seat-17",,,,,,https://www.parliament.gov.bd/
+392,,,,parliament,Fahmida Haq,ফাহমিদা হক,Member of Parliament,"Bangladesh Parliament, Women Seat-18",,,,,,https://www.parliament.gov.bd/
+393,,,,parliament,Anna Minj,আন্না মিন্‌জ,Member of Parliament,"Bangladesh Parliament, Women Seat-19",,,,,,https://www.parliament.gov.bd/
+394,,,,parliament,Sherin Sultana,শিরীন সুলতানা,Member of Parliament,"Bangladesh Parliament, Women Seat-2",,,,,,https://www.parliament.gov.bd/
+395,,,,parliament,Subarna Sikder,সূবর্না সিকদার,Member of Parliament,"Bangladesh Parliament, Women Seat-20",,,,,,https://www.parliament.gov.bd/
+396,,,,parliament,Shamim Ara Begum Shapna,শামীম আরা বেগম স্বপ্না,Member of Parliament,"Bangladesh Parliament, Women Seat-21",,,,,,https://www.parliament.gov.bd/
+397,,,,parliament,Musammat Shammi Akther,মোসাম্মৎ শাম্মী আক্তার,Member of Parliament,"Bangladesh Parliament, Women Seat-22",,,,,,https://www.parliament.gov.bd/
+398,,,,parliament,Aleja Jaman,এলিজা জামান,Member of Parliament,"Bangladesh Parliament, Women Seat-23",,,,,,https://www.parliament.gov.bd/
+399,,,,parliament,Bithika Benta Hossain,বীথিকা বিনতে হোসাইন,Member of Parliament,"Bangladesh Parliament, Women Seat-24",,,,,,https://www.parliament.gov.bd/
+400,,,,parliament,Mst. Suraia Jerin,মোছাঃ সুরাইয়া জেরিন,Member of Parliament,"Bangladesh Parliament, Women Seat-25",,,,,,https://www.parliament.gov.bd/
+401,,,,parliament,Mansura Akter,মানসুরা আক্তার,Member of Parliament,"Bangladesh Parliament, Women Seat-26",,,,,,https://www.parliament.gov.bd/
+402,,,,parliament,Jahrat Adib Chowdhury,জহরত আদিব চৌধুরী,Member of Parliament,"Bangladesh Parliament, Women Seat-27",,,,,,https://www.parliament.gov.bd/
+403,,,,parliament,Momtaj Alo Ahmed,মমতাজ আলো আহমেদ,Member of Parliament,"Bangladesh Parliament, Women Seat-28",,,,,,https://www.parliament.gov.bd/
+404,,,,parliament,Fahima Nasrin,ফাহিমা নাসরিন,Member of Parliament,"Bangladesh Parliament, Women Seat-29",,,,,,https://www.parliament.gov.bd/
+405,,,,parliament,Rasheda Begum Hira,রাশেদা বেগম হীরা,Member of Parliament,"Bangladesh Parliament, Women Seat-3",,,,,,https://www.parliament.gov.bd/
+406,,,,parliament,Arifa Sultana,আরিফা সুলতানা,Member of Parliament,"Bangladesh Parliament, Women Seat-30",,,,,,https://www.parliament.gov.bd/
+407,,,,parliament,Most. Sanjida Yasmeen,মোছাঃ সানজিদা ইয়াসমিন,Member of Parliament,"Bangladesh Parliament, Women Seat-31",,,,,,https://www.parliament.gov.bd/
+408,,,,parliament,Nadia Pathan Papon,নাদিয়া পাঠান পাপন,Member of Parliament,"Bangladesh Parliament, Women Seat-32",,,,,,https://www.parliament.gov.bd/
+409,,,,parliament,Shacot Ara Akter,শওকত আরা আক্তার,Member of Parliament,"Bangladesh Parliament, Women Seat-33",,,,,,https://www.parliament.gov.bd/
+410,,,,parliament,Madhabi Marma,মাধবী মার্মা,Member of Parliament,"Bangladesh Parliament, Women Seat-34",,,,,,https://www.parliament.gov.bd/
+411,,,,parliament,Salina Sultana,সেলিনা সুলতানা,Member of Parliament,"Bangladesh Parliament, Women Seat-35",,,,,,https://www.parliament.gov.bd/
+412,,,,parliament,Rezeka Sultana,রেজেকা সুলতানা,Member of Parliament,"Bangladesh Parliament, Women Seat-36",,,,,,https://www.parliament.gov.bd/
+413,,,,parliament,Nurun Nesa Siddiqua,নূরুন্নিসা সিদ্দীকা,Member of Parliament,"Bangladesh Parliament, Women Seat-37",,,,,,https://www.parliament.gov.bd/
+414,,,,parliament,Marzia Begum,মারজিয়া বেগম,Member of Parliament,"Bangladesh Parliament, Women Seat-38",,,,,,https://www.parliament.gov.bd/
+415,,,,parliament,Subikunnahar,সাবিকুন্নাহার,Member of Parliament,"Bangladesh Parliament, Women Seat-39",,,,,,https://www.parliament.gov.bd/
+416,,,,parliament,Rahana Akter Ranu,রেহানা আক্তার রানু,Member of Parliament,"Bangladesh Parliament, Women Seat-4",,,,,,https://www.parliament.gov.bd/
+417,,,,parliament,Mst Nazmun Nahar,মোসাঃ নাজমুন নাহার,Member of Parliament,"Bangladesh Parliament, Women Seat-40",,,,,,https://www.parliament.gov.bd/
+418,,,,parliament,Mahfuza Hannan,মাহফুজা হান্নান,Member of Parliament,"Bangladesh Parliament, Women Seat-41",,,,,,https://www.parliament.gov.bd/
+419,,,,parliament,Mst. Sajeda Samad,মিসেস সাজেদা সামাদ,Member of Parliament,"Bangladesh Parliament, Women Seat-42",,,,,,https://www.parliament.gov.bd/
+420,,,,parliament,Shamsunnahar Begum,শামছুন্নাহার বেগম,Member of Parliament,"Bangladesh Parliament, Women Seat-43",,,,,,https://www.parliament.gov.bd/
+421,,,,parliament,Mardia Mumtaz,মারদিয়া মমতাজ,Member of Parliament,"Bangladesh Parliament, Women Seat-44",,,,,,https://www.parliament.gov.bd/
+422,,,,parliament,Rokeya Begum,রোকেয়া বেগম,Member of Parliament,"Bangladesh Parliament, Women Seat-45",,,,,,https://www.parliament.gov.bd/
+423,,,,parliament,Mahmuda Alam Mitu,মাহমুদা আলম মিতু,Member of Parliament,"Bangladesh Parliament, Women Seat-46",,,,,,https://www.parliament.gov.bd/
+424,,,,parliament,Tasmia Prodhan,তাসমিয়া প্রধান,Member of Parliament,"Bangladesh Parliament, Women Seat-47",,,,,,https://www.parliament.gov.bd/
+425,,,,parliament,Mahabuba Hakim,মাহবুবা হাকিম,Member of Parliament,"Bangladesh Parliament, Women Seat-48",,,,,,https://www.parliament.gov.bd/
+426,,,,parliament,Sultana Jesmen,সুলতানা জেসমিন,Member of Parliament,"Bangladesh Parliament, Women Seat-49",,,,,seat.49@parliament.gov.bd,https://www.parliament.gov.bd/
+427,,,,parliament,Newaz Halima Arly,নেওয়াজ হালিমা আরলী,Member of Parliament,"Bangladesh Parliament, Women Seat-5",,,,,,https://www.parliament.gov.bd/
+428,,,,parliament,Mst. Nusrat Tabassum Joty,মোছাঃ নুসরাত তাবাসসুম জ্যোতি,Member of Parliament,"Bangladesh Parliament, Women Seat-50",,,,,,https://www.parliament.gov.bd/
+429,,,,parliament,Mst. Farida Yeasmin,মোসাঃ ফরিদা ইয়াসমিন,Member of Parliament,"Bangladesh Parliament, Women Seat-6",,,,,,https://www.parliament.gov.bd/
+430,,,,parliament,Bilkis Islam,বিলকিস ইসলাম,Member of Parliament,"Bangladesh Parliament, Women Seat-7",,,,,,https://www.parliament.gov.bd/
+431,,,,parliament,Shakila Farzana,সাকিলা ফারজানা,Member of Parliament,"Bangladesh Parliament, Women Seat-8",,,,,,https://www.parliament.gov.bd/
+432,,,,parliament,Helen Jerin Khan,হেলেন জেরিন খান,Member of Parliament,"Bangladesh Parliament, Women Seat-9",,,,,,https://www.parliament.gov.bd/
+433,,,,cabinet,Tarique Rahman,তারেক রহমান,Prime Minister,Cabinet Division; Ministry of Defence; Armed Forces Division,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+434,,,,cabinet,Aninda Islam Amit,অনিন্দ্য ইসলাম অমিত,State Minister,Energy and Mineral Resources Division,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+435,,,,cabinet,"Chowdhury Ashik Mahmud Bin Harun, CFA","চৌধুরী আশিক মাহমুদ বিন হারুন, সিএফএ",Chairman,Investment Bangladesh Authority,,,,,,https://cabinet.gov.bd/pages/static-pages/special-assistants-with-the-status-of-a-state-minister-ieyakg-69cea76283b3473cbf02a2c9
+436,,,,cabinet,Sa Ching Prue,সাচিং প্রু,Minister,Ministry of Chittagong Hill Tracts Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+437,,,,cabinet,M. Rashiduzzaman Millat,এম রশিদুজ্জামান মিল্লাত,Minister,Ministry of Civil Aviation and Tourism,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+438,,,,cabinet,Nitai Roy Chowdhury,নিতাই রায় চৌধুরী,Minister,Ministry of Cultural Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+439,,,,cabinet,Ali Newaz Mahmood Khyom,আলী নেওয়াজ মাহমুদ খৈয়ম,State Minister,Ministry of Cultural Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+440,,,,cabinet,Brigadier General (Retd.) Dr. A K M Shamsul Islam,ব্রিগেডিয়ার জেনারেল (অব:) ড. এ কে এম শামছুল ইসলাম,Adviser,Ministry of Defence; Armed Forces Division,,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+441,,,,cabinet,Asadul Habib Dulu,আসাদুল হাবিব দুলু,Minister,Ministry of Disaster Management and Relief,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+442,,,,cabinet,M. Iqbal Hossain,এম ইকবাল হোসেইন,State Minister,Ministry of Disaster Management and Relief,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+443,,,,cabinet,Dr. A N M Ehsanul Hoque Milon,ড. আ ন ম এহছানুল হক মিলন,Minister,Ministry of Education; Ministry of Primary and Mass Education,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+444,,,,cabinet,Mahdi Amin,মাহ্‌দী আমিন,Adviser,Ministry of Education; Ministry of Primary and Mass Education; Ministry of Expatriates’ Welfare and Overseas Employment; Ministry of Labour and Employment,,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+445,,,,cabinet,Abdul Awal Mintoo,আবদুল আউয়াল মিন্টু,Minister,"Ministry of Environment, Forest and Climate Change",,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+446,,,,cabinet,Shaikh Faridul Islam,শেখ ফরিদুল ইসলাম,State Minister,"Ministry of Environment, Forest and Climate Change",,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+447,,,,cabinet,Md. Nurul Hoque,মোঃ নুরুল হক,State Minister,Ministry of Expatriates’ Welfare and Overseas Employment,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+448,,,,cabinet,Rashed Al Mahmud Titumir,রাশেদ আল মাহমুদ তিতুমীর,Adviser,Ministry of Finance & Ministry of Planning,,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+449,,,,cabinet,Amir Khosru Mahmud Chowdhury,আমির খসরু মাহমুদ চৌধুরী,Minister,Ministry of Finance; Ministry of Planning,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+450,,,,cabinet,Mohammed Aminur Rashid,মোহাম্মদ আমিন উর রশিদ,Minister,Ministry of Fisheries & Livestock; Ministry of Agriculture,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+451,,,,cabinet,Sultan Salauddin Tuku,সুলতান সালাউদ্দিন টুকু,State Minister,Ministry of Fisheries And Livestock,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+452,,,,cabinet,Afroza Khanam (Rita),আফরোজা খানম,Minister,Ministry of Food,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+453,,,,cabinet,Dr. Khalilur Rahman,ড. খলিলুর রহমান,Minister,Ministry of Foreign Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+454,,,,cabinet,Humaiun Kobir,হুমায়ুন কবির,State Minister,Ministry of Foreign Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+455,,,,cabinet,Shama Obaed Islam,শামা ওবায়েদ ইসলাম,State Minister,Ministry of Foreign Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+456,,,,cabinet,M A Muhit,এম এ মুহিত,State Minister,Ministry of Health & Family Welfare,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+457,,,,cabinet,Sardar Md. Sakhawat Husain,সরদার মোঃ সাখাওয়াত হোসেন,Minister,Ministry of Health and Family Welfare,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+458,,,,cabinet,Salahuddin Ahmed,সালাহউদ্দিন আহমদ,Minister,Ministry of Home Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+459,,,,cabinet,Zakaria Taher,জাকারিয়া তাহের,Minister,Ministry of Housing and Public Works,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+460,,,,cabinet,Ahammad Sohel Monzoor,আহম্মদ সোহেল মনজুর,State Minister,Ministry of Housing and Public Works,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+461,,,,cabinet,Khandakar Abdul Muktadir,খন্দকার আব্দুল মুক্তাদির,Minister,Ministry of Industries; Ministry of Textiles & Jute; Ministry of Commerce,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+462,,,,cabinet,Andaleeve Rahman,আন্দালিভ রহমান,Minister,Ministry of Information and Broadcasting,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+463,,,,cabinet,Yasser Khan Choudhury,ইয়াসের খান চৌধুরী,State Minister,Ministry of Information and Broadcasting,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+464,,,,cabinet,Ariful Haque Choudhury,আরিফুল হক চৌধুরী,Minister,Ministry of Labour and Employment; Ministry of Expatriates’ Welfare and Overseas Employment,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+465,,,,cabinet,Md. Mizanur Rahman Minu,মোঃ মিজানুর রহমান মিনু,Minister,Ministry Of Land,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+466,,,,cabinet,Mir Mohammed Helal Uddin,মীর মোহাম্মদ হেলাল উদ্দীন,State Minister,Ministry Of Land; Ministry of Chittagong Hill Tracts Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+467,,,,cabinet,Md. Asaduzzman,মোঃ আসাদুজ্জামান,Minister,"Ministry of Law, Justice and Parliamentary Affairs",,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+468,,,,cabinet,Ahmed Aazam Khan,আহমেদ আযম খান,Minister,Ministry of Liberation War Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+469,,,,cabinet,ড. আবদুল মঈন খান,ড. আবদুল মঈন খান,Minister,"Ministry of Local Government, Rural Development and Co-operatives",,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+470,,,,cabinet,Zonayed Abdur Rahim Saki,মোঃ জোনায়েদ আব্দুর রহিম সাকি,State Minister,Ministry of Planning,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+471,,,,cabinet,Rehan Asif Asad,রেহান আসিফ আসাদ,Adviser,"Ministry of Posts, Telecommunications and Information Technology; Ministry of Science and Technology",,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+472,,,,cabinet,Faqir Mahbub Anam,ফকির মাহবুব আনাম,Minister,"Ministry of Posts, Telecommunications and Information Technology; Ministry of Science and Technology",,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+473,,,,cabinet,Iqbal Hassan Mahmood,ইকবাল হাসান মাহমুদ,Minister,"Ministry of Power, Energy and Mineral Resources",,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+474,,,,cabinet,Bobby Hajjaj,ববি হাজ্জাজ,State Minister,Ministry of Primary and Mass Education,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+475,,,,cabinet,Md Ismail Zabihullah,মোঃ ইসমাইল জবিউল্লাহ,Adviser,Ministry of Public Administration,,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+476,,,,cabinet,Md. Abdul Bari,মোঃ আব্দুল বারী,State Minister,Ministry of Public Administration; Ministry of Food,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+477,,,,cabinet,Habibur Rashid,হাবিবুর রশিদ,State Minister,Ministry of Railways; Road Transport And Highways Division,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+478,,,,cabinet,Kazi Shah Mofazzal Houssain (Kaikobad),কাজী শাহ মোফাজ্জাল হোসাইন (কায়কোবাদ),Minister,Ministry of Religious Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+479,,,,cabinet,Mohammad Shamim Kaiser,মোহাম্মদ শামীম কায়সার,State Minister,Ministry of Religious Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+480,,,,cabinet,Shaikh Rabiul Alam,শেখ রবিউল আলম,Minister,Ministry of Road Transport and Bridges; Ministry of Railways; Ministry of Shipping,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+481,,,,cabinet,Md. Razib Ahsan,মোঃ রাজিব আহসান,State Minister,Ministry of Shipping; Bridges Division,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+482,,,,cabinet,Farzana Sharmin,ফারজানা শারমীন,State Minister,Ministry of Social Welfare,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+483,,,,cabinet,Md. Shariful Alam,মোঃ শরীফুল আলম,State Minister,Ministry of Textiles & Jute,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+484,,,,cabinet,Md. Shahiduddin Chowdhury Anee,মোঃ শহীদউদ্দীন চৌধুরী এ্যানি,Minister,Ministry of Water Resources,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+485,,,,cabinet,Forhad Hossain Azad,ফরহাদ হোসেন আজাদ,State Minister,Ministry of Water Resources,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+486,,,,cabinet,Abu Zafar Md. Zahid Hossain,আবু জাফর মোঃ জাহিদ হোসেন,Minister,Ministry of Women and Children Affairs; Ministry of Social Welfare,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-prime-minister-and-ministers-fs55ug-69957f3d5bf6104b4cc91e7c
+487,,,,cabinet,Md. Aminul Haque,মোঃ আমিনুল হক,State Minister,Ministry of Youth and Sports,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+488,,,,cabinet,Irene Khan,আইরিন খান,Permanent Representative to the United Nations and Ambassador,Permanent Representative to the United Nations and Ambassador,,,,,,https://cabinet.gov.bd/pages/static-pages/special-assistants-with-the-status-of-a-state-minister-ieyakg-69cea76283b3473cbf02a2c9
+489,,,,cabinet,Dr. Zahed Ur Rahman,ডাঃ জাহেদ উর রহমান,Adviser,Policy and Strategy; Ministry of Information and Broadcasting; Ministry of Cultural Affairs,,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+490,,,,cabinet,Mirza Abbas Uddin Ahmed,মির্জা আব্বাস উদ্দিন আহমেদ,Adviser,Political Adviser,,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+491,,,,cabinet,Zahir Uddin Swapon,জহির উদ্দিন স্বপন,Adviser,Political Adviser,,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+492,,,,cabinet,Nazrul Islam Khan,নজরুল ইসলাম খান,Adviser,Political Adviser; Ministry of Agriculture,,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+493,,,,cabinet,Md. Ruhul Kabir Rizvi,মোঃ রুহুল কবির রিজভী,Adviser,Political Adviser; Ministry of Industries,,,,,,https://cabinet.gov.bd/pages/static-pages/adviser-with-the-rankstatus-of-ministerstate-minister-votk8o-6996824c44b7c90f92230824
+494,,,,office,Mirza Fakhrul Islam Alamgir,মির্জা ফখরুল ইসলাম আলমগীর,President,President's Office,,,,,,https://bangabhaban.gov.bd/
+495,,,,cabinet,Mir Shahe Alam,মীর শাহে আলম,State Minister,Rural Development and Co-operatives Division,,,,,,https://cabinet.gov.bd/pages/static-pages/honorable-state-ministers-b0rr44-6995891734f8c2d85c4314ad
+496,,,,cabinet,Bijon Kanti Sarkar,বিজন কান্তি সরকার,Special Assistant,"Special Assistant for Hindu, Buddhist, Christian, and Ethnic Minority Affairs.",,,,,,https://cabinet.gov.bd/pages/static-pages/special-assistants-with-the-status-of-a-state-minister-ieyakg-69cea76283b3473cbf02a2c9
+497,,,,cabinet,Tanvir Ghani,তানভীর গনি,Special Assistant,Special Assistant for Investment and Capital Market Affairs.,,,,,,https://cabinet.gov.bd/pages/static-pages/special-assistants-with-the-status-of-a-state-minister-ieyakg-69cea76283b3473cbf02a2c9
+498,,,,cabinet,S. M. Ziauddin Hyder,"এস, এম জিয়াউদ্দিন হায়দার",Special Assistant,Special Assistant to the Prime Minister on Health,,,,,,https://cabinet.gov.bd/pages/static-pages/special-assistants-with-the-status-of-a-state-minister-ieyakg-69cea76283b3473cbf02a2c9

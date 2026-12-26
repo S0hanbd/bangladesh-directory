@@ -1,0 +1,7 @@
+# published files are stored byte for byte, without line-ending changes
+*.csv -text
+*.json -text
+*.sql -text
+*.php -text
+*.xml -text
+*.geojson -text

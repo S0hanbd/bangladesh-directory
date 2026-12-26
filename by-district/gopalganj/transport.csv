@@ -1,0 +1,19 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1140,bus_terminal,Bus Station,,,Gopalganj Sadar,গোপালগঞ্জ সদর,Durgapur,দুর্গাপুর,23.013245,89.843872,coordinates,https://www.openstreetmap.org/node/5076633221
+1141,bus_terminal,Kalna Ghat,,Narail-Lohagora Bazare Road,Kashiani,কাশিয়ানী,Ratail,রাতইল,23.194872,89.687703,coordinates,https://www.openstreetmap.org/node/9826958903
+1142,bus_terminal,Rathkhola Bus Stand,,,Muksudpur,মুকসুদপুর,Raghdi,রাঘদী,23.285342,90.011806,coordinates,https://www.openstreetmap.org/node/11917656631
+1143,bus_terminal,পাটগাতী বাস টার্মিনাল,পাটগাতী বাস টার্মিনাল,Gopalganj,Tungipara,টুংগীপাড়া,Patgati,পাটগাতী,22.886492,89.893772,coordinates,https://www.openstreetmap.org/node/13922695882
+1144,ferry_ghat,Kalna Ferry Terminal,,,Kashiani,কাশিয়ানী,Ratail,রাতইল,23.194931,89.693422,coordinates,https://www.openstreetmap.org/node/2523331726
+1145,other,Boroitala Bus Stop,,,Muksudpur,মুকসুদপুর,Dignagar,দিগনগর,23.309238,89.998138,coordinates,https://www.openstreetmap.org/node/11917686002
+1146,other,Dignagor Bus Stop,,,Muksudpur,মুকসুদপুর,Dignagar,দিগনগর,23.294479,90.003455,coordinates,https://www.openstreetmap.org/node/11917667086
+1147,railway_station,Bashpur Halt,ব্যাসপুর,,Kashiani,কাশিয়ানী,Maheshpur,মহেশপুর,23.277564,89.755328,coordinates,https://www.openstreetmap.org/node/6372162046
+1148,railway_station,Bhatiapara Ghat,ভাটিয়াপাড়া ঘাট রেলওয়ে স্টেশন,"Bhatiapara Rail Station, Gopalgonj",Kashiani,কাশিয়ানী,Kashiani,কাশিয়ানী,23.213066,89.699505,coordinates,https://www.openstreetmap.org/way/439041893
+1149,railway_station,Borashi,বোড়াশী,,Gopalganj Sadar,গোপালগঞ্জ সদর,,,22.994904,89.842634,coordinates,https://www.openstreetmap.org/node/6274328547
+1150,railway_station,Chandra Dighalia,চন্দ্র দিঘলিয়া,,Gopalganj Sadar,গোপালগঞ্জ সদর,Chandradighalia,চন্দ্রদিঘলিয়া,23.073528,89.776878,coordinates,https://www.openstreetmap.org/node/7858222190
+1151,railway_station,Chapta,চাপতা,,Kashiani,কাশিয়ানী,Ratail,রাতইল,23.197893,89.752076,coordinates,https://www.openstreetmap.org/node/6274328545
+1152,railway_station,Chhoto Bahirbagh,ছোট বাহিরবাগ,,Kashiani,কাশিয়ানী,Fukura,ফুকরা,23.140806,89.781722,coordinates,https://www.openstreetmap.org/node/5998340998
+1153,railway_station,Gobra,গোবরা,,Gopalganj Sadar,গোপালগঞ্জ সদর,Gobra,গোবরা,22.947798,89.828920,coordinates,https://www.openstreetmap.org/node/6026248103
+1154,railway_station,Gopalganj,গোপালগঞ্জ,,Gopalganj Sadar,গোপালগঞ্জ সদর,Durgapur,দুর্গাপুর,23.034080,89.840106,coordinates,https://www.openstreetmap.org/node/6026248104
+1155,railway_station,Kashiani Junction,কাশিয়ানী জংশন,,Kashiani,কাশিয়ানী,Kashiani,কাশিয়ানী,23.233479,89.725080,coordinates,https://www.openstreetmap.org/node/2577350772
+1156,railway_station,মহেশপুর,মহেশপুর,,Kashiani,কাশিয়ানী,Maheshpur,মহেশপুর,23.283448,89.780371,coordinates,https://www.openstreetmap.org/node/8737709418
+1157,railway_station,মুকসুদপুর,মুকসুদপুর,,Muksudpur,মুকসুদপুর,,,23.329915,89.853093,coordinates,https://www.openstreetmap.org/node/8737709417

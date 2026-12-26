@@ -1,0 +1,406 @@
+﻿source_id,category,name,bn_name,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+45485,atm,DBBL ATM,ডিবিবিএল এটিএম,,,,Dimla,ডিমলা,Dimla Sadar,ডিমলা সদর,26.151250,88.920627,coordinates,https://www.openstreetmap.org/node/6574626320
+45486,cafe,"Arbin Arafat, Coffee shop",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.813744,88.883894,coordinates,https://www.openstreetmap.org/node/13133091511
+45487,cafe,"Momin Telecom, Cafe",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,25.990014,88.839618,coordinates,https://www.openstreetmap.org/node/13149382302
+45488,community_centre,Hasan-Hossain Community Centre,,,,নতুন বাজার সড়ক,Nilphamari Sadar,নীলফামারী সদর,,,25.927374,88.859186,coordinates,https://www.openstreetmap.org/node/8233939090
+45489,community_centre,Saidpur Municipality সৈয়দপুর পৌরসভা ভবন,Saidpur Municipality সৈয়দপুর পৌরসভা ভবন,,,,Saidpur,সৈয়দপুর,,,25.778414,88.893695,coordinates,https://www.openstreetmap.org/node/5199767953
+45490,community_centre,Shahajat's corner,,sahajhosen@yahoo.com,https://link.me/shahajat,"06, Chairmanpara road",Jaldhaka,জলঢাকা,Shaulmari,শৌলমারী,26.016343,89.089483,coordinates,https://www.openstreetmap.org/node/13495519201
+45491,factory,"Abul Kalam Auto Rice Mill, Rice mill",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.011309,88.832403,coordinates,https://www.openstreetmap.org/node/13149378819
+45492,factory,"Afzal Auto Rice Mill, Rice mill",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.782647,88.929427,coordinates,https://www.openstreetmap.org/node/13103562596
+45493,factory,Darwani Textile Mils,,,,"Saidpur - Nilphamari Road, Nilphamari Sadar",Nilphamari Sadar,নীলফামারী সদর,Kundapukur,কুন্দপুকুর,25.886297,88.865488,coordinates,https://www.openstreetmap.org/node/7425427736
+45494,factory,"Eque Woven Bag Industries, Manufacturer",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.828062,88.870675,coordinates,https://www.openstreetmap.org/node/13130736387
+45495,factory,"Gousia Major Auto Flour Mill, Outlet store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.781218,88.911309,coordinates,https://www.openstreetmap.org/node/13110307092
+45496,factory,"HHA Bricks And concrete ltd, Manufacturer",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.792483,88.908029,coordinates,https://www.openstreetmap.org/node/13130809915
+45497,factory,"M/S Alhaj Dal Mills, Mill",,,,,Saidpur,সৈয়দপুর,,,25.776263,88.888485,coordinates,https://www.openstreetmap.org/node/13119217176
+45498,factory,"Milion Gold LtD, Manufacturer",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.017380,88.833544,coordinates,https://www.openstreetmap.org/node/13149378818
+45499,factory,"Nilsagor Bricks, Brick manufacturer",,,,,Saidpur,সৈয়দপুর,Khata Madhupur,খাতা মধুপুর,25.807877,88.974558,coordinates,https://www.openstreetmap.org/node/13098207225
+45500,factory,"Poddar Agro Industries, Manufacturer",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.783034,88.911483,coordinates,https://www.openstreetmap.org/node/13130791902
+45501,factory,"PUSTIBARI sunflower oil plant, Manufacturer",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.937902,88.852038,coordinates,https://www.openstreetmap.org/node/13159571675
+45502,factory,Rafi Auto Rice Mill,,,,"সৈয়দপুর - নীলফামারী সড়ক, Nilphamari Sadar",Nilphamari Sadar,নীলফামারী সদর,Charaikhola,চড়াইখোলা,25.877522,88.867824,coordinates,https://www.openstreetmap.org/node/7425552920
+45503,factory,"Rafi auto rice mill Nilphamari, Company",,,,,Nilphamari Sadar,নীলফামারী সদর,Charaikhola,চড়াইখোলা,25.877534,88.868399,coordinates,https://www.openstreetmap.org/node/13133079369
+45504,factory,"Rainbow International Factory (BD), Manufacturer",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.912665,88.867706,coordinates,https://www.openstreetmap.org/node/13136176829
+45505,factory,"Ranu Agro Industries Ltd., Jute mill",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.789018,88.942841,coordinates,https://www.openstreetmap.org/node/13098222938
+45506,factory,"Salim Food Industries Limited, Flour mill, BSCIC",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.783343,88.911347,coordinates,https://www.openstreetmap.org/node/13130807907
+45507,factory,"Sunny Auto Rice Mill, Rice mill",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.785674,88.910322,coordinates,https://www.openstreetmap.org/node/13130806802
+45508,factory,"Unique Auto Rice Mill, Manufacturer",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.785400,88.913208,coordinates,https://www.openstreetmap.org/node/13130744800
+45509,factory,"Ventura Leatherware Mfy (BD) Ltd., Leather goods manufacturer",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.857484,88.859742,coordinates,https://www.openstreetmap.org/node/13133082930
+45510,fast_food,Pocket Kitchen Fast Food Resturant,,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779170,88.906638,coordinates,https://www.openstreetmap.org/node/5199700059
+45511,fuel_station,Ayub Brothers Filling Station আইয়ুব ব্রাদার্স ফিলিং স্টেশন,Ayub Brothers Filling Station আইয়ুব ব্রাদার্স ফিলিং স্টেশন,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778279,88.902898,coordinates,https://www.openstreetmap.org/way/536851345
+45512,fuel_station,Ayub Filling Station আইয়ুব ফিলিং স্টেশন,Ayub Filling Station আইয়ুব ফিলিং স্টেশন,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.786187,88.937933,coordinates,https://www.openstreetmap.org/way/536826640
+45513,fuel_station,"Ayub Filling Station, Gas station",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.786378,88.937892,coordinates,https://www.openstreetmap.org/node/13098231639
+45514,fuel_station,"Domar Filling Station, Gas station",,,,,Domar,ডোমার,Domar,ডোমার,26.106417,88.804240,coordinates,https://www.openstreetmap.org/node/13167422525
+45515,fuel_station,Filling station,,,,,Saidpur,সৈয়দপুর,,,25.806790,88.889435,coordinates,https://www.openstreetmap.org/way/536835792
+45516,fuel_station,"Haque Filling Station, Gas station",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,25.976231,88.841974,coordinates,https://www.openstreetmap.org/node/13159604227
+45517,fuel_station,Khaleq Filling Station খালেক ফিলিং স্টেশন,Khaleq Filling Station খালেক ফিলিং স্টেশন,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.782843,88.914342,coordinates,https://www.openstreetmap.org/way/536833737
+45518,fuel_station,"M/S Shahadat LPG Auto gas Filling Station, Gas station",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.954591,88.838475,coordinates,https://www.openstreetmap.org/node/13159620826
+45519,fuel_station,"M/S. Nishat Filling Station, Gas station",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778396,88.898270,coordinates,https://www.openstreetmap.org/node/13114388084
+45520,fuel_station,"Max Filling Station, Gas station",,,,,Domar,ডোমার,Harinchara,হরিণচরা,26.067908,88.833218,coordinates,https://www.openstreetmap.org/node/13161891287
+45521,fuel_station,"Messars Dhelapir Filling Station, Gas station",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.816551,88.879767,coordinates,https://www.openstreetmap.org/node/13130736386
+45522,fuel_station,"Ms. Amena Janani Filling Station, Gas station",,,,,Domar,ডোমার,,,26.089080,88.828433,coordinates,https://www.openstreetmap.org/node/13152774422
+45523,fuel_station,"Nilsagor Transport Department, Gas station",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.926460,88.856702,coordinates,https://www.openstreetmap.org/node/13142439319
+45524,fuel_station,"Nondita Filling Station, Gas station",,,,,Domar,ডোমার,Harinchara,হরিণচরা,26.047617,88.828037,coordinates,https://www.openstreetmap.org/node/13161973411
+45525,fuel_station,"Rahima-Zamal Filling Station, Gas station",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.856997,88.871614,coordinates,https://www.openstreetmap.org/node/13133072335
+45526,fuel_station,"Raja Filling Stations, Gas station",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.783508,88.930838,coordinates,https://www.openstreetmap.org/node/13098212358
+45527,fuel_station,"Rashida Filling Station, Gas station",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.952908,88.837782,coordinates,https://www.openstreetmap.org/node/13159614341
+45528,fuel_station,"Rokibul Filling Station, Gas station",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.911835,88.867644,coordinates,https://www.openstreetmap.org/node/13142390441
+45529,fuel_station,"Sahadat LPG GAS, Gas company",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.954918,88.838395,coordinates,https://www.openstreetmap.org/node/13149382082
+45530,fuel_station,"SUMONA FILLING STATION, Gas station",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780774,88.917640,coordinates,https://www.openstreetmap.org/node/13103512840
+45531,fuel_station,Sunapukur Petrol Station,,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.772021,88.870966,coordinates,https://www.openstreetmap.org/way/536863056
+45532,fuel_station,VAI VAI Filling Stations (Oil),,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.929936,88.866726,coordinates,https://www.openstreetmap.org/node/5291417321
+45533,fuel_station,আলম ফিলিং স্টেশন,আলম ফিলিং স্টেশন,,,,Dimla,ডিমলা,Dimla Sadar,ডিমলা সদর,26.143024,88.927128,coordinates,https://www.openstreetmap.org/way/682859777
+45534,fuel_station,ইকু ফিলিং স্টেশন,ইকু ফিলিং স্টেশন,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.773443,88.875775,coordinates,https://www.openstreetmap.org/way/536849206
+45535,graveyard,ডাক বাংলো কবরস্থান,ডাক বাংলো কবরস্থান,,,"Dewan Alamgir Marshal Sarani, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.926907,88.864567,coordinates,https://www.openstreetmap.org/node/8234043411
+45536,graveyard,নীলফামারী কবরস্থান,নীলফামারী কবরস্থান,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.933422,88.845469,coordinates,https://www.openstreetmap.org/way/552408706
+45537,graveyard,বালাপাড়া গণকবর,বালাপাড়া গণকবর,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.207892,88.900039,coordinates,https://www.openstreetmap.org/way/679516659
+45538,guest_house,Nilphamari Circuit House,,,,"Nilphamari Rd, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.926320,88.863983,coordinates,https://www.openstreetmap.org/node/5329369282
+45541,guest_house,Shahajat Palace,,sahajhosen@yahoo.com,https://link.me/shahajat,"Shoulmari munsipara, Gopaljhar, Jaldhaka",Jaldhaka,জলঢাকা,Shaulmari,শৌলমারী,26.016139,89.089543,coordinates,https://www.openstreetmap.org/node/13470547663
+45543,hostel,"Nilphamari Government High School Hostel, Hostel",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.936641,88.853858,coordinates,https://www.openstreetmap.org/node/13159552720
+45544,hotel,Abokash,,,,Nilphamari - Saidpur Road,Nilphamari Sadar,নীলফামারী সদর,,,25.938251,88.849031,coordinates,https://www.openstreetmap.org/node/5290125224
+45545,hotel,Hotel Amzadia International হোটেল আমজাদিয়া ইন্টারন্যাশনাল,Hotel Amzadia International হোটেল আমজাদিয়া ইন্টারন্যাশনাল,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778079,88.898780,coordinates,https://www.openstreetmap.org/way/536851619
+45546,hotel,"Hotel Amzadia International, Hotel",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778105,88.898749,coordinates,https://www.openstreetmap.org/node/13110341398
+45547,hotel,Hotel Five Star হোটেল ফাইভ স্টার,Hotel Five Star হোটেল ফাইভ স্টার,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780814,88.915717,coordinates,https://www.openstreetmap.org/way/536827772
+45548,hotel,"New Mubarak Sweets And Confectionery, Hotel",,,,,Nilphamari Sadar,নীলফামারী সদর,Kundapukur,কুন্দপুকুর,25.887268,88.868206,coordinates,https://www.openstreetmap.org/node/13136129771
+45549,industrial_area,Afzal Fiber Processing Industry,,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.788065,88.946984,coordinates,https://www.openstreetmap.org/way/1427889053
+45550,industrial_area,Uttara Export Processing Zone,উত্তরা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.856921,88.861863,coordinates,https://www.openstreetmap.org/way/363523620
+45551,marketplace,"A.Kaiums Market, Market",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.783155,88.930431,coordinates,https://www.openstreetmap.org/node/13103569939
+45552,marketplace,"Alhaj Alauddin Super Market, Market",,,,,Saidpur,সৈয়দপুর,,,25.793548,88.878448,coordinates,https://www.openstreetmap.org/node/13127835191
+45553,marketplace,"Aminul market, Market",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.772462,88.874055,coordinates,https://www.openstreetmap.org/node/13114405044
+45554,marketplace,Azad Super Market,,,,"Dewan Alamgir Marshal Sarani, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.925597,88.865816,coordinates,https://www.openstreetmap.org/node/8234056501
+45555,marketplace,Cow market,গরুর হাট,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.208793,88.909532,coordinates,https://www.openstreetmap.org/node/5884596950
+45556,marketplace,Dangar Hat,ডাঙ্গার হাট,,,Dimla,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209552,88.908677,coordinates,https://www.openstreetmap.org/node/3381827682
+45557,marketplace,"Darwani Mela Market: Yearly, Market",,,,,Nilphamari Sadar,নীলফামারী সদর,Charaikhola,চড়াইখোলা,25.879508,88.871311,coordinates,https://www.openstreetmap.org/node/13136159130
+45558,marketplace,Darwani Pilar Bazar Market,,,,"সৈয়দপুর - নীলফামারী সড়ক, নীলফামারী, Nilphamari Sadar",Nilphamari Sadar,নীলফামারী সদর,Charaikhola,চড়াইখোলা,25.879435,88.868549,coordinates,https://www.openstreetmap.org/node/7425493579
+45559,marketplace,Darwani Textile Mils Market,,,,"Saidpur - Nilphamari Road, Nilphamari Sadar",Nilphamari Sadar,নীলফামারী সদর,Kundapukur,কুন্দপুকুর,25.887602,88.867985,coordinates,https://www.openstreetmap.org/node/7425429762
+45560,marketplace,"Dhelapir Sell Bazar, Market",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.819068,88.877092,coordinates,https://www.openstreetmap.org/node/13130787604
+45561,marketplace,Fish market,মাছের বাজার,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209432,88.908001,coordinates,https://www.openstreetmap.org/node/6263085326
+45562,marketplace,Fruits Shop,,,,"নীলফামারী - সৈয়দপুর সড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.931656,88.854024,coordinates,https://www.openstreetmap.org/node/8243222451
+45563,marketplace,"Hazi Cloth Store saidpur, Market",,,,,Saidpur,সৈয়দপুর,,,25.778609,88.896235,coordinates,https://www.openstreetmap.org/node/13119222352
+45564,marketplace,"Hortoki Tola, Market",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.003597,88.841117,coordinates,https://www.openstreetmap.org/node/13161897065
+45565,marketplace,"Kacha Bazar, Market",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106124,88.819331,coordinates,https://www.openstreetmap.org/node/13165090147
+45566,marketplace,Kelkelir mor,কেলকেলির মোড়,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.216860,88.900205,coordinates,https://www.openstreetmap.org/node/5881229630
+45567,marketplace,Khaga Kharibari Bazar,খগা খড়িবাড়ি বাজার,,,Dimla,Dimla,ডিমলা,Khogakharibari,খগা খড়িবাড়ী,26.189106,88.923120,coordinates,https://www.openstreetmap.org/node/3381806829
+45568,marketplace,Meet market,মাংশের বাজার,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209315,88.908058,coordinates,https://www.openstreetmap.org/node/5884634313
+45569,marketplace,Mokbul Hossain Market,,,,নীলফামারী - ডোমার মহাসড়ক,Nilphamari Sadar,নীলফামারী সদর,,,25.936251,88.851147,coordinates,https://www.openstreetmap.org/way/553753367
+45570,marketplace,Nilphamari NCDP Wholesale Market,,,,নতুন বাজার রোড,Nilphamari Sadar,নীলফামারী সদর,,,25.927635,88.860470,coordinates,https://www.openstreetmap.org/node/8233974083
+45571,marketplace,"Paharer mor Market, Market",,,,,Nilphamari Sadar,নীলফামারী সদর,Kundapukur,কুন্দপুকুর,25.890955,88.869613,coordinates,https://www.openstreetmap.org/node/13142446502
+45572,marketplace,pouro market,,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.934533,88.852035,coordinates,https://www.openstreetmap.org/way/553753422
+45573,marketplace,saheb bazar,,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.931345,88.854999,coordinates,https://www.openstreetmap.org/way/553731331
+45574,marketplace,Saidpur Meat Market সৈয়দপুর মাংসের বাজার,Saidpur Meat Market সৈয়দপুর মাংসের বাজার,,,,Saidpur,সৈয়দপুর,,,25.777921,88.897294,coordinates,https://www.openstreetmap.org/node/5199710731
+45575,marketplace,Saidpur New Vagetable Market সৈয়দপুরে নিউ উদ্ভিজ বাজার,Saidpur New Vagetable Market সৈয়দপুরে নিউ উদ্ভিজ বাজার,,,,Saidpur,সৈয়দপুর,,,25.790312,88.879316,coordinates,https://www.openstreetmap.org/node/5199681224
+45576,marketplace,"Shimoltoli Bazar, Market",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.838827,88.872741,coordinates,https://www.openstreetmap.org/node/13130785016
+45577,marketplace,Shutki Bazar,,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.781099,88.916099,coordinates,https://www.openstreetmap.org/node/5199538841
+45578,marketplace,Sobji Bazer,,,,"Saidpur City Bypass, Saidpur",Saidpur,সৈয়দপুর,,,25.790317,88.879382,coordinates,https://www.openstreetmap.org/way/1425781078
+45579,marketplace,"Sonaray Bazar, Market",,,,,Domar,ডোমার,Sonaray,সোনারায়,26.078950,88.832166,coordinates,https://www.openstreetmap.org/node/13152771760
+45580,marketplace,"Stadium Market, Market",,,,,Saidpur,সৈয়দপুর,,,25.775441,88.885781,coordinates,https://www.openstreetmap.org/node/13119210253
+45581,marketplace,Tengonmari Bazar,,,,Nilphamari Highway Road,Jaldhaka,জলঢাকা,Khutamara,খুটামারা,25.967868,88.969718,coordinates,https://www.openstreetmap.org/node/14309389801
+45582,marketplace,Thakurganj Bazar,ঠাকুরগঞ্জ বাজার,,,Dimla,Dimla,ডিমলা,Paschim Chhatnay,পশ্চিম ছাতনাই,26.256001,88.879742,coordinates,https://www.openstreetmap.org/node/3382331806
+45583,marketplace,Vegitable Market,,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209568,88.907954,coordinates,https://www.openstreetmap.org/node/5884634577
+45584,marketplace,এবাদত প্লাজা,এবাদত প্লাজা,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.939980,88.847149,coordinates,https://www.openstreetmap.org/node/8254694660
+45585,marketplace,কলোনী বাজার,কলোনী বাজার,,,,Dimla,ডিমলা,Purba Chhatnay,পুর্ব ছাতনাই,26.242990,88.933916,coordinates,https://www.openstreetmap.org/node/6394497925
+45586,marketplace,গুচ্ছ গ্রাম আদর্শ বাজার,গুচ্ছ গ্রাম আদর্শ বাজার,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.219085,88.882052,coordinates,https://www.openstreetmap.org/way/682871598
+45587,marketplace,গোডাউনের হাট,গোডাউনের হাট,,,,Dimla,ডিমলা,Khalisha Chapani,খালিশা চাপানী,26.156521,89.021858,coordinates,https://www.openstreetmap.org/way/688563345
+45588,marketplace,চাপানীর হাট,চাপানীর হাট,,,,Dimla,ডিমলা,Jhunagach Chapani,ঝুনাগাছ চাপানী,26.116974,89.043681,coordinates,https://www.openstreetmap.org/node/6394411169
+45589,marketplace,চৌরঙ্গী বাজার,চৌরঙ্গী বাজার,,,,Domar,ডোমার,Gomnati,গোমনাতি,26.199753,88.868713,coordinates,https://www.openstreetmap.org/node/6367303389
+45590,marketplace,টুনিরহাট,টুনিরহাট,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.205048,88.927507,coordinates,https://www.openstreetmap.org/node/6394453727
+45591,marketplace,ডালিয়া ১নং বাজার,ডালিয়া ১নং বাজার,,,,Dimla,ডিমলা,Khalisha Chapani,খালিশা চাপানী,26.166981,89.035138,coordinates,https://www.openstreetmap.org/way/682404376
+45592,marketplace,নতুন বাজার,নতুন বাজার,,,,Dimla,ডিমলা,Khalisha Chapani,খালিশা চাপানী,26.153725,89.036088,coordinates,https://www.openstreetmap.org/way/682409462
+45593,marketplace,নতুন বাজার সবজি বাজার,নতুন বাজার সবজি বাজার,,,নতুন বাজার,Nilphamari Sadar,নীলফামারী সদর,,,25.927568,88.861043,coordinates,https://www.openstreetmap.org/node/8234005192
+45594,marketplace,পাগলপাড়া বাজার,পাগলপাড়া বাজার,,,,Dimla,ডিমলা,Khogakharibari,খগা খড়িবাড়ী,26.224159,88.953755,coordinates,https://www.openstreetmap.org/node/6394497926
+45595,marketplace,ভাটিয়াপাড়া বাজার,ভাটিয়াপাড়া বাজার,,,,Dimla,ডিমলা,Dimla Sadar,ডিমলা সদর,26.171233,88.922855,coordinates,https://www.openstreetmap.org/way/681335190
+45596,marketplace,মতির বাজার,মতির বাজার,,,,Dimla,ডিমলা,Tepa Khribari,টেপা খরীবাড়ী,26.183446,88.980547,coordinates,https://www.openstreetmap.org/node/6395760676
+45597,marketplace,শয়তানের বাজার,শয়তানের বাজার,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.203126,88.887533,coordinates,https://www.openstreetmap.org/node/6395825897
+45598,marketplace,সুটিবাড়ী,সুটিবাড়ী,,,,Dimla,ডিমলা,Gayabari,গয়াবাড়ী,26.182967,88.993651,coordinates,https://www.openstreetmap.org/node/6394355542
+45599,marketplace,সোভানগঞ্জ বাজার,সোভানগঞ্জ বাজার,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.228219,88.889955,coordinates,https://www.openstreetmap.org/node/6372116247
+45600,marketplace,হুসেনের মোড়,হুসেনের মোড়,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.224547,88.895135,coordinates,https://www.openstreetmap.org/node/6372116248
+45601,motel,কিছুক্ষন আবাসিক হোটেল,কিছুক্ষন আবাসিক হোটেল,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.929518,88.855920,coordinates,https://www.openstreetmap.org/node/8234311168
+45602,office,"Agrajatra Shishu Bikash Program, Education center",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.944429,88.840933,coordinates,https://www.openstreetmap.org/node/13144352311
+45603,office,"Ahmed Wood Crafts, Plywood supplier",,,,,Saidpur,সৈয়দপুর,,,25.807164,88.891642,coordinates,https://www.openstreetmap.org/node/13130777280
+45604,office,"Araji Itakhola Gram somity, Non-profit organization",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,25.987398,88.833867,coordinates,https://www.openstreetmap.org/node/13149372467
+45605,office,"Asha Agro, Corporate office",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.784066,88.932646,coordinates,https://www.openstreetmap.org/node/13098236962
+45606,office,Ayesha Abed Foundation,,,,"Saidpur - Nilphamari Road, Nilphamari Sadar",Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.901817,88.870612,coordinates,https://www.openstreetmap.org/node/7425394490
+45607,office,"Ayesha Abed Foundation, Non-governmental organization",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.901747,88.870626,coordinates,https://www.openstreetmap.org/node/13136171853
+45608,office,"BRAC Regional Office, Non-governmental organization",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.927126,88.862311,coordinates,https://www.openstreetmap.org/node/13142442065
+45609,office,"BURO Bangladesh - Domar Branch, Non-governmental organization",,,,,Domar,ডোমার,,,26.098522,88.824616,coordinates,https://www.openstreetmap.org/node/13152790670
+45610,office,"BURO Bangladesh - Sayedpur Branch, Non-governmental organization",,,,,Saidpur,সৈয়দপুর,,,25.802262,88.888540,coordinates,https://www.openstreetmap.org/node/13130771643
+45611,office,"BURO Bangladesh - Uttara EPZ Branch, Non-profit organization",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.869762,88.870047,coordinates,https://www.openstreetmap.org/node/13136173405
+45612,office,"BURO Bangladesh-Nilfamari Branch, Non-governmental organization",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.923526,88.862157,coordinates,https://www.openstreetmap.org/node/13142443935
+45613,office,"Creative Residential Academy, Educational institution",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,25.988893,88.840240,coordinates,https://www.openstreetmap.org/node/13161492680
+45614,office,"Desh Paper And Board Ind., Waterproofing service",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.914826,88.866365,coordinates,https://www.openstreetmap.org/node/13142432279
+45615,office,District Awami League Office,,,,"নীলফামারী - সৈয়দপুর সড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.932648,88.853364,coordinates,https://www.openstreetmap.org/node/8243232142
+45616,office,FarEast Islami Life Insurence Company,,,,"নীলফামারী - ডোমার মহাসড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.934930,88.851557,coordinates,https://www.openstreetmap.org/node/8243258551
+45617,office,Food office,,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.928360,88.855408,coordinates,https://www.openstreetmap.org/way/552408689
+45618,office,"Grameen Telecom Trust (GTT), Corporate office",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.918312,88.866297,coordinates,https://www.openstreetmap.org/node/13136177034
+45619,office,"Hazrat shazalal enterprise, Construction company",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.937893,88.853600,coordinates,https://www.openstreetmap.org/node/13159584249
+45620,office,jatiya party,,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.931406,88.853992,coordinates,https://www.openstreetmap.org/way/553731332
+45621,office,Labani Computer Embroidery,,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.772746,88.874718,coordinates,https://www.openstreetmap.org/node/13114426508
+45622,office,"M. M TEA And SPICERY, Association / Organization",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.107071,88.812608,coordinates,https://www.openstreetmap.org/node/13165013171
+45623,office,"M/S Asif Traders, Business center",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778118,88.898496,coordinates,https://www.openstreetmap.org/node/13110338421
+45624,office,"Madrasatul Madina Khamatpara, Education center",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.851733,88.870198,coordinates,https://www.openstreetmap.org/node/13133029731
+45625,office,Marcantile Islami Life Insurence,,,,"নীলফামারী - সৈয়দপুর সড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.931278,88.854488,coordinates,https://www.openstreetmap.org/node/8234329310
+45626,office,"Medha Bikash School, Educational institution",,,,,Saidpur,সৈয়দপুর,,,25.778552,88.888762,coordinates,https://www.openstreetmap.org/node/13114432719
+45627,office,"Popular Life Insurance Company, Insurance agency",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.923387,88.865526,coordinates,https://www.openstreetmap.org/node/13142456149
+45628,office,"Prativa Model Pre-Cadet Academy, Educational institution",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.870260,88.869565,coordinates,https://www.openstreetmap.org/node/13133094031
+45629,office,"R.R Enterprise, Association / Organization",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106671,88.813417,coordinates,https://www.openstreetmap.org/node/13167422319
+45630,office,"RDRS Bangladesh, Nilphamari Unit, Non-profit organization",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.943182,88.847160,coordinates,https://www.openstreetmap.org/node/13159558824
+45631,office,Robi Customer Care,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.939703,88.847214,coordinates,https://www.openstreetmap.org/node/8254681836
+45632,office,"S. K. Ideal Kinder Garten School, Educational institution",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.854899,88.871465,coordinates,https://www.openstreetmap.org/node/13132998235
+45633,office,"Santo tawar Patakuri Park, Non-profit organization",,,,,Saidpur,সৈয়দপুর,,,25.806758,88.894183,coordinates,https://www.openstreetmap.org/node/13130741653
+45634,office,"Saram Jani Jame Mosque and Madrasa, Educational institution",,,,,Nilphamari Sadar,নীলফামারী সদর,Charaikhola,চড়াইখোলা,25.879859,88.873576,coordinates,https://www.openstreetmap.org/node/13136139212
+45635,office,"Shahid Rubel Chattor, Non-profit organization",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.948683,88.837333,coordinates,https://www.openstreetmap.org/node/13149369645
+45636,office,"TMSS OFFICE, Association / Organization",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.959809,88.841118,coordinates,https://www.openstreetmap.org/node/13159621394
+45637,office,"Toroni Bari Kuti para Gram somity, Non-profit organization",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.004970,88.838389,coordinates,https://www.openstreetmap.org/node/13149384407
+45638,office,"Toyaz Hazi Godown, Tobacco supplier",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.950675,88.836394,coordinates,https://www.openstreetmap.org/node/13149343190
+45639,office,"Trust islami Life insurance LTD, Insurance agency",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.918382,88.865075,coordinates,https://www.openstreetmap.org/node/13136181533
+45640,office,"UDDIPAN SAIDPUR Branch Office, Non-governmental organization",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.781134,88.922940,coordinates,https://www.openstreetmap.org/node/13103555926
+45641,office,"Update Coaching Centre, Education center",,,,,Saidpur,সৈয়দপুর,,,25.774976,88.881165,coordinates,https://www.openstreetmap.org/node/13114388567
+45642,office,জেলা শিল্পকলা একাডেমী,জেলা শিল্পকলা একাডেমী,,,"নীলফামারী - ডোমার মহাসড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.934246,88.852229,coordinates,https://www.openstreetmap.org/node/8243242666
+45643,office,বাজার অফিস,বাজার অফিস,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209285,88.908450,coordinates,https://www.openstreetmap.org/node/6367288794
+45644,pharmacy,"Akota medical store, Pharmacy",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106275,88.819595,coordinates,https://www.openstreetmap.org/node/13165078503
+45645,pharmacy,"AKRAM PHARMACY, Pharmacy",,,,,Saidpur,সৈয়দপুর,,,25.802145,88.887524,coordinates,https://www.openstreetmap.org/node/13130764206
+45646,pharmacy,"Al Mani Pharmacy and Medical Center, Pharmacy",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.781355,88.918643,coordinates,https://www.openstreetmap.org/node/13098226130
+45647,pharmacy,Alam Pharmacy,,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.931739,88.854050,coordinates,https://www.openstreetmap.org/node/5333423483
+45648,pharmacy,"Anam Pharmacy, Pharmacy",,,,,Saidpur,সৈয়দপুর,,,25.778095,88.897693,coordinates,https://www.openstreetmap.org/node/13114437927
+45649,pharmacy,"Atif Pharmacy, Pharmacy",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106213,88.821818,coordinates,https://www.openstreetmap.org/node/13165085008
+45650,pharmacy,"Awal Pharmacy, Pharmacy",,,,,Saidpur,সৈয়দপুর,,,25.793652,88.890544,coordinates,https://www.openstreetmap.org/node/13127838925
+45651,pharmacy,"Azad Pharmacy, Pharmacy",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.851827,88.871965,coordinates,https://www.openstreetmap.org/node/13133055607
+45652,pharmacy,"Bismilla pharmacy, Pharmacy",,,,,Saidpur,সৈয়দপুর,,,25.775239,88.885017,coordinates,https://www.openstreetmap.org/node/13119210769
+45653,pharmacy,"Fuad Pharmacy, Pharmacy",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106777,88.815529,coordinates,https://www.openstreetmap.org/node/13165078502
+45654,pharmacy,"Gulsan Mustafa Syed Pur Pani Tanki Mart, Pharmacy",,,,,Saidpur,সৈয়দপুর,,,25.796974,88.890703,coordinates,https://www.openstreetmap.org/node/13127836031
+45655,pharmacy,"Hamdard Medical And Sales Center, Pharmacy",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780701,88.914987,coordinates,https://www.openstreetmap.org/node/13110330815
+45656,pharmacy,"Jasmine Pharmacy, Pharmacy",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.783474,88.930130,coordinates,https://www.openstreetmap.org/node/13098221668
+45657,pharmacy,"Jeevan Pharmacy, Pharmacy",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106264,88.820962,coordinates,https://www.openstreetmap.org/node/13165087190
+45658,pharmacy,"KULSUM PHARMACY, Pharmacy",,,,,Saidpur,সৈয়দপুর,,,25.778867,88.896811,coordinates,https://www.openstreetmap.org/node/13114426509
+45659,pharmacy,"M Square Pharmacy, Pharmacy",,,,,Saidpur,সৈয়দপুর,,,25.793920,88.890651,coordinates,https://www.openstreetmap.org/node/13127831263
+45660,pharmacy,"M/s Chowdhury Pharmacy, Pharmacy",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778131,88.898292,coordinates,https://www.openstreetmap.org/node/13110341399
+45661,pharmacy,"M/S Masud Pharmacy, Pharmacy",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.783424,88.930447,coordinates,https://www.openstreetmap.org/node/13098239279
+45662,pharmacy,"Manavata Homeo Service Center, Pharmacy",,,,,Domar,ডোমার,Harinchara,হরিণচরা,26.061829,88.831119,coordinates,https://www.openstreetmap.org/node/13161992281
+45663,pharmacy,"Mashiur Pharmacy, Medical Center",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.858456,88.871814,coordinates,https://www.openstreetmap.org/node/13136034617
+45664,pharmacy,"Masum medical store, Pharmacy",,,,,Saidpur,সৈয়দপুর,,,25.778153,88.893890,coordinates,https://www.openstreetmap.org/node/13114394138
+45665,pharmacy,Moon Light Pharmecy,,,,"নীলফামারী - সৈয়দপুর সড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.932150,88.853727,coordinates,https://www.openstreetmap.org/node/7425361212
+45666,pharmacy,"Moonlight Pharmacy, Pharmacy",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.932415,88.853536,coordinates,https://www.openstreetmap.org/node/13152768411
+45667,pharmacy,"Mozid Pharmacy, Pharmacy",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,25.990436,88.839528,coordinates,https://www.openstreetmap.org/node/13149352676
+45668,pharmacy,Ms. Muntaha Pharmacy,,,,,Domar,ডোমার,Harinchara,হরিণচরা,26.062432,88.830871,coordinates,https://www.openstreetmap.org/node/13152692268
+45669,pharmacy,"Nipun Pharmacy, Pharmacy",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.803392,88.887186,coordinates,https://www.openstreetmap.org/node/13130741645
+45670,pharmacy,"Popular Pharmacy, Pharmacy",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.927646,88.858017,coordinates,https://www.openstreetmap.org/node/13142470712
+45671,pharmacy,"Rana Pharmacy, Pharmacy",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106402,88.820239,coordinates,https://www.openstreetmap.org/node/13161963610
+45672,pharmacy,"Rifat Pharmacy, Pharmacy",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.105531,88.820390,coordinates,https://www.openstreetmap.org/node/13165022281
+45673,pharmacy,"Saju Medicine Corner, Pharmacy",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.781008,88.917055,coordinates,https://www.openstreetmap.org/node/13098213513
+45674,pharmacy,"Upsam Pharmacy And Tea Store, Pharmacy",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,25.965999,88.841337,coordinates,https://www.openstreetmap.org/node/13159619900
+45675,pharmacy,আলিফ ফার্মেসি,আলিফ ফার্মেসি,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209993,88.908229,coordinates,https://www.openstreetmap.org/node/6367270120
+45676,pharmacy,জামান ফার্মেসি,জামান ফার্মেসি,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.211107,88.907107,coordinates,https://www.openstreetmap.org/node/6451134180
+45677,pharmacy,রাজু হোমিও হল,রাজু হোমিও হল,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.210389,88.907923,coordinates,https://www.openstreetmap.org/node/6451147638
+45678,pitch,Government Staff Quarter Field,,,,"Nilphamari-Saidpur highway, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.926398,88.857870,coordinates,https://www.openstreetmap.org/node/8234447021
+45679,pitch,Nilphamari Govt College Field,,,,"Nilphamari Govt College, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.931226,88.843609,coordinates,https://www.openstreetmap.org/way/553765046
+45680,playground,College Field,,,,,Dimla,ডিমলা,Khalisha Chapani,খালিশা চাপানী,26.170764,89.034653,coordinates,https://www.openstreetmap.org/way/710425881
+45681,playground,Five Star Math,,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.774786,88.903288,coordinates,https://www.openstreetmap.org/way/777513531
+45682,playground,jaldhaka playground,,,,,Jaldhaka,জলঢাকা,,,26.025116,89.013819,coordinates,https://www.openstreetmap.org/way/1375479711
+45683,playground,খগারহাট হেলিপেট,খগারহাট হেলিপেট,,,,Dimla,ডিমলা,Khogakharibari,খগা খড়িবাড়ী,26.186927,88.924074,coordinates,https://www.openstreetmap.org/way/682843120
+45684,power_plant,"BPDB, Niamotpur",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780143,88.910601,coordinates,https://www.openstreetmap.org/way/536851025
+45685,power_plant,Saidpur Power Plant,,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.812214,88.885413,coordinates,https://www.openstreetmap.org/way/274341704
+45686,power_substation,Jaldhaka,,,,,Jaldhaka,জলঢাকা,,,26.042426,88.993764,coordinates,https://www.openstreetmap.org/way/1000496962
+45687,power_substation,Saidpur,,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.813313,88.885074,coordinates,https://www.openstreetmap.org/way/1046717170
+45688,restaurant,Al Shams Hotel আল শামস হোটেল,Al Shams Hotel আল শামস হোটেল,,,,Saidpur,সৈয়দপুর,,,25.778079,88.897871,coordinates,https://www.openstreetmap.org/node/5199709460
+45689,restaurant,"Al Shams Hotel, Restaurant",,,,,Saidpur,সৈয়দপুর,,,25.777967,88.897857,coordinates,https://www.openstreetmap.org/node/13110324453
+45690,restaurant,"Burir Hotel, Family restaurant",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.003391,88.841789,coordinates,https://www.openstreetmap.org/node/13162026844
+45691,restaurant,"Dhakakia Hotel, Restaurant",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.916011,88.866095,coordinates,https://www.openstreetmap.org/node/13136180148
+45692,restaurant,Dilkosah Sweet,,,,,Saidpur,সৈয়দপুর,,,25.779964,88.895882,coordinates,https://www.openstreetmap.org/node/5199765438
+45693,restaurant,"Friends Hotel and Restaurant, Family restaurant",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.946393,88.839100,coordinates,https://www.openstreetmap.org/node/13159606726
+45694,restaurant,"Haji Biryani House, Fine dining restaurant",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780751,88.915584,coordinates,https://www.openstreetmap.org/node/13110338702
+45695,restaurant,"Hanif Uddin Grand Hotel, Restaurant",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.808138,88.885502,coordinates,https://www.openstreetmap.org/node/13130787673
+45696,restaurant,Hotel Al Faruq হোটেল আল ফারুক,Hotel Al Faruq হোটেল আল ফারুক,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780987,88.916481,coordinates,https://www.openstreetmap.org/node/5199532595
+45697,restaurant,Hotel Saudia,,,,,Saidpur,সৈয়দপুর,,,25.778138,88.897958,coordinates,https://www.openstreetmap.org/node/5199706180
+45698,restaurant,Hotel Star,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936697,88.850456,coordinates,https://www.openstreetmap.org/node/8243367224
+45699,restaurant,Hotel Three Star,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.939920,88.847122,coordinates,https://www.openstreetmap.org/node/8254658281
+45700,restaurant,Jahan Hotel and Resturent,,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778070,88.901759,coordinates,https://www.openstreetmap.org/node/5199701861
+45701,restaurant,"Kolabagan Bazar, Restaurant",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.788434,88.942525,coordinates,https://www.openstreetmap.org/node/13103573358
+45702,restaurant,Nana Hotel,,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779221,88.906903,coordinates,https://www.openstreetmap.org/node/5199700040
+45703,restaurant,Natore Doi Ghor,,,,,Saidpur,সৈয়দপুর,,,25.778687,88.896151,coordinates,https://www.openstreetmap.org/node/5199727147
+45704,restaurant,"Nipa Hotel And Restaurant, Restaurant",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,25.988995,88.839251,coordinates,https://www.openstreetmap.org/node/13149420948
+45705,restaurant,"Nodi restaurant, American restaurant",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780762,88.915755,coordinates,https://www.openstreetmap.org/node/13110331395
+45706,restaurant,Police Canteen,,,,"Dewan Alamgir Marshal Sarani, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.931780,88.856788,coordinates,https://www.openstreetmap.org/node/8234132672
+45707,restaurant,Tazir Uddin Grand Hotel তাজির উদ্দিন গ্রান্ড হোটেল,Tazir Uddin Grand Hotel তাজির উদ্দিন গ্রান্ড হোটেল,,,,Saidpur,সৈয়দপুর,,,25.778179,88.897921,coordinates,https://www.openstreetmap.org/node/5199709482
+45708,restaurant,"Yaqub Hotel, Restaurant",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.016187,88.834100,coordinates,https://www.openstreetmap.org/node/13149358700
+45709,restaurant,কুটুম রেস্তরা,কুটুম রেস্তরা,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.935802,88.851055,coordinates,https://www.openstreetmap.org/node/8243335019
+45710,restaurant,জামালের হোটেল,জামালের হোটেল,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.210010,88.908327,coordinates,https://www.openstreetmap.org/node/6451162415
+45711,restaurant,পেটুক রেস্তরা,পেটুক রেস্তরা,,,"নীলফামারী - ডোমার মহাসড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.934672,88.851723,coordinates,https://www.openstreetmap.org/node/8243262372
+45712,restaurant,রাজধানী বিরিয়ানি হাউস,রাজধানী বিরিয়ানি হাউস,,,নীলফামারী,Nilphamari Sadar,নীলফামারী সদর,,,25.932419,88.853883,coordinates,https://www.openstreetmap.org/node/8234220713
+45713,restaurant,সামাদের হোটেল,সামাদের হোটেল,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209879,88.908474,coordinates,https://www.openstreetmap.org/node/6451162416
+45714,restaurant,হোটেল টিপটপ,হোটেল টিপটপ,,,"নীলফামারী - সৈয়দপুর সড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.931603,88.854255,coordinates,https://www.openstreetmap.org/node/8234335701
+45715,shop,"Aastha Design Center, Store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.961581,88.840816,coordinates,https://www.openstreetmap.org/node/13149417917
+45716,shop,"ACI Motors Limited, Warehouse",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.942702,88.843478,coordinates,https://www.openstreetmap.org/node/13159566532
+45717,shop,AFTAB & BROTHERS,,,,,Saidpur,সৈয়দপুর,,,25.777320,88.891152,coordinates,https://www.openstreetmap.org/node/5199772466
+45718,shop,"Afzal Morgi House, Shopping mall",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780864,88.919321,coordinates,https://www.openstreetmap.org/node/13103543525
+45719,shop,"Akash DTH (Rasel Electronics), Electronics store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.946775,88.838691,coordinates,https://www.openstreetmap.org/node/13159604226
+45720,shop,"Anash Traders, Motorcycle parts store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778065,88.901070,coordinates,https://www.openstreetmap.org/node/13110335136
+45721,shop,Apex,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936556,88.850497,coordinates,https://www.openstreetmap.org/node/8243367868
+45722,shop,"Aporupa Beauty Parlor, Beauty salon",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106946,88.823281,coordinates,https://www.openstreetmap.org/node/13161922864
+45723,shop,"Arifa plastics center Domar, Warehouse",,,,,Domar,ডোমার,,,26.092678,88.828271,coordinates,https://www.openstreetmap.org/node/13161995221
+45724,shop,"Arisha Cosmetics, Cosmetics store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778095,88.899626,coordinates,https://www.openstreetmap.org/node/13110354507
+45725,shop,"Arisha Motors, Electronics store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.959639,88.840127,coordinates,https://www.openstreetmap.org/node/13149413475
+45726,shop,"Asha Motor Garage, Auto repair shop",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.781357,88.920394,coordinates,https://www.openstreetmap.org/node/13103556886
+45727,shop,Asif Tea Store,,,,,Saidpur,সৈয়দপুর,,,25.779210,88.896509,coordinates,https://www.openstreetmap.org/node/5199760970
+45728,shop,"Babul Varieties, General store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.795778,88.954483,coordinates,https://www.openstreetmap.org/node/13098237233
+45729,shop,"BADC Fertilizer Godawn, Warehouse",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780718,88.913893,coordinates,https://www.openstreetmap.org/node/13110337295
+45730,shop,"Balaka Furniture, Furniture store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778106,88.902204,coordinates,https://www.openstreetmap.org/node/13110331397
+45731,shop,"Bangla Bazar, Shopping mall",,,,,Saidpur,সৈয়দপুর,,,25.775028,88.885030,coordinates,https://www.openstreetmap.org/node/13119210768
+45732,shop,Bata,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936501,88.850546,coordinates,https://www.openstreetmap.org/node/8243324323
+45733,shop,Beauty Cloth Store সৌন্দর্য কাপড়ের দোকান,Beauty Cloth Store সৌন্দর্য কাপড়ের দোকান,,,,Saidpur,সৈয়দপুর,,,25.778921,88.897181,coordinates,https://www.openstreetmap.org/node/5199724840
+45734,shop,"Bhai Bhai Motors, Motorcycle repair shop",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778797,88.905975,coordinates,https://www.openstreetmap.org/node/13110330299
+45735,shop,"Binimoy Bostra Bitan, Clothing store",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.105665,88.821377,coordinates,https://www.openstreetmap.org/node/13165085280
+45736,shop,Bismillah Bag & Chata Store বিসমিল্লাহ ব্যাগ & ছাটা স্টোর,Bismillah Bag & Chata Store বিসমিল্লাহ ব্যাগ & ছাটা স্টোর,,,,Saidpur,সৈয়দপুর,,,25.779824,88.897196,coordinates,https://www.openstreetmap.org/node/5199765159
+45737,shop,Bkash agent Shop,,,,,Jaldhaka,জলঢাকা,,,26.023553,89.019312,coordinates,https://www.openstreetmap.org/node/14120206180
+45738,shop,Blue Cloth Store,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.937090,88.850080,coordinates,https://www.openstreetmap.org/node/8243372244
+45739,shop,"Bogura - Saidpur, Furniture store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779013,88.907031,coordinates,https://www.openstreetmap.org/node/13110330804
+45740,shop,"Bondhu Telicom Amtolir Bazar, Hardware store",,,,,Nilphamari Sadar,নীলফামারী সদর,Lakshmicha,লক্ষ্মীচাপ,26.027843,88.830183,coordinates,https://www.openstreetmap.org/node/13161988719
+45741,shop,"BONDHU TOURS And TRAVELS, Airline ticket agency",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.936032,88.850685,coordinates,https://www.openstreetmap.org/node/13144347527
+45742,shop,Brand Eye's,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.939982,88.847117,coordinates,https://www.openstreetmap.org/node/8254694510
+45743,shop,"BRTC Bus Counter, Transportation service",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.926912,88.858844,coordinates,https://www.openstreetmap.org/node/13142420338
+45744,shop,"BRTC Ticket Counter, Bus ticket agency",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780922,88.918091,coordinates,https://www.openstreetmap.org/node/13103560433
+45745,shop,Butterfly Showroom,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.939904,88.846956,coordinates,https://www.openstreetmap.org/node/8254702232
+45746,shop,"Dada Nati Tea Store, Tea store",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.806562,88.887438,coordinates,https://www.openstreetmap.org/node/13130741652
+45747,shop,Day-Night Medicine,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936445,88.850596,coordinates,https://www.openstreetmap.org/node/8243360090
+45748,shop,"Dulal Fashion, Clothing store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.781016,88.918908,coordinates,https://www.openstreetmap.org/node/13103560328
+45749,shop,"Euro Classic Furniture, Furniture store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778224,88.900463,coordinates,https://www.openstreetmap.org/node/13114425124
+45750,shop,"FABIHA MOTORS Honda Showroom, Honda dealer",,,,,Domar,ডোমার,,,26.106101,88.826927,coordinates,https://www.openstreetmap.org/node/13161967993
+45751,shop,"Fahim Computer, Computer store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.940084,88.846518,coordinates,https://www.openstreetmap.org/node/13144346998
+45752,shop,"Fahim Motors And Battery, Electronics store",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106650,88.824986,coordinates,https://www.openstreetmap.org/node/13161961998
+45753,shop,"Fajol Computer, Store",,,,,Domar,ডোমার,,,26.080753,88.832619,coordinates,https://www.openstreetmap.org/node/13152776864
+45754,shop,First Point,,,,"R590, নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.942957,88.843044,coordinates,https://www.openstreetmap.org/node/7721738710
+45755,shop,"H and Brothers Enterprise, Battery store",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.819496,88.876544,coordinates,https://www.openstreetmap.org/node/13130785722
+45756,shop,"HABIB FISH CULTURE, Farm",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.805342,88.881395,coordinates,https://www.openstreetmap.org/node/13127786865
+45757,shop,"HATIL Furniture Saidpur, Furniture store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779841,88.911940,coordinates,https://www.openstreetmap.org/node/13110275529
+45758,shop,Hazi Ismail Cold Store,,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.787906,88.940230,coordinates,https://www.openstreetmap.org/way/536826592
+45759,shop,Honda Motors,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.939853,88.847025,coordinates,https://www.openstreetmap.org/node/8254672766
+45760,shop,"Indore Furnitures, Furniture store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779423,88.909199,coordinates,https://www.openstreetmap.org/node/13110321649
+45761,shop,"Insiya Mens World, Clothing store",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.854221,88.872080,coordinates,https://www.openstreetmap.org/node/13132993880
+45762,shop,"Isabel Traders, Store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.781112,88.918905,coordinates,https://www.openstreetmap.org/node/13103586720
+45763,shop,Jamuna Electronics,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936851,88.850220,coordinates,https://www.openstreetmap.org/node/8243374921
+45764,shop,"Japan Tailors, Tailor",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.783199,88.929376,coordinates,https://www.openstreetmap.org/node/13098236707
+45765,shop,Jinna Garments and Cloth Store,জীন্না গার্মেন্টস অ্যান্ড ক্লথ স্টোর,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.210970,88.907192,coordinates,https://www.openstreetmap.org/node/5881210421
+45766,shop,Jomuna Confectionary,,,,,Saidpur,সৈয়দপুর,,,25.778619,88.897033,coordinates,https://www.openstreetmap.org/node/5199711835
+45767,shop,"Jotha-Jotho Hair Cutting Salon, Hair salon",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.807467,88.885634,coordinates,https://www.openstreetmap.org/node/13130791173
+45768,shop,"Karnafuli Confectionary, Confectionery store",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.105863,88.821716,coordinates,https://www.openstreetmap.org/node/13165051663
+45769,shop,"Kheyal Computer, Printing equipment supplier",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.930568,88.854372,coordinates,https://www.openstreetmap.org/node/13144343366
+45770,shop,"labin sarvising center, Store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.937731,88.849843,coordinates,https://www.openstreetmap.org/node/13159555875
+45771,shop,"Labu Telecom And Creative Store, Supermarket",,,,,Nilphamari Sadar,নীলফামারী সদর,Lakshmicha,লক্ষ্মীচাপ,26.034315,88.829220,coordinates,https://www.openstreetmap.org/node/13149380814
+45772,shop,"Lakshmi Sweets and Confectionery, Candy store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.946231,88.838665,coordinates,https://www.openstreetmap.org/node/13149352698
+45773,shop,Lotto,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936372,88.850649,coordinates,https://www.openstreetmap.org/node/8243359972
+45774,shop,"M/S Biddut Motors, Auto parts store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.782251,88.915041,coordinates,https://www.openstreetmap.org/node/13130788066
+45775,shop,"M/S KEYA MOTORS, Motorcycle parts store",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106722,88.824652,coordinates,https://www.openstreetmap.org/node/13161984932
+45776,shop,"M/S MOZAMMEL HAQUE, Motorcycle dealer",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779646,88.910491,coordinates,https://www.openstreetmap.org/node/13110324363
+45777,shop,M/s New Sonali Hardware and Sanatary,,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778351,88.898472,coordinates,https://www.openstreetmap.org/node/13114464184
+45778,shop,"M/s Zahid Traders, Hardware store",,,,,Nilphamari Sadar,নীলফামারী সদর,Kundapukur,কুন্দপুকুর,25.887721,88.869565,coordinates,https://www.openstreetmap.org/node/13136175605
+45779,shop,"Maa Shopping House, Shopping mall",,,,,Domar,ডোমার,,,26.082455,88.832982,coordinates,https://www.openstreetmap.org/node/13161967998
+45780,shop,"Majnu Pan Store Dhelapir Bazaar, General store",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.818292,88.877180,coordinates,https://www.openstreetmap.org/node/13130781699
+45781,shop,"Mamun Motors, Motor vehicle dealer",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779119,88.907601,coordinates,https://www.openstreetmap.org/node/13110281773
+45782,shop,Mannan Shoe Store,,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780598,88.914443,coordinates,https://www.openstreetmap.org/node/5199688036
+45783,shop,"Medicine mart, Medicine exporter",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.938114,88.853176,coordinates,https://www.openstreetmap.org/node/13159513975
+45784,shop,"Metal Plus Ltd. Regional office, Motorcycle dealer",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.945390,88.840445,coordinates,https://www.openstreetmap.org/node/13159617020
+45785,shop,Miazi Confectionary,,,,"সৈয়দপুর - নীলফামারী সড়ক, নীলফামারী, Nilphamari Sadar",Nilphamari Sadar,নীলফামারী সদর,Kundapukur,কুন্দপুকুর,25.887514,88.868072,coordinates,https://www.openstreetmap.org/node/7425513093
+45786,shop,"Mimi Varities Store, Grocery store",,,,,Nilphamari Sadar,নীলফামারী সদর,Kundapukur,কুন্দপুকুর,25.900128,88.870589,coordinates,https://www.openstreetmap.org/node/13142495122
+45787,shop,"Mohubarer Dokan, Tobacco shop",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.847092,88.874444,coordinates,https://www.openstreetmap.org/node/13133082495
+45788,shop,"Mokbul Hossain Pramanik Market, Mobile phone repair shop",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.782982,88.914804,coordinates,https://www.openstreetmap.org/node/13130780669
+45789,shop,"Monir Telecom And Varieties Store, Store",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.015886,88.836116,coordinates,https://www.openstreetmap.org/node/13161961997
+45790,shop,"Mosarof Feed And Medicine, Electronics store",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.002040,88.840734,coordinates,https://www.openstreetmap.org/node/13149384415
+45791,shop,"Motolock Saidpur, Motorcycle parts store",,,,,Saidpur,সৈয়দপুর,,,25.800685,88.888877,coordinates,https://www.openstreetmap.org/node/13127849167
+45792,shop,"Ms Labib Traders, Wholesaler",,,,,Saidpur,সৈয়দপুর,Khata Madhupur,খাতা মধুপুর,25.808559,88.976987,coordinates,https://www.openstreetmap.org/node/13103547493
+45793,shop,"Ms. Janani Hardware, Hardware store",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106638,88.819484,coordinates,https://www.openstreetmap.org/node/13161948406
+45794,shop,"Ms. Master Traders, Supermarket",,,,,Domar,ডোমার,Harinchara,হরিণচরা,26.061585,88.831047,coordinates,https://www.openstreetmap.org/node/13161891286
+45795,shop,"Ms. Mau Steel House, Hardware store",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106931,88.823800,coordinates,https://www.openstreetmap.org/node/13161979541
+45796,shop,"Ms. Shamim Auto Mechanical Workshop, Auto parts store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778493,88.903757,coordinates,https://www.openstreetmap.org/node/13110330814
+45797,shop,Mujahid Cloth Store,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.937609,88.849582,coordinates,https://www.openstreetmap.org/node/8248629342
+45798,shop,Murad Ali Plaza,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.939162,88.848057,coordinates,https://www.openstreetmap.org/node/8248646642
+45799,shop,"Naboni Exclusive, Clothing store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780939,88.916728,coordinates,https://www.openstreetmap.org/node/13098246969
+45800,shop,Navana Furniture,,,,"নীলফামারী - সৈয়দপুর সড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.930667,88.854857,coordinates,https://www.openstreetmap.org/node/8234323338
+45801,shop,"Nawshad confectionery, Confectionery store",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.819424,88.877394,coordinates,https://www.openstreetmap.org/node/13133082921
+45802,shop,"New Hardware Nilphamari, Hardware store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.938948,88.848081,coordinates,https://www.openstreetmap.org/node/13144340126
+45803,shop,Nimu & Tweety's Family,,,https://nimu-tweetys-family.business.site/,"Dalpotty, Milon Polly Road, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.942916,88.841177,coordinates,https://www.openstreetmap.org/node/8957245232
+45804,shop,"Nishan Bekery, Bakery",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.915471,88.866672,coordinates,https://www.openstreetmap.org/node/13136146271
+45805,shop,"Northern Electricity Supply PLC(NESCO), Electric utility company",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.938593,88.852147,coordinates,https://www.openstreetmap.org/node/13152769260
+45806,shop,"Nur Nobi Store, Electronics store",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.003866,88.840979,coordinates,https://www.openstreetmap.org/node/13149391319
+45807,shop,Osman & Sons ওসমান অ্যান্ড সন্স,Osman & Sons ওসমান অ্যান্ড সন্স,,,,Saidpur,সৈয়দপুর,,,25.779274,88.896593,coordinates,https://www.openstreetmap.org/node/5199742622
+45808,shop,Otobi Furniture,,,,"নীলফামারী - ডোমার মহাসড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.934747,88.851676,coordinates,https://www.openstreetmap.org/node/8243285185
+45809,shop,Pakiza Cloth Store বাগদাদ কাপড়ের দোকান,Pakiza Cloth Store বাগদাদ কাপড়ের দোকান,,,,Saidpur,সৈয়দপুর,,,25.779043,88.896970,coordinates,https://www.openstreetmap.org/node/5199724619
+45810,shop,Paul Telecom,,,,"Saidpur Road, Nilphamari, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.930961,88.854557,coordinates,https://www.openstreetmap.org/node/8233539450
+45811,shop,Pijon Optics,,,,"নীলফামারী - ডোমার মহাসড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.934564,88.851993,coordinates,https://www.openstreetmap.org/node/8243255636
+45812,shop,"Pillar Bazar, General store",,,,,Nilphamari Sadar,নীলফামারী সদর,Charaikhola,চড়াইখোলা,25.879410,88.868769,coordinates,https://www.openstreetmap.org/node/13136193363
+45813,shop,"PRAMANIK Cyber Shop, Computer support and services",,,,,Saidpur,সৈয়দপুর,,,25.777929,88.893620,coordinates,https://www.openstreetmap.org/node/13119203883
+45814,shop,Prodhan Traders,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.937360,88.849818,coordinates,https://www.openstreetmap.org/node/8248626145
+45815,shop,"Protein World Bangladesh, Farm",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.805954,88.886767,coordinates,https://www.openstreetmap.org/node/13130769240
+45816,shop,Puspita Hotel,,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.828488,88.881935,coordinates,https://www.openstreetmap.org/node/5292937083
+45817,shop,"Razib Motors, Motorcycle dealer",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779873,88.912087,coordinates,https://www.openstreetmap.org/node/13110281771
+45818,shop,"Razzak Store, Shopping mall",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778735,88.905693,coordinates,https://www.openstreetmap.org/node/13110281785
+45819,shop,Realme shop,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.935862,88.851023,coordinates,https://www.openstreetmap.org/node/8243353287
+45820,shop,"Regal Furniture- Domar, Furniture store",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.107116,88.817635,coordinates,https://www.openstreetmap.org/node/13165067262
+45821,shop,"Reza Furniture Mart, Home improvement store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779110,88.907420,coordinates,https://www.openstreetmap.org/node/13110340093
+45822,shop,"Reza Motor Cycle Servicing, Auto repair shop",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.817850,88.879346,coordinates,https://www.openstreetmap.org/node/13133088544
+45823,shop,Rokxi Cloth Store,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.938842,88.848277,coordinates,https://www.openstreetmap.org/node/8248629560
+45824,shop,"Rosul hardwares and power tools, Hardware store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.937332,88.849833,coordinates,https://www.openstreetmap.org/node/13159562796
+45825,shop,"Ruhul store, Butcher shop, Saidpur Rd",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.783318,88.931261,coordinates,https://www.openstreetmap.org/node/13103520825
+45826,shop,"Rumaisa Boutiques and Cosmetics World, Cosmetics store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.957724,88.839071,coordinates,https://www.openstreetmap.org/node/13149382349
+45827,shop,"Runner- Progoti Enterprise, Motorcycle rental agency",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106684,88.823117,coordinates,https://www.openstreetmap.org/node/13165095053
+45828,shop,"Rupali Stationary, Supermarket",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779351,88.907292,coordinates,https://www.openstreetmap.org/node/13110280277
+45829,shop,"Sabuj Market, Store",,,,,Nilphamari Sadar,নীলফামারী সদর,Kundapukur,কুন্দপুকুর,25.888781,88.868514,coordinates,https://www.openstreetmap.org/node/13142415883
+45830,shop,Saidpur Internet Cafe সৈয়দপুরে ইন্টারনেট ক্যাফে,Saidpur Internet Cafe সৈয়দপুরে ইন্টারনেট ক্যাফে,,,,Saidpur,সৈয়দপুর,,,25.778309,88.897287,coordinates,https://www.openstreetmap.org/node/5199711064
+45831,shop,"Saidpur Tours and Travels Ar overseas, Internet shop",,,,,Saidpur,সৈয়দপুর,,,25.778215,88.897279,coordinates,https://www.openstreetmap.org/node/13114455241
+45832,shop,Samsung,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936471,88.850665,coordinates,https://www.openstreetmap.org/node/8243360089
+45833,shop,"Sarkar Bari, Building materials store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.790607,88.945784,coordinates,https://www.openstreetmap.org/node/13098218305
+45834,shop,Sattik Sondipon Auritro,,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.930961,88.854557,coordinates,https://www.openstreetmap.org/node/8234309378
+45835,shop,"Selim Furniture Shop, Furniture store",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106635,88.824277,coordinates,https://www.openstreetmap.org/node/13165095338
+45836,shop,"Sessors Humaira Trades, Auto parts store",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,25.991416,88.839330,coordinates,https://www.openstreetmap.org/node/13149386909
+45837,shop,Shahjahan Jewelers,,,,"নীলফামারী - সৈয়দপুর সড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.932689,88.853289,coordinates,https://www.openstreetmap.org/node/8243174077
+45838,shop,"Shaifa Furniture, Furniture store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778222,88.901599,coordinates,https://www.openstreetmap.org/node/13114355855
+45839,shop,"Shakil Motors, Motorcycle dealer",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.935084,88.851506,coordinates,https://www.openstreetmap.org/node/13144349684
+45840,shop,"Shimla Garments, Shopping mall",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.937937,88.849053,coordinates,https://www.openstreetmap.org/node/13144370028
+45841,shop,"Shimultoli GP Tower, Mobile network operator",,,,,Nilphamari Sadar,নীলফামারী সদর,Songalsi,সংগলশী,25.839775,88.871942,coordinates,https://www.openstreetmap.org/node/13130735171
+45842,shop,"Shova Poultry Feed, Store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779495,88.908630,coordinates,https://www.openstreetmap.org/node/13110324450
+45843,shop,Shuruchi Plus,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.935760,88.851224,coordinates,https://www.openstreetmap.org/node/8243344498
+45844,shop,"Simran Cookeries and Furniture, Home goods store",,,,,Domar,ডোমার,Harinchara,হরিণচরা,26.059978,88.828976,coordinates,https://www.openstreetmap.org/node/13152771757
+45845,shop,"SINGER Messrs. Shakeel Enterprises, Electronics wholesaler",,,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.772836,88.874777,coordinates,https://www.openstreetmap.org/node/13114443502
+45846,shop,Singer Plus,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.937108,88.849956,coordinates,https://www.openstreetmap.org/node/8243375427
+45847,shop,Smart Link,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936259,88.850858,coordinates,https://www.openstreetmap.org/node/8243358392
+45848,shop,"Somriddhi Store And Travels, General store",,,,,Saidpur,সৈয়দপুর,,,25.777109,88.890946,coordinates,https://www.openstreetmap.org/node/13119205938
+45849,shop,Sotota Cloth Store,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.937388,88.849677,coordinates,https://www.openstreetmap.org/node/8248633365
+45850,shop,"Sotota store Brand exclusive Showroom, Electronics wholesaler",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778047,88.901919,coordinates,https://www.openstreetmap.org/node/13110345382
+45851,shop,Steam Locomotive SGC-Z-No-240,,,,,Saidpur,সৈয়দপুর,,,25.790727,88.888807,coordinates,https://www.openstreetmap.org/node/12945870660
+45852,shop,Step,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936308,88.850702,coordinates,https://www.openstreetmap.org/node/8243341081
+45853,shop,"Style Bazaar, Shopping mall",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.938558,88.849532,coordinates,https://www.openstreetmap.org/node/13159584124
+45854,shop,Taj Garments তাজ গার্মেন্টস,Taj Garments তাজ গার্মেন্টস,,,,Saidpur,সৈয়দপুর,,,25.778606,88.897165,coordinates,https://www.openstreetmap.org/node/5199710946
+45855,shop,"Tecno Mobile Nilphamari, Cell phone store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.935267,88.851362,coordinates,https://www.openstreetmap.org/node/13144355817
+45856,shop,"Tegia furniture, Furniture store",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.778225,88.901934,coordinates,https://www.openstreetmap.org/node/13114405019
+45857,shop,"The Cake Zone, Bakery",,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.937265,88.854724,coordinates,https://www.openstreetmap.org/node/13159574436
+45858,shop,"Tora Garments And Afzal Su-Store, Clothing store",,,,,Nilphamari Sadar,নীলফামারী সদর,Lakshmicha,লক্ষ্মীচাপ,26.030372,88.830234,coordinates,https://www.openstreetmap.org/node/13149385762
+45859,shop,TVS Motors Ltd.,,,,"নীলফামারী - সৈয়দপুর সড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.928085,88.857664,coordinates,https://www.openstreetmap.org/node/8234302008
+45860,shop,Via via Sweets,,,,,Nilphamari Sadar,নীলফামারী সদর,Lakshmicha,লক্ষ্মীচাপ,26.035330,88.869942,coordinates,https://www.openstreetmap.org/node/5291119629
+45861,shop,Walker,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936321,88.850801,coordinates,https://www.openstreetmap.org/node/8243361171
+45862,shop,Walton,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.939573,88.847435,coordinates,https://www.openstreetmap.org/node/8248652175
+45863,shop,"Walton Plaza Domar, Electronics store",,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.106570,88.824485,coordinates,https://www.openstreetmap.org/node/13165091311
+45864,shop,Xiaomi Store,,,,"নীলফামারী - ডোমার মহাসড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.935272,88.851553,coordinates,https://www.openstreetmap.org/node/8243294725
+45865,shop,"Zaman and sons, Motorcycle parts store",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.927950,88.857686,coordinates,https://www.openstreetmap.org/node/13142470424
+45866,shop,Zia Traders,,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209332,88.908445,coordinates,https://www.openstreetmap.org/node/5884633508
+45867,shop,"Zinat Motors, Motorcycle dealer",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.779697,88.910765,coordinates,https://www.openstreetmap.org/node/13110309965
+45868,shop,আশা বেকারী,আশা বেকারী,,,"নীলফামারী - ডোমার মহাসড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.935403,88.851472,coordinates,https://www.openstreetmap.org/node/8243301938
+45869,shop,জুয়েল এন্টারপ্রাইজ,জুয়েল এন্টারপ্রাইজ,,,,Dimla,ডিমলা,Dimla Sadar,ডিমলা সদর,26.151480,88.921166,coordinates,https://www.openstreetmap.org/node/6395916666
+45870,shop,নাজ সু,নাজ সু,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.935634,88.851330,coordinates,https://www.openstreetmap.org/node/8243319796
+45871,shop,নীলকদম,নীলকদম,,,"নীলফামারী - ডোমার মহাসড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.934891,88.851813,coordinates,https://www.openstreetmap.org/node/8243263649
+45872,shop,নুর প্রেস,নুর প্রেস,,,Dimla,Dimla,ডিমলা,Dimla Sadar,ডিমলা সদর,26.150943,88.920316,coordinates,https://www.openstreetmap.org/node/6385467305
+45873,shop,পৌর সুপার মার্কেট,পৌর সুপার মার্কেট,,,"নীলফামারী - ডোমার মহাসড়ক, নীলফামারী",Nilphamari Sadar,নীলফামারী সদর,,,25.935019,88.851842,coordinates,https://www.openstreetmap.org/way/553753419
+45874,shop,বাজাজ সার্ভিস সেন্টার,বাজাজ সার্ভিস সেন্টার,,,,Dimla,ডিমলা,Dimla Sadar,ডিমলা সদর,26.152999,88.920932,coordinates,https://www.openstreetmap.org/node/6385485444
+45875,shop,মা মটর ওয়াকশপ,মা মটর ওয়াকশপ,,,নীলফামারী - সৈয়দপুর সড়ক,Nilphamari Sadar,নীলফামারী সদর,,,25.928420,88.856812,coordinates,https://www.openstreetmap.org/node/8234307331
+45876,shop,মিঠু ক্লথ স্টোর,মিঠু ক্লথ স্টোর,,,,Dimla,ডিমলা,Gayabari,গয়াবাড়ী,26.183029,88.994158,coordinates,https://www.openstreetmap.org/node/6394382773
+45877,shop,মুক্তা ডিজিটাল স্টুডিও,মুক্তা ডিজিটাল স্টুডিও,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.210398,88.908082,coordinates,https://www.openstreetmap.org/node/6618988861
+45878,shop,মুনেম ফেব্রিক্স,মুনেম ফেব্রিক্স,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.935509,88.851411,coordinates,https://www.openstreetmap.org/node/8243308922
+45879,shop,মেসার্স মৃদুলা ট্রেডার্স,মেসার্স মৃদুলা ট্রেডার্স,,,,Saidpur,সৈয়দপুর,Khata Madhupur,খাতা মধুপুর,25.809566,88.977317,coordinates,https://www.openstreetmap.org/node/5199526531
+45880,shop,রতন সেলুন,রতন সেলুন,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209453,88.909120,coordinates,https://www.openstreetmap.org/node/6451165011
+45881,swimming_pool,"Dream Galaxy Swimming pool, Water polo",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.936888,88.856121,coordinates,https://www.openstreetmap.org/node/13152792630
+45882,theatre,উন্মুক্ত মঞ্চ,উন্মুক্ত মঞ্চ,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.932959,88.852491,coordinates,https://www.openstreetmap.org/way/553686642
+45883,theatre,মমতাজ মহল সিনেমা হল,মমতাজ মহল সিনেমা হল,,,"নীলফামারী - সৈয়দপুর সড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.927319,88.857974,coordinates,https://www.openstreetmap.org/node/8234273553
+45884,toilets,পাবলিক টয়লেট,পাবলিক টয়লেট,,,,Dimla,ডিমলা,Dimla Sadar,ডিমলা সদর,26.152059,88.920054,coordinates,https://www.openstreetmap.org/node/6372151342
+45885,townhall,Nilphamari Pourashava,,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.935665,88.852058,coordinates,https://www.openstreetmap.org/way/553731323
+45886,workshop,"Bondhu Studio, Photography studio",,,,,Domar,ডোমার,Harinchara,হরিণচরা,26.062206,88.831117,coordinates,https://www.openstreetmap.org/node/13161991927
+45887,workshop,"Itusa Lichi Bagan, Garden",,,,,Nilphamari Sadar,নীলফামারী সদর,Kundapukur,কুন্দপুকুর,25.889687,88.869824,coordinates,https://www.openstreetmap.org/node/13136176828
+45888,workshop,"Monowar Telecom And Studio, Photography studio",,,,,Domar,ডোমার,,,26.081215,88.833043,coordinates,https://www.openstreetmap.org/node/13161995220
+45889,workshop,"Rahman Engineering Workshop, Metal workshop",,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.782456,88.915025,coordinates,https://www.openstreetmap.org/node/13130809012
+45890,workshop,সোয়াদ চৌধুরী ওয়ার্কসপ,সোয়াদ চৌধুরী ওয়ার্কসপ,,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.211959,88.906796,coordinates,https://www.openstreetmap.org/node/6362819135
+46499,factory,"Most Popular Agro Industries Ltd., Rice mill",,,,,Saidpur,সৈয়দপুর,Khata Madhupur,খাতা মধুপুর,25.807625,88.975818,coordinates,https://www.openstreetmap.org/node/13103576798
+46694,marketplace,চিকলীবাজার - Chikli Bazar,চিকলীবাজার - Chikli Bazar,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.797193,88.956621,coordinates,https://www.openstreetmap.org/node/5199526142

@@ -1,0 +1,14 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+432,river_police,Mirzakalu River Police Outpost,মির্জাকালু নৌ পুলিশ ফাঁড়ি,01320167104,থানা: বোরহান উদ্দিন,Borhanuddin,বোরহান উদ্দিন,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+433,thana,Borhanuddin Thana,বোরহান উদ্দিন থানা,01320152264,,Borhanuddin,বোরহান উদ্দিন,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+434,thana,Charfasson Thana,চরফ্যাশন থানা,01320152316,,Charfasson,চরফ্যাশন,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+435,thana,Daulatkhan Thana,দৌলতখান থানা,01320152212,,Daulatkhan,দৌলতখান,,,22.605751,90.746905,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+436,thana,Monpura Thana,মনপুরা থানা,01320152342,,Monpura,মনপুরা,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+437,thana,Lalmohan Thana,লালমোহন থানা,01320152290,,Lalmohan,লালমোহন,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+438,police_outpost,Bangla Bazar Police Outpost,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.589044,90.660316,coordinates,https://www.openstreetmap.org/node/6105800534
+439,river_police,East Ilisha River Police Station,পূর্ব ইলিশা নৌ থানা,01320167054,থানা: পূর্ব ইলিশা,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+440,thana,Bhula Model Thana,,01320152186,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+441,thana,Dularhat Thana,,01320152420,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+442,thana,Shashibhushan Thana,,01320152368,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+443,thana,South Aicha Thana,,01320152394,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+444,thana,Tojomoddin Thana,,01320152238,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx

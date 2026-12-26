@@ -1,0 +1,78 @@
+﻿source_id,category,name,bn_name,phone,email,website,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+7270,digital_centre,Ahcha Union Digital Centre,আকচা ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Ahcha,আকচা,,,source,https://ahchaup.thakurgaon.gov.bd/
+7271,digital_centre,Begunbari Union Digital Centre,বেগুনবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Begunbari,বেগুনবাড়ী,,,source,https://begunbariup.thakurgaon.gov.bd/
+7272,digital_centre,Chilarang Union Digital Centre,চিলারং ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Chilarang,চিলারং,,,source,https://chilarangup.thakurgaon.gov.bd/
+7273,digital_centre,Gareya Union Digital Centre,গড়েয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Gareya,গড়েয়া,,,source,https://gareyaup.thakurgaon.gov.bd/
+7274,digital_centre,Jagannathpur Union Digital Centre,জগন্নাথপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Jagannathpur,জগন্নাথপুর,,,source,https://jagannathpurup.thakurgaon.gov.bd/
+7275,digital_centre,Jamalpur Union Digital Centre,জামালপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Jamalpur,জামালপুর,,,source,https://jamalpurup.thakurgaon.gov.bd/
+7276,digital_centre,Mohammadpur Union Digital Centre,মোহাম্মদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Mohammadpur,মোহাম্মদপুর,,,source,https://mohammadpurup.thakurgaon.gov.bd/
+7277,digital_centre,Nargun Union Digital Centre,নারগুন ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Nargun,নারগুন,,,source,https://nargunup.thakurgaon.gov.bd/
+7278,digital_centre,Rahimanpur Union Digital Centre,রহিমানপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Rahimanpur,রহিমানপুর,,,source,https://rahimanpurup.thakurgaon.gov.bd/
+7279,digital_centre,Roypur Union Digital Centre,রায়পুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Roypur,রায়পুর,,,source,https://roypurup.thakurgaon.gov.bd/
+7280,digital_centre,Salandar Union Digital Centre,সালন্দর ইউনিয়ন ডিজিটাল সেন্টার,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Salandar,সালন্দর,,,source,https://salandarup.thakurgaon.gov.bd/
+7281,post_office,Shibganj,,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7282,post_office,Thakurgaon Road Post Office,,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Mohammadpur,মোহাম্মদপুর,26.041865,88.428716,coordinates,https://www.openstreetmap.org/way/538726916
+7283,post_office,Thakurgaon Sadar,,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7284,water_office,"সহকারী প্রকৌশলী অফিস, ঠাকুরগাঁও সদর, ঠাকুরগাঁও","সহকারী প্রকৌশলী অফিস, ঠাকুরগাঁও সদর, ঠাকুরগাঁও",,sae.tha.sad@dphe.gov.bd,https://dphe.thakurgaonsadar.thakurgaon.gov.bd/,Thakurgaon Sadar,ঠাকুরগাঁও সদর,,,,,source,https://dphe.thakurgaonsadar.thakurgaon.gov.bd/pages/static-pages/69774c9dc4774958d7c184fb
+7285,digital_centre,Bairchuna Union Digital Centre,বৈরচুনা ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Bairchuna,বৈরচুনা,,,source,https://bairchunaup.thakurgaon.gov.bd/
+7286,digital_centre,Bhomradaha Union Digital Centre,ভোমরাদহ ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Bhomradaha,ভোমরাদহ,,,source,https://bhomradahaup.thakurgaon.gov.bd/
+7287,digital_centre,Daulatpur Union Digital Centre,দৌলতপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Daulatpur,দৌলতপুর,,,source,https://daulatpurup.thakurgaon.gov.bd/
+7288,digital_centre,Hajipur Union Digital Centre,হাজীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Hajipur,হাজীপুর,,,source,https://hajipurup.thakurgaon.gov.bd/
+7289,digital_centre,Jabarhat Union Digital Centre,জাবরহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Jabarhat,জাবরহাট,,,source,https://jabarhatup.thakurgaon.gov.bd/
+7290,digital_centre,Khangaon Union Digital Centre,খনগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Khangaon,খনগাঁও,,,source,https://khangaonup.thakurgaon.gov.bd/
+7291,digital_centre,Kosharaniganj Union Digital Centre,কোষারাণীগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Kosharaniganj,কোষারাণীগঞ্জ,,,source,https://kosharaniganjup.thakurgaon.gov.bd/
+7292,digital_centre,Pirganj Union Digital Centre,পীরগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Pirganj,পীরগঞ্জ,,,source,https://pirganjup.thakurgaon.gov.bd/
+7293,digital_centre,Saidpur Union Digital Centre,সৈয়দপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Saidpur,সৈয়দপুর,,,source,https://saidpurup.thakurgaon.gov.bd/
+7294,digital_centre,Sengaon Union Digital Centre,সেনগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,Pirganj,পীরগঞ্জ,Sengaon,সেনগাঁও,,,source,https://sengaonup.thakurgaon.gov.bd/
+7295,electricity_office,☞ উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,☞ উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.pirganj.thakurgaon.gov.bd/,Pirganj,পীরগঞ্জ,,,,,source,https://pbs.pirganj.thakurgaon.gov.bd/
+7296,post_office,Pirganj,,,,,Pirganj,পীরগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7297,post_office,Pirganj,,,,,Pirganj,পীরগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7298,post_office,"ডাক অফিস, পীরগঞ্জ, ঠাকুরগাঁও","ডাক অফিস, পীরগঞ্জ, ঠাকুরগাঁও",,,https://post.pirganj.thakurgaon.gov.bd/,Pirganj,পীরগঞ্জ,,,,,source,https://post.pirganj.thakurgaon.gov.bd/
+7299,water_office,"উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, পীরগঞ্জ, ঠাকুরগাঁও","উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, পীরগঞ্জ, ঠাকুরগাঁও",,,https://dphe.pirganj.thakurgaon.gov.bd/,Pirganj,পীরগঞ্জ,,,,,source,https://dphe.pirganj.thakurgaon.gov.bd/
+7300,digital_centre,Bachor Union Digital Centre,বাচোর ইউনিয়ন ডিজিটাল সেন্টার,,,,Ranishankail,রাণীশংকৈল,Bachor,বাচোর,,,source,https://bachorup.thakurgaon.gov.bd/
+7301,digital_centre,Dhormogarh Union Digital Centre,ধর্মগড় ইউনিয়ন ডিজিটাল সেন্টার,,,,Ranishankail,রাণীশংকৈল,Dhormogarh,ধর্মগড়,,,source,https://dhormogarhup.thakurgaon.gov.bd/
+7302,digital_centre,Hosengaon Union Digital Centre,হোসেনগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,Ranishankail,রাণীশংকৈল,Hosengaon,হোসেনগাঁও,,,source,https://hosengaonup.thakurgaon.gov.bd/
+7303,digital_centre,Kashipur Union Digital Centre,কাশিপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Ranishankail,রাণীশংকৈল,Kashipur,কাশিপুর,,,source,https://kashipurup.thakurgaon.gov.bd/
+7304,digital_centre,Lehemba Union Digital Centre,লেহেম্বা ইউনিয়ন ডিজিটাল সেন্টার,,,,Ranishankail,রাণীশংকৈল,Lehemba,লেহেম্বা,,,source,https://lehembaup.thakurgaon.gov.bd/
+7305,digital_centre,Nekmorod Union Digital Centre,নেকমরদ ইউনিয়ন ডিজিটাল সেন্টার,,,,Ranishankail,রাণীশংকৈল,Nekmorod,নেকমরদ,,,source,https://nekmorodup.thakurgaon.gov.bd/
+7306,digital_centre,Nonduar Union Digital Centre,নন্দুয়ার ইউনিয়ন ডিজিটাল সেন্টার,,,,Ranishankail,রাণীশংকৈল,Nonduar,নন্দুয়ার,,,source,https://nonduarup.thakurgaon.gov.bd/
+7307,digital_centre,Ratore Union Digital Centre,রাতোর ইউনিয়ন ডিজিটাল সেন্টার,,,,Ranishankail,রাণীশংকৈল,Ratore,রাতোর,,,source,https://ratoreup.thakurgaon.gov.bd/
+7308,post_office,Nekmarad,,,,,Ranishankail,রাণীশংকৈল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7309,post_office,Ranisankail Post Office,,,,,Ranishankail,রাণীশংকৈল,Nonduar,নন্দুয়ার,25.903186,88.254974,coordinates,https://www.openstreetmap.org/node/5211823315
+7310,digital_centre,Amgaon Union Digital Centre,আমগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,Haripur,হরিপুর,Amgaon,আমগাঁও,,,source,https://amgaonup.thakurgaon.gov.bd/
+7311,digital_centre,Bakua Union Digital Centre,বকুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Haripur,হরিপুর,Bakua,বকুয়া,,,source,https://bakuaup.thakurgaon.gov.bd/
+7312,digital_centre,Bhaturia Union Digital Centre,ভাতুরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Haripur,হরিপুর,Bhaturia,ভাতুরিয়া,,,source,https://bhaturiaup.thakurgaon.gov.bd/
+7313,digital_centre,Gedura Union Digital Centre,গেদুড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Haripur,হরিপুর,Gedura,গেদুড়া,,,source,https://geduraup.thakurgaon.gov.bd/
+7314,digital_centre,Haripur Union Digital Centre,হরিপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Haripur,হরিপুর,Haripur,হরিপুর,,,source,https://haripurup.thakurgaon.gov.bd/
+7315,post_office,Jibanpur,,,,,Haripur,হরিপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7316,digital_centre,Boropalashbari Union Digital Centre,বড়পলাশবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliadangi,বালিয়াডাঙ্গী,Boropalashbari,বড়পলাশবাড়ী,,,source,https://boropalashbariup.thakurgaon.gov.bd/
+7317,digital_centre,Charol Union Digital Centre,চারোল ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliadangi,বালিয়াডাঙ্গী,Charol,চারোল,,,source,https://charolup.thakurgaon.gov.bd/
+7318,digital_centre,Dhontola Union Digital Centre,ধনতলা ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliadangi,বালিয়াডাঙ্গী,Dhontola,ধনতলা,,,source,https://dhontolaup.thakurgaon.gov.bd/
+7319,digital_centre,Duosuo Union Digital Centre,দুওসুও ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliadangi,বালিয়াডাঙ্গী,Duosuo,দুওসুও,,,source,https://duosuoup.thakurgaon.gov.bd/
+7320,digital_centre,Paria Union Digital Centre,পাড়িয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliadangi,বালিয়াডাঙ্গী,Paria,পাড়িয়া,,,source,https://pariaup.thakurgaon.gov.bd/
+7321,digital_centre,Vanor Union Digital Centre,ভানোর ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliadangi,বালিয়াডাঙ্গী,Vanor,ভানোর,,,source,https://vanorup.thakurgaon.gov.bd/
+7322,electricity_office,☞পল্লী বিদ্যুৎ অফিস,☞পল্লী বিদ্যুৎ অফিস,,,https://pbs.baliadangi.thakurgaon.gov.bd/,Baliadangi,বালিয়াডাঙ্গী,,,,,source,https://pbs.baliadangi.thakurgaon.gov.bd/
+7323,post_office,Baliadangi,,,,,Baliadangi,বালিয়াডাঙ্গী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7324,post_office,Lahiri,,,,,Baliadangi,বালিয়াডাঙ্গী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7325,post_office,"উপজেলা পোস্ট অফিস, বালিয়াডাঙ্গী, ঠাকুরগাঁও","উপজেলা পোস্ট অফিস, বালিয়াডাঙ্গী, ঠাকুরগাঁও",,,https://post.baliadangi.thakurgaon.gov.bd/,Baliadangi,বালিয়াডাঙ্গী,,,,,source,https://post.baliadangi.thakurgaon.gov.bd/
+7326,water_office,"জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, বালিয়াডাঙ্গী, ঠাকুরগাঁও","জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, বালিয়াডাঙ্গী, ঠাকুরগাঁও",,,https://dphe.baliadangi.thakurgaon.gov.bd/,Baliadangi,বালিয়াডাঙ্গী,,,,,source,https://dphe.baliadangi.thakurgaon.gov.bd/
+7327,digital_centre,Akhanagar Union Digital Centre,আখানগর ইউনিয়ন ডিজিটাল সেন্টার,,,,Ruhia,রূহিয়া,Akhanagar,আখানগর,,,source,https://akhanagarup.thakurgaon.gov.bd/
+7328,digital_centre,Rajagaon Union Digital Centre,রাজাগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,Ruhia,রূহিয়া,Rajagaon,রাজাগাঁও,,,source,https://rajagaonup.thakurgaon.gov.bd/
+7329,digital_centre,Ruhea Union Digital Centre,রুহিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Ruhia,রূহিয়া,Ruhea,রুহিয়া,,,source,https://ruheaup.thakurgaon.gov.bd/
+7330,digital_centre,Ruhia Pashchim Union Digital Centre,রুহিয়া পশ্চিম ইউনিয়ন ডিজিটাল সেন্টার,,,,Ruhia,রূহিয়া,Ruhia Pashchim,রুহিয়া পশ্চিম,,,source,https://ruhiapashchimup.thakurgaon.gov.bd/
+7331,post_office,Ruhia,,,,,Ruhia,রূহিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7332,digital_centre,Auliapur Union Digital Centre,আউলিয়াপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Bhulli,ভূল্লী,Auliapur,আউলিয়াপুর,,,source,https://auliapurup.thakurgaon.gov.bd/
+7333,digital_centre,Balia Union Digital Centre,বালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Bhulli,ভূল্লী,Balia,বালিয়া,,,source,https://baliaup.thakurgaon.gov.bd/
+7334,digital_centre,Baragaon Union Digital Centre,বড়গাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,Bhulli,ভূল্লী,Baragaon,বড়গাঁও,,,source,https://baragaonup.thakurgaon.gov.bd/
+7335,digital_centre,Debipur Union Digital Centre,দেবীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Bhulli,ভূল্লী,Debipur,দেবীপুর,,,source,https://debipurup.thakurgaon.gov.bd/
+7336,digital_centre,Sukhanpukhari Union Digital Centre,শুখানপুকুরী ইউনিয়ন ডিজিটাল সেন্টার,,,,Bhulli,ভূল্লী,Sukhanpukhari,শুখানপুকুরী,,,source,https://sukhanpukhariup.thakurgaon.gov.bd/
+7337,electricity_office,Thakurgaon PBS,ঠাকুরগাঁও পল্লী বিদ্যুৎ সমিতি,02587730142,"thkpbs@gmail.com, thakurgaonpbs@outlook.com",https://pbs.thakurgaon.gov.bd/,,,,,,,source,https://pbs.thakurgaon.gov.bd/pages/static-pages/6977614bc4774958d7c21472
+7338,electricity_office,"নির্বাহী প্রকৌ্শলীর দপ্তর, বিতরণ বিভাগ, বিদ্যুৎ উন্নয়ন বোর্ড, ঠাকুরগাঁও","নির্বাহী প্রকৌ্শলীর দপ্তর, বিতরণ বিভাগ, বিদ্যুৎ উন্নয়ন বোর্ড, ঠাকুরগাঁও","056152077, 056152646",,https://cepdb.thakurgaon.gov.bd/,,,,,,,source,https://cepdb.thakurgaon.gov.bd/pages/static-pages/69774cc6c4774958d7c196a2
+7339,post_office,Baliadangi Post Office বালিয়াডাঙ্গী পোস্ট অফিস,Baliadangi Post Office বালিয়াডাঙ্গী পোস্ট অফিস,,,,Baliadangi,বালিয়াডাঙ্গী,Borobari,বড়বাড়ী,26.087628,88.276791,coordinates,https://www.openstreetmap.org/way/538661625
+7340,post_office,Khalisakuri Post Office,,,,,Bhulli,ভূল্লী,Debipur,দেবীপুর,26.142730,88.537039,coordinates,https://www.openstreetmap.org/node/5215901423
+7341,post_office,Lahiri Post Office- 5141,,,,,Baliadangi,বালিয়াডাঙ্গী,Dhontola,ধনতলা,26.145209,88.295206,coordinates,https://www.openstreetmap.org/node/5213727810
+7342,post_office,New Goreya Post E-Center,,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Gareya,গড়েয়া,26.044702,88.597073,coordinates,https://www.openstreetmap.org/node/11955742242
+7343,post_office,Rohimanpur Post Office রহিমানপুর পোষ্ট অফিস,Rohimanpur Post Office রহিমানপুর পোষ্ট অফিস,,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Rahimanpur,রহিমানপুর,26.045418,88.396968,coordinates,https://www.openstreetmap.org/way/538704725
+7344,post_office,ঠাকুরগাও প্রধান ডাকঘর,ঠাকুরগাও প্রধান ডাকঘর,0561-52039,,https://post.thakurgaon.gov.bd/,,,,,,,source,https://post.thakurgaon.gov.bd/pages/static-pages/6977393dc4774958d7c10375
+7345,telecom_office,"বাংলাদেশ টেলিকমিউনিকেশন্স কোম্পানি লিমিটেড (বিটিসিএল), ঠাকুরগাঁও","বাংলাদেশ টেলিকমিউনিকেশন্স কোম্পানি লিমিটেড (বিটিসিএল), ঠাকুরগাঁও",0561-52400,samar_kumar@gmail.com,https://btcl.thakurgaon.gov.bd/,,,,,,,source,https://btcl.thakurgaon.gov.bd/pages/static-pages/%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97-6df2f8-69773950c4774958d7c10bcc
+7346,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, ঠাকুরগাঁও","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, ঠাকুরগাঁও",0561-52081,ee.thakurgaon@dphe.gov.bd,https://dphe.thakurgaon.gov.bd/,,,,,,,source,https://dphe.thakurgaon.gov.bd/pages/static-pages/69774cdec4774958d7c1a11f

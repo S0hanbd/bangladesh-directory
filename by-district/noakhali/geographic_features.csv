@@ -1,0 +1,25 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+217,canal,KHAL,খাল,Chatkhil,চাটখিল,Mohammadpur,মোহাম্মদপুর,23.107533,91.035545,coordinates,https://www.openstreetmap.org/way/1098171427
+218,canal,Noakhali Canal,নোয়াখালি খাল,Begumganj,বেগমগঞ্জ,Eklashpur,একলাশপুর,22.922819,91.116703,coordinates,https://www.openstreetmap.org/way/421872448
+219,coastline,Swarna Dwip,স্বর্ণদ্বীপ,Subarnachar,সুবর্ণচর,Charclerk,চরক্লার্ক,22.545006,91.302728,coordinates,https://www.openstreetmap.org/way/22567934
+220,forest,Kolabagan,,Noakhali Sadar,নোয়াখালী সদর,Noakhali,নোয়াখালী,22.794960,91.098633,coordinates,https://www.openstreetmap.org/node/9982948881
+221,island,Domar Char,দমার চর,Hatiya,হাতিয়া,Nijhumdwi,নিঝুমদ্বীপ,22.051915,91.077256,coordinates,https://www.openstreetmap.org/relation/12868999
+222,island,Hatia Island,হাতিয়া দ্বীপ,Hatiya,হাতিয়া,Sonadiya,সোনাদিয়া,22.236575,91.096064,coordinates,https://www.openstreetmap.org/relation/12857668
+223,island,Nijhum Dweep,নিঝুম দ্বীপ,Hatiya,হাতিয়া,Nijhumdwi,নিঝুমদ্বীপ,22.063029,91.009013,coordinates,https://www.openstreetmap.org/relation/5254958
+224,island,Urir Char,উড়িরচর,Companiganj,কোম্পানীগঞ্জ,Charelahi,চরএলাহী,22.688390,91.338422,coordinates,https://www.openstreetmap.org/relation/12827294
+225,river,Macchadona Khal,,Companiganj,কোম্পানীগঞ্জ,Charkakra,চরকাঁকড়া,22.864261,91.293131,coordinates,https://www.openstreetmap.org/way/520630327
+226,water_body,Atahar Khan Pond,,Begumganj,বেগমগঞ্জ,Hajipur,হাজীপুর,22.941618,91.125782,coordinates,https://www.openstreetmap.org/way/897674869
+227,water_body,Boro pukur,,Kabirhat,কবিরহাট,,,22.817623,91.198848,coordinates,https://www.openstreetmap.org/way/1147534648
+228,water_body,Boro Pukur,বড় পুকুর,Chatkhil,চাটখিল,Hat-Pukuria Ghatlabag,হাট-পুকুরিয়া ঘাটলাবাগ,23.048278,90.940073,coordinates,https://www.openstreetmap.org/way/1367111684
+229,water_body,Choto Pukur,ছোটো পুকুর,Chatkhil,চাটখিল,Hat-Pukuria Ghatlabag,হাট-পুকুরিয়া ঘাটলাবাগ,23.047721,90.940143,coordinates,https://www.openstreetmap.org/way/1367111683
+230,water_body,College Pond,,Noakhali Sadar,নোয়াখালী সদর,,,22.829569,91.099675,coordinates,https://www.openstreetmap.org/way/225805131
+231,water_body,College pond,,Companiganj,কোম্পানীগঞ্জ,,,22.873181,91.282737,coordinates,https://www.openstreetmap.org/way/445943703
+232,water_body,Court Building Dighi,,Noakhali Sadar,নোয়াখালী সদর,,,22.868001,91.099650,coordinates,https://www.openstreetmap.org/way/225806207
+233,water_body,Kashipur Bazar Pond,কাশিপুর বাজার পুকুর,Sonaimuri,সোনাইমুড়ী,Barogaon,বারগাঁও,23.017701,91.151322,coordinates,https://www.openstreetmap.org/way/709201616
+234,water_body,Kazi Bari Pond,,Begumganj,বেগমগঞ্জ,Hajipur,হাজীপুর,22.935137,91.134785,coordinates,https://www.openstreetmap.org/way/897664271
+235,water_body,Kesharpar Dighi,,Senbag,সেনবাগ,Kesharpar,কেশরপাড়া,23.037192,91.186049,coordinates,https://www.openstreetmap.org/way/709268802
+236,water_body,Mosjid Pond,,Begumganj,বেগমগঞ্জ,Hajipur,হাজীপুর,22.942115,91.123929,coordinates,https://www.openstreetmap.org/way/897675147
+237,water_body,Nill Dighi NSTU,,Noakhali Sadar,নোয়াখালী সদর,Noakhali,নোয়াখালী,22.790336,91.100733,coordinates,https://www.openstreetmap.org/way/897705138
+238,water_body,NSTU Pond 2,,Noakhali Sadar,নোয়াখালী সদর,Noakhali,নোয়াখালী,22.790775,91.102443,coordinates,https://www.openstreetmap.org/way/897705266
+239,water_body,zilla parishad dighi,,Noakhali Sadar,নোয়াখালী সদর,,,22.833567,91.099394,coordinates,https://www.openstreetmap.org/way/1046242981
+240,wetland,Coastal Forest,উপকূলীয় বন,Hatiya,হাতিয়া,Nijhumdwi,নিঝুমদ্বীপ,22.067625,90.999139,coordinates,https://www.openstreetmap.org/way/432529124

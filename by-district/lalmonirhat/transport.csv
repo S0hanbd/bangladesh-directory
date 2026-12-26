@@ -1,0 +1,18 @@
+﻿source_id,category,name,bn_name,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1220,bus_terminal,Lalmonirhat Central Bus Terminal,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,,,25.905123,89.433926,coordinates,https://www.openstreetmap.org/way/412529692
+1221,bus_terminal,Patgram Old Bus Stand,পাটগ্রামের পুরাতন বাস স্ট্যান্ড,,,Patgram,পাটগ্রাম,,,26.342359,89.024025,coordinates,https://www.openstreetmap.org/way/542028801
+1222,bus_terminal,পাটগ্রাম পৌরসভা কেন্দ্রীয় বাস টার্মিনাল,পাটগ্রাম পৌরসভা কেন্দ্রীয় বাস টার্মিনাল,,,Patgram,পাটগ্রাম,Patgram,পাটগ্রাম,26.342535,89.015592,coordinates,https://www.openstreetmap.org/way/683889358
+1223,land_port,Burimari Land Port,বুড়িমারী স্থলবন্দর,https://burimari.blpa.gov.bd,,Patgram,পাটগ্রাম,Burimari,বুড়িমারী,26.404324,88.924515,coordinates,
+1224,railway_station,Aditmari Railway Station,আদিতমারী,,,Aditmari,আদিতমারী,Bhadai,ভাদাই,25.924293,89.348833,coordinates,https://www.openstreetmap.org/node/6412134165
+1225,railway_station,Barakhata Railway Station,বড়খাতা রেলওয়ে স্টেশন,,,Hatibandha,হাতীবান্ধা,Barokhata,বড়খাতা,26.202349,89.111238,coordinates,https://www.openstreetmap.org/way/542017027
+1226,railway_station,Burimari,বুড়িমাড়ী রেলওয়ে স্টেশন,,,Patgram,পাটগ্রাম,Burimari,বুড়িমারী,26.396070,88.935609,coordinates,https://www.openstreetmap.org/node/1132413811
+1227,railway_station,Hathibandha,হাতীবান্ধা,,,Hatibandha,হাতীবান্ধা,Singimari,সিংগীমারী,26.128335,89.138693,coordinates,https://www.openstreetmap.org/node/4014790615
+1228,railway_station,Kakina Railway Station,কাকিনা রেল ষ্টেশন,,,Kaliganj,কালীগঞ্জ,Tushbhandar,তুষভান্ডার,25.956043,89.241679,coordinates,https://www.openstreetmap.org/node/7780472522
+1229,railway_station,Kaligonj,কালিগঞ্জ,,,Kaliganj,কালীগঞ্জ,Tushbhandar,তুষভান্ডার,25.967185,89.202460,coordinates,https://www.openstreetmap.org/way/435494794
+1230,railway_station,Lalmonirhat Junction,লালমনিরহাট জংশন,,,Lalmonirhat Sadar,লালমনিরহাট সদর,,,25.911828,89.445373,coordinates,https://www.openstreetmap.org/node/1430006598
+1231,railway_station,Mahendranagar Railway Station,মহেন্দ্রনগর রেলওয়ে স্টেশন,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Mohendranagar,মহেন্দ্রনগর,25.877297,89.447817,coordinates,https://www.openstreetmap.org/way/541853177
+1232,railway_station,Patgram,পাটগ্রাম রেলওয়ে স্টেশন,,,Patgram,পাটগ্রাম,,,26.343758,89.021332,coordinates,https://www.openstreetmap.org/node/1430007276
+1233,railway_station,Shahid Borhan Nagar Railway Station,শহীদ বোরহান নগর রেলওয়ে স্টেশন,,,Hatibandha,হাতীবান্ধা,Paticapara,পাটিকাপাড়া,26.074362,89.138314,coordinates,https://www.openstreetmap.org/way/542013834
+1234,railway_station,Tista Junction,তিস্তা জংশন,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Gokunda,গোকুন্ডা,25.808524,89.440744,coordinates,https://www.openstreetmap.org/way/540961107
+1235,railway_station,Tush Bhandar Railway Station,তুষ ভাণ্ডার রেল ষ্টেশন,,Kaliganj,Kaliganj,কালীগঞ্জ,Tushbhandar,তুষভান্ডার,25.967529,89.202246,coordinates,https://www.openstreetmap.org/node/1430007005
+1236,railway_station,মোগলহাট,মোগলহাট,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Mogolhat,মোগলহাট,25.990823,89.451969,coordinates,https://www.openstreetmap.org/node/5239251674

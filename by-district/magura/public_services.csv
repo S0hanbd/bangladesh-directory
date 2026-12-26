@@ -1,0 +1,68 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+3145,digital_centre,Arpara Union Digital Centre,আড়পাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shalikha,শালিখা,Arpara,আড়পাড়া,,,source,https://arparaup.magura.gov.bd/
+3146,digital_centre,Dhaneshwargati Union Digital Centre,ধনেশ্বরগাতী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shalikha,শালিখা,Dhaneshwargati,ধনেশ্বরগাতী,,,source,https://dhaneshwargatiup.magura.gov.bd/
+3147,digital_centre,Shalikha Union Digital Centre,শালিখা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shalikha,শালিখা,Shalikha,শালিখা,,,source,https://shalikhaup.magura.gov.bd/
+3148,digital_centre,Talkhari Union Digital Centre,তালখড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shalikha,শালিখা,Talkhari,তালখড়ি,,,source,https://talkhariup.magura.gov.bd/
+3149,electricity_office,Upazila Palli Biddut Somitee Office,Upazila Palli Biddut Somitee Office,,,https://pbs.shalikha.magura.gov.bd/,,Shalikha,শালিখা,,,,,source,https://pbs.shalikha.magura.gov.bd/
+3150,post_office,Arpara,,,,,,Shalikha,শালিখা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3151,post_office,Upazila Post Office,Upazila Post Office,,,https://post.shalikha.magura.gov.bd/,,Shalikha,শালিখা,,,,,source,https://post.shalikha.magura.gov.bd/
+3152,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,,,https://dphe.shalikha.magura.gov.bd/,,Shalikha,শালিখা,,,,,source,https://dphe.shalikha.magura.gov.bd/
+3153,digital_centre,Amalshar Union Digital Centre,আমলসার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreepur,শ্রীপুর,Amalshar,আমলসার,,,source,https://amalsharup.magura.gov.bd/
+3154,digital_centre,Dariapur Union Digital Centre,দ্বারিয়াপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreepur,শ্রীপুর,Dariapur,দ্বারিয়াপুর,,,source,https://dariapurup.magura.gov.bd/
+3155,digital_centre,Goyespur Union Digital Centre,গয়েশপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreepur,শ্রীপুর,Goyespur,গয়েশপুর,,,source,https://goyespurup.magura.gov.bd/
+3156,digital_centre,Kadirpara Union Digital Centre,কাদিরপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreepur,শ্রীপুর,Kadirpara,কাদিরপাড়া,,,source,https://kadirparaup.magura.gov.bd/
+3157,digital_centre,Nakol Union Digital Centre,নাকোল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreepur,শ্রীপুর,Nakol,নাকোল,,,source,https://nakolup.magura.gov.bd/
+3158,digital_centre,Shobdalpur Union Digital Centre,সব্দালপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreepur,শ্রীপুর,Shobdalpur,সব্দালপুর,,,source,https://shobdalpurup.magura.gov.bd/
+3159,digital_centre,Sreekol Union Digital Centre,শ্রীকোল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreepur,শ্রীপুর,Sreekol,শ্রীকোল,,,source,https://sreekolup.magura.gov.bd/
+3160,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - শ্রীপুর জোনাল অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - শ্রীপুর জোনাল অভিযোগ কেন্দ্র,01769-401407,,https://pbs.magura.gov.bd/,,Sreepur,শ্রীপুর,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3161,post_office,Langalbadh,,,,,,Sreepur,শ্রীপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3162,post_office,Nachol,,,,,,Sreepur,শ্রীপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3163,post_office,Shripur,,,,,,Sreepur,শ্রীপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3164,water_office,জনস্বাস্থ্য প্রকৌশল দপ্তর,জনস্বাস্থ্য প্রকৌশল দপ্তর,,,https://dphe.sreepur.magura.gov.bd/,শ্রীপুর উপজেলা মাঠের র্পুবদিকে (পুরাতন উপজেলা পরিষদ ভবন সংলগ্ন),Sreepur,শ্রীপুর,,,,,source,https://dphe.sreepur.magura.gov.bd/
+3165,digital_centre,Atharokhada Union Digital Centre,আঠারখাদা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Magura Sadar,মাগুরা সদর,Atharokhada,আঠারখাদা,,,source,https://atharokhadaup.magura.gov.bd/
+3166,digital_centre,Baroilpolita Union Digital Centre,বেরইল পলিতা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Magura Sadar,মাগুরা সদর,Baroilpolita,বেরইল পলিতা,,,source,https://baroilpolitaup.magura.gov.bd/
+3167,digital_centre,Bogia Union Digital Centre,বগিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Magura Sadar,মাগুরা সদর,Bogia,বগিয়া,,,source,https://bogiaup.magura.gov.bd/
+3168,digital_centre,Chawlia Union Digital Centre,চাউলিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Magura Sadar,মাগুরা সদর,Chawlia,চাউলিয়া,,,source,https://chawliaup.magura.gov.bd/
+3169,digital_centre,Gopalgram Union Digital Centre,গোপালগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Magura Sadar,মাগুরা সদর,Gopalgram,গোপালগ্রাম,,,source,https://gopalgramup.magura.gov.bd/
+3170,digital_centre,Hazipur Union Digital Centre,হাজীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Magura Sadar,মাগুরা সদর,Hazipur,হাজীপুর,,,source,https://hazipurup.magura.gov.bd/
+3171,digital_centre,Hazrapur Union Digital Centre,হাজরাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Magura Sadar,মাগুরা সদর,Hazrapur,হাজরাপুর,,,source,https://hazrapurup.magura.gov.bd/
+3172,digital_centre,Kosundi Union Digital Centre,কছুন্দী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Magura Sadar,মাগুরা সদর,Kosundi,কছুন্দী,,,source,https://kosundiup.magura.gov.bd/
+3173,post_office,Magura Sadar,,,,,,Magura Sadar,মাগুরা সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3174,post_office,Upazila Post Office,Upazila Post Office,,,https://post.magurasadar.magura.gov.bd/,,Magura Sadar,মাগুরা সদর,,,,,source,https://post.magurasadar.magura.gov.bd/
+3175,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.magurasadar.magura.gov.bd/,,Magura Sadar,মাগুরা সদর,,,,,source,https://dphe.magurasadar.magura.gov.bd/
+3176,digital_centre,Babukhali Union Digital Centre,বাবুখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohammadpur,মহম্মদপুর,Babukhali,বাবুখালী,,,source,https://babukhaliup.magura.gov.bd/
+3177,digital_centre,Balidia Union Digital Centre,বালিদিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohammadpur,মহম্মদপুর,Balidia,বালিদিয়া,,,source,https://balidiaup.magura.gov.bd/
+3178,digital_centre,Binodpur Union Digital Centre,বিনোদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohammadpur,মহম্মদপুর,Binodpur,বিনোদপুর,,,source,https://binodpurup.magura.gov.bd/
+3179,digital_centre,Digha Union Digital Centre,দীঘা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohammadpur,মহম্মদপুর,Digha,দীঘা,,,source,https://dighaup.magura.gov.bd/
+3180,digital_centre,Mohammadpur Union Digital Centre,মহম্মদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohammadpur,মহম্মদপুর,Mohammadpur,মহম্মদপুর,,,source,https://mohammadpurup.magura.gov.bd/
+3181,digital_centre,Nohata Union Digital Centre,নহাটা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohammadpur,মহম্মদপুর,Nohata,নহাটা,,,source,https://nohataup.magura.gov.bd/
+3182,digital_centre,Palashbaria Union Digital Centre,পলাশবাড়ীয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohammadpur,মহম্মদপুর,Palashbaria,পলাশবাড়ীয়া,,,source,https://palashbariaup.magura.gov.bd/
+3183,digital_centre,Rajapur Union Digital Centre,রাজাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohammadpur,মহম্মদপুর,Rajapur,রাজাপুর,,,source,https://rajapurup.magura.gov.bd/
+3184,electricity_office,Upazila Palli Biddut Somitee Office,Upazila Palli Biddut Somitee Office,,,https://pbs.mohammadpur.magura.gov.bd/,,Mohammadpur,মহম্মদপুর,,,,,source,https://pbs.mohammadpur.magura.gov.bd/
+3185,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - মহম্মদপুর জোনাল অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - মহম্মদপুর জোনাল অভিযোগ কেন্দ্র,01769-401406,,https://pbs.magura.gov.bd/,,Mohammadpur,মহম্মদপুর,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3186,post_office,Binodpur,,,,,,Mohammadpur,মহম্মদপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3187,post_office,Mohammadpur,,,,,,Mohammadpur,মহম্মদপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3188,post_office,Nahata,,,,,,Mohammadpur,মহম্মদপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+3189,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.mohammadpur.magura.gov.bd/,,Mohammadpur,মহম্মদপুর,,,,,source,https://dphe.mohammadpur.magura.gov.bd/
+3190,electricity_office,Magura PBS,মাগুরা পল্লী বিদ্যুৎ সমিতি,01769404072,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/
+3191,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - মাগুরা বিদ্যুৎ সরবরাহ, মাগুরা অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - মাগুরা বিদ্যুৎ সরবরাহ, মাগুরা অফিস","01700709802, +880-488-62555",xen.magura@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,,,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+3192,electricity_office,জামালপুর পল্লী বিদ্যুৎ সমিতি - হাটমাগুরা অভিযোগ কেন্দ্ৰ অভিযোগ কেন্দ্র,জামালপুর পল্লী বিদ্যুৎ সমিতি - হাটমাগুরা অভিযোগ কেন্দ্ৰ অভিযোগ কেন্দ্র,01704108857,,https://pbs.jamalpur.gov.bd/,,,,,,,,source,https://pbs.jamalpur.gov.bd/pages/static-pages/697085fba31054345f156c26
+3193,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - আড়পাড়া জোনাল অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - আড়পাড়া জোনাল অভিযোগ কেন্দ্র,01769-401405,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3194,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - আলাইপুর অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - আলাইপুর অভিযোগ কেন্দ্র,01769-402100,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3195,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - জগদল অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - জগদল অভিযোগ কেন্দ্র,01769-404484,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3196,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - নাকোল অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - নাকোল অভিযোগ কেন্দ্র,01704106668,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3197,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - বাবুখালি অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - বাবুখালি অভিযোগ কেন্দ্র,01769-402655,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3198,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - বিনোদপুর অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - বিনোদপুর অভিযোগ কেন্দ্র,01769-401410,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3199,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - বুনাগাতি অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - বুনাগাতি অভিযোগ কেন্দ্র,01769-401411,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3200,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - রাজাপুর অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - রাজাপুর অভিযোগ কেন্দ্র,01769-401409,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3201,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - লাঙ্গলবাধ অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - লাঙ্গলবাধ অভিযোগ কেন্দ্র,01769-401408,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3202,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - সদর অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - সদর অভিযোগ কেন্দ্র,01769-401404,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/6981412b35ce18e1c06ffe4c
+3203,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - সিংড়া অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - সিংড়া অভিযোগ কেন্দ্র,01769-401412,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3204,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - সীমাখালি অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - সীমাখালি অভিযোগ কেন্দ্র,01769-407029,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3205,electricity_office,মাগুরা পল্লী বিদ্যুৎ সমিতি - হট লাইন নম্বার অভিযোগ কেন্দ্র,মাগুরা পল্লী বিদ্যুৎ সমিতি - হট লাইন নম্বার অভিযোগ কেন্দ্র,01769-404072,,https://pbs.magura.gov.bd/,,,,,,,,source,https://pbs.magura.gov.bd/pages/static-pages/69810d8da31054345f1dccce
+3206,electricity_office,"মাগুরা বিদ্যুৎ সরবরাহ, ওজোপাডিকো, মাগুরা","মাগুরা বিদ্যুৎ সরবরাহ, ওজোপাডিকো, মাগুরা",+880-488-62555,magura.esu@gmail.com,https://wzpdcl.magura.gov.bd/,,,,,,,,source,https://wzpdcl.magura.gov.bd/pages/static-pages/69810d8ba31054345f1dcbfe
+3207,post_office,Arpara Post Office আড়পাড়া পোস্ট অফিস,Arpara Post Office আড়পাড়া পোস্ট অফিস,,,,,Shalikha,শালিখা,Arpara,আড়পাড়া,23.375547,89.370605,coordinates,https://www.openstreetmap.org/way/533304293
+3208,post_office,Jagla Post Office,,,,,,Magura Sadar,মাগুরা সদর,Jagdal,জগদল,23.406228,89.393623,coordinates,https://www.openstreetmap.org/way/533305905
+3209,post_office,মাগুরা প্রধান ডাকঘর,মাগুরা প্রধান ডাকঘর,,,https://post.magura.gov.bd/,,,,,,,,source,https://post.magura.gov.bd/
+3210,telecom_office,বিটিসিএল,বিটিসিএল,"02477711199, 02477711200",,https://btcl.magura.gov.bd/,,,,,,,,source,https://btcl.magura.gov.bd/pages/static-pages/69810d8da31054345f1dcccb
+3211,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,ee.magura@dphe.gov.bd,https://dphe.magura.gov.bd/,,,,,,,,source,https://dphe.magura.gov.bd/pages/static-pages/69810172a31054345f1d3d2f

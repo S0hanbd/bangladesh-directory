@@ -1,0 +1,25 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+825,ferry_ghat,"Ashulia Landing Station, Ferry service",,,,,,,,,23.891196,90.360078,coordinates,https://www.openstreetmap.org/node/13245557366
+826,ferry_ghat,Danga Boat Ghat,,,,,Kaliganj,কালীগঞ্জ,,,23.916044,90.567224,coordinates,https://www.openstreetmap.org/node/2442161992
+827,ferry_ghat,Kaligonj Boat Ghat,,,,,Kaliganj,কালীগঞ্জ,,,23.918499,90.565871,coordinates,https://www.openstreetmap.org/node/8015045502
+828,other,2 No C & B Bus Stop,,,,,Sreepur,শ্রীপুর,,,24.207134,90.418994,coordinates,https://www.openstreetmap.org/way/538459435
+829,other,Bason Bus Stop বাসন বাস স্টপ,Bason Bus Stop বাসন বাস স্টপ,,,,Gazipur Sadar,গাজীপুর সদর,Basan,বাসন,23.974214,90.380554,coordinates,https://www.openstreetmap.org/node/6057299896
+830,other,BRTC Gazipur Bus Depot,বিআরটিসি গাজীপুর বাস ডিপো,02-9261443,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+831,other,Hossen Market Bus Stop হোসেন মার্কেট বাস স্টপ,Hossen Market Bus Stop হোসেন মার্কেট বাস স্টপ,,,,,,,,23.913441,90.395601,coordinates,https://www.openstreetmap.org/way/537387710
+832,other,Hotapara Bus Stop হোতাপাড়া বাস স্টপ,Hotapara Bus Stop হোতাপাড়া বাস স্টপ,,,,Gazipur Sadar,গাজীপুর সদর,Mirzapur,মির্জাপুর,24.123085,90.409161,coordinates,https://www.openstreetmap.org/way/538400359
+833,other,Jaina Bazar Bus Stop,,,,,Sreepur,শ্রীপুর,Gazipur,গাজীপুর,24.276245,90.393978,coordinates,https://www.openstreetmap.org/way/538884690
+834,other,Memberbari Bus Stop,,,,,Gazipur Sadar,গাজীপুর সদর,Mirzapur,মির্জাপুর,24.157454,90.425641,coordinates,https://www.openstreetmap.org/way/538419816
+835,other,Nayonpur Bazar Bus Stop,,,,,Sreepur,শ্রীপুর,Gazipur,গাজীপুর,24.259160,90.398537,coordinates,https://www.openstreetmap.org/way/538727236
+836,other,Rajendrapur Chowrasta Bus Stop রাজেন্দ্রপুর বাস স্টপ,Rajendrapur Chowrasta Bus Stop রাজেন্দ্রপুর বাস স্টপ,,,,Gazipur Sadar,গাজীপুর সদর,Kayaltia,কাউলতিয়া,24.095372,90.401867,coordinates,https://www.openstreetmap.org/way/538400076
+837,other,Salna Bus Stop,,,,,Gazipur Sadar,গাজীপুর সদর,Kayaltia,কাউলতিয়া,24.025515,90.385443,coordinates,https://www.openstreetmap.org/way/538162259
+838,other,Targach Bus Stop,তারগাছ বাস স্টপ,,,,Gazipur Sadar,গাজীপুর সদর,Gachha,গাছা,23.928867,90.389432,coordinates,https://www.openstreetmap.org/node/5205527201
+839,railway_station,Hitech Park Railway Station,হাইটেক পার্ক রেল ষ্টেশন,,,,Kaliakair,কালিয়াকৈর,Srifaltali,শ্রীফলতলী,24.062751,90.220324,coordinates,https://www.openstreetmap.org/node/7743879735
+840,railway_station,Joydebpur Junction,জয়দেবপুর জংশন,,,,,,,,23.998039,90.420312,coordinates,https://www.openstreetmap.org/node/1472696992
+841,railway_station,Kaoraid,,,,,Sreepur,শ্রীপুর,Kaoraid,কাওরাইদ,24.308315,90.512447,coordinates,https://www.openstreetmap.org/node/9819630432
+842,railway_station,Mouchak,মৌচাক,,,,Kaliakair,কালিয়াকৈর,Mouchak,মৌচাক,24.038513,90.282355,coordinates,https://www.openstreetmap.org/node/2571777314
+843,railway_station,Pubail,পুবাইল,,,,Gazipur Sadar,গাজীপুর সদর,Pubail,পূবাইল,23.936208,90.476539,coordinates,https://www.openstreetmap.org/way/540660002
+844,railway_station,Sreepur,শ্রীপুর,,,,Sreepur,শ্রীপুর,,,24.198986,90.479557,coordinates,https://www.openstreetmap.org/node/10591782081
+845,railway_station,Tongi Junction,টঙ্গী জংশন,02224411058,,Tongi,,,,,23.898573,90.408132,coordinates,
+846,railway_station,আড়ীখোলা,আড়ীখোলা,,,,Kaliganj,কালীগঞ্জ,,,23.928438,90.554102,coordinates,https://www.openstreetmap.org/way/684475470
+847,river_port,Gazipur River Port,গাজীপুর নদী বন্দর,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+848,river_port,Tongi River Port,টঙ্গী নদী বন্দর,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

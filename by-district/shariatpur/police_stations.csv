@@ -1,0 +1,12 @@
+﻿source_id,category,name,bn_name,phone,email,address,upazila,upazila_bn,lat,lon,match_method,source_url
+545,river_police,Narsinghapur River Police Outpost,নরসিংহপুর নৌ ফাঁড়ি,01320164644,,থানা: শরীয়তপুর সদর,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+546,river_police,Sureshwar River Police Outpost,সুরেশ্বর নৌ ফাঁড়ি,01320164654,,থানা: নড়িয়া,Naria,নড়িয়া,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+547,thana,Naria Thana,নড়িয়া থানা,01320100405,ocsha.sor@police.gov.bd,,Naria,নড়িয়া,23.302448,90.405951,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+548,river_police,Majhirghat River Police Outpost,মাঝিরঘাট নৌ ফাঁড়ি,01320164634,,থানা: জাজিরা,Zajira,জাজিরা,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+549,thana,Gosairhat Thana,গোসাইরহাট থানা,01320100509,ocsha.gos@police.gov.bd,,Gosairhat,গোসাইরহাট,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+550,thana,Bhedarganj Thana,ভেদরগঞ্জ থানা,01320100457,ocsha.bhe@police.gov.bd,,Bhedarganj,ভেদরগঞ্জ,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+551,thana,Damudya Thana,ডামুড্যা থানা,01320100483,ocsha.dam@police.gov.bd,,Damudya,ডামুড্যা,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+552,police_office,Shariatpur District Police Control Room,,01320101298,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+553,thana,Jajira Thana,,01320100431,ocsha.jaj@police.gov.bd,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+554,thana,Palong Model Thana,পালং মডেল থানা,01320100379,ocsha.pal@police.gov.bd,,Shariatpur Sadar,শরিয়তপুর সদর,23.218701,90.348677,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+555,thana,Sokhipur Thana,,01320100535,ocsha.sak@police.gov.bd,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx

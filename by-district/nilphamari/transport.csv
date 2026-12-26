@@ -1,0 +1,14 @@
+﻿source_id,category,name,bn_name,phone,email,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1237,airport,Saidpur Airport,সৈয়দপুর বিমানবন্দর,+880 552672384,apmsaidpur@caab.gov.bd,,Saidpur,সৈয়দপুর,Bangalipur,বাঙ্গালীপুর,25.758361,88.909195,coordinates,
+1238,bus_terminal,Hanif Poribohon,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.936140,88.850797,coordinates,https://www.openstreetmap.org/node/8243327694
+1239,bus_terminal,Nabil Poribohon,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.934464,88.852099,coordinates,https://www.openstreetmap.org/node/8243263644
+1240,bus_terminal,Saidpur Bus Terminal সৈয়দপুর বাস টার্মিনাল,Saidpur Bus Terminal সৈয়দপুর বাস টার্মিনাল,,,,Saidpur,সৈয়দপুর,Kamarpukur,কামারপুকুর,25.780417,88.916723,coordinates,https://www.openstreetmap.org/way/536826950
+1241,bus_terminal,Shyamoli Poribohon,,,,"নীলফামারী - ডোমার মহাসড়ক, Nilphamari",Nilphamari Sadar,নীলফামারী সদর,,,25.934645,88.852028,coordinates,https://www.openstreetmap.org/node/8243268032
+1242,bus_terminal,ঢাকা বাস স্টেশন,ঢাকা বাস স্টেশন,,,,Dimla,ডিমলা,Dimla Sadar,ডিমলা সদর,26.149459,88.920438,coordinates,https://www.openstreetmap.org/way/680550561
+1243,bus_terminal,নীলফামারী টার্মিনাল,নীলফামারী টার্মিনাল,,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.915896,88.865453,coordinates,https://www.openstreetmap.org/way/682396831
+1244,railway_station,Chilahati,চিলাহাটি,,,,Domar,ডোমার,Bhogdaburi,ভোগডাবুড়ী,26.243140,88.796305,coordinates,https://www.openstreetmap.org/node/2543961100
+1245,railway_station,Domar,ডোমার,,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.104638,88.819977,coordinates,https://www.openstreetmap.org/node/2571355263
+1246,railway_station,Nilphamari,নীলফামারী রেল স্টেশন,61229,,,Nilphamari Sadar,নীলফামারী সদর,,,25.949076,88.835842,coordinates,
+1247,railway_station,"Nilphamari College Station, Train station",,,,,Nilphamari Sadar,নীলফামারী সদর,,,25.931261,88.838673,coordinates,https://www.openstreetmap.org/node/13144361158
+1248,railway_station,Saidpur,সৈয়দপুর,2104,,,Saidpur,সৈয়দপুর,,,25.787029,88.893148,coordinates,
+1249,railway_station,"Toronibari Railway Station, Train station",,,,,Nilphamari Sadar,নীলফামারী সদর,Palasbari,পলাশবাড়ী,26.023555,88.824129,coordinates,https://www.openstreetmap.org/node/13149369628

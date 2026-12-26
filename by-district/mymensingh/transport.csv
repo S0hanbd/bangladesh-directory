@@ -1,0 +1,28 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1315,land_port,Gobrakura-Karaitali Land Port,গোবরাকুড়া-কড়ইতলী স্থলবন্দর,,,"হালুয়াঘাট, ময়মনসিংহ",Haluaghat,হালুয়াঘাট,,,,,source,https://blpa.gov.bd/pages/office-contents/6922d89c933eb65569df92e4
+1316,bus_terminal,Alif Trade International,,,,,,,,,24.746810,90.421312,coordinates,https://www.openstreetmap.org/node/5219473910
+1317,bus_terminal,Bus Stand,,,,,,,,,24.746990,90.421395,coordinates,https://www.openstreetmap.org/way/539393539
+1318,bus_terminal,Dhaka Bus Terminal মাসকান্দা,Dhaka Bus Terminal মাসকান্দা,,,,,,,,24.734900,90.408648,coordinates,https://www.openstreetmap.org/way/539145831
+1319,bus_terminal,Gouripur Bus Stand গৌরীপুর বাসস্ট্যান্ড,Gouripur Bus Stand গৌরীপুর বাসস্ট্যান্ড,,,Koltapar-Gouripur Road,Gouripur,গৌরীপুর,,,24.751961,90.564320,coordinates,https://www.openstreetmap.org/node/13848370301
+1320,bus_terminal,Haluaghat Bus Stand হালুয়াঘাট বাস স্ট্যান্ড,Haluaghat Bus Stand হালুয়াঘাট বাস স্ট্যান্ড,,,,Haluaghat,হালুয়াঘাট,Haluaghat,হালুয়াঘাট,25.111953,90.337161,coordinates,https://www.openstreetmap.org/way/540117794
+1321,bus_terminal,jalshiri bus station,,,,,Nandail,নান্দাইল,Achargaon,আচারগাঁও,24.561729,90.692962,coordinates,https://www.openstreetmap.org/node/5550933256
+1322,bus_terminal,"Mashkanda bus terminal, Mymensingh",,,,,,,,,24.735014,90.408674,coordinates,https://www.openstreetmap.org/node/5239284121
+1323,bus_terminal,"Ramchandrapur Bus Stand, Bus charter",,,,,Muktagachha,মুক্তাগাছা,Kashimpur,কাশিমপুর,24.723481,90.182663,coordinates,https://www.openstreetmap.org/node/12433285195
+1324,bus_terminal,Seedstore Bazar Bus Stand সিডস্টোর বাজার বাসস্ট্যান্ড,Seedstore Bazar Bus Stand সিডস্টোর বাজার বাসস্ট্যান্ড,,,,Bhaluka,ভালুকা,Habirbari,হবিরবাড়ী,24.331363,90.377081,coordinates,https://www.openstreetmap.org/way/538904110
+1325,bus_terminal,Tangail Bus Stand,,,,,,,,,24.767380,90.390901,coordinates,https://www.openstreetmap.org/way/646697025
+1326,bus_terminal,Trishal Bus Stand ত্রিশাল বাস স্ট্যান্ড,Trishal Bus Stand ত্রিশাল বাস স্ট্যান্ড,,,,,,,,24.752949,90.404837,coordinates,https://www.openstreetmap.org/way/539166807
+1327,bus_terminal,Truck Station ট্রাক স্টেশন,Truck Station ট্রাক স্টেশন,,,,Haluaghat,হালুয়াঘাট,Haluaghat,হালুয়াঘাট,25.110353,90.336488,coordinates,https://www.openstreetmap.org/node/5225832508
+1328,bus_terminal,Uttar Bongo Bus Stand,,,,,,,,,24.746862,90.421082,coordinates,https://www.openstreetmap.org/node/5219468737
+1329,ferry_ghat,"Jailkhana Ghat Mymensingh, Ferry service",,,,,,,,,24.775886,90.382644,coordinates,https://www.openstreetmap.org/node/12465177063
+1330,other,Bhaluka Bus Stop,,,,,Bhaluka,ভালুকা,,,24.404592,90.385944,coordinates,https://www.openstreetmap.org/way/538911294
+1331,other,BRTC Mymensingh Bus Depot,বিআরটিসি ময়মনসিংহ বাস ডিপো,,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+1332,other,China Mor Bus Stop চায়না মোড় বাস স্টপ,China Mor Bus Stop চায়না মোড় বাস স্টপ,,,,,,,,24.761311,90.437550,coordinates,https://www.openstreetmap.org/way/539767346
+1333,other,Hazir Bazar Bhaluka Bus Stop,,,,,Bhaluka,ভালুকা,Mallikbari,মল্লিকবাড়ী,24.364000,90.376030,coordinates,https://www.openstreetmap.org/way/538906638
+1334,railway_station,Atharabari,আঠারোবাড়ি রেলওয়ে স্টেশন,,,,Ishwarganj,ঈশ্বরগঞ্জ,Atharabari,আঠারবাড়ী,24.640821,90.712981,coordinates,https://www.openstreetmap.org/node/13723507943
+1335,railway_station,BAU Railway Station,কৃষি বিশ্ববিদ্যালয় রেলওয়ে স্টেশন,,,,,,,,24.724026,90.434070,coordinates,https://www.openstreetmap.org/node/2820286789
+1336,railway_station,Gafargaon Railway Station,গফরগাঁও রেলওয়ে স্টেশন,,,Gafargaon,Gafargaon,গফরগাঁও,,,24.453631,90.547851,coordinates,https://www.openstreetmap.org/way/541640813
+1337,railway_station,Gouripur Junction,গৌরীপুর জংশন,,,,Gouripur,গৌরীপুর,,,24.763809,90.565645,coordinates,https://www.openstreetmap.org/node/2410010595
+1338,railway_station,Ishwarganj Railway Station,ঈশ্বরগঞ্জ,,,,Ishwarganj,ঈশ্বরগঞ্জ,,,24.691704,90.603553,coordinates,https://www.openstreetmap.org/node/2408445920
+1339,railway_station,Mymensingh Railway Junction,ময়মনসিংহ রেলওয়ে স্টেশন,"55700, 55667, 55757",,,,,,,24.753273,90.410103,coordinates,
+1340,railway_station,Shamgonj Junction,শ্যামগঞ্জ জংশন,,,,Gouripur,গৌরীপুর,Mailakanda,মইলাকান্দা,24.838141,90.579351,coordinates,https://www.openstreetmap.org/node/1472157684
+1341,railway_station,মশাখালী,মশাখালী,,,,Gafargaon,গফরগাঁও,Longair,লংগাইর,24.385381,90.535811,coordinates,https://www.openstreetmap.org/node/10591626791

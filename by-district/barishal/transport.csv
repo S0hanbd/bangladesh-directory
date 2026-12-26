@@ -1,0 +1,36 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+646,airport,Barishal Airport,বরিশাল বিমানবন্দর,+880 4327 73362,apmbarisal@caab.gov.bd,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.803678,90.300256,coordinates,
+647,bus_terminal,Bus Station,,,,,,,,,,22.711744,90.360427,coordinates,https://www.openstreetmap.org/node/5066347121
+648,bus_terminal,Nathullahbad Central Bus Terminal,নতুল্লাবাদ বাস টার্মিনাল,,,,,,,,,22.714408,90.348269,coordinates,https://www.openstreetmap.org/way/528310487
+649,bus_terminal,Rupatoli Bus Terminal,রুপাতলী বাস টার্মিনাল,,,,,,,,,22.678446,90.345897,coordinates,https://www.openstreetmap.org/way/529864282
+650,bus_terminal,Truc stand,,,,,,,,,,22.691532,90.371565,coordinates,https://www.openstreetmap.org/node/5733611857
+651,bus_terminal,বাকেরগঞ্জ বাস টার্মিনাল,বাকেরগঞ্জ বাস টার্মিনাল,,,,,Bakerganj,বাকেরগঞ্জ,Rangasree,রঙ্গশ্রী,22.541532,90.332612,coordinates,https://www.openstreetmap.org/way/530740080
+652,ferry_ghat,Babuganj Lanch Ghat,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.822964,90.322170,coordinates,https://www.openstreetmap.org/way/754815231
+653,ferry_ghat,Banaripara Launch Terminal,বানারীপাড়া লঞ্চঘাট,,,,,Banaripara,বানারীপাড়া,,,22.787852,90.155538,coordinates,https://www.openstreetmap.org/node/3385102973
+654,ferry_ghat,Bangla Bazar Boar Terminal,বাংলাবাজার লঞ্চঘাট,,,,,Banaripara,বানারীপাড়া,Baishari,বাইশারী,22.799978,90.148686,coordinates,https://www.openstreetmap.org/node/3397345860
+655,ferry_ghat,Barisal Launch Terminal,বরিশাল লঞ্চঘাট,,,,,,,,,22.699756,90.375358,coordinates,https://www.openstreetmap.org/node/3383694242
+656,ferry_ghat,Barisal Steemer Terminal,বরিশাল ষ্টীমার ঘাট,,,,,,,,,22.698584,90.374922,coordinates,https://www.openstreetmap.org/node/3396465793
+657,ferry_ghat,Charmonai Launch Terminal,চরমোনাই লঞ্চ ঘাট,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charmonai,চরমোনাই,22.726417,90.437112,coordinates,https://www.openstreetmap.org/node/11407340688
+658,ferry_ghat,Gaurango Bazar Boat Terminal,,,,,,Banaripara,বানারীপাড়া,Illuhar,ইলুহার,22.776170,90.106602,coordinates,https://www.openstreetmap.org/node/3382661620
+659,ferry_ghat,Goma Ferry Terminal,গোমা ফেরী ঘাট,,,,,Bakerganj,বাকেরগঞ্জ,Dudhal,দুধল,22.582359,90.414198,coordinates,https://www.openstreetmap.org/node/3813730969
+660,ferry_ghat,Kalaskathi Khea Ghat,,,,,,Bakerganj,বাকেরগঞ্জ,Kalashkathi,কলসকাঠী,22.533843,90.351526,coordinates,https://www.openstreetmap.org/node/5153116037
+661,ferry_ghat,Laharhat Ferry Terminal,লাহারহাট ফেরীঘাঁট,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Tungibaria,টুঙ্গীবাড়িয়া,22.688435,90.489515,coordinates,https://www.openstreetmap.org/node/5960574710
+662,ferry_ghat,Mirganj Ferry Ghat,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.814722,90.345174,coordinates,https://www.openstreetmap.org/way/754815240
+663,ferry_ghat,Mirganj Lanch Ghat,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.815599,90.344308,coordinates,https://www.openstreetmap.org/way/754815238
+664,ferry_ghat,Moluhar Boat Terminal,,,,,,Banaripara,বানারীপাড়া,Illuhar,ইলুহার,22.790404,90.107556,coordinates,https://www.openstreetmap.org/node/3382667415
+665,ferry_ghat,Muladi Boat Terminal,মুলাদি লঞ্চ ঘাট,,,,,Muladi,মুলাদী,,,22.915995,90.416874,coordinates,https://www.openstreetmap.org/node/3392380120
+666,ferry_ghat,Patarhat Boat Terminal,পাতারহাট লঞ্চ ঘাট,,,,,Mehendiganj,মেহেন্দিগঞ্জ,,,22.804286,90.524853,coordinates,https://www.openstreetmap.org/node/3397242840
+667,ferry_ghat,Uzirpur Launch Terminal,,,,,,Ujirpur,উজিরপুর,Gouthia,গুঠিয়া,22.812687,90.241376,coordinates,https://www.openstreetmap.org/node/5130002374
+668,ferry_ghat,ঊদয়কাঠী লঞ্চ ঘাট,ঊদয়কাঠী লঞ্চ ঘাট,,,,,Banaripara,বানারীপাড়া,Udykhati,উদয়কাঠী,22.808634,90.096187,coordinates,https://www.openstreetmap.org/node/3384070641
+669,ferry_ghat,গুয়াবাড়িয়া লঞ্চঘাঁট,গুয়াবাড়িয়া লঞ্চঘাঁট,,,,,Hijla,হিজলা,Memania,মেমানিয়া,22.954232,90.487346,coordinates,https://www.openstreetmap.org/node/3463016858
+670,ferry_ghat,জনতা লঞ্চ ঘাট,জনতা লঞ্চ ঘাট,,,,,Banaripara,বানারীপাড়া,Udykhati,উদয়কাঠী,22.806804,90.104777,coordinates,https://www.openstreetmap.org/node/3384061091
+671,ferry_ghat,"পুরাতন লঞ্চ ঘাট, বাকেরগঞ্জ","পুরাতন লঞ্চ ঘাট, বাকেরগঞ্জ",,,,,Bakerganj,বাকেরগঞ্জ,Bharpasha,ভরপাশা,22.542799,90.338569,coordinates,https://www.openstreetmap.org/node/5153090356
+672,ferry_ghat,বাকেরগঞ্জ সাহেবগঞ্জ ফেরিঘাট,বাকেরগঞ্জ সাহেবগঞ্জ ফেরিঘাট,,,,Bakergonj,Bakerganj,বাকেরগঞ্জ,Bharpasha,ভরপাশা,22.542977,90.343593,coordinates,https://www.openstreetmap.org/node/5153093206
+673,ferry_ghat,বেলতলা ফেরী ঘাঁট,বেলতলা ফেরী ঘাঁট,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charbaria,চরবাড়িয়া,22.720037,90.386736,coordinates,https://www.openstreetmap.org/way/626898469
+674,ferry_ghat,সাহেবগঞ্জ খেয়াঘাট,সাহেবগঞ্জ খেয়াঘাট,,,,,Bakerganj,বাকেরগঞ্জ,Kalashkathi,কলসকাঠী,22.535691,90.348763,coordinates,https://www.openstreetmap.org/node/5153114967
+675,other,Bakerganj Bus Stop,,,,,,Bakerganj,বাকেরগঞ্জ,Rangasree,রঙ্গশ্রী,22.540979,90.333264,coordinates,https://www.openstreetmap.org/node/5026243152
+676,other,Barthi Bazar Bus Stop,,,,,,Gaurnadi,গৌরনদী,Barthi,বার্থী,23.035173,90.209240,coordinates,https://www.openstreetmap.org/node/5117334803
+677,other,Barthi Bus Stop,,,,,,Gaurnadi,গৌরনদী,Barthi,বার্থী,23.037450,90.209809,coordinates,https://www.openstreetmap.org/node/5022525390
+678,other,BRTC Barisal Bus Depot,বিআরটিসি বরিশাল বাস ডিপো,02-043163793,,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+679,other,Illa Bus Stop(ইল্লা লোকাল স্টান্ড),Illa Bus Stop(ইল্লা লোকাল স্টান্ড),,,,,Gaurnadi,গৌরনদী,Khanjapur,খাঞ্জাপুর,23.050166,90.209078,coordinates,https://www.openstreetmap.org/node/5022525389
+680,river_port,Barisal River Port,বরিশাল নদী বন্দর,,,,,,,,,22.700258,90.374906,coordinates,

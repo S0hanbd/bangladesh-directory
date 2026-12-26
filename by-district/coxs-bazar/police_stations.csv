@@ -1,0 +1,15 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+136,thana,Coxs Bazar Sadar Model Thana,কক্সবাজার সদর মডেল থানা,01320108476,,Coxs Bazar Sadar,কক্সবাজার সদর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+137,river_police,Badarkhali River Police Outpost,বদরখালী নৌ ফাঁড়ি,01320167594,থানা: চকরিয়া,Chakaria,চকরিয়া,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+138,thana,Chakaria Thana,চকরিয়া থানা,01320108580,,Chakaria,চকরিয়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+139,thana,Kutubdia Thana,কুতুবদিয়া থানা,01320108658,,Kutubdia,কুতুবদিয়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+140,thana,Ukhia Thana,উখিয়া থানা,01320108528,,Ukhia,উখিয়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+141,river_police,Matarbari River Police Outpost,মাতারবাড়ি নৌ ফাঁড়ি,01320167604,থানা: মহেশখালী,Maheshkhali,মহেশখালী,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+142,thana,Maheshkhali Thana,মহেশখালী থানা,01320108632,,Maheshkhali,মহেশখালী,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+143,thana,Pekua Thana,পেকুয়া থানা,01320108606,,Pekua,পেকুয়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+144,thana,Ramu Thana,রামু থানা,01320108502,,Ramu,রামু,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+145,river_police,Teknaf River Police Outpost,টেকনাফ নৌ ফাঁড়ি,01320167614,থানা: টেকনাফ,Teknaf,টেকনাফ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+146,thana,Teknaf Thana,টেকনাফ থানা,01320108554,,Teknaf,টেকনাফ,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+147,police_office,Cox's Bazar District Police Control Room,,01320109398,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+148,police_outpost,Chiringa Police Out Post,,,,Chakaria,চকরিয়া,Kakhara,কাকারা,21.805680,92.077703,coordinates,https://www.openstreetmap.org/node/4782253941
+149,police_outpost,Gorjonia Police Fari,,,,Ramu,রামু,Kacchapia,কচ্ছপিয়া,21.440688,92.194575,coordinates,https://www.openstreetmap.org/node/11175164201

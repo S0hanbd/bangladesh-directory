@@ -1,0 +1,18 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+97,bus_terminal,Chandpur Bus Terminal,চাঁদপুর বাস টার্মিনাল,,,,Chandpur Sadar,চাঁদপুর সদর,Tarpurchandi,তরপুচন্ডী,23.233404,90.665789,coordinates,https://www.openstreetmap.org/node/11473213075
+98,bus_terminal,Horina Ferry Ghat Bus Station,,,,,Chandpur Sadar,চাঁদপুর সদর,Hanarchar,হানারচর,23.164072,90.645242,coordinates,https://www.openstreetmap.org/node/9702675545
+99,ferry_ghat,Chandpur Launch Terminal,চাঁদপুর লঞ্চ ঘাট,,,,,,,,23.233177,90.648626,source,https://www.openstreetmap.org/node/1561555004
+100,ferry_ghat,Chandpur Old Launch Terminal,চাঁদপুর পুরাতন লঞ্চ ঘাট,,,,Chandpur Sadar,চাঁদপুর সদর,,,23.228608,90.645135,coordinates,https://www.openstreetmap.org/node/1561555002
+101,ferry_ghat,Ekhlaspur Launch Terminal,একলাছপুর লঞ্চ টার্মিনাল,,,,Matlab Uttar,মতলব উত্তর,Eklaspur,এখলাছপুর,23.376140,90.604826,coordinates,https://www.openstreetmap.org/node/11187730317
+102,ferry_ghat,Haimchar Launch Terminal,,,https://vymaps.com/BD/Haimchar-Launch-Terminal-319369/,,Haimchar,হাইমচর,Algidurgapur (South),আলগী দুর্গাপুর (দক্ষিণ),23.071084,90.651835,coordinates,https://www.openstreetmap.org/node/8580709063
+103,ferry_ghat,Horina Ferry Ghat,হরিণা ফেরি ঘাট,,,"Horina, Chandpur, 3600",Chandpur Sadar,চাঁদপুর সদর,Hanarchar,হানারচর,23.164195,90.642355,coordinates,https://www.openstreetmap.org/node/2446837536
+104,ferry_ghat,Icholi,ইচলী,,,,Chandpur Sadar,চাঁদপুর সদর,Balia,বালিয়া,23.209850,90.674401,coordinates,https://www.openstreetmap.org/node/8917429818
+105,ferry_ghat,Mohonpur Launch Ghat,মোহনপুর লঞ্চঘাট,,,,Matlab Uttar,মতলব উত্তর,Mohanpur,মোহনপুর,23.395156,90.597557,coordinates,https://www.openstreetmap.org/node/11187908425
+106,railway_station,Chandpur,চাঁদপুর,63255,,Chandpur,Chandpur Sadar,চাঁদপুর সদর,,,23.230920,90.643051,coordinates,
+107,railway_station,Chandpur Court,চাঁদপুর কোর্ট,,,"Kali Bari Road, Chandpur",Chandpur Sadar,চাঁদপুর সদর,,,23.225521,90.655019,coordinates,https://www.openstreetmap.org/node/2389086138
+108,railway_station,Hajiganj,হাজীগঞ্জ,,,,Hajiganj,হাজীগঞ্জ,,,23.258181,90.848230,coordinates,https://www.openstreetmap.org/node/2571375836
+109,railway_station,Madhu Road,মধুরোড স্টেশন,,,,Chandpur Sadar,চাঁদপুর সদর,Rampur,রামপুর,23.244352,90.756259,coordinates,https://www.openstreetmap.org/node/7752573779
+110,railway_station,Maishadi,মৈশাদী,,,,Chandpur Sadar,চাঁদপুর সদর,Maishadi,মৈশাদী,23.234854,90.697702,coordinates,https://www.openstreetmap.org/node/10777946497
+111,railway_station,Meher,মেহের,,,,Shahrasti,শাহরাস্তি,,,23.245199,90.943317,coordinates,https://www.openstreetmap.org/node/2571324804
+112,railway_station,Shahatoli,শাহতলী,,,Chandpur,Chandpur Sadar,চাঁদপুর সদর,Baghadi,বাগাদী,23.240624,90.724888,coordinates,https://www.openstreetmap.org/node/10778012875
+113,river_port,Chandpur River Port,চাঁদপুর নদী বন্দর,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

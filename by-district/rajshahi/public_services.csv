@@ -1,0 +1,141 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+2002,digital_centre,Borgachi Union Digital Centre,বড়্গাছি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Paba,পবা,Borgachi,বড়্গাছি,,,source,https://borgachiup.rajshahi.gov.bd/
+2003,digital_centre,Damkura Union Digital Centre,দামকুড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Paba,পবা,Damkura,দামকুড়া,,,source,https://damkuraup.rajshahi.gov.bd/
+2004,digital_centre,Darsanpara Union Digital Centre,দর্শনপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Paba,পবা,Darsanpara,দর্শনপাড়া,,,source,https://darsanparaup.rajshahi.gov.bd/
+2005,digital_centre,Harian Union Digital Centre,হরিয়ান ইউনিয়ন ডিজিটাল সেন্টার,,,,,Paba,পবা,Harian,হরিয়ান,,,source,https://harianup.rajshahi.gov.bd/
+2006,digital_centre,Horipur Union Digital Centre,হরিপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Paba,পবা,Horipur,হরিপুর,,,source,https://horipurup.rajshahi.gov.bd/
+2007,digital_centre,Horogram Union Digital Centre,হড়গ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Paba,পবা,Horogram,হড়গ্রাম,,,source,https://horogramup.rajshahi.gov.bd/
+2008,digital_centre,Hujuripara Union Digital Centre,হুজুরী পাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Paba,পবা,Hujuripara,হুজুরী পাড়া,,,source,https://hujuriparaup.rajshahi.gov.bd/
+2009,digital_centre,Parila Union Digital Centre,পারিলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Paba,পবা,Parila,পারিলা,,,source,https://parilaup.rajshahi.gov.bd/
+2010,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.paba.rajshahi.gov.bd/,,Paba,পবা,,,,,source,https://post.paba.rajshahi.gov.bd/
+2011,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.paba.rajshahi.gov.bd/,,Paba,পবা,,,,,source,https://dphe.paba.rajshahi.gov.bd/
+2012,digital_centre,Deluabari Union Digital Centre,দেলুয়াবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Durgapur,দুর্গাপুর,Deluabari,দেলুয়াবাড়ী,,,source,https://deluabariup.rajshahi.gov.bd/
+2013,digital_centre,Jhaluka Union Digital Centre,ঝালুকা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Durgapur,দুর্গাপুর,Jhaluka,ঝালুকা,,,source,https://jhalukaup.rajshahi.gov.bd/
+2014,digital_centre,Joynogor Union Digital Centre,জয়নগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Durgapur,দুর্গাপুর,Joynogor,জয়নগর,,,source,https://joynogorup.rajshahi.gov.bd/
+2015,digital_centre,Kismatgankoir Union Digital Centre,কিসমতগণকৈড় ইউনিয়ন ডিজিটাল সেন্টার,,,,,Durgapur,দুর্গাপুর,Kismatgankoir,কিসমতগণকৈড়,,,source,https://kismatgankoirup.rajshahi.gov.bd/
+2016,digital_centre,Maria Union Digital Centre,মাড়িয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Durgapur,দুর্গাপুর,Maria,মাড়িয়া,,,source,https://mariaup.rajshahi.gov.bd/
+2017,digital_centre,Pananagar Union Digital Centre,পানানগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Durgapur,দুর্গাপুর,Pananagar,পানানগর,,,source,https://pananagarup.rajshahi.gov.bd/
+2018,electricity_office,"রাজশাহী পল্লী বিদ্যুৎ সমিতি, দূর্গাপুর জোনাল অফিস","রাজশাহী পল্লী বিদ্যুৎ সমিতি, দূর্গাপুর জোনাল অফিস","0722456115, 01769400249",,https://pbs.durgapur.rajshahi.gov.bd/,,Durgapur,দুর্গাপুর,,,,,source,https://pbs.durgapur.rajshahi.gov.bd/pages/static-pages/697f6de135ce18e1c06b252a
+2019,post_office,Durgapur,,,,,,Durgapur,দুর্গাপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2020,post_office,Khodmohanpur,,,,,,Durgapur,দুর্গাপুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2021,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,abdurrahman25081@gmail.com,https://post.durgapur.rajshahi.gov.bd/,,Durgapur,দুর্গাপুর,,,,,source,https://post.durgapur.rajshahi.gov.bd/pages/static-pages/697f93b635ce18e1c06be4e1
+2022,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,saifulislam.dphe.durgapur@gmail.com,https://dphe.durgapur.rajshahi.gov.bd/,,Durgapur,দুর্গাপুর,,,,,source,https://dphe.durgapur.rajshahi.gov.bd/pages/static-pages/697f9a0535ce18e1c06c26a4
+2023,digital_centre,Baksimoil Union Digital Centre,বাকশিমইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohanpur,মোহনপুর,Baksimoil,বাকশিমইল,,,source,https://baksimoilup.rajshahi.gov.bd/
+2024,digital_centre,Dhuroil Union Digital Centre,ধুরইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohanpur,মোহনপুর,Dhuroil,ধুরইল,,,source,https://dhuroilup.rajshahi.gov.bd/
+2025,digital_centre,Ghasigram Union Digital Centre,ঘষিগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohanpur,মোহনপুর,Ghasigram,ঘষিগ্রাম,,,source,https://ghasigramup.rajshahi.gov.bd/
+2026,digital_centre,Jahanabad Union Digital Centre,জাহানাবাদ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohanpur,মোহনপুর,Jahanabad,জাহানাবাদ,,,source,https://jahanabadup.rajshahi.gov.bd/
+2027,digital_centre,Mougachi Union Digital Centre,মৌগাছি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohanpur,মোহনপুর,Mougachi,মৌগাছি,,,source,https://mougachiup.rajshahi.gov.bd/
+2028,digital_centre,Raighati Union Digital Centre,রায়ঘাটি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mohanpur,মোহনপুর,Raighati,রায়ঘাটি,,,source,https://raighatiup.rajshahi.gov.bd/
+2029,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.mohonpur.rajshahi.gov.bd/,,Mohanpur,মোহনপুর,,,,,source,https://pbs.mohonpur.rajshahi.gov.bd/
+2030,post_office,উপজেলা পোষ্ট অফিস,উপজেলা পোষ্ট অফিস,,,https://post.mohonpur.rajshahi.gov.bd/,,Mohanpur,মোহনপুর,,,,,source,https://post.mohonpur.rajshahi.gov.bd/
+2031,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, মোহনপুর, রাজশাহী","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, মোহনপুর, রাজশাহী",,,https://dphe.mohonpur.rajshahi.gov.bd/,,Mohanpur,মোহনপুর,,,,,source,https://dphe.mohonpur.rajshahi.gov.bd/
+2032,digital_centre,Charghat Union Digital Centre,চারঘাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charghat,চারঘাট,Charghat,চারঘাট,,,source,https://charghatup.rajshahi.gov.bd/
+2033,digital_centre,Sardah Union Digital Centre,সরদহ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charghat,চারঘাট,Sardah,সরদহ,,,source,https://sardahup.rajshahi.gov.bd/
+2034,digital_centre,Solua Union Digital Centre,শলুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charghat,চারঘাট,Solua,শলুয়া,,,source,https://soluaup.rajshahi.gov.bd/
+2035,digital_centre,Vialuxmipur Union Digital Centre,ভায়ালক্ষ্মীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charghat,চারঘাট,Vialuxmipur,ভায়ালক্ষ্মীপুর,,,source,https://vialuxmipurup.rajshahi.gov.bd/
+2036,digital_centre,Yousufpur Union Digital Centre,ইউসুফপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charghat,চারঘাট,Yousufpur,ইউসুফপুর,,,source,https://yousufpurup.rajshahi.gov.bd/
+2037,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.charghat.rajshahi.gov.bd/,,Charghat,চারঘাট,,,,,source,https://pbs.charghat.rajshahi.gov.bd/
+2038,post_office,Charghat,,,,,,Charghat,চারঘাট,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2039,post_office,Sarda,,,,,,Charghat,চারঘাট,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2040,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.charghat.rajshahi.gov.bd/,,Charghat,চারঘাট,,,,,source,https://post.charghat.rajshahi.gov.bd/
+2041,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.charghat.rajshahi.gov.bd/,,Charghat,চারঘাট,,,,,source,https://dphe.charghat.rajshahi.gov.bd/
+2042,digital_centre,Baneswar Union Digital Centre,বানেশ্বর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,,,source,https://baneswarup.rajshahi.gov.bd/
+2043,digital_centre,Belpukuria Union Digital Centre,বেলপুকুরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Puthia,পুঠিয়া,Belpukuria,বেলপুকুরিয়া,,,source,https://belpukuriaup.rajshahi.gov.bd/
+2044,digital_centre,Jewpara Union Digital Centre,জিউপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Puthia,পুঠিয়া,Jewpara,জিউপাড়া,,,source,https://jewparaup.rajshahi.gov.bd/
+2045,digital_centre,Puthia Union Digital Centre,পুঠিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Puthia,পুঠিয়া,Puthia,পুঠিয়া,,,source,https://puthiaup.rajshahi.gov.bd/
+2046,digital_centre,Shilmaria Union Digital Centre,শিলমাড়িয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Puthia,পুঠিয়া,Shilmaria,শিলমাড়িয়া,,,source,https://shilmariaup.rajshahi.gov.bd/
+2047,digital_centre,Valukgachi Union Digital Centre,ভালুক গাছি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Puthia,পুঠিয়া,Valukgachi,ভালুক গাছি,,,source,https://valukgachiup.rajshahi.gov.bd/
+2048,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.puthia.rajshahi.gov.bd/,,Puthia,পুঠিয়া,,,,,source,https://pbs.puthia.rajshahi.gov.bd/
+2049,post_office,Putia,,,,,,Puthia,পুঠিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2050,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.puthia.rajshahi.gov.bd/,,Puthia,পুঠিয়া,,,,,source,https://post.puthia.rajshahi.gov.bd/
+2051,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.puthia.rajshahi.gov.bd/,,Puthia,পুঠিয়া,,,,,source,https://dphe.puthia.rajshahi.gov.bd/
+2052,digital_centre,Arani Union Digital Centre,আড়ানী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagha,বাঘা,Arani,আড়ানী,,,source,https://araniup.rajshahi.gov.bd/
+2053,digital_centre,Bajubagha Union Digital Centre,বাজুবাঘা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagha,বাঘা,Bajubagha,বাজুবাঘা,,,source,https://bajubaghaup.rajshahi.gov.bd/
+2054,digital_centre,Bausa Union Digital Centre,বাউসা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagha,বাঘা,Bausa,বাউসা,,,source,https://bausaup.rajshahi.gov.bd/
+2055,digital_centre,Gorgori Union Digital Centre,গড়গড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagha,বাঘা,Gorgori,গড়গড়ি,,,source,https://gorgoriup.rajshahi.gov.bd/
+2056,digital_centre,Monigram Union Digital Centre,মনিগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagha,বাঘা,Monigram,মনিগ্রাম,,,source,https://monigramup.rajshahi.gov.bd/
+2057,digital_centre,Pakuria Union Digital Centre,পাকুড়িয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagha,বাঘা,Pakuria,পাকুড়িয়া,,,source,https://pakuriaup.rajshahi.gov.bd/
+2058,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,+880723356083,,https://pbs.bagha.rajshahi.gov.bd/,,Bagha,বাঘা,,,,,source,https://pbs.bagha.rajshahi.gov.bd/pages/static-pages/697fbb0535ce18e1c06cb810
+2059,post_office,Arani,,,,,,Bagha,বাঘা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2060,post_office,Bagha Post Office,,,,,,Bagha,বাঘা,,,24.194988,88.839580,coordinates,https://www.openstreetmap.org/way/531629628
+2061,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.bagha.rajshahi.gov.bd/,,Bagha,বাঘা,,,,,source,https://post.bagha.rajshahi.gov.bd/
+2062,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,ae.raj.bag@dphe.gov.bd,https://dphe.bagha.rajshahi.gov.bd/,,Bagha,বাঘা,,,,,source,https://dphe.bagha.rajshahi.gov.bd/pages/static-pages/697fe55535ce18e1c06da239
+2063,digital_centre,Asariadaha Union Digital Centre,আষাড়িয়াদহ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,,,source,https://asariadahaup.rajshahi.gov.bd/
+2064,digital_centre,Basudebpur Union Digital Centre,বাসুদেবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,,,source,https://basudebpurup.rajshahi.gov.bd/
+2065,digital_centre,Dewpara Union Digital Centre,দেওপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,,,source,https://dewparaup.rajshahi.gov.bd/
+2066,digital_centre,Godagari Union Digital Centre,গোদাগাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Godagari,গোদাগাড়ী,Godagari,গোদাগাড়ী,,,source,https://godagariup.rajshahi.gov.bd/
+2067,digital_centre,Gogram Union Digital Centre,গোগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Godagari,গোদাগাড়ী,Gogram,গোগ্রাম,,,source,https://gogramup.rajshahi.gov.bd/
+2068,digital_centre,Matikata Union Digital Centre,মাটিকাটা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Godagari,গোদাগাড়ী,Matikata,মাটিকাটা,,,source,https://matikataup.rajshahi.gov.bd/
+2069,digital_centre,Mohonpur Union Digital Centre,মোহনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Godagari,গোদাগাড়ী,Mohonpur,মোহনপুর,,,source,https://mohonpurup.rajshahi.gov.bd/
+2070,digital_centre,Pakri Union Digital Centre,পাকড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Godagari,গোদাগাড়ী,Pakri,পাকড়ী,,,source,https://pakriup.rajshahi.gov.bd/
+2071,digital_centre,Risikul Union Digital Centre,রিশিকুল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Godagari,গোদাগাড়ী,Risikul,রিশিকুল,,,source,https://risikulup.rajshahi.gov.bd/
+2072,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,+88 01769 401771,,https://pbs.godagari.rajshahi.gov.bd/,,Godagari,গোদাগাড়ী,,,,,source,https://pbs.godagari.rajshahi.gov.bd/pages/static-pages/697f79df35ce18e1c06b636c
+2073,post_office,Godagari,,,,,,Godagari,গোদাগাড়ী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2074,post_office,Premtoli,,,,,,Godagari,গোদাগাড়ী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2075,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.godagari.rajshahi.gov.bd/,,Godagari,গোদাগাড়ী,,,,,source,https://post.godagari.rajshahi.gov.bd/
+2076,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.godagari.rajshahi.gov.bd/,,Godagari,গোদাগাড়ী,,,,,source,https://dphe.godagari.rajshahi.gov.bd/
+2077,digital_centre,Badhair Union Digital Centre,বাধাইড় ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tanore,তানোর,Badhair,বাধাইড়,,,source,https://badhairup.rajshahi.gov.bd/
+2078,digital_centre,Chanduria Union Digital Centre,চান্দুড়িয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tanore,তানোর,Chanduria,চান্দুড়িয়া,,,source,https://chanduriaup.rajshahi.gov.bd/
+2079,digital_centre,Kalma Union Digital Centre,কলমা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tanore,তানোর,Kalma,কলমা,,,source,https://kalmaup.rajshahi.gov.bd/
+2080,digital_centre,Kamargaon Union Digital Centre,কামারগাঁ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tanore,তানোর,Kamargaon,কামারগাঁ,,,source,https://kamargaonup.rajshahi.gov.bd/
+2081,digital_centre,Panchandar Union Digital Centre,পাঁচন্দর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tanore,তানোর,Panchandar,পাঁচন্দর,,,source,https://panchandarup.rajshahi.gov.bd/
+2082,digital_centre,Talondo Union Digital Centre,তালন্দ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tanore,তানোর,Talondo,তালন্দ,,,source,https://talondoup.rajshahi.gov.bd/
+2083,post_office,Tanor,,,,,,Tanore,তানোর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2084,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.tanore.rajshahi.gov.bd/,,Tanore,তানোর,,,,,source,https://post.tanore.rajshahi.gov.bd/
+2085,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.tanore.rajshahi.gov.bd/,,Tanore,তানোর,,,,,source,https://dphe.tanore.rajshahi.gov.bd/
+2086,digital_centre,Auchpara Union Digital Centre,আউচপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Auchpara,আউচপাড়া,,,source,https://auchparaup.rajshahi.gov.bd/
+2087,digital_centre,Basupara Union Digital Centre,বাসুপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Basupara,বাসুপাড়া,,,source,https://basuparaup.rajshahi.gov.bd/
+2088,digital_centre,Borobihanoli Union Digital Centre,বড়বিহানলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Borobihanoli,বড়বিহানলী,,,source,https://borobihanoliup.rajshahi.gov.bd/
+2089,digital_centre,Ganipur Union Digital Centre,গণিপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Ganipur,গণিপুর,,,source,https://ganipurup.rajshahi.gov.bd/
+2090,digital_centre,Gobindopara Union Digital Centre,গোবিন্দপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Gobindopara,গোবিন্দপাড়া,,,source,https://gobindoparaup.rajshahi.gov.bd/
+2091,digital_centre,Gualkandi Union Digital Centre,গোয়ালকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Gualkandi,গোয়ালকান্দি,,,source,https://gualkandiup.rajshahi.gov.bd/
+2092,digital_centre,Hamirkutsa Union Digital Centre,হামিরকুৎসা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Hamirkutsa,হামিরকুৎসা,,,source,https://hamirkutsaup.rajshahi.gov.bd/
+2093,digital_centre,Jogipara Union Digital Centre,যোগিপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Jogipara,যোগিপাড়া,,,source,https://jogiparaup.rajshahi.gov.bd/
+2094,digital_centre,Kacharikoalipara Union Digital Centre,কাচাড়ী কোয়লিপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Kacharikoalipara,কাচাড়ী কোয়লিপাড়া,,,source,https://kacharikoaliparaup.rajshahi.gov.bd/
+2095,digital_centre,Mariaup Union Digital Centre,মাড়িয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Mariaup,মাড়িয়া,,,source,https://mariaup10.rajshahi.gov.bd/
+2096,digital_centre,Nordas Union Digital Centre,নরদাস ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Nordas,নরদাস,,,source,https://nordasup.rajshahi.gov.bd/
+2097,digital_centre,Sonadanga Union Digital Centre,সোনাডাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Sonadanga,সোনাডাঙ্গা,,,source,https://sonadangaup.rajshahi.gov.bd/
+2098,digital_centre,Sreepur Union Digital Centre,শ্রীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Sreepur,শ্রীপুর,,,source,https://sreepurup.rajshahi.gov.bd/
+2099,digital_centre,Suvodanga Union Digital Centre,শুভডাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bagmara,বাগমারা,Suvodanga,শুভডাঙ্গা,,,source,https://suvodangaup.rajshahi.gov.bd/
+2100,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.bagmara.rajshahi.gov.bd/,,Bagmara,বাগমারা,,,,,source,https://pbs.bagmara.rajshahi.gov.bd/
+2101,post_office,Bhabaniganj,,,,,,Bagmara,বাগমারা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2102,post_office,Taharpur,,,,,,Bagmara,বাগমারা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2103,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.bagmara.rajshahi.gov.bd/,,Bagmara,বাগমারা,,,,,source,https://post.bagmara.rajshahi.gov.bd/
+2104,water_office,সহকারী প্রকৌশলী(জনস্বাস্থ্য),সহকারী প্রকৌশলী(জনস্বাস্থ্য),,,https://dphe.bagmara.rajshahi.gov.bd/,,Bagmara,বাগমারা,,,,,source,https://dphe.bagmara.rajshahi.gov.bd/
+2105,digital_centre,Upazila Parishad Digital Center,,,,,,Godagari,গোদাগাড়ী,,,24.468769,88.322470,coordinates,https://www.openstreetmap.org/way/1137974991
+2108,electricity_office,Rajshahi PBS,রাজশাহী পল্লী বিদ্যুৎ সমিতি,88-0247-800120,rajpbshq@gmail.com,https://pbs.rajshahi.gov.bd/,,,,,,,,source,https://pbs.rajshahi.gov.bd/pages/static-pages/697fb2fb35ce18e1c06c9540
+2109,electricity_office,"নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি - বিক্রয় ও বিতরণ বিভাগ ১, নেসকো, রাজশাহী","নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি - বিক্রয় ও বিতরণ বিভাগ ১, নেসকো, রাজশাহী",01324-278301,,https://nesco.gov.bd/,,,,,,,,source,https://nesco.gov.bd/pages/static-pages/6922dc86933eb65569e10d1e
+2110,electricity_office,"নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি - বিক্রয় ও বিতরণ বিভাগ ৪, নেসকো, রাজশাহী","নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি - বিক্রয় ও বিতরণ বিভাগ ৪, নেসকো, রাজশাহী",01321-124515,,https://nesco.gov.bd/,,,,,,,,source,https://nesco.gov.bd/pages/static-pages/6922dc86933eb65569e10d1e
+2111,electricity_office,"পল্লী বিদ্যুতায়ন বোর্ড, রাজশাহী","পল্লী বিদ্যুতায়ন বোর্ড, রাজশাহী",,,https://reb.rajshahi.gov.bd/,,,,,,,,source,https://reb.rajshahi.gov.bd/
+2112,electricity_office,বিদ্যুৎ উন্নয়ন বোর্ড,বিদ্যুৎ উন্নয়ন বোর্ড,,,https://pdb.rajshahi.gov.bd/,,,,,,,,source,https://pdb.rajshahi.gov.bd/
+2113,electricity_office,বিদ্যুৎ উন্নয়ন বোর্ড বিক্রয় ও বিতরণ বিভাগ-১,বিদ্যুৎ উন্নয়ন বোর্ড বিক্রয় ও বিতরণ বিভাগ-১,,,https://pdb1.rajshahi.gov.bd/,,,,,,,,source,https://pdb1.rajshahi.gov.bd/
+2114,electricity_office,বিদ্যুৎ উন্নয়ন বোর্ড বিক্রয় ও বিতরণ বিভাগ-২,বিদ্যুৎ উন্নয়ন বোর্ড বিক্রয় ও বিতরণ বিভাগ-২,,,https://pdb2.rajshahi.gov.bd/,,,,,,,,source,https://pdb2.rajshahi.gov.bd/
+2115,electricity_office,বিদ্যুৎ উন্নয়ন বোর্ড বিক্রয় ও বিতরণ বিভাগ-৩,বিদ্যুৎ উন্নয়ন বোর্ড বিক্রয় ও বিতরণ বিভাগ-৩,0721-860370,,https://pdb3.rajshahi.gov.bd/,,,,,,,,source,https://pdb3.rajshahi.gov.bd/pages/static-pages/697f6dd635ce18e1c06b1db0
+2116,electricity_office,বিদ্যুৎ উন্নয়ন বোর্ড বিক্রয় ও বিতরণ বিভাগ-৪,বিদ্যুৎ উন্নয়ন বোর্ড বিক্রয় ও বিতরণ বিভাগ-৪,,,https://pdb4.rajshahi.gov.bd/,,,,,,,,source,https://pdb4.rajshahi.gov.bd/
+2117,gas_office,পশ্চিমাঞ্চল গ্যাস কোম্পানী লিমিটেড (পিজিসিএল) - রাজশাহী আঞ্চলিক কার্যালয়,পশ্চিমাঞ্চল গ্যাস কোম্পানী লিমিটেড (পিজিসিএল) - রাজশাহী আঞ্চলিক কার্যালয়,"02588820165, 02588820166, 02588820164",rajshahi.sales@pgcl.gov.bd,https://pgcl.gov.bd/,"এয়ারপোর্ট রোড, নওদা পাড়া, রাজশাহী",,,,,,,source,https://pgcl.gov.bd/pages/static-pages/6922dc62933eb65569e100b7
+2118,post_office,Basudebpur Post Office বাসুদেবপুর পোস্ট অফিস,Basudebpur Post Office বাসুদেবপুর পোস্ট অফিস,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.526742,88.314176,coordinates,https://www.openstreetmap.org/node/5132927235
+2119,post_office,Binodpur Bazar,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2120,post_office,Cadet college post office,,,,,,Charghat,চারঘাট,,,24.311096,88.716852,coordinates,https://www.openstreetmap.org/node/5160220721
+2124,post_office,"Ghoramara Post Office, Rajshahi",,,,,"26, Sagarpara to Resompotti, Rajshahi",,,,,24.366231,88.604919,coordinates,https://www.openstreetmap.org/node/1966622553
+2125,post_office,Ghuramara,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2126,post_office,Godagari Prime Post Office,,,,,Rajshahi,Godagari,গোদাগাড়ী,,,24.466499,88.319217,coordinates,https://www.openstreetmap.org/node/8171710890
+2128,post_office,Kazla,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2129,post_office,Lalitganj,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2132,post_office,Postal Complex TSO,,,,,Rajshahi,,,,,24.398647,88.606929,coordinates,https://www.openstreetmap.org/node/5129995964
+2133,post_office,Railway Post Office রেলওয়ে পোস্ট অফিস,Railway Post Office রেলওয়ে পোস্ট অফিস,,,,Rajshahi,,,,,24.375752,88.605690,coordinates,https://www.openstreetmap.org/node/5130081344
+2134,post_office,Rajshahi Canttonment,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2135,post_office,Rajshahi Court,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2136,post_office,Rajshahi Sadar,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2137,post_office,Rajshahi Sugar Mills,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2138,post_office,Rajshahi University,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2140,post_office,RUET Post Office (Distribution),রুয়েট ডাকঘর,,,,"RUET Main Road, Rajshahi",,,,,24.363784,88.629115,coordinates,https://www.openstreetmap.org/node/1986849387
+2142,post_office,Sapura,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2145,post_office,Shyampur,,,,,,,,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2152,post_office,"ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, রাজশাহী বিভাগ, রাজশাহী","ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, রাজশাহী বিভাগ, রাজশাহী",0721-775732,dpmgraj@gmail.com,https://post.rajshahi.gov.bd/,,,,,,,,source,https://post.rajshahi.gov.bd/pages/static-pages/697fc20f35ce18e1c06cfb9a
+2154,post_office,রাজশাহী জিপিও,রাজশাহী জিপিও,"0721-811382, 0721-775684 7",,,,,,,,,,source,https://bdpost.gov.bd/pages/static-pages/6922dc9d933eb65569e114be
+2156,telecom_office,"বিটিসিএল, রাজশাহী","বিটিসিএল, রাজশাহী",,,https://btcl.rajshahi.gov.bd/,,,,,,,,source,https://btcl.rajshahi.gov.bd/
+2157,telecom_office,"বিটিসিএল, রাজশাহী - উপ-মহাব্যবস্থাপক (টেলিকম) অফিস","বিটিসিএল, রাজশাহী - উপ-মহাব্যবস্থাপক (টেলিকম) অফিস",,,https://btcl.rajshahi.gov.bd/,"টেলিফোন এক্সচেঞ্জ ভবন, মালোপাড়া, রাজশাহী-৬১০০। টেলিফোন : ০২-৫৮৮৮০০০১১ ই-মেইল : detraj.btcl@gmail.com",,,,,,,source,https://btcl.rajshahi.gov.bd/pages/static-pages/697ff44435ce18e1c06dd9c3
+2158,telecom_office,"বিটিসিএল, রাজশাহী - ব্যবস্থাপক (রাজস্ব) অফিস","বিটিসিএল, রাজশাহী - ব্যবস্থাপক (রাজস্ব) অফিস",,,https://btcl.rajshahi.gov.bd/,"অলোকার মোড়, রাজশাহী-৬১০০। টেলিফোন : ০২-৫৮৮৮৫০৩৯৩ ই-মেইল : brahman2013@gmail.com",,,,,,,source,https://btcl.rajshahi.gov.bd/pages/static-pages/697ff44435ce18e1c06dd9c3
+2159,telecom_office,"বিটিসিএল, রাজশাহী - মূখ্য-মহাব্যবস্থাপক, টেলিযোগাযোগ অঞ্চল (উত্তরাঞ্চল) অফিস","বিটিসিএল, রাজশাহী - মূখ্য-মহাব্যবস্থাপক, টেলিযোগাযোগ অঞ্চল (উত্তরাঞ্চল) অফিস",,,https://btcl.rajshahi.gov.bd/,"শালবাগান (বিজিবি-র উত্তর পার্শ্বে), রাজশাহী-৬২০৩। টেলিফোন : ০২-৫৮৮৮৬২০০০ ই-মেইল : cgm.northern@btcl.gov.bd gmrajtr.btcl@gmail.com",,,,,,,source,https://btcl.rajshahi.gov.bd/pages/static-pages/697ff44435ce18e1c06dd9c3
+2160,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, রাজশাহী","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, রাজশাহী",,,https://dphe.rajshahi.gov.bd/,,,,,,,,source,https://dphe.rajshahi.gov.bd/
+2161,water_office,রাজশাহী ওয়াসা,রাজশাহী ওয়াসা,"02588863878, 02588863142",,https://rajshahiwasa.portal.gov.bd/,,,,,,,,source,https://rajshahiwasa.portal.gov.bd/pages/static-pages/6922dead933eb65569e1c8be

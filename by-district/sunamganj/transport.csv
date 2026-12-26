@@ -1,0 +1,14 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+776,bus_terminal,Koitok Point,,Chhatak,ছাতক,Jauwabazar,জাউয়া বাজার,24.928825,91.563585,coordinates,https://www.openstreetmap.org/node/5217838116
+777,ferry_ghat,Daudpur bazar noukaghat,,Shalla,শাল্লা,Atgaon,আটগাঁও,24.744841,91.228526,coordinates,https://www.openstreetmap.org/node/6125013876
+778,ferry_ghat,Ferry Ghat,,Dharmapasha,ধর্মপাশা,Joyasree,জয়শ্রী,24.958001,91.086214,coordinates,https://www.openstreetmap.org/node/5224281085
+779,ferry_ghat,Jamalganj Ferry Ghat জামালগঞ্জ ফেরিঘাটে,Jamalganj Ferry Ghat জামালগঞ্জ ফেরিঘাটে,Jamalganj,জামালগঞ্জ,Jamalganj Sadar,জামালগঞ্জ সদর,25.003006,91.236184,coordinates,https://www.openstreetmap.org/node/5224365861
+780,ferry_ghat,Pangaon ferry ghat,,Derai,দিরাই,Bhatipara,ভাটিপাড়া,24.868707,91.331669,coordinates,https://www.openstreetmap.org/node/6125482290
+781,ferry_ghat,Shamarchar Bazer ferry Ghat,,Shalla,শাল্লা,Atgaon,আটগাঁও,24.740137,91.234690,coordinates,https://www.openstreetmap.org/node/6123345334
+782,other,Bhukar Bhanga Point Bus Stop,,Chhatak,ছাতক,Khurma North,খুরমা উত্তর,24.942317,91.616386,coordinates,https://www.openstreetmap.org/node/5217823700
+783,other,Borokapon Bus Stop,,Shantiganj,শান্তিগঞ্জ,Purba Pagla,পূর্ব পাগলা,24.926257,91.506843,coordinates,https://www.openstreetmap.org/node/5219160654
+784,other,Chechan Bus Stop,,Chhatak,ছাতক,Khurma South,খুরমা দক্ষিণ,24.942877,91.587075,coordinates,https://www.openstreetmap.org/node/5217834068
+785,other,Dabor Bus Stop,,Shantiganj,শান্তিগঞ্জ,Paschim Pagla,পশ্চিম পাগলা,24.923432,91.462551,coordinates,https://www.openstreetmap.org/node/5219163342
+787,railway_station,Chhatak Bazar,ছাতক বাজার,Chhatak,ছাতক,,,25.028717,91.656596,coordinates,https://www.openstreetmap.org/node/1472175215
+788,river_port,Sunamganj River Port,সুনামগঞ্জ নদী বন্দর,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+789,river_port,Tekerghat River Port,টেকেরঘাট নদী বন্দর,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

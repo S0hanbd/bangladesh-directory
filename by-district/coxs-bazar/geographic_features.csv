@@ -1,0 +1,68 @@
+﻿source_id,category,name,bn_name,phone,email,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+551,beach,Saint Martin North Beach,সেন্ট মার্টিন উত্তর সৈকত,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.633688,92.322502,coordinates,https://www.openstreetmap.org/way/160442591
+552,beach,Saint Martin West Beach,সেন্ট মার্টিন পশ্চিম সৈকত,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.625475,92.319269,coordinates,https://www.openstreetmap.org/way/160610925
+553,beach,Sea Pearl Beach,,,,,Ukhia,উখিয়া,Jaliapalong,জালিয়াপালং,21.215590,92.047497,coordinates,https://www.openstreetmap.org/way/1110556838
+554,beach,Shilbonia Beach,শিলবনিয়া সমুদ্র সৈকত,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.604846,92.326665,coordinates,https://www.openstreetmap.org/node/3959538357
+555,beach,Sugondha Sea Beach,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Khurushkhul,খুরুশকুল,21.450545,91.954771,coordinates,https://www.openstreetmap.org/way/530995167
+556,bridge,সুইচ গেইট,সুইচ গেইট,,,"চাইন্দা, কক্সবাজার",Ramu,রামু,Dakkhin Mithachhari,দক্ষিণ মিঠাছড়ি,21.404689,92.033845,coordinates,https://www.openstreetmap.org/way/529155019
+557,dam,Dongakata,,,,,Teknaf,টেকনাফ,Whykong,হোয়াইক্যং,21.116594,92.169318,coordinates,https://www.openstreetmap.org/way/750994365
+558,dam,গুইয়ার ছড়া বাঁধ,গুইয়ার ছড়া বাঁধ,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.689438,92.086803,coordinates,https://www.openstreetmap.org/node/5604061221
+559,dam,গুইয়ার ছড়া বাঁধ,গুইয়ার ছড়া বাঁধ,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.689026,92.088851,coordinates,https://www.openstreetmap.org/node/5604071607
+560,forest,Aghor Bagan,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.686305,92.083250,coordinates,https://www.openstreetmap.org/node/5604239906
+561,forest,Aghor Bagan,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.684638,92.083205,coordinates,https://www.openstreetmap.org/node/5604242517
+562,forest,Aghor Bagan,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.685011,92.083797,coordinates,https://www.openstreetmap.org/node/5604243063
+563,forest,Inani National Park,ইনানি জাতীয় উদ্যান,,,,Ukhia,উখিয়া,Palongkhali,পালংখালী,21.194888,92.087129,coordinates,https://www.openstreetmap.org/way/1012210595
+564,forest,Jam garden,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.696678,92.085389,coordinates,https://www.openstreetmap.org/node/5603850550
+565,forest,Medicinal Plantation,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.695403,92.081730,coordinates,https://www.openstreetmap.org/node/5603685275
+566,forest,Teknaf Wildlife Sanctuary,টেকনাফ বন্যপ্রাণী অভয়ারণ্য,,,,Teknaf,টেকনাফ,Teknaf Sadar,টেকনাফ সদর,20.991255,92.221968,coordinates,https://www.openstreetmap.org/way/1012210598
+567,forest,বেত বাগান,বেত বাগান,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.685737,92.080331,coordinates,https://www.openstreetmap.org/node/5604244348
+568,island,Jaliardwip,জালিয়ার দ্বীপ,,,,Teknaf,টেকনাফ,Teknaf Sadar,টেকনাফ সদর,20.915444,92.279662,coordinates,https://www.openstreetmap.org/relation/10120803
+569,island,Kutubdia,কুতুবদিয়া,,,,Kutubdia,কুতুবদিয়া,Kaiyarbil,কৈয়ারবিল,21.835513,91.865742,coordinates,https://www.openstreetmap.org/relation/5271074
+570,island,Maheskhali Island,মহেশখালী দ্বীপ,,,,Maheshkhali,মহেশখালী,Hoanak,হোয়ানক,21.608161,91.917125,coordinates,https://www.openstreetmap.org/relation/12849717
+571,island,Matarbāri Island,মাতারবাড়ী দ্বীপ,,,,Maheshkhali,মহেশখালী,Dhalghata,ধলঘাটা,21.698169,91.892324,coordinates,https://www.openstreetmap.org/relation/12845976
+572,island,St. Martin's Island,সেন্ট মার্টিন দ্বীপ,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.628435,92.321883,coordinates,https://www.openstreetmap.org/node/2481968218
+573,island,St. Martin's Island,সেন্ট মার্টিন দ্বীপ,,,,,,,,20.606218,92.326481,source,https://www.openstreetmap.org/relation/3486072
+574,nature_reserve,Fasiakhali Wildlife Sanctuary,ফাসিয়াখালি বন্যপ্রাণী অভয়ারণ্য,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.706439,92.089314,coordinates,https://www.openstreetmap.org/way/1012210643
+575,nature_reserve,Himchari National Park,হিমছড়ি জাতীয় উদ্যান,,,,Ramu,রামু,Dakkhin Mithachhari,দক্ষিণ মিঠাছড়ি,21.375515,92.044235,coordinates,https://www.openstreetmap.org/way/1012210642
+576,nature_reserve,Medhakachhapia National Park,মেধাকচ্ছপিয়া জাতীয় উদ্যান,,,,Chakaria,চকরিয়া,Khuntakhali,খুটাখালী,21.632894,92.070731,coordinates,https://www.openstreetmap.org/way/1012210635
+577,nature_reserve,Teknaf Wildlife Sanctuary,টেকনাফ বন্যপ্রাণী অভয়ারণ্য,,,,Teknaf,টেকনাফ,Hnila,হ্নীলা,21.015716,92.232223,coordinates,https://www.openstreetmap.org/way/1012210599
+578,nature_reserve,Teknaf Wildlife Sanctuary,টেকনাফ বন্যপ্রাণী অভয়ারণ্য,,,,Teknaf,টেকনাফ,Hnila,হ্নীলা,21.009406,92.241638,coordinates,https://www.openstreetmap.org/way/1012210600
+579,nature_reserve,Teknaf Wildlife Sanctuary,টেকনাফ বন্যপ্রাণী অভয়ারণ্য,,,,Teknaf,টেকনাফ,Hnila,হ্নীলা,21.001369,92.242752,coordinates,https://www.openstreetmap.org/way/1012210601
+580,river,Bakkhali River,বাকখালী নদী,,,,Ramu,রামু,Garjoniya,গর্জনিয়া,21.470362,92.113436,coordinates,https://www.openstreetmap.org/way/259163497
+581,river,Dulahazra Boga Chari River,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.654353,92.083876,coordinates,https://www.openstreetmap.org/way/468430649
+582,river,Dundumia,,,,,Teknaf,টেকনাফ,Teknaf Sadar,টেকনাফ সদর,20.927493,92.260879,coordinates,https://www.openstreetmap.org/way/740962318
+583,river,Kumarir Chara,,,,,Chakaria,চকরিয়া,Surajpur Manikpur,সুরজপুর মানিকপুর,21.764698,92.136972,coordinates,https://www.openstreetmap.org/way/279113534
+584,river,Modhur Chhora,,,,,Ukhia,উখিয়া,Palongkhali,পালংখালী,21.192616,92.163991,coordinates,https://www.openstreetmap.org/way/527726617
+585,river,Naf River,,,,,Teknaf,টেকনাফ,Hnila,হ্নীলা,20.980703,92.254297,coordinates,https://www.openstreetmap.org/relation/17630031
+586,river,Reju Canal,,,,,Ukhia,উখিয়া,Jaliapalong,জালিয়াপালং,21.301316,92.080323,coordinates,https://www.openstreetmap.org/way/527443621
+587,river,Rhoykong,,,,,Teknaf,টেকনাফ,Hnila,হ্নীলা,21.089198,92.213912,coordinates,https://www.openstreetmap.org/way/748979433
+588,river,River#KILLA,,,,,Kutubdia,কুতুবদিয়া,Lemsikhali,লেমসিখালী,21.864248,91.886814,coordinates,https://www.openstreetmap.org/way/725310519
+589,river,নতুন খাল,নতুন খাল,,,,Ramu,রামু,Rajarkul,রাজারকুল,21.403525,92.093124,coordinates,https://www.openstreetmap.org/way/432047440
+590,water_body,Ali Akbor Er Pokur,,,,,Ramu,রামু,Dakkhin Mithachhari,দক্ষিণ মিঠাছড়ি,21.413314,92.041423,coordinates,https://www.openstreetmap.org/way/606102225
+591,water_body,Badar Mokam Pukur,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.445962,91.972322,coordinates,https://www.openstreetmap.org/way/659865444
+592,water_body,Baga Chori River,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.674645,92.082385,coordinates,https://www.openstreetmap.org/way/576026275
+593,water_body,BRS Fisheries খামার বাড়ী,BRS Fisheries খামার বাড়ী,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.861663,92.058811,coordinates,https://www.openstreetmap.org/way/529593412
+594,water_body,BRTA Pond,,,,,Chakaria,চকরিয়া,,,21.767495,92.078013,coordinates,https://www.openstreetmap.org/way/1132396206
+595,water_body,Dhurung Bazar Big Pond,,,,,Kutubdia,কুতুবদিয়া,Dakshi Dhurung,দক্ষিণ ধুরুং,21.879122,91.857801,coordinates,https://www.openstreetmap.org/way/791217780
+596,water_body,Dong er Dighi,,,,,Ramu,রামু,Fotekharkul,ফতেখাঁরকুল,21.430895,92.104687,coordinates,https://www.openstreetmap.org/way/655515499
+597,water_body,Haser Deghi,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.722127,92.082786,coordinates,https://www.openstreetmap.org/way/586013650
+598,water_body,Khodarkum Lake,,,,,Chakaria,চকরিয়া,,,21.758366,92.074295,coordinates,https://www.openstreetmap.org/way/586014262
+599,water_body,Khudarkum Pond,,,,,Chakaria,চকরিয়া,,,21.758640,92.073760,coordinates,https://www.openstreetmap.org/way/586014820
+600,water_body,Killlar pokur,,,,,Kutubdia,কুতুবদিয়া,Dakshi Dhurung,দক্ষিণ ধুরুং,21.866419,91.855707,coordinates,https://www.openstreetmap.org/way/792195737
+601,water_body,Laldighi,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.444011,91.975252,coordinates,https://www.openstreetmap.org/way/168974052
+602,water_body,Matamuhuri River,,,,,Chakaria,চকরিয়া,Konakhali,কোনাখালী,21.780444,91.994839,coordinates,https://www.openstreetmap.org/way/279115123
+603,water_body,Moeiggar Ma Pond,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.709019,92.080499,coordinates,https://www.openstreetmap.org/way/576855035
+604,water_body,St. Martin's Central Jaame Masjid Pond,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.633367,92.323084,coordinates,https://www.openstreetmap.org/way/1489000052
+605,water_body,Upazila Cenral Pond,,,,,Chakaria,চকরিয়া,Chiringa,চিরিঙ্গা,21.748174,92.068808,coordinates,https://www.openstreetmap.org/way/586582052
+606,water_body,Upojela Pukur,,,,,Maheshkhali,মহেশখালী,,,21.518851,91.965718,coordinates,https://www.openstreetmap.org/way/884929294
+607,water_body,Water Reservoir,,,,,Teknaf,টেকনাফ,Teknaf Sadar,টেকনাফ সদর,20.957991,92.250030,coordinates,https://www.openstreetmap.org/way/526400306
+608,water_body,well,,,,,Ukhia,উখিয়া,Palongkhali,পালংখালী,21.202872,92.152275,coordinates,https://www.openstreetmap.org/way/556706469
+609,water_body,গুইয়ার চরা পুকুর,গুইয়ার চরা পুকুর,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.685072,92.080508,coordinates,https://www.openstreetmap.org/way/586499846
+610,water_body,গুইয়ার চরা পুকুর,গুইয়ার চরা পুকুর,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.692401,92.089151,coordinates,https://www.openstreetmap.org/way/586524413
+611,water_body,ছাতিয়ান বাগান ঢেপা,ছাতিয়ান বাগান ঢেপা,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.713839,92.102265,coordinates,https://www.openstreetmap.org/way/586487865
+612,water_body,মাতবর পুকুর,মাতবর পুকুর,,,"চাইন্দা, কক্সবাজার",Ramu,রামু,Dakkhin Mithachhari,দক্ষিণ মিঠাছড়ি,21.407993,92.036231,coordinates,https://www.openstreetmap.org/way/598783978
+613,water_body,রোয়াজা পুকুর,রোয়াজা পুকুর,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.840152,92.052043,coordinates,https://www.openstreetmap.org/way/484911109
+614,water_body,সালমা-ফরিদ মৎস্য খামার,সালমা-ফরিদ মৎস্য খামার,+8801819821684,chaindagroup@gmail.com,"চাইন্দা, ফরিদ এর ঘোনা, দক্ষিণ মিঠাছড়ি।, কক্সবাজার",Ramu,রামু,Dakkhin Mithachhari,দক্ষিণ মিঠাছড়ি,21.405627,92.034787,coordinates,https://www.openstreetmap.org/way/598010261
+615,water_point,হাতির আবাসস্থল(মৌ এর ডেরা),হাতির আবাসস্থল(মৌ এর ডেরা),,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.700898,92.099256,coordinates,https://www.openstreetmap.org/way/586593088
+616,waterfall,Himchari Waterfall,হিমছড়ি ঝর্ণা,,,,Ramu,রামু,Khuniapalong,খুনিয়াপালং,21.355055,92.025722,coordinates,https://www.openstreetmap.org/node/2831144466
+617,zoo,Dulahazara Safari Park,ডুলাহাজারা সাফারি পার্ক,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.659758,92.094673,coordinates,https://www.openstreetmap.org/way/1012210593

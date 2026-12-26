@@ -1,0 +1,33 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+682,canal,badh,,,Santhia,সাঁথিয়া,Karamja,করমজা,24.030984,89.597875,coordinates,https://www.openstreetmap.org/way/1319272858
+683,canal,canal (Jula),,,Santhia,সাঁথিয়া,Karamja,করমজা,24.032759,89.597645,coordinates,https://www.openstreetmap.org/way/1319272854
+684,canal,Koitola Switch gate Cannel,,,Bera,বেড়া,Koitola,কৈটোলা,24.006747,89.651038,coordinates,https://www.openstreetmap.org/way/947915941
+685,nature_reserve,Nagarbari-Mohonganj Dolphine Sanctuary,নগরবাড়ি-মোহনগঞ্জ ডলফিন অভয়ারণ্য,,Bera,বেড়া,,,24.053977,89.654432,coordinates,https://www.openstreetmap.org/way/1012210625
+686,nature_reserve,Nagarbari-Mohonganj Dolphine Sanctuary,নগরবাড়ি-মোহনগঞ্জ ডলফিন অভয়ারণ্য,,Bera,বেড়া,Puran Varenga,পুরান ভারেঙ্গা,23.975338,89.660883,coordinates,https://www.openstreetmap.org/way/1012210626
+687,nature_reserve,Nazirganj Dolphine Sanctuary,নাজিরগঞ্জ ডলফিন অভয়ারণ্য,,Sujanagar,সুজানগর,Nazirganj,নাজিরগঞ্জ,23.820205,89.549534,coordinates,https://www.openstreetmap.org/way/1012210624
+688,river,Boral River,বড়াল নদী,Natore,Bhangura,ভাঙ্গুড়া,Bhangura,ভাঙ্গুড়া,24.216959,89.406073,coordinates,https://www.openstreetmap.org/way/929214029
+689,river,CHIKNAI,,,Chatmohar,চাটমোহর,Failjana,ফৈলজানা,24.146424,89.332074,coordinates,https://www.openstreetmap.org/way/922040883
+690,river,Gohala River,গোহালা নদী,,Faridpur,ফরিদপুর,Pungali,পুঙ্গুলি,24.190423,89.504585,coordinates,https://www.openstreetmap.org/way/1336024981
+691,river,Ichhamoti River,ইছামতি নদী,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.009990,89.281998,coordinates,https://www.openstreetmap.org/way/450636689
+692,river,Padma,পদ্মা,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,23.916724,89.268346,coordinates,https://www.openstreetmap.org/way/206506485
+693,river,বড়াল নদী,বড়াল নদী,,Bhangura,ভাঙ্গুড়া,Bhangura,ভাঙ্গুড়া,24.206486,89.398320,coordinates,https://www.openstreetmap.org/way/537071627
+694,water_body,ASEAB Lake,,,Pabna Sadar,পাবনা সদর,Bharara,ভাঁড়ারা,23.967330,89.320713,coordinates,https://www.openstreetmap.org/way/237227897
+695,water_body,Binur Pukur (Pond),,,Santhia,সাঁথিয়া,Karamja,করমজা,24.031608,89.596510,coordinates,https://www.openstreetmap.org/way/1319275089
+696,water_body,Chalkdublia Water Pump,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,23.997948,89.284465,coordinates,https://www.openstreetmap.org/way/918975087
+697,water_body,College Pond,,,Bera,বেড়া,,,24.078569,89.611732,coordinates,https://www.openstreetmap.org/way/337767418
+698,water_body,Fields,,,Ishwardi,ঈশ্বরদী,Sahapur,সাহাপুর,24.046871,89.132629,coordinates,https://www.openstreetmap.org/way/539481203
+699,water_body,Jublee Park Pond,,,Pabna Sadar,পাবনা সদর,,,24.006362,89.241331,coordinates,https://www.openstreetmap.org/way/226404861
+700,water_body,Latif Biswash's Pond,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.003314,89.261929,coordinates,https://www.openstreetmap.org/way/371609228
+701,water_body,Madrasa Pond,মাদ্রাসা পুকুর,,Bhangura,ভাঙ্গুড়া,,,24.214479,89.381470,coordinates,https://www.openstreetmap.org/way/543864645
+702,water_body,Madrasah Pond,,,Bera,বেড়া,,,24.079982,89.630677,coordinates,https://www.openstreetmap.org/way/797354752
+703,water_body,"Pabna University of Science & Technology""s pond",,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.013029,89.278387,coordinates,https://www.openstreetmap.org/way/1218682207
+704,water_body,panir tank,,,Pabna Sadar,পাবনা সদর,,,24.004372,89.240763,coordinates,https://www.openstreetmap.org/way/440710421
+705,water_body,Pati Bill,পাতি বিল,,Ishwardi,ঈশ্বরদী,,,24.119089,89.063094,coordinates,https://www.openstreetmap.org/way/259332502
+706,water_body,দুধ সাগর,দুধ সাগর,,Faridpur,ফরিদপুর,Banwarinagar,বনওয়ারীনগর,24.157497,89.447691,coordinates,https://www.openstreetmap.org/way/560605903
+707,water_body,রাজবাড়ী পুকুর,রাজবাড়ী পুকুর,,Faridpur,ফরিদপুর,Banwarinagar,বনওয়ারীনগর,24.158576,89.445642,coordinates,https://www.openstreetmap.org/way/560606299
+708,wetland,কানা বিল,কানা বিল,,Santhia,সাঁথিয়া,Bhulbaria,ভুলবাড়ীয়া,24.041557,89.413003,coordinates,https://www.openstreetmap.org/way/757673045
+709,wetland,কুঁড়ের খাপাল,কুঁড়ের খাপাল,,Atgharia,আটঘরিয়া,Laxshmipur,লক্ষীপুর,24.051801,89.414734,coordinates,https://www.openstreetmap.org/way/757673047
+710,wetland,ধান বিল,ধান বিল,,Santhia,সাঁথিয়া,Bhulbaria,ভুলবাড়ীয়া,24.051066,89.423819,coordinates,https://www.openstreetmap.org/relation/12760745
+711,wetland,বিলাবৈকারীর ঝিল,বিলাবৈকারীর ঝিল,,Faridpur,ফরিদপুর,Hadal,হাদল,24.112477,89.393629,coordinates,https://www.openstreetmap.org/relation/12794873
+712,wetland,ভ্যাদাগারি বিল,ভ্যাদাগারি বিল,,Atgharia,আটঘরিয়া,Laxshmipur,লক্ষীপুর,24.062521,89.409528,coordinates,https://www.openstreetmap.org/way/757673049
+713,wetland,সাভারিয়া বিল,সাভারিয়া বিল,,Atgharia,আটঘরিয়া,Laxshmipur,লক্ষীপুর,24.060885,89.420237,coordinates,https://www.openstreetmap.org/way/757673048

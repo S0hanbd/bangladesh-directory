@@ -1,0 +1,109 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+402,heritage_site,Fort of Shamsher Gazi,শমসের গাজীর কেল্লা,,,ছাগলনাইয়া জগন্নাথ সানাপুর,Chhagalnaiya,ছাগলনাইয়া,Subhapur,শুভপুর,22.965025,91.571271,coordinates,https://www.openstreetmap.org/node/8091131790
+403,heritage_site,চাঁদ গাজী ভূঁঞার মসজিদ,চাঁদ গাজী ভূঁঞার মসজিদ,,,ছাগলনাইয়া মাটিয়াগোধা,Chhagalnaiya,ছাগলনাইয়া,Mohamaya,মহামায়া,23.084250,91.496056,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4cbd99ce69404a21a83262bb01147887.pdf
+404,heritage_site,শিলুয়া ঢিবি (পাথর),শিলুয়া ঢিবি (পাথর),,,ছাগলনাইয়া ইউনিয়ন: পাঠাননগর গ্রাম: মধ্য শিলুয়া,Chhagalnaiya,ছাগলনাইয়া,Pathannagar,পাঠাননগর,23.020750,91.459806,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4cbd99ce69404a21a83262bb01147887.pdf
+405,heritage_site,সাত মঠ,সাত মঠ,,,ছাগলনাইয়া পশ্চিম ছাগলনাইয়া,Chhagalnaiya,ছাগলনাইয়া,,,23.037083,91.511861,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4cbd99ce69404a21a83262bb01147887.pdf
+406,tourist_attraction,শিলুয়ার শীল পাথর,শিলুয়ার শীল পাথর,,,ফেনী জেলার ছাগলনাইয়া উপজেলায়,Chhagalnaiya,ছাগলনাইয়া,,,,,source,https://feni.gov.bd/pages/tourist-spot/শিলুয়ার-শীল-পাথর-8aafd7-6990be1c35ce18e1c0707499
+407,heritage_site,মোহাম্মদ আলী চৌধুরী মসজিদ,মোহাম্মদ আলী চৌধুরী মসজিদ,,,ফেনী সদর উত্তর খান বাড়ি,Feni Sadar,ফেনী সদর,Sarishadi,শর্শদি,23.059667,91.341278,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4cbd99ce69404a21a83262bb01147887.pdf
+408,heritage_site,শর্শদী শাহী মসজিদ,শর্শদী শাহী মসজিদ,,,ফেনী সদর উত্তর খান বাড়ি,Feni Sadar,ফেনী সদর,Sarishadi,শর্শদি,23.063611,91.338667,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/4cbd99ce69404a21a83262bb01147887.pdf
+409,tourist_attraction,সোনাগাজী মুহুরী সেচ প্রকল্প,সোনাগাজী মুহুরী সেচ প্রকল্প,,,ফেনী জেলার সোনাগাজী উপজেলায়,Sonagazi,সোনাগাজী,,,,,source,https://feni.gov.bd/pages/tourist-spot/সোনাগাজী-মুহুরী-সেচ-প্রকল্প-d462db-6990be1c35ce18e1c0707497
+410,heritage_site,"Abul Kashem Member Bari, South Mondia.",,,,"South Mondia, Chagolnayah, Feni, Chitagong",Chhagalnaiya,ছাগলনাইয়া,Subhapur,শুভপুর,22.977489,91.529111,coordinates,https://www.openstreetmap.org/node/4806942821
+411,heritage_site,Liberation War cemetary,,,,,Feni Sadar,ফেনী সদর,,,23.010645,91.400830,coordinates,https://www.openstreetmap.org/way/1164597974
+412,heritage_site,Rajab Ali Bhuiyan Bari,,"01558120061, 0184570718",,"137, Chosna-Latimi Road",Feni Sadar,ফেনী সদর,Sarishadi,শর্শদি,23.064745,91.350752,coordinates,https://www.openstreetmap.org/node/12770720702
+413,heritage_site,Rajab Ali BHY Bari,,01558120061,,"137, Chosna Latimi Road",Feni Sadar,ফেনী সদর,Sarishadi,শর্শদি,23.065430,91.350634,coordinates,https://www.openstreetmap.org/node/12770718601
+414,heritage_site,Shaheed Minar,,,,,Sonagazi,সোনাগাজী,,,22.845852,91.391242,coordinates,https://www.openstreetmap.org/node/11815189376
+415,heritage_site,Shahid Minar,শহীদ মিনার,,,"Trank Road, Feni",Feni Sadar,ফেনী সদর,,,23.010256,91.399299,coordinates,https://www.openstreetmap.org/node/3448764853
+416,heritage_site,Shamser Gazi'r Bhita,শমসের গাজী’র ভিটা,,https://en.wikipedia.org/wiki/Shamsher_Gazi,"Bakshi Bhuiyan Para, Nizkunjara, Dhaka–Chittagong Highway, Feni",Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.919905,91.526991,coordinates,https://www.openstreetmap.org/node/4542559539
+417,library,Feni Public Library,,,,,Feni Sadar,ফেনী সদর,,,23.011983,91.400681,coordinates,https://www.openstreetmap.org/node/2813480563
+418,library,Hosainia Library,,,,,Feni Sadar,ফেনী সদর,,,23.009645,91.398346,coordinates,https://www.openstreetmap.org/node/13668751907
+419,library,Nobin Chandra Sen Public Library,,,,,Feni Sadar,ফেনী সদর,,,23.011861,91.400658,coordinates,https://www.openstreetmap.org/way/1444015868
+420,library,Public Library,,,,,Feni Sadar,ফেনী সদর,,,23.011783,91.400673,coordinates,https://www.openstreetmap.org/way/1164597980
+421,library,"জেলা সরকারি গণগ্রন্থাগার, ফেণী","জেলা সরকারি গণগ্রন্থাগার, ফেণী",,http://publiclibrary.feni.gov.bd,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922db9a933eb65569e0b31c
+422,mosque,Abdul Latif Mia Barir Jame Masjid,,,,,Daganbhuiyan,দাগনভূঞা,Jayloskor,জায়লস্কর,22.968903,91.363215,coordinates,https://www.openstreetmap.org/node/13671445683
+423,mosque,Aftabbibi Jame Masjid,,,,,Feni Sadar,ফেনী সদর,Baligaon,বালিগাঁও,22.969070,91.369390,coordinates,https://www.openstreetmap.org/node/13668769699
+424,mosque,Alia Madrasha Masjid,,,,"Mizan Road, Feni",Feni Sadar,ফেনী সদর,,,23.013420,91.397944,coordinates,https://www.openstreetmap.org/way/337818556
+425,mosque,Aminul Islam Jame Mosque,আমিনুল ইসলাম জামে মসজিদ,,,,Sonagazi,সোনাগাজী,Sonagazi,সোনাগাজী,22.843759,91.421915,coordinates,https://www.openstreetmap.org/way/1254959214
+426,mosque,Baitul Aman Jam-e Masjid বায়তুল আমান জামে মসজিদ,Baitul Aman Jam-e Masjid বায়তুল আমান জামে মসজিদ,,,,Feni Sadar,ফেনী সদর,,,23.004791,91.401171,coordinates,https://www.openstreetmap.org/way/527435948
+427,mosque,Bakshi Bhuiyan Para Jame Mosque বক্সি ভূঁইঞা পাড়া জামে মসজিদ,Bakshi Bhuiyan Para Jame Mosque বক্সি ভূঁইঞা পাড়া জামে মসজিদ,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.921575,91.525385,coordinates,https://www.openstreetmap.org/way/527478880
+428,mosque,Barahiguni Darbar Sharif,,,,,Daganbhuiyan,দাগনভূঞা,Jayloskor,জায়লস্কর,22.989374,91.359482,coordinates,https://www.openstreetmap.org/node/13668798951
+429,mosque,Bathaniya Jame Mosjid & Madrasha.,,,,,Feni Sadar,ফেনী সদর,Panchgachia,পাঁচগাছিয়া,23.017178,91.369980,coordinates,https://www.openstreetmap.org/way/527422242
+430,mosque,Baytul Falah Jame Masjid,,,,,Daganbhuiyan,দাগনভূঞা,Jayloskor,জায়লস্কর,22.990642,91.358807,coordinates,https://www.openstreetmap.org/node/13668844945
+431,mosque,Bhanga Takia Jame Mosque,,,,"Bhanga Takiya Bazar, Dhaka - Chittagong Hwy",Feni Sadar,ফেনী সদর,Chonua,ছনুয়া,22.965780,91.437410,coordinates,https://www.openstreetmap.org/way/527451656
+432,mosque,Boro Bari Jame Mosque,,,,,Sonagazi,সোনাগাজী,Charmozlishpur,চরমজলিশপুর,22.934589,91.354766,coordinates,https://www.openstreetmap.org/node/5618052529
+433,mosque,Bscic Industrial Zone Jame Mosque বিসিক শিল্প জোন জামে মসজিদ,Bscic Industrial Zone Jame Mosque বিসিক শিল্প জোন জামে মসজিদ,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.915997,91.524846,coordinates,https://www.openstreetmap.org/way/527480141
+434,mosque,Char Laxmi Gang New Mosque,,,,,Sonagazi,সোনাগাজী,Charmozlishpur,চরমজলিশপুর,22.936689,91.351370,coordinates,https://www.openstreetmap.org/node/5580909425
+435,mosque,chowrasta jame masjid,,,,,Feni Sadar,ফেনী সদর,Kazirbag,কাজিরবাগ,23.028402,91.406026,coordinates,https://www.openstreetmap.org/way/628039094
+436,mosque,Darut Tawhid Was-Sunnah Madrasa and Mosque,দারুত তাওহীদ ওয়াচ্ছুন্নাহ মাদ্রাসা ও মাসজিদ,,,,Sonagazi,সোনাগাজী,Sonagazi,সোনাগাজী,22.851149,91.410437,coordinates,https://www.openstreetmap.org/way/1065856275
+437,mosque,Doudhpur Chowdhury Bari Masjid,,,,,Feni Sadar,ফেনী সদর,,,23.002660,91.403690,coordinates,https://www.openstreetmap.org/way/527435487
+438,mosque,East Sujapur Masjid-e-Noor Central Mosque,পূর্ব সুজাপুর মসজিদে নূর কেন্দ্রীয় মসজিদ,,,,Sonagazi,সোনাগাজী,Sonagazi,সোনাগাজী,22.847503,91.421774,coordinates,https://www.openstreetmap.org/way/1254959215
+439,mosque,Fatima Muhammad Bin Bakhit Mosque,মসজিদে ফাতেমা মুহাম্মদ বিন বাখীত,,,Master Para Road,Sonagazi,সোনাগাজী,,,22.842217,91.389826,coordinates,https://www.openstreetmap.org/way/1058838693
+440,mosque,Feni Boro Jame Mosjid,,,,,Feni Sadar,ফেনী সদর,,,23.008144,91.400203,coordinates,https://www.openstreetmap.org/node/2813483036
+441,mosque,Feni Court Mosjid,ফেনী কোর্ট মসজিদ,,,,Feni Sadar,ফেনী সদর,,,23.010758,91.398822,coordinates,https://www.openstreetmap.org/node/2813483663
+442,mosque,Feni Govt. Pilot High School Mosque,,,,,Feni Sadar,ফেনী সদর,,,23.012455,91.401757,coordinates,https://www.openstreetmap.org/way/1376927987
+443,mosque,Gazaria Kandi Jame Mosque,,,,,Feni Sadar,ফেনী সদর,Sarishadi,শর্শদি,23.050902,91.343242,coordinates,https://www.openstreetmap.org/node/13710476470
+444,mosque,Hazi Nazir Ahmed jame Mosjid Complex হাজী নাজির আহমেদ জামে মসজিদ কমপ্লেক্স Mosque,Hazi Nazir Ahmed jame Mosjid Complex হাজী নাজির আহমেদ জামে মসজিদ কমপ্লেক্স Mosque,,,,Feni Sadar,ফেনী সদর,,,23.005415,91.385041,coordinates,https://www.openstreetmap.org/way/527426884
+445,mosque,Hazrat Abu Bakr Siddique Mosque,হযরত আবু বক্কর সিদ্দিক (রাঃ) জামে মসজিদ,,,,Sonagazi,সোনাগাজী,,,22.839526,91.388036,coordinates,https://www.openstreetmap.org/way/1065545475
+446,mosque,Ismail Jaame Mosque,,,,,Sonagazi,সোনাগাজী,,,22.846589,91.387827,coordinates,https://www.openstreetmap.org/way/1121580935
+447,mosque,Jamea Amena Hosainia Madrasah Masjid,,,,,Feni Sadar,ফেনী সদর,,,23.006838,91.385407,coordinates,https://www.openstreetmap.org/node/13668767251
+448,mosque,Johiria Masjid,,,,,Feni Sadar,ফেনী সদর,,,23.009094,91.396713,coordinates,https://www.openstreetmap.org/way/1444303136
+449,mosque,Kamal Hazari Mosque,,,,,Feni Sadar,ফেনী সদর,Kazirbag,কাজিরবাগ,23.017502,91.403223,coordinates,https://www.openstreetmap.org/way/1533115611
+450,mosque,Karim-Box Chowdhury Jame Masjid,,,,,Daganbhuiyan,দাগনভূঞা,Daganbhuiyan,দাগনভূঞা,22.909544,91.308863,coordinates,https://www.openstreetmap.org/node/13707857624
+451,mosque,Lalpol Central Mosque Mosque,,,,,Feni Sadar,ফেনী সদর,Kalidah,কালিদহ,22.986148,91.410675,coordinates,https://www.openstreetmap.org/way/527431029
+452,mosque,Madina Mosque,মদিনা মসজিদ,,,,Sonagazi,সোনাগাজী,Sonagazi,সোনাগাজী,22.847621,91.408311,coordinates,https://www.openstreetmap.org/way/1065856277
+453,mosque,Masjid E Bilal মসজিদ ই বিলাল,Masjid E Bilal মসজিদ ই বিলাল,,,,Feni Sadar,ফেনী সদর,Fazilpur,ফাজিলপুর,22.948175,91.484134,coordinates,https://www.openstreetmap.org/way/527470487
+454,mosque,Mohammad Ali Jam-e Mosque মোহাম্মদ আলী জামে মসজিদ,Mohammad Ali Jam-e Mosque মোহাম্মদ আলী জামে মসজিদ,,,,Feni Sadar,ফেনী সদর,Sarishadi,শর্শদি,23.062576,91.360600,coordinates,https://www.openstreetmap.org/way/527416811
+455,mosque,Mojlishpur boro badi jame masjid,,,,,Feni Sadar,ফেনী সদর,Dhormapur,ধর্মপুর,23.033733,91.389875,coordinates,https://www.openstreetmap.org/way/628037428
+456,mosque,Momin jahan mosjid,,,,,Feni Sadar,ফেনী সদর,,,23.010750,91.390444,coordinates,https://www.openstreetmap.org/way/630726491
+457,mosque,New Samity Bazar Jame Mosque নতুন সমিতি বাজার জামে মসজিদ,New Samity Bazar Jame Mosque নতুন সমিতি বাজার জামে মসজিদ,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.919200,91.524574,coordinates,https://www.openstreetmap.org/way/527479082
+458,mosque,Nizkunjara Alim Madrasa Jame Mosque নিজকুঞ্জরা আলিম মাদ্রাসা জামে মসজিদ,Nizkunjara Alim Madrasa Jame Mosque নিজকুঞ্জরা আলিম মাদ্রাসা জামে মসজিদ,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.922527,91.522667,coordinates,https://www.openstreetmap.org/way/527477762
+459,mosque,Noapara Jame Masjid,,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.943504,91.519606,coordinates,https://www.openstreetmap.org/node/10216544643
+460,mosque,Nurun Newaz Selim Hafizia & Ebadat Khana,,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.937134,91.514642,coordinates,https://www.openstreetmap.org/node/10218938008
+461,mosque,Pathabari Mosjid,,,,,Feni Sadar,ফেনী সদর,,,23.013585,91.394386,coordinates,https://www.openstreetmap.org/node/2813486108
+462,mosque,Poschim Char Laxmi Gang Eidgha,,,,,Sonagazi,সোনাগাজী,Charmozlishpur,চরমজলিশপুর,22.936214,91.347393,coordinates,https://www.openstreetmap.org/way/583678806
+463,mosque,Rabeya Latif Mosque.Mosque,,,,,Feni Sadar,ফেনী সদর,,,23.024998,91.382935,coordinates,https://www.openstreetmap.org/way/527446248
+464,mosque,Rajpara Jame Mosque রাজপারা জামে মসজিদ,Rajpara Jame Mosque রাজপারা জামে মসজিদ,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.935608,91.514079,coordinates,https://www.openstreetmap.org/way/527476185
+465,mosque,Rampur Anukazi Jame Mosjid,,,,,Feni Sadar,ফেনী সদর,,,22.998631,91.392123,coordinates,https://www.openstreetmap.org/way/527427268
+466,mosque,Rampur Baitul Mukarrom Mosjid রামপুর বায়তুল মুকাররম মসজিদ,Rampur Baitul Mukarrom Mosjid রামপুর বায়তুল মুকাররম মসজিদ,,,,Feni Sadar,ফেনী সদর,,,23.000000,91.398031,coordinates,https://www.openstreetmap.org/way/527427326
+467,mosque,Sadar Uddin Bhuiyan Barir Jame Masjid,,,,,Feni Sadar,ফেনী সদর,Baligaon,বালিগাঁও,22.966393,91.361915,coordinates,https://www.openstreetmap.org/node/13671445682
+468,mosque,Saheb Bari Jame Mosque,,,,,Sonagazi,সোনাগাজী,Charmozlishpur,চরমজলিশপুর,22.931131,91.353599,coordinates,https://www.openstreetmap.org/node/5618055386
+469,mosque,Saiful Islam Jama Masjid সাইফুল ইসলাম জামে মসজিদ,Saiful Islam Jama Masjid সাইফুল ইসলাম জামে মসজিদ,,,,Feni Sadar,ফেনী সদর,Kalidah,কালিদহ,22.986570,91.412069,coordinates,https://www.openstreetmap.org/way/527430905
+470,mosque,Samusl Haq Saheb Mosque,,,,,Daganbhuiyan,দাগনভূঞা,Matubhuiyan,মাতুভূঞা,22.939860,91.351915,coordinates,https://www.openstreetmap.org/node/5580916326
+471,mosque,Satani Para Jame Masjid সাতানী পাড়া জামে মসজিদ,Satani Para Jame Masjid সাতানী পাড়া জামে মসজিদ,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.929075,91.521153,coordinates,https://www.openstreetmap.org/way/527477181
+472,mosque,Shah Fir Chishti Jame Masjid,,,,,Daganbhuiyan,দাগনভূঞা,Jayloskor,জায়লস্কর,22.988354,91.359524,coordinates,https://www.openstreetmap.org/node/13668795999
+473,mosque,Star Line Mosque,,,,,Feni Sadar,ফেনী সদর,Chonua,ছনুয়া,22.959381,91.447994,coordinates,https://www.openstreetmap.org/node/10222710758
+474,mosque,Sultania Jame Mosque,,,,,Feni Sadar,ফেনী সদর,,,23.029360,91.366185,coordinates,https://www.openstreetmap.org/way/527420926
+475,mosque,Suzat Ali Mia Barir Jame Masjid,,,,,Feni Sadar,ফেনী সদর,Baligaon,বালিগাঁও,22.964565,91.364535,coordinates,https://www.openstreetmap.org/node/13671428005
+476,mosque,Tanjimul Ummah Hifz Madrasah তানযীমুল উম্মাহ হিফয মাদরাসা,Tanjimul Ummah Hifz Madrasah তানযীমুল উম্মাহ হিফয মাদরাসা,,,,Feni Sadar,ফেনী সদর,,,23.026099,91.381741,coordinates,https://www.openstreetmap.org/way/527447369
+477,mosque,Tomizia Masjid,,,,"College Road, Feni",Feni Sadar,ফেনী সদর,,,23.013922,91.400313,coordinates,https://www.openstreetmap.org/node/3448167924
+478,mosque,Tongirpara Jame Masjid টুঙ্গিপাড়া জামে মসজিদ,Tongirpara Jame Masjid টুঙ্গিপাড়া জামে মসজিদ,,,,Feni Sadar,ফেনী সদর,Chonua,ছনুয়া,22.963944,91.441188,coordinates,https://www.openstreetmap.org/way/527452294
+479,mosque,Uttar Char Majlishpur Mosque,,,,,Sonagazi,সোনাগাজী,Charmozlishpur,চরমজলিশপুর,22.934189,91.344422,coordinates,https://www.openstreetmap.org/node/5618037635
+480,mosque,West Alaka Jame Mosque,,,,"West Alaka Village, Parshuram, Feni",Parashuram,পরশুরাম,Ctholia,চিথলিয়া,23.203944,91.409330,coordinates,https://www.openstreetmap.org/way/332083827
+481,mosque,"Zinnatur Nesa Jamey Mosque, জিন্নাতুর নেসা জামে মসজিদ","Zinnatur Nesa Jamey Mosque, জিন্নাতুর নেসা জামে মসজিদ",,,,Feni Sadar,ফেনী সদর,Dhormapur,ধর্মপুর,23.054114,91.363211,coordinates,https://www.openstreetmap.org/way/527418678
+482,mosque,আবদুল মজিদ জামে মসজিদ,আবদুল মজিদ জামে মসজিদ,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.945842,91.510131,coordinates,https://www.openstreetmap.org/way/527473742
+483,mosque,"দেওয়ানগজ্ঞ, ঈদ গাহ মসজিদ","দেওয়ানগজ্ঞ, ঈদ গাহ মসজিদ",,,,Feni Sadar,ফেনী সদর,,,23.031566,91.371825,coordinates,https://www.openstreetmap.org/way/527420211
+484,mosque,"বাইতুল করীম জামে মসজিদ, ফেনী জামিয়া ইসলামিয়া","বাইতুল করীম জামে মসজিদ, ফেনী জামিয়া ইসলামিয়া",,,"গ্র্যান্ড ট্রাঙ্ক রোড, ফেনী",Feni Sadar,ফেনী সদর,,,23.022603,91.383420,coordinates,https://www.openstreetmap.org/node/11138799732
+485,mosque,বায়তুল আমান জামে মসজিদ,বায়তুল আমান জামে মসজিদ,,,,Feni Sadar,ফেনী সদর,Panchgachia,পাঁচগাছিয়া,23.020326,91.369119,coordinates,https://www.openstreetmap.org/way/527421568
+486,mosque,মিপতাহুলঊলুম মাদ্রাসা ও মসজিদ,মিপতাহুলঊলুম মাদ্রাসা ও মসজিদ,,,,Feni Sadar,ফেনী সদর,,,23.004258,91.403875,coordinates,https://www.openstreetmap.org/way/527435804
+487,mosque,শেখজি পাড়া জামে মসজিদ,শেখজি পাড়া জামে মসজিদ,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.945725,91.507814,coordinates,https://www.openstreetmap.org/way/527473177
+488,other,Aftabbibi Eid Gah Moydan,,,,,Feni Sadar,ফেনী সদর,Baligaon,বালিগাঁও,22.969126,91.369935,coordinates,https://www.openstreetmap.org/node/13668769698
+489,other,Barahiguni Eid Gah Moydan,,,,,Daganbhuiyan,দাগনভূঞা,Jayloskor,জায়লস্কর,22.990082,91.353926,coordinates,https://www.openstreetmap.org/node/13668864865
+490,other,পাগলা মিঞাঁর মাজার,পাগলা মিঞাঁর মাজার,,,ফেনী শহরের তাকিয়া রোডে(ফেনী বড় বাজার সংলগ্ন),,,,,,,source,https://feni.gov.bd/pages/tourist-spot/পাগলা-মিঞাঁর-মাজার-151125-6990be1c35ce18e1c0707498
+491,other,মোঃ আলী বাজার ঈদগাহ,মোঃ আলী বাজার ঈদগাহ,,,,Feni Sadar,ফেনী সদর,Sarishadi,শর্শদি,23.062566,91.360271,coordinates,https://www.openstreetmap.org/way/527417477
+492,park,Bijoy singh digi pard,,,,,Feni Sadar,ফেনী সদর,,,23.004552,91.378944,coordinates,https://www.openstreetmap.org/way/630627597
+493,park,Feni shisu park,,,,,Feni Sadar,ফেনী সদর,,,23.012882,91.399936,coordinates,https://www.openstreetmap.org/way/630628057
+494,park,Irani Park,,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.941752,91.518818,coordinates,https://www.openstreetmap.org/node/10216535428
+495,park,Muhuri Project Park Area,মুহুরি প্রজেক্ট পার্ক এরিয়া,,,"Feni - Sonagazi - Muhuriganj Project Road, Sonagazi",Sonagazi,সোনাগাজী,Sonagazi,সোনাগাজী,22.838064,91.453241,coordinates,https://www.openstreetmap.org/way/1115525258
+496,park,Nihal Palli,,,,,Feni Sadar,ফেনী সদর,Lemua,লেমুয়া,22.948486,91.456768,coordinates,https://www.openstreetmap.org/node/10222599211
+497,park,Water Development Board,,,,,Feni Sadar,ফেনী সদর,,,23.009213,91.383312,coordinates,https://www.openstreetmap.org/node/10235208736
+498,park,ছেরাজ উদ্দিন মাস্টার বাড়ি,ছেরাজ উদ্দিন মাস্টার বাড়ি,,,"ওয়ার্ড নং ৬, সিরাজ উদ্দিন সড়ক, বাথানিয়া, ছাগলনাইয়া, ফেনী",Chhagalnaiya,ছাগলনাইয়া,Pathannagar,পাঠাননগর,23.019285,91.471996,coordinates,https://www.openstreetmap.org/node/7641274031
+499,park,শীল পাথর শিলুয়া,শীল পাথর শিলুয়া,,,"শিলুয়া চৌধুরী বাজার, শিলুয়া চৌধুরী বাজার রোড, শিলুয়া, ছাগলনাইয়া, ফেনী",Chhagalnaiya,ছাগলনাইয়া,Pathannagar,পাঠাননগর,23.022316,91.460160,coordinates,https://www.openstreetmap.org/node/7641274032
+500,stadium,Vasha Shahid Salam Stadium,,,,Feni,Feni Sadar,ফেনী সদর,Kazirbag,কাজিরবাগ,23.020580,91.402621,coordinates,https://www.openstreetmap.org/node/3448181065
+501,temple,Dagonbhuiyan Central Durga Mandir,,,,Daginbhuiyan,Daganbhuiyan,দাগনভূঞা,,,22.936887,91.307143,coordinates,https://www.openstreetmap.org/way/1091862450
+502,temple,Fazilpur-Chhanua Sahapara Sri Sri Durga Temple,,,,,Feni Sadar,ফেনী সদর,Fazilpur,ফাজিলপুর,22.955663,91.471598,coordinates,https://www.openstreetmap.org/node/10220706199
+503,temple,Nathpara Temple,,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.946869,91.512509,coordinates,https://www.openstreetmap.org/node/10218990990
+504,temple,"Sri Sri Radha Gobind Sevashram Sarvajanin, Mandir, Devipur, Feni",,,,,Feni Sadar,ফেনী সদর,,,23.027383,91.362444,coordinates,https://www.openstreetmap.org/node/10239463479
+505,temple,শ্রীশ্রী মহাপ্রভূর আশ্রম,শ্রীশ্রী মহাপ্রভূর আশ্রম,,,,Feni Sadar,ফেনী সদর,,,22.995345,91.406221,coordinates,https://www.openstreetmap.org/node/10232544040
+506,tourist_attraction,FTG CAMPING SITE,,,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.903322,91.512137,coordinates,https://www.openstreetmap.org/node/13742219037
+507,tourist_attraction,Rafique Company House,,,,"830, Moksedur Rahman Road",Feni Sadar,ফেনী সদর,,,23.013486,91.386966,coordinates,https://www.openstreetmap.org/node/4829545427
+508,tourist_attraction,বিজয় সিংহ দীঘি,বিজয় সিংহ দীঘি,,,ফেনী সার্কিট হাইজ সংলগ্ন,,,,,,,source,https://feni.gov.bd/pages/tourist-spot/বিজয়-সিংহ-দীঘি-f942fb-6990be1c35ce18e1c070749b
+509,tourist_attraction,রাজাঝীর দীঘি,রাজাঝীর দীঘি,,,ফেনী শহরের জিরো পয়েন্ট সংলগ্ন,,,,,,,source,https://feni.gov.bd/pages/tourist-spot/রাজাঝীর-দীঘি-6277a5-6990be1c35ce18e1c070749a

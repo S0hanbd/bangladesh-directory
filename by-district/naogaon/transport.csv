@@ -1,0 +1,13 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+388,bus_terminal,Inter District Bus Stand আন্তঃজেলা বাস স্টান্ড,Inter District Bus Stand আন্তঃজেলা বাস স্টান্ড,Naogaon Sadar,নওগাঁ সদর,,,24.806696,88.949854,coordinates,https://www.openstreetmap.org/way/529601783
+389,bus_terminal,"M/S RS Motor Truck Terminal Naogaon, Bogra - Naogaon Hwy, Naogaon",,Naogaon Sadar,নওগাঁ সদর,,,24.804723,88.955755,coordinates,https://www.openstreetmap.org/node/10772411625
+390,bus_terminal,"M/S Saikat Motors, Truk tarminal, Naogaon",,Naogaon Sadar,নওগাঁ সদর,,,24.805048,88.955853,coordinates,https://www.openstreetmap.org/node/10772443163
+391,bus_terminal,"Naogaon Truck Terminal, Naogaon",,Naogaon Sadar,নওগাঁ সদর,,,24.805288,88.954766,coordinates,https://www.openstreetmap.org/node/10772422069
+392,bus_terminal,"Par Naogaon Truck Terminal Jame Masjid, Bogra - Naogaon Hwy, Naogaon",,Naogaon Sadar,নওগাঁ সদর,,,24.805411,88.955026,coordinates,https://www.openstreetmap.org/node/10772410898
+393,bus_terminal,Til To Sontur,,Badalgachhi,বদলগাছী,Paharpur,পাহারপুর,25.033148,88.970725,coordinates,https://www.openstreetmap.org/node/6655018885
+394,bus_terminal,Tuk To Sumpur,,Badalgachhi,বদলগাছী,Paharpur,পাহারপুর,25.033078,88.971042,coordinates,https://www.openstreetmap.org/node/6655010987
+395,bus_terminal,"বালু ডাঙ্গা বাস স্ট্যান্ড, নওগাঁ বালুডাঙ্গা বাসস্ট্যান্ড, নওগাঁ","বালু ডাঙ্গা বাস স্ট্যান্ড, নওগাঁ বালুডাঙ্গা বাসস্ট্যান্ড, নওগাঁ",Naogaon Sadar,নওগাঁ সদর,,,24.832748,88.920456,coordinates,https://www.openstreetmap.org/way/529416292
+396,bus_terminal,মোল্লাকুড়ি যাত্রী ছাউনি,মোল্লাকুড়ি যাত্রী ছাউনি,Mahadebpur,মহাদেবপুর,Cheragpur,চেরাগপুর,24.891143,88.795560,coordinates,https://www.openstreetmap.org/node/10734410836
+397,ferry_ghat,Ferighat,,Manda,মান্দা,Goneshpur,গনেশপুর,24.776319,88.702912,coordinates,https://www.openstreetmap.org/node/5142580923
+398,railway_station,Ahasangonj,আহসানগঞ্জ,Atrai,আত্রাই,Bhonpara,ভোঁপড়া,24.613819,88.975252,coordinates,https://www.openstreetmap.org/node/2088158295
+399,railway_station,"Shahagola Railway Station, Mirat, Naogaon",,Atrai,আত্রাই,Shahagola,শাহাগোলা,24.679446,88.975695,coordinates,https://www.openstreetmap.org/node/10789640834

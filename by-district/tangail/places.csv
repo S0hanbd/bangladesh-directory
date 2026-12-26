@@ -1,0 +1,462 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+9383,heritage_site,আতিয়া মসজিদ,আতিয়া মসজিদ,,,,দেলদুয়ার,Delduar,দেলদুয়ার,Patharail,পাথরাইল,24.184056,89.911417,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/b74cdbbf205a4407acb510136a0923ee.pdf
+9384,heritage_site,দেলদুয়ার জমিদার বাড়ি,দেলদুয়ার জমিদার বাড়ি,,,,"দেলদুয়ার, টাঙ্গাইল",Delduar,দেলদুয়ার,,,,,source,https://tangail.gov.bd/pages/tourist-spot/দেলদুয়ার-জমিদার-বাড়ি-89e037-699563f435ce18e1c07585a3
+9385,mosque,ধলাপাড়া চৌধুরীবাড়ী ও কেন্দ্রীয় জামে মসজিদ,ধলাপাড়া চৌধুরীবাড়ী ও কেন্দ্রীয় জামে মসজিদ,,,,"ধলাপাড়া, ঘাটাইল, টাংগাইল",Ghatail,ঘাটাইল,,,,,source,https://tangail.gov.bd/pages/tourist-spot/ধলাপাড়া-চৌধুরীবাড়ী-ও-কেন্দ্রীয়-জামে-মসজিদ-c52e70-699563fc35ce18e1c0759065
+9386,mosque,দুইশত এক গম্বুজ মসজিদ,দুইশত এক গম্বুজ মসজিদ,,,,"ঝাওয়াইল, গোপালপুর",Gopalpur,গোপালপুর,,,,,source,https://tangail.gov.bd/pages/tourist-spot/দুইশত-এক-গম্বুজ-মসজিদ-1d8cc2-699563f435ce18e1c07585a6
+9387,park,রসুলপুর জাতীয় উদ্যান এবং দোখলা বিশ্রামাগার,রসুলপুর জাতীয় উদ্যান এবং দোখলা বিশ্রামাগার,,,,মধুপুর,Madhupur,মধুপুর,,,,,source,https://tangail.gov.bd/pages/tourist-spot/রসুলপুর-জাতীয়-উদ্যান-এবং-দোখলা-বিশ্রামাগার-357545-6995640235ce18e1c0759af7
+9388,heritage_site,মহেড়া জমিদার বাড়ী,মহেড়া জমিদার বাড়ী,,,,"মহেড়া, মির্জাপুর, টাংগাইল",Mirzapur,মির্জাপুর,,,,,source,https://tangail.gov.bd/pages/tourist-spot/মহেড়া-জমিদার-বাড়ী-72ed00-699563fc35ce18e1c0759061
+9389,heritage_site,নাগরপুর চৌধুরী বাড়ী (জমিদার বাড়ি),নাগরপুর চৌধুরী বাড়ী (জমিদার বাড়ি),,,,"নাগরপুর, টাংগাইল",Nagarpur,নাগরপুর,,,,,source,https://tangail.gov.bd/pages/tourist-spot/নাগরপুর-চৌধুরী-বাড়ী-জমিদার-বাড়ি-e57c55-699563fc35ce18e1c0759069
+9390,heritage_site,পাকুটিয়া জমিদারবাড়ী,পাকুটিয়া জমিদারবাড়ী,,,,"পাকুটিয়া, নাগরপুর, টাংগাইল",Nagarpur,নাগরপুর,,,,,source,https://tangail.gov.bd/pages/tourist-spot/পাকুটিয়া-জমিদারবাড়ী-95304e-699563fc35ce18e1c0759055
+9391,tourist_attraction,উপেন্দ্র সরোবর,উপেন্দ্র সরোবর,,,,"নাগরপুর, টাংগাইল",Nagarpur,নাগরপুর,,,,,source,https://tangail.gov.bd/pages/tourist-spot/উপেন্দ্র-সরোবর-96ef84-699563fc35ce18e1c0759050
+9392,tourist_attraction,বনগ্রামের গনকবর,বনগ্রামের গনকবর,,,,"গয়হাটা, নাগরপুর, টাংগাইল",Nagarpur,নাগরপুর,,,,,source,https://tangail.gov.bd/pages/tourist-spot/বনগ্রামের-গনকবর-7ba387-699563fc35ce18e1c075905d
+9393,heritage_site,কাদিম হামজানী মসজিদ,কাদিম হামজানী মসজিদ,,,,কালীহাতি,Kalihati,কালিহাতী,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/b74cdbbf205a4407acb510136a0923ee.pdf
+9394,mosque,Bankina gram mosque,,,,,Bankina village,Kalihati,কালিহাতী,Paikora,পাইকড়া,24.300806,89.985332,coordinates,https://www.openstreetmap.org/node/6512643509
+9395,buddhist_monastery,"Footprints of Atarshi Pirmurid Jaraj, Buddhist temple",,,,,,Mirzapur,মির্জাপুর,,,24.104150,90.102207,coordinates,https://www.openstreetmap.org/node/12373522411
+9396,church,iglezia miguelitoh,,,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,24.108789,90.096735,coordinates,https://www.openstreetmap.org/way/568482282
+9397,church,"Jalchatro Mission compound, Mission",,,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.644819,90.076728,coordinates,https://www.openstreetmap.org/node/12430527343
+9398,heritage_site,Jabed Ali Palace,,,,,,Ghatail,ঘাটাইল,Deopara,দেওপাড়া,24.467043,90.065666,coordinates,https://www.openstreetmap.org/way/1522801025
+9399,heritage_site,Karatia Central Shaheed Minar,করটিয়া কেন্দ্রীয় শহীদ মিনার,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.222337,89.978236,coordinates,https://www.openstreetmap.org/way/604385616
+9400,heritage_site,Mawlana Bhashani Mazar,মাওলানা ভাসানী মাজার,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.235808,89.889608,coordinates,https://www.openstreetmap.org/way/624215250
+9401,heritage_site,Mawlana Vashani Conference Hall,দরবার হল,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.234832,89.889667,coordinates,https://www.openstreetmap.org/way/624202490
+9402,heritage_site,Mohera Zamindar Bari,মহেরা জমিদার বাড়ি,,,,,Mirzapur,মির্জাপুর,Mahera,মহেড়া,24.162605,90.041941,coordinates,https://www.openstreetmap.org/way/867686043
+9403,heritage_site,"Mumtaz Fakir High School Shaheed Minar, Monument maker",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.416483,89.817336,coordinates,https://www.openstreetmap.org/node/12632648407
+9404,heritage_site,Nagarpur Zamindar Bari,,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.053678,89.874726,coordinates,https://www.openstreetmap.org/relation/12545684
+9405,heritage_site,Pakutia Zamidar Bari,,,,,,Nagarpur,নাগরপুর,Pakutia,পাকুটিয়া,24.021081,89.987904,coordinates,https://www.openstreetmap.org/node/5044208221
+9406,heritage_site,Pakutia Zamindar Bari,,,,,,Nagarpur,নাগরপুর,Pakutia,পাকুটিয়া,24.020953,89.988697,coordinates,https://www.openstreetmap.org/relation/12545683
+9407,heritage_site,Prottoy 71,প্রত্যয় ৭১,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.234776,89.892502,coordinates,https://www.openstreetmap.org/node/12192227506
+9408,heritage_site,Santosh Zamidar Bari Building-1,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.236088,89.891245,coordinates,https://www.openstreetmap.org/relation/8670333
+9409,heritage_site,Shaheed Buddhijibi Circle,শহীদ বুদ্ধিজীবী সার্কেল,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.236522,89.890891,coordinates,https://www.openstreetmap.org/node/5894454774
+9410,heritage_site,Shaheed Minar,শহীদ মিনার,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.234889,89.890996,coordinates,https://www.openstreetmap.org/node/5894455239
+9411,heritage_site,Shaheed Minar,,,,,,Basail,বাসাইল,Basail,বাসাইল,24.224460,90.058622,coordinates,https://www.openstreetmap.org/node/7457587498
+9412,heritage_site,Shahid Minar,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250517,89.914375,coordinates,https://www.openstreetmap.org/node/6300517797
+9413,heritage_site,Shamsul Haque Gate,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.263670,89.922466,coordinates,https://www.openstreetmap.org/node/13633561851
+9414,heritage_site,Tangail - Satyachra Freedom Fighter Complex,,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.138266,90.023316,coordinates,https://www.openstreetmap.org/node/12387988754
+9415,heritage_site,দারোগা বাড়ি,দারোগা বাড়ি,,,,Bankina,Kalihati,কালিহাতী,Paikora,পাইকড়া,24.302564,89.985963,coordinates,https://www.openstreetmap.org/node/6512450959
+9416,heritage_site,শহীদ মিনার-Shaheed Minar,শহীদ মিনার-Shaheed Minar,,,,,Basail,বাসাইল,Basail,বাসাইল,24.229061,90.053128,coordinates,https://www.openstreetmap.org/node/7443180221
+9417,heritage_site,স্মৃতিসৌধ,স্মৃতিসৌধ,,,,,Basail,বাসাইল,Basail,বাসাইল,24.228595,90.053460,coordinates,https://www.openstreetmap.org/node/7443180220
+9418,library,Base Library,,,,,,Sakhipur,সখিপুর,Jaduppur,যাদবপুর,24.256021,90.148945,coordinates,https://www.openstreetmap.org/node/8302131937
+9419,library,Bidyanondini Sheikh Hasina public library,,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.514422,89.977332,coordinates,https://www.openstreetmap.org/node/12407012502
+9420,library,District Government Public Library,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.263022,89.922627,coordinates,https://www.openstreetmap.org/node/13633493210
+9421,library,Tangail Public Library,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250505,89.914581,coordinates,https://www.openstreetmap.org/node/6300516931
+9422,library,কুঠিবয়রা আদর্শ গ্রন্থাগার,কুঠিবয়রা আদর্শ গ্রন্থাগার,,,,,Bhuanpur,ভুয়াপুর,Arjuna,অর্জুনা,24.517625,89.842888,coordinates,https://www.openstreetmap.org/node/7142736906
+9423,library,"জেলা সরকারি গণগ্রন্থাগার, টাঙ্গাইল","জেলা সরকারি গণগ্রন্থাগার, টাঙ্গাইল",,,http://publiclibrary.tangail.gov.bd/,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922e00c933eb65569e25311
+9424,mosque,"03 No. Rehabilitation Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.414806,89.824282,coordinates,https://www.openstreetmap.org/node/12635288477
+9425,mosque,201 Dome Mosque,২০১ গম্বুজ মসজিদ,,,,,Gopalpur,গোপালপুর,Jhawail,ঝাওয়াইল,24.598647,89.874701,coordinates,https://www.openstreetmap.org/way/1271099896
+9426,mosque,"Adabari Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.411157,89.904651,coordinates,https://www.openstreetmap.org/node/12620401877
+9427,mosque,Adi Tangail Baitul Aman(chapra) Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.239175,89.915889,coordinates,https://www.openstreetmap.org/node/13119631517
+9428,mosque,Adi Tangail Baitul Aman(chapra) Masjidq,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.239176,89.915924,coordinates,https://www.openstreetmap.org/way/1427152083
+9429,mosque,Adi Tangail Jame Maszid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.242222,89.920127,coordinates,https://www.openstreetmap.org/node/13137392391
+9430,mosque,Ag-Elasin Mosque,,,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.125375,89.893982,coordinates,https://www.openstreetmap.org/node/12598170232
+9431,mosque,"Ahle Hadith Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.240180,89.905306,coordinates,https://www.openstreetmap.org/node/12595371504
+9432,mosque,"Al noor jame masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.680865,89.952732,coordinates,https://www.openstreetmap.org/node/12649372783
+9433,mosque,Al-Aksha Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.242241,89.905572,coordinates,https://www.openstreetmap.org/node/12617889356
+9434,mosque,"Alhaz Abdul Khalek Noorani Madrasa, Mosque",,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.340398,89.929789,coordinates,https://www.openstreetmap.org/node/12393552367
+9435,mosque,"Alloa Muslim Para (Rai Para) Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.224388,89.905509,coordinates,https://www.openstreetmap.org/node/12595380383
+9436,mosque,"Aloa Bhavani East Ward Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.219372,89.900304,coordinates,https://www.openstreetmap.org/node/12595327965
+9437,mosque,"Alowa tarini mosque, Mosque",,,,,,Delduar,দেলদুয়ার,Patharail,পাথরাইল,24.208137,89.899286,coordinates,https://www.openstreetmap.org/node/12595327944
+9438,mosque,"Aloya Bhavani Madhyapara Baitul Hamad Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Silimpur,ছিলিমপুর,24.217881,89.896671,coordinates,https://www.openstreetmap.org/node/12615647930
+9439,mosque,"An Noor Jame Mosque, Biara Marua, Mosque",,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.386244,89.825540,coordinates,https://www.openstreetmap.org/node/12617995707
+9440,mosque,"Analia Bari Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.369817,89.893590,coordinates,https://www.openstreetmap.org/node/12615567364
+9441,mosque,"Ashekpur Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.248874,89.933277,coordinates,https://www.openstreetmap.org/node/12389967176
+9442,mosque,"Athardana Doctor Bari Jame Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.404600,89.990198,coordinates,https://www.openstreetmap.org/node/12404583012
+9443,mosque,Atharodana Mia Para Jame Masjid,,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.409562,89.993597,coordinates,https://www.openstreetmap.org/node/12409301005
+9444,mosque,Atiya Masjid,,,,,,Delduar,দেলদুয়ার,Patharail,পাথরাইল,24.184346,89.911331,coordinates,https://www.openstreetmap.org/node/835158789
+9445,mosque,"Authentic Para Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.420835,89.819641,coordinates,https://www.openstreetmap.org/node/12635310337
+9446,mosque,Bade Gangair Baytunnoor Jame Masjid,,,,,,Madhupur,মধুপুর,Alokdia,আলোকদিয়া,24.570561,90.009584,coordinates,https://www.openstreetmap.org/node/12409251649
+9447,mosque,Bade Parsi Pubpara Jame Masjid,,,,,,Ghatail,ঘাটাইল,Dighalkandia,দিঘলকান্দি,24.408056,89.987998,coordinates,https://www.openstreetmap.org/node/12404583013
+9448,mosque,"Bagbari Bus Stand Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.458199,89.842056,coordinates,https://www.openstreetmap.org/node/12632589565
+9449,mosque,"Bagbari Mosque, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.458393,89.847380,coordinates,https://www.openstreetmap.org/node/12635318122
+9450,mosque,Baitul Aman Jame Masjid,,,,,,Dhanbari,ধনবাড়ী,,,24.682089,89.954458,coordinates,https://www.openstreetmap.org/node/12649371487
+9451,mosque,"Baitul Aman Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.457259,89.838649,coordinates,https://www.openstreetmap.org/node/12635288958
+9452,mosque,"Baitul Falah Jami Mosque, Mosque",,,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.615766,89.996699,coordinates,https://www.openstreetmap.org/node/12638207663
+9453,mosque,Baitul Hamad Atpukur Par Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250699,89.928951,coordinates,https://www.openstreetmap.org/node/12390056689
+9454,mosque,"Baitul Haque Jame Mosque, Mosque",,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.129313,90.043985,coordinates,https://www.openstreetmap.org/node/12376096273
+9455,mosque,"Baitul Jannat Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.285048,89.916830,coordinates,https://www.openstreetmap.org/node/12395771896
+9456,mosque,"Baitul Karim Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.656458,89.964393,coordinates,https://www.openstreetmap.org/node/12649226518
+9457,mosque,Baitul Mamur Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,24.106471,90.099508,coordinates,https://www.openstreetmap.org/node/12387934720
+9458,mosque,Baitul Mamur Jame Mosjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250311,89.940490,coordinates,https://www.openstreetmap.org/node/12393480419
+9459,mosque,"Baitul Muhtaram Jame Moszid, Mosque",,,,,,Kalihati,কালিহাতী,,,24.334937,89.927470,coordinates,https://www.openstreetmap.org/node/12393552369
+9460,mosque,"Baitul Munir Jame Mosjid, Mosque",,,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.660526,90.089339,coordinates,https://www.openstreetmap.org/node/12430465071
+9461,mosque,Baitun Noor Jame Masjid,,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.554278,89.989841,coordinates,https://www.openstreetmap.org/node/12406930037
+9462,mosque,Baitur Noor Masjid,,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.078053,89.885257,coordinates,https://www.openstreetmap.org/node/12598149628
+9463,mosque,"Baitur Rahman Jame Masjid, Mosque",,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.138971,90.022329,coordinates,https://www.openstreetmap.org/node/12387976420
+9464,mosque,Bajtpur Hat khola Jame Maszid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.234949,89.920123,coordinates,https://www.openstreetmap.org/node/13137241598
+9465,mosque,"Baldiata Islamia Model Madrasa, Mosque",,,,,,Dhanbari,ধনবাড়ী,Baniajan,বানিয়াজান,24.745831,89.933969,coordinates,https://www.openstreetmap.org/node/12640362343
+9466,mosque,"Baluchara Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.226714,89.900482,coordinates,https://www.openstreetmap.org/node/12617887338
+9467,mosque,"Bandbetal Jame Mosque, Narilya (Bandbetal), Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.643380,89.971062,coordinates,https://www.openstreetmap.org/node/12647104141
+9468,mosque,"Bangra mosque, Bus Station",,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.367697,89.958472,coordinates,https://www.openstreetmap.org/node/12395744472
+9469,mosque,Baniajan Bus Stand Jame Masjid,,,,,,Dhanbari,ধনবাড়ী,Baniajan,বানিয়াজান,24.736345,89.934576,coordinates,https://www.openstreetmap.org/node/12640357592
+9470,mosque,Baniyajan Jangalia Jahar Mandal Bari Jame Masjid,,,,,,Dhanbari,ধনবাড়ী,Baniajan,বানিয়াজান,24.729532,89.933646,coordinates,https://www.openstreetmap.org/node/12640357591
+9471,mosque,Baoikhola Central Jame Masjid,,,,,,Basail,বাসাইল,Habla,হাবলা,24.187200,89.997579,coordinates,https://www.openstreetmap.org/node/12387956264
+9472,mosque,Baoikhola Hajibari Jame Masjid,,,,,,Basail,বাসাইল,Habla,হাবলা,24.186798,89.999700,coordinates,https://www.openstreetmap.org/node/12387981519
+9473,mosque,"Baoikhola Madrasha, Mosque",,,,,,Basail,বাসাইল,Habla,হাবলা,24.185124,90.001616,coordinates,https://www.openstreetmap.org/node/12387965420
+9474,mosque,Baoikhola Poschim Para Jame Masjid,,,,,,Basail,বাসাইল,Habla,হাবলা,24.186658,89.994992,coordinates,https://www.openstreetmap.org/node/12378527029
+9475,mosque,"Barapusha Masjidul Baitullah, Mosque",,,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.031429,89.862499,coordinates,https://www.openstreetmap.org/node/12581921845
+9476,mosque,Barapusha North Para Jame Masjid,,,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.035636,89.864007,coordinates,https://www.openstreetmap.org/node/12584894260
+9477,mosque,Barkatia Jame Maszid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096191,90.167617,coordinates,https://www.openstreetmap.org/way/526147124
+9478,mosque,Barobari Jame Mosjid,,,,,,Ghatail,ঘাটাইল,,,24.494506,89.977873,coordinates,https://www.openstreetmap.org/node/12415631833
+9479,mosque,Bash Niogi Pukurpar Jame Masjid,বাশঁ নিয়োগী পুকুরপাড় জামে মসজিদ,,,,,Dhanbari,ধনবাড়ী,Birtara,বীরতারা,24.702773,89.888497,coordinates,https://www.openstreetmap.org/node/6355830290
+9480,mosque,Batteki Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096149,90.172227,coordinates,https://www.openstreetmap.org/node/12382159807
+9481,mosque,"Baytul Atique Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.242439,89.903639,coordinates,https://www.openstreetmap.org/node/12617924916
+9482,mosque,"Bepari Para Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.242392,89.913672,coordinates,https://www.openstreetmap.org/node/12595558312
+9483,mosque,"Bera Buchinia Jame Masjid, Mosque",,,,,,Delduar,দেলদুয়ার,Patharail,পাথরাইল,24.208418,89.898764,coordinates,https://www.openstreetmap.org/node/12612664637
+9484,mosque,"Bharai Charpara Jama Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,,,24.450812,89.879536,coordinates,https://www.openstreetmap.org/node/12620416964
+9485,mosque,Bhatkura Kandrio Jame Mosjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.234607,89.955507,coordinates,https://www.openstreetmap.org/node/12378615830
+9486,mosque,Bhatpara Mosque,,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.107147,89.881875,coordinates,https://www.openstreetmap.org/node/12598171096
+9487,mosque,"Bhuapur Bus Stand Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,,,24.458413,89.874595,coordinates,https://www.openstreetmap.org/node/12620379433
+9488,mosque,"Bhurbhuria Bazar Jame Masjid, Mosque",,,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.198739,89.901075,coordinates,https://www.openstreetmap.org/node/12595468617
+9489,mosque,"Bhurbhuria Jame Masjid, Mosque",,,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.197872,89.896057,coordinates,https://www.openstreetmap.org/node/12612652140
+9490,mosque,"Bilsayia Jame Mosque, Mosque",,,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.373481,89.885758,coordinates,https://www.openstreetmap.org/node/12615617782
+9491,mosque,Bindubasini Govt. Boys High School Jame Mosque,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251288,89.914379,coordinates,https://www.openstreetmap.org/node/12615567712
+9492,mosque,Birpushia Uttar Purbo Para Mosque,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.219605,89.964835,coordinates,https://www.openstreetmap.org/node/12378584875
+9493,mosque,"Bisik Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.239328,89.947470,coordinates,https://www.openstreetmap.org/node/12378627580
+9494,mosque,Biswas Betka An-Noor Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249134,89.925855,coordinates,https://www.openstreetmap.org/node/12378615847
+9495,mosque,"Boali Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.248201,89.930532,coordinates,https://www.openstreetmap.org/node/12378627894
+9496,mosque,Bokhary Jame Mosque বোখারী জামে মসজিদ,Bokhary Jame Mosque বোখারী জামে মসজিদ,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.241262,89.916763,coordinates,https://www.openstreetmap.org/node/13119748173
+9497,mosque,Bolla Jame Masjid,,,,,,Kalihati,কালিহাতী,Balla,বল্লা,24.330778,90.028419,coordinates,https://www.openstreetmap.org/node/2397096953
+9498,mosque,Bongshai Jam-E-Mosque,,,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,24.106851,90.094756,coordinates,https://www.openstreetmap.org/node/12387987470
+9499,mosque,"BTEC Mosque, Mosque",,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.375964,89.969919,coordinates,https://www.openstreetmap.org/node/12397561654
+9500,mosque,Bus Stand Mosque,,,,,"Tangail-Mymensingh Highway, Madhupur",Madhupur,মধুপুর,,,24.607556,90.028648,coordinates,https://www.openstreetmap.org/way/537606152
+9501,mosque,Bus Station Mosjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.267114,89.924774,coordinates,https://www.openstreetmap.org/node/2799239946
+9502,mosque,"Bus-stand Jame Mosque, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.677820,89.951502,coordinates,https://www.openstreetmap.org/node/12640193175
+9503,mosque,Bypass Jame Masjid,,,,,,Basail,বাসাইল,Habla,হাবলা,24.208191,89.980125,coordinates,https://www.openstreetmap.org/node/12378576036
+9504,mosque,Bypass Jame Mosque বাইপাস জামে মসজিদ,Bypass Jame Mosque বাইপাস জামে মসজিদ,,,,,Basail,বাসাইল,Habla,হাবলা,24.208272,89.980186,coordinates,https://www.openstreetmap.org/way/526453128
+9505,mosque,"Bypass Panjegana Mosque, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.241388,89.942749,coordinates,https://www.openstreetmap.org/node/12378558192
+9506,mosque,"Cantonment Mor Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Ghatail,ঘাটাইল,24.505074,89.976723,coordinates,https://www.openstreetmap.org/node/12415655030
+9507,mosque,"Cantt Mosque, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.397868,89.810716,coordinates,https://www.openstreetmap.org/node/12615567363
+9508,mosque,Central Mosque of MBSTU,কেন্দ্রীয় মসজিদ,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.235531,89.889399,coordinates,https://www.openstreetmap.org/way/441370190
+9509,mosque,"Chakpara Baitun Noor Jame Mosque, Mosque",,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.543375,89.990065,coordinates,https://www.openstreetmap.org/node/12429915207
+9510,mosque,"Chakpara Mathalbari Jame Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.546516,89.987367,coordinates,https://www.openstreetmap.org/node/12430052330
+9511,mosque,Chaktail Purbopara Jame Mosque,,,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.154393,89.901125,coordinates,https://www.openstreetmap.org/node/12598158895
+9512,mosque,"Char Bhabla Shahi Mosque, Mosque",,,,,,Kalihati,কালিহাতী,,,24.350185,89.911335,coordinates,https://www.openstreetmap.org/node/12615578592
+9513,mosque,"Char-Nagarbari Eidgaon Ground, Mosque",,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.386108,89.921083,coordinates,https://www.openstreetmap.org/node/12617974400
+9514,mosque,Chardanga Sahwatpur Jame Masjid,,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.081393,89.889783,coordinates,https://www.openstreetmap.org/node/12592878887
+9515,mosque,Chatila Jame Mosjid,,,,,,Gopalpur,গোপালপুর,Nagdashimla,নগদাশিমলা,24.594469,89.912973,coordinates,https://www.openstreetmap.org/node/2824267110
+9516,mosque,"Chhabbisha Madrasah Mosque, Mosque",,,,,,Bhuanpur,ভুয়াপুর,,,24.459430,89.858404,coordinates,https://www.openstreetmap.org/node/12635258954
+9517,mosque,"Choto Dubail Mosque, Mosque",,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.159508,90.011979,coordinates,https://www.openstreetmap.org/node/12376076257
+9518,mosque,"Choydana Masjid, Mosque",,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.127101,90.049911,coordinates,https://www.openstreetmap.org/node/12376036197
+9519,mosque,"College Mosque, Mosque",,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.058940,89.875405,coordinates,https://www.openstreetmap.org/node/12598085617
+9520,mosque,College Para Jame Masjid,,,,,"College Para, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.248042,89.911891,coordinates,https://www.openstreetmap.org/way/345646364
+9521,mosque,"Danga Dhalapara Jame Masjid, Mosque",,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.069383,89.882311,coordinates,https://www.openstreetmap.org/node/12598099858
+9522,mosque,"Darirampur Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.631305,89.977198,coordinates,https://www.openstreetmap.org/node/12647122701
+9523,mosque,Darul Quran Paiska Madrasa Masjid,,,,,,Dhanbari,ধনবাড়ী,Paiska,পাইস্কা,24.681278,89.924410,coordinates,https://www.openstreetmap.org/node/6355859897
+9524,mosque,"Darus Salam Zame Mosjid, Mosque",,,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,24.419381,89.893586,coordinates,https://www.openstreetmap.org/node/12620356424
+9525,mosque,Dewhata Central Mosque,,,,,,Mirzapur,মির্জাপুর,,,24.096905,90.119092,coordinates,https://www.openstreetmap.org/node/5119096791
+9526,mosque,Dewhata Chorpara Jame Mosjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.093159,90.122469,coordinates,https://www.openstreetmap.org/node/12373513933
+9527,mosque,Dhalapara Central Masjid,,,,,"ধলাপারা, ধলাপারা",Ghatail,ঘাটাইল,Dhalapara,ধলাপাড়া,24.460850,90.091229,coordinates,https://www.openstreetmap.org/way/1521136280
+9528,mosque,"Dhalatengar Central Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Dashokia,দশকিয়া,24.352294,89.898661,coordinates,https://www.openstreetmap.org/node/12615644962
+9529,mosque,"Dhalatengar Nayapara Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Dashokia,দশকিয়া,24.348116,89.904741,coordinates,https://www.openstreetmap.org/node/12615652317
+9530,mosque,Dhalla Masjid,,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.129629,90.044460,coordinates,https://www.openstreetmap.org/node/5119311533
+9531,mosque,Dhalpur Bazar Mosjid,,,,,"Dhalpur Bazar, Madhupur",Madhupur,মধুপুর,Aushnara,আউশনারা,24.578675,90.086683,coordinates,https://www.openstreetmap.org/node/7714964143
+9532,mosque,Dhalpur Uttorpara Mosjid,,,,,"Madhupur to Dhalpur and Churastha Rood, Madhupur",Madhupur,মধুপুর,Aushnara,আউশনারা,24.585046,90.086608,coordinates,https://www.openstreetmap.org/node/7714915683
+9533,mosque,Dhanbari Bazar Jame Masjid,,,,,,Dhanbari,ধনবাড়ী,,,24.679298,89.948526,coordinates,https://www.openstreetmap.org/node/6355881391
+9534,mosque,"Dhanbari Markaz Mosque, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.678930,89.954181,coordinates,https://www.openstreetmap.org/node/12649404027
+9535,mosque,Dhanbari Nawab Shahi Jame Mosque,ধনবাড়ী নবাব শাহী জামে মসজিদ,,,,,Dhanbari,ধনবাড়ী,,,24.675366,89.955887,coordinates,https://www.openstreetmap.org/node/6355883541
+9536,mosque,"Dholatengar Mosque, Mosque",,,,,,Kalihati,কালিহাতী,Dashokia,দশকিয়া,24.354299,89.893456,coordinates,https://www.openstreetmap.org/node/12615591718
+9537,mosque,"Dhopajni Jame Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.449941,89.981456,coordinates,https://www.openstreetmap.org/node/12412334575
+9538,mosque,"DHUNAIL Mosque, Mosque",,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.374691,89.965916,coordinates,https://www.openstreetmap.org/node/12397574386
+9539,mosque,"Doyarambari Jame Mosjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.655029,89.963818,coordinates,https://www.openstreetmap.org/node/12638149892
+9540,mosque,Due to Madhyapara Sarkar Bari Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.256792,89.934714,coordinates,https://www.openstreetmap.org/node/12390082784
+9541,mosque,Dulla Mansoor Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Bhatram,ভাতগ্রাম,24.111484,90.077638,coordinates,https://www.openstreetmap.org/node/12376034339
+9542,mosque,"Dullamansur West Para Jame Masjid, Mosque",,,,,,Mirzapur,মির্জাপুর,Bhatram,ভাতগ্রাম,24.108706,90.076150,coordinates,https://www.openstreetmap.org/node/12376025867
+9543,mosque,East Bhuapur Jame Masjid,,,,,,Ghatail,ঘাটাইল,Lokerpara,লোকেরপাড়া,24.466878,89.876656,coordinates,https://www.openstreetmap.org/node/12632604233
+9544,mosque,"Elashin Bazar Jame Mosque, Mosque",,,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.140026,89.900461,coordinates,https://www.openstreetmap.org/node/12598088833
+9545,mosque,"Elashin Sunbari Jame Masjid, Mosque",,,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.135933,89.897993,coordinates,https://www.openstreetmap.org/node/12592913577
+9546,mosque,"Enayetbari Jame Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,24.458496,89.984304,coordinates,https://www.openstreetmap.org/node/12412259610
+9547,mosque,Fakir Para Central Jame Masjid,,,,,,Bhuanpur,ভুয়াপুর,,,24.466443,89.872250,coordinates,https://www.openstreetmap.org/node/12623096008
+9548,mosque,"Fatikjani Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,,,24.317379,89.927418,coordinates,https://www.openstreetmap.org/node/12393553308
+9549,mosque,"Gazibari Dakshin Para Jame Masjid, Mosque",,,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.629645,89.985307,coordinates,https://www.openstreetmap.org/node/12647099849
+9550,mosque,Ghadai Dakshin Nazir Para Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.093754,90.162155,coordinates,https://www.openstreetmap.org/node/12373527415
+9551,mosque,Ghatail Bazar Jama Masjid,,,,,,Ghatail,ঘাটাইল,,,24.479596,89.969400,coordinates,https://www.openstreetmap.org/node/12406932905
+9552,mosque,"Ghatail Dokkhinpara Jame Mosjid, Mosque",,,,,,Ghatail,ঘাটাইল,,,24.475399,89.971404,coordinates,https://www.openstreetmap.org/node/12404627795
+9553,mosque,"Ghatail Madrasa, Mosque",,,,,,Ghatail,ঘাটাইল,,,24.485406,89.973901,coordinates,https://www.openstreetmap.org/node/12415612270
+9554,mosque,"Ghiorkul Central Jame Mosque, Mosque",,,,,,Nagarpur,নাগরপুর,Goyhata,গয়হাটা,24.063178,89.879015,coordinates,https://www.openstreetmap.org/node/12598098513
+9555,mosque,Ghonar Chala Bazar Mosque,,,,,,Sakhipur,সখিপুর,Kalia,কালিয়া,24.367886,90.197806,coordinates,https://www.openstreetmap.org/way/798115457
+9556,mosque,"Gohaliabari west side mosque, Mosque",,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.387761,89.840703,coordinates,https://www.openstreetmap.org/node/12615626910
+9557,mosque,"Golabari Madhyapara Baitul Mamur Jame Masjid, Mosque",,,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.613397,89.994878,coordinates,https://www.openstreetmap.org/node/12638164610
+9558,mosque,"Gomjani Jame Masjid, Mosque",,,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.182337,89.901277,coordinates,https://www.openstreetmap.org/node/12592881261
+9559,mosque,Gopalpur Tahna Jame Mosque,,,,,,Gopalpur,গোপালপুর,,,24.562025,89.928322,coordinates,https://www.openstreetmap.org/node/4084390629
+9560,mosque,Government College Mosque,,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.058968,89.875599,coordinates,https://www.openstreetmap.org/node/9689328392
+9561,mosque,"Government M. M. Ali College Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.233007,89.901707,coordinates,https://www.openstreetmap.org/node/12617924915
+9562,mosque,Green Road Jame Mosjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249341,89.919938,coordinates,https://www.openstreetmap.org/node/12378594333
+9563,mosque,Gulla Poshim Para Jame Masjid,,,,,,Basail,বাসাইল,Habla,হাবলা,24.203466,89.985605,coordinates,https://www.openstreetmap.org/node/12390040530
+9564,mosque,Gullah Shikdar Bari Jame Masjid,,,,,,Basail,বাসাইল,Habla,হাবলা,24.192303,89.992471,coordinates,https://www.openstreetmap.org/node/12387930025
+9565,mosque,"Gungram Jame Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,24.463288,89.979250,coordinates,https://www.openstreetmap.org/node/12412181333
+9566,mosque,"HAJIPUR MOSQUE, Mosque",,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.519939,89.984187,coordinates,https://www.openstreetmap.org/node/12415561497
+9567,mosque,Hamidpur Bus Stand Jame Masjid,,,,,,Kalihati,কালিহাতী,,,24.395181,89.994136,coordinates,https://www.openstreetmap.org/node/12409327461
+9568,mosque,Hatibanda Jabale Noor Jame Masjid,,,,,,Dhanbari,ধনবাড়ী,Birtara,বীরতারা,24.697969,89.903301,coordinates,https://www.openstreetmap.org/node/6356216776
+9569,mosque,Hatkura Baitul Aman Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Fatepur,ফতেপুর,24.118638,90.063887,coordinates,https://www.openstreetmap.org/node/12376019286
+9570,mosque,"Hatkura Jame Masjid, Mosque",,,,,,Mirzapur,মির্জাপুর,Fatepur,ফতেপুর,24.116665,90.064255,coordinates,https://www.openstreetmap.org/node/12376035576
+9571,mosque,Hazrabari Madhyapara Jame Masjid,,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.659304,89.965071,coordinates,https://www.openstreetmap.org/node/12649224466
+9572,mosque,"Hazrabari, Koyapara Baitul Jannat Jame Mosjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.663252,89.961630,coordinates,https://www.openstreetmap.org/node/12649219961
+9573,mosque,"Hazrat Ayesha(Ra)Jame Masajid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250228,89.936540,coordinates,https://www.openstreetmap.org/node/12390080499
+9574,mosque,"Hospital Mosque, Mosque",,,,,,Bhuanpur,ভুয়াপুর,,,24.462931,89.874322,coordinates,https://www.openstreetmap.org/node/12629813531
+9575,mosque,"Hupapara Central Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.445393,89.827153,coordinates,https://www.openstreetmap.org/node/12632589689
+9576,mosque,"Ibrahim Khan College Mosque, Mosque",,,,,,Bhuanpur,ভুয়াপুর,,,24.461350,89.871572,coordinates,https://www.openstreetmap.org/node/12620356417
+9577,mosque,Ibrahimabad Rail Station Mosque,ইব্রাহিমাবাদ রেল স্টেশন জামে মসজিদ,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.389203,89.820036,coordinates,https://www.openstreetmap.org/node/5123678457
+9578,mosque,Ichail Uttar Para Shahi Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Fatepur,ফতেপুর,24.113493,90.065581,coordinates,https://www.openstreetmap.org/node/12376029470
+9579,mosque,Ichapur Gorasthan Jame Masjid,,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.353600,89.937095,coordinates,https://www.openstreetmap.org/node/12393534407
+9580,mosque,"Ichapur Jame Mosjid, Mosque",,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.355466,89.934530,coordinates,https://www.openstreetmap.org/node/12397559838
+9581,mosque,Islampur Ahle Hadith Jame Masjid,,,,,,Basail,বাসাইল,Habla,হাবলা,24.176650,90.009316,coordinates,https://www.openstreetmap.org/node/12375985537
+9582,mosque,Ispinjerpur New Jame Mosjid,,,,,,Dhanbari,ধনবাড়ী,Bolibodrow,বলিভদ্র,24.653087,89.871793,coordinates,https://www.openstreetmap.org/node/6356194405
+9583,mosque,Jalchatro Central Mosque,,,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.639502,90.074335,coordinates,https://www.openstreetmap.org/node/12430570158
+9584,mosque,Jalfai Central Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.240717,89.941244,coordinates,https://www.openstreetmap.org/node/12378586653
+9585,mosque,"Jamea Rashidia Tangail, Mosque",,,,,,Basail,বাসাইল,Habla,হাবলা,24.198828,89.988216,coordinates,https://www.openstreetmap.org/node/12390018637
+9586,mosque,"Jamtoli Bazar Jame Mosque, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.727491,89.941248,coordinates,https://www.openstreetmap.org/node/12651832874
+9587,mosque,"Jamtoly fokirbari Jame mosque, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.728247,89.940713,coordinates,https://www.openstreetmap.org/node/12651820155
+9588,mosque,"Jamuna Railway Mosque, Mosque",,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.389119,89.820156,coordinates,https://www.openstreetmap.org/node/12615623376
+9589,mosque,Jamuna Resort Jame Masque,,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.389606,89.813662,coordinates,https://www.openstreetmap.org/node/12617974875
+9590,mosque,Jamuna Setu Mosque,,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.390443,89.811921,coordinates,https://www.openstreetmap.org/node/12618005767
+9591,mosque,Jamurki Jame Mosque,,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.146472,90.018776,coordinates,https://www.openstreetmap.org/node/12375975487
+9592,mosque,"Jannatu Baki Jame Mosjid Complex, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.281146,89.924182,coordinates,https://www.openstreetmap.org/node/12393523119
+9593,mosque,"Jokar Chor Shahi Jame Mosjid, Mosque",,,,,,Kalihati,কালিহাতী,Durgapur,দুর্গাপুর,24.380500,89.847267,coordinates,https://www.openstreetmap.org/node/12617999429
+9594,mosque,Jui Juthi Filling Station Jame Mosque kodalia,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096480,90.143862,coordinates,https://www.openstreetmap.org/node/12373524403
+9595,mosque,Kadamtali Bazar Jamee Mosjid,,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.418442,89.991303,coordinates,https://www.openstreetmap.org/node/12404523490
+9596,mosque,Kadeem Dhalia Faizul Uloom Qaumi Madrasah,,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.132091,90.039828,coordinates,https://www.openstreetmap.org/node/12387983911
+9597,mosque,Kadima deohata mosque কদিম দেওহাটা মসজিদ,Kadima deohata mosque কদিম দেওহাটা মসজিদ,,,,,Mirzapur,মির্জাপুর,,,24.096519,90.114945,coordinates,https://www.openstreetmap.org/way/526412067
+9598,mosque,"Kaitkai Dakshin Para Jamem Masjid, Mosque",,,,,,Madhupur,মধুপুর,,,24.610253,90.015282,coordinates,https://www.openstreetmap.org/node/12638157930
+9599,mosque,Kalia Big Mosque,,,,,,Sakhipur,সখিপুর,,,24.367890,90.204923,coordinates,https://www.openstreetmap.org/way/798115456
+9600,mosque,"Kalidashpara Jame Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,24.451594,89.979081,coordinates,https://www.openstreetmap.org/node/12404607533
+9601,mosque,Kalihati Cemetery and Jame Masjid,,,,,,Kalihati,কালিহাতী,,,24.383874,89.986229,coordinates,https://www.openstreetmap.org/node/12397551635
+9602,mosque,"Kara Jame Masjid, Tangail",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.269460,89.914962,coordinates,https://www.openstreetmap.org/node/9696621737
+9603,mosque,"Karatipara, Paschim Seema Masjid",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.211886,89.972487,coordinates,https://www.openstreetmap.org/node/12378584637
+9604,mosque,Kathuri Baitul Mamur Jame Masjid,,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.042068,89.864661,coordinates,https://www.openstreetmap.org/node/12584936268
+9605,mosque,Katra Trukha Para Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.132620,90.027851,coordinates,https://www.openstreetmap.org/node/12376110496
+9606,mosque,"Kayapara Baitul Aman Jame Musjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.668082,89.960748,coordinates,https://www.openstreetmap.org/node/12649301066
+9607,mosque,Kayra Jame Masjid,,,,,,Dhanbari,ধনবাড়ী,Paiska,পাইস্কা,24.667265,89.930336,coordinates,https://www.openstreetmap.org/node/6356211756
+9608,mosque,Kazibari Jame Mosque,,,,,"Gopalpur Road, Gopalpur",Gopalpur,গোপালপুর,,,24.560586,89.927668,coordinates,https://www.openstreetmap.org/node/4084390721
+9609,mosque,Kendua Gangpar Jame Masjid,কেন্দুয়া গাংপাড় জামে মসজিদ,,,,,Dhanbari,ধনবাড়ী,Birtara,বীরতারা,24.692972,89.896397,coordinates,https://www.openstreetmap.org/node/6355830292
+9610,mosque,Keshabpur Jame Mosjid,,,,,,Mirzapur,মির্জাপুর,,,24.103707,90.105726,coordinates,https://www.openstreetmap.org/node/12387905680
+9611,mosque,"Khanpara jame mosjid, Mosque",,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.094944,89.881331,coordinates,https://www.openstreetmap.org/node/12598167892
+9612,mosque,"Khanurbari Bepari Para Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.446102,89.823198,coordinates,https://www.openstreetmap.org/node/12632635122
+9613,mosque,Khaspara Jame Mosque,,,,,,Dhanbari,ধনবাড়ী,,,24.668961,89.956773,coordinates,https://www.openstreetmap.org/node/12638040987
+9614,mosque,Kodalia Dakshinpara Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.098392,90.135619,coordinates,https://www.openstreetmap.org/node/12382174997
+9615,mosque,"Konabari Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.432252,89.823432,coordinates,https://www.openstreetmap.org/node/12632621817
+9616,mosque,"Kukadair Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.456017,89.830346,coordinates,https://www.openstreetmap.org/node/12632638831
+9617,mosque,Kumarpara Baitul Aman Masjid,,,,,"Hajipara Road, Ghatail",Ghatail,ঘাটাইল,Deopara,দেওপাড়া,24.469544,90.066848,coordinates,https://www.openstreetmap.org/way/1521095504
+9618,mosque,Kumarpara Central Masjid,,,,,"Ghatail-Sagordighee Road, Ghatail",Ghatail,ঘাটাইল,Deopara,দেওপাড়া,24.471290,90.064718,coordinates,https://www.openstreetmap.org/way/1521095579
+9619,mosque,"Kurni Jame Moszid, Mosque",,,,,,Mirzapur,মির্জাপুর,Fatepur,ফতেপুর,24.118402,90.064797,coordinates,https://www.openstreetmap.org/node/12376039042
+9620,mosque,Kurni Mosque,,,,,,Mirzapur,মির্জাপুর,Fatepur,ফতেপুর,24.118606,90.065378,coordinates,https://www.openstreetmap.org/way/526434825
+9621,mosque,"Lengra Bazaar Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.419389,89.819050,coordinates,https://www.openstreetmap.org/node/12635310803
+9622,mosque,"Lokdeo Jame Masjid, Mosque",,,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.613507,90.001821,coordinates,https://www.openstreetmap.org/node/12638172613
+9623,mosque,"Maa CNG Shahi Moshjid, Mosque",,,,,,Mirzapur,মির্জাপুর,,,24.103218,90.103246,coordinates,https://www.openstreetmap.org/node/12373502257
+9624,mosque,Madarjani Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.215562,89.973534,coordinates,https://www.openstreetmap.org/node/5119428361
+9625,mosque,Madhupur Bus Stand Jame Masjid,,,,,,Madhupur,মধুপুর,,,24.607328,90.028735,coordinates,https://www.openstreetmap.org/node/12430511534
+9626,mosque,Madhupur Hat Mosque,,,,,"Tangail-Mymensingh Highway, Madhupur",Madhupur,মধুপুর,,,24.610632,90.031943,coordinates,https://www.openstreetmap.org/way/537602277
+9627,mosque,"Madhupur Hospital Jame Masjid, Mosque",,,,,,Madhupur,মধুপুর,,,24.608409,90.025208,coordinates,https://www.openstreetmap.org/node/12647108921
+9628,mosque,Madrasa Mosque,,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.130960,90.041965,coordinates,https://www.openstreetmap.org/node/5119313654
+9629,mosque,Mahela Adarsha Gram Jame Masjid,,,,,,Kalihati,কালিহাতী,,,24.311544,89.930168,coordinates,https://www.openstreetmap.org/node/12393534084
+9630,mosque,"Mahela Hajipara jame masjid, Mosque",,,,,,Kalihati,কালিহাতী,,,24.309264,89.931593,coordinates,https://www.openstreetmap.org/node/12393486193
+9631,mosque,Mandal Bari Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.097455,90.155208,coordinates,https://www.openstreetmap.org/node/12382170870
+9632,mosque,"Masjid Abu Bakr (RA), Mosque",,,,,,Kalihati,কালিহাতী,,,24.313784,89.924305,coordinates,https://www.openstreetmap.org/node/12393555099
+9633,mosque,"Masterbari Jame Moshjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.701052,89.946368,coordinates,https://www.openstreetmap.org/node/12640367640
+9634,mosque,Masterpara Jame Mosjid,,,,,,Madhupur,মধুপুর,,,24.614999,90.031652,coordinates,https://www.openstreetmap.org/node/12430612298
+9635,mosque,"Matikata Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.423785,89.825892,coordinates,https://www.openstreetmap.org/node/12635297883
+9636,mosque,Milejani Central Jame Mosque,,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.092360,89.877267,coordinates,https://www.openstreetmap.org/node/9647438561
+9637,mosque,Milejani Jame Mosque,,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.090828,89.874889,coordinates,https://www.openstreetmap.org/node/9647438566
+9638,mosque,Misron Bibi Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.092707,90.173179,coordinates,https://www.openstreetmap.org/node/12382163906
+9639,mosque,Mollah bari Jamemosque,,,,,,Ghatail,ঘাটাইল,,,24.496324,89.974169,coordinates,https://www.openstreetmap.org/node/12406975693
+9640,mosque,"Mosjidul Ferdous, Mosque",,,,,,Bhuanpur,ভুয়াপুর,,,24.454069,89.877390,coordinates,https://www.openstreetmap.org/node/12620424109
+9641,mosque,Mosque Gogai Nazirpara Fakirbari Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.098039,90.163424,coordinates,https://www.openstreetmap.org/node/12382188347
+9642,mosque,"Mosque near shek shimul, Mosque",,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.412512,89.988572,coordinates,https://www.openstreetmap.org/node/12404590253
+9643,mosque,Motora Baoikhula Bus Stand Jame Masjid,,,,,,Basail,বাসাইল,Habla,হাবলা,24.187543,89.996256,coordinates,https://www.openstreetmap.org/node/12387956265
+9644,mosque,"MP Bari Jame Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.541956,89.980472,coordinates,https://www.openstreetmap.org/node/12406962243
+9645,mosque,Mughal Para Miyabari Jame Masjid,,,,,,Ghatail,ঘাটাইল,Dighalkandia,দিঘলকান্দি,24.427971,89.985211,coordinates,https://www.openstreetmap.org/node/12404603254
+9646,mosque,"Mulia Central Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.363925,89.952334,coordinates,https://www.openstreetmap.org/node/12395743795
+9647,mosque,"Munshi Bari Ahle Hadis Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,Baniajan,বানিয়াজান,24.749077,89.931610,coordinates,https://www.openstreetmap.org/node/12640360839
+9648,mosque,"Munsi Bari Jame Mosjid, Mosque",,,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.625499,89.988591,coordinates,https://www.openstreetmap.org/node/12647100298
+9649,mosque,Mushuddi Moulovi Para Masjid,,,,,,Dhanbari,ধনবাড়ী,Mushuddi,মুশুদ্দি,24.664390,89.886509,coordinates,https://www.openstreetmap.org/node/6356189456
+9650,mosque,Nabagram South Jame Mosque,,,,,Madarzani Road,Gopalpur,গোপালপুর,Alamnagor,আলমনগর,24.566334,89.888743,coordinates,https://www.openstreetmap.org/way/391035754
+9651,mosque,Nagar Bari Naya Para Jame Masjid,,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.395647,89.915755,coordinates,https://www.openstreetmap.org/node/12623112554
+9652,mosque,Nagar Jalfai Uttarpara Central Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.244476,89.934640,coordinates,https://www.openstreetmap.org/node/12378629916
+9653,mosque,"Nagarpur Bus Stand Jame Masjid, Mosque",,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.056272,89.873533,coordinates,https://www.openstreetmap.org/node/12592837785
+9654,mosque,"Nagarpur Upazila Parishad Jame Masjid, Mosque",,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.062341,89.881392,coordinates,https://www.openstreetmap.org/node/12592872014
+9655,mosque,Najunbhag Madhya Para Jame Masjid,,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.431344,89.987925,coordinates,https://www.openstreetmap.org/node/12404624675
+9656,mosque,Najunbhag Purwapara Jame Masjid,,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.429690,89.991139,coordinates,https://www.openstreetmap.org/node/12412361271
+9657,mosque,"Nalya Market Jama Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.708005,89.947919,coordinates,https://www.openstreetmap.org/node/12651832834
+9658,mosque,"Narandia Bus Stand Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.406380,89.911137,coordinates,https://www.openstreetmap.org/node/12623096007
+9659,mosque,Narandia Jame Masjid,,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.406143,89.908172,coordinates,https://www.openstreetmap.org/node/12620365137
+9660,mosque,Nasir Float Glass Jame Masjid,,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.164792,90.015940,coordinates,https://www.openstreetmap.org/node/12376108902
+9661,mosque,"Natherpara Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,Baniajan,বানিয়াজান,24.754928,89.933431,coordinates,https://www.openstreetmap.org/node/12640356309
+9662,mosque,Natiyapara Jame Masjid,,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.172427,90.016891,coordinates,https://www.openstreetmap.org/node/6805194424
+9663,mosque,Nayapara Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.298717,89.917125,coordinates,https://www.openstreetmap.org/node/12395794736
+9664,mosque,Nayapara Jame Masjid,,,,,,Madhupur,মধুপুর,,,24.608594,90.021582,coordinates,https://www.openstreetmap.org/node/12638111711
+9665,mosque,New Bus station Road Mosque,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.266970,89.936963,coordinates,https://www.openstreetmap.org/node/12389967177
+9666,mosque,No. 1 Rehabilitation Central Jame Masjid,,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.415602,89.818802,coordinates,https://www.openstreetmap.org/node/12635301197
+9667,mosque,Nojunbag Mogolpara Bus-stand Mosque,,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.427393,89.988085,coordinates,https://www.openstreetmap.org/node/12404621147
+9668,mosque,Norkona busstand Mosque,,,,,,Madhupur,মধুপুর,,,24.585528,90.021371,coordinates,https://www.openstreetmap.org/node/12409254358
+9669,mosque,"Pach Bikrom Hati Uttarpara Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.299385,89.919497,coordinates,https://www.openstreetmap.org/node/12393522547
+9670,mosque,Pakutia kachari bari jame moshjid,,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.531994,89.982156,coordinates,https://www.openstreetmap.org/node/12415543896
+9671,mosque,"Palima Bazar Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.378307,89.935116,coordinates,https://www.openstreetmap.org/node/12623115337
+9672,mosque,"Palima Dokkhin Para Baitul Aksa Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.373817,89.935601,coordinates,https://www.openstreetmap.org/node/12623114555
+9673,mosque,"Palsia East Para Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.408072,89.816492,coordinates,https://www.openstreetmap.org/node/12632658416
+9674,mosque,Panchpatal Jame Mosjid,,,,,,Dhanbari,ধনবাড়ী,,,24.675366,89.941393,coordinates,https://www.openstreetmap.org/node/8265493990
+9675,mosque,Parshi Majar Masjid,,,,,,Ghatail,ঘাটাইল,Dighalkandia,দিঘলকান্দি,24.419868,89.988249,coordinates,https://www.openstreetmap.org/node/12404591166
+9676,mosque,"Pathailkandi Central Mosque, Mosque",,,,,,Kalihati,কালিহাতী,,,24.345040,89.914147,coordinates,https://www.openstreetmap.org/node/12615623375
+9677,mosque,"Pathalia Bus Stand, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.718830,89.944859,coordinates,https://www.openstreetmap.org/node/12640356575
+9678,mosque,"Pathalia Uttarpara Baitul Aman Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.723726,89.945474,coordinates,https://www.openstreetmap.org/node/12651835906
+9679,mosque,"Pathanbari Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.688585,89.951560,coordinates,https://www.openstreetmap.org/node/12640359810
+9680,mosque,Pathati Jame Mosque,,,,,,Dhanbari,ধনবাড়ী,,,24.677847,89.950232,coordinates,https://www.openstreetmap.org/node/6355881392
+9681,mosque,"Patitapara Baitul Aman Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.428342,89.820593,coordinates,https://www.openstreetmap.org/node/12632632699
+9682,mosque,"Patitapara Sonullah Mandal Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.422944,89.820308,coordinates,https://www.openstreetmap.org/node/12635284864
+9683,mosque,Pirojpur Poshimpara Mosque,,,,,"Pirojpur - Kuragacha Road, Madhupur",Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.643785,90.038579,coordinates,https://www.openstreetmap.org/way/537570826
+9684,mosque,PKP Mosque,,,,,,Sakhipur,সখিপুর,Jaduppur,যাদবপুর,24.254750,90.149964,coordinates,https://www.openstreetmap.org/way/781290929
+9685,mosque,Poliata Jamtola Mosjid,,,,,"Dhalpur-Molka Road, Madhupur",Madhupur,মধুপুর,Aushnara,আউশনারা,24.571833,90.082900,coordinates,https://www.openstreetmap.org/way/826433367
+9686,mosque,Poliata Poraton Mosjid,,,,,,Madhupur,মধুপুর,Aushnara,আউশনারা,24.570889,90.079058,coordinates,https://www.openstreetmap.org/way/826438898
+9687,mosque,Porabari Bus Stop Jame Masjid,,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.513774,89.978112,coordinates,https://www.openstreetmap.org/node/12407004156
+9688,mosque,POSTKAMURI CHORPARA JAME MOSQUE,,,,,,Mirzapur,মির্জাপুর,Bhatram,ভাতগ্রাম,24.107840,90.085423,coordinates,https://www.openstreetmap.org/way/526431747
+9689,mosque,"Pourasava Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,,,24.467934,89.874311,coordinates,https://www.openstreetmap.org/node/12623114161
+9690,mosque,Purbashinda Jame Mosjid,,,,,,Kalihati,কালিহাতী,Birbashinda,বীরবাসিন্দা,24.401201,90.048320,coordinates,https://www.openstreetmap.org/node/2800683766
+9691,mosque,Railway Station Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.273283,89.937420,coordinates,https://www.openstreetmap.org/node/12393510381
+9692,mosque,"Rajabari Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.348835,89.922818,coordinates,https://www.openstreetmap.org/node/12617975132
+9693,mosque,Rajabari Mosque,,,,,,Kalihati,কালিহাতী,,,24.340810,89.925716,coordinates,https://www.openstreetmap.org/node/5356641835
+9694,mosque,"Rajabari Shahi Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.345271,89.926615,coordinates,https://www.openstreetmap.org/node/12397604117
+9695,mosque,"Rajabari South Para Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.341789,89.928207,coordinates,https://www.openstreetmap.org/node/12393560795
+9696,mosque,Rani Bhabani Scjool Mosque,,,,,Madhupur,Madhupur,মধুপুর,,,24.613866,90.033489,coordinates,https://www.openstreetmap.org/way/537602278
+9697,mosque,Rashid Deohata Dakhin Para Jame Mosjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.097243,90.123647,coordinates,https://www.openstreetmap.org/node/12382172244
+9698,mosque,Rasulpur East Ward Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.303932,89.921652,coordinates,https://www.openstreetmap.org/node/12393520626
+9699,mosque,Ratanbarish sarkarbari jame mosjid,,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.558263,89.996866,coordinates,https://www.openstreetmap.org/node/12406958412
+9700,mosque,"Rouha Dahmin Para Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,,,24.353123,89.923994,coordinates,https://www.openstreetmap.org/node/12617980048
+9701,mosque,"Rouha Mosque, Mosque",,,,,,Kalihati,কালিহাতী,,,24.357308,89.924550,coordinates,https://www.openstreetmap.org/node/12617974876
+9702,mosque,"Ruhuli Charpara Jannatul Mawa Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.432800,89.830806,coordinates,https://www.openstreetmap.org/node/12635303780
+9703,mosque,"Ruhuli Paschim Para Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.438272,89.827950,coordinates,https://www.openstreetmap.org/node/12635300671
+9704,mosque,"Rupshanti Madhyapara Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.698126,89.948502,coordinates,https://www.openstreetmap.org/node/12640363543
+9705,mosque,"Saguna Al-Aqsa Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.683701,89.950202,coordinates,https://www.openstreetmap.org/node/12640351281
+9706,mosque,"Sahabatpur Central Mosque, Mosque",,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.090098,89.884280,coordinates,https://www.openstreetmap.org/node/12598163774
+9707,mosque,Sakrail Central Jame Masjid,,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.360007,89.945843,coordinates,https://www.openstreetmap.org/node/12397587054
+9708,mosque,Salenka North Mosque,,,,,,Ghatail,ঘাটাইল,Dighalkandia,দিঘলকান্দি,24.402043,89.988533,coordinates,https://www.openstreetmap.org/node/12404597835
+9709,mosque,"Salil Gobindapur Purbopara Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.383778,89.839733,coordinates,https://www.openstreetmap.org/node/12617999687
+9710,mosque,Salla Paschimpara Jame Masjid,,,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.374969,89.863161,coordinates,https://www.openstreetmap.org/node/12617992025
+9711,mosque,"Samatkur Atapara Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.641935,89.965547,coordinates,https://www.openstreetmap.org/node/12638159640
+9712,mosque,"Samatkur Baitul Mamur Jame Mosque, Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.645876,89.969535,coordinates,https://www.openstreetmap.org/node/12647115617
+9713,mosque,"Samatkur Paschim Para Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.646803,89.964929,coordinates,https://www.openstreetmap.org/node/12638172195
+9714,mosque,"Samatkur Pathagaar Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.645751,89.966611,coordinates,https://www.openstreetmap.org/node/12638174606
+9715,mosque,"Sangramshimul Jame Masjid, Mosque",,,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.622233,89.998355,coordinates,https://www.openstreetmap.org/node/12647099591
+9716,mosque,Satutiya Baitul Aman Jame Masjid,,,,,,Kalihati,কালিহাতী,,,24.385633,89.991689,coordinates,https://www.openstreetmap.org/node/12404531753
+9717,mosque,Satyachara North Para Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.138450,90.024492,coordinates,https://www.openstreetmap.org/node/12387956675
+9718,mosque,"Shahi Jame Mosque, Mosque",,,,,,Mirzapur,মির্জাপুর,,,24.102798,90.109430,coordinates,https://www.openstreetmap.org/node/12387921856
+9719,mosque,"Shamshoil Baytun An Nur Jame Mosque, Mosque",,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.387670,89.815082,coordinates,https://www.openstreetmap.org/node/12617992026
+9720,mosque,Shorthorn Jame Masjid,,,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,24.454232,89.983795,coordinates,https://www.openstreetmap.org/node/12412376513
+9721,mosque,Shuvulla Mosque Dholla Mosque,,,,,,Mirzapur,মির্জাপুর,Mahera,মহেড়া,24.122427,90.058453,coordinates,https://www.openstreetmap.org/way/526436948
+9722,mosque,"Sialkol Jame Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Lokerpara,লোকেরপাড়া,24.444225,89.888022,coordinates,https://www.openstreetmap.org/node/12629801750
+9723,mosque,"Singata Jame Masjid, Mosque",,,,,,Dhanbari,ধনবাড়ী,,,24.686803,89.956226,coordinates,https://www.openstreetmap.org/node/12649414046
+9724,mosque,Singhuria baetun noor jam a mosjid,,,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,24.423060,89.891566,coordinates,https://www.openstreetmap.org/node/12620398981
+9725,mosque,"Singuria Jame Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,24.428698,89.888950,coordinates,https://www.openstreetmap.org/node/12620385623
+9726,mosque,Singuria School Para Jame Masjid,,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.414457,89.904676,coordinates,https://www.openstreetmap.org/node/12623090663
+9727,mosque,Sohagpur Bazar Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096225,90.151959,coordinates,https://www.openstreetmap.org/node/12382175167
+9728,mosque,Sohagpur Old Jame Masjid,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.092826,90.149929,coordinates,https://www.openstreetmap.org/node/12373547328
+9729,mosque,South Betdoba Jame Masjid,,,,,,Kalihati,কালিহাতী,,,24.391133,89.998694,coordinates,https://www.openstreetmap.org/node/12409334195
+9730,mosque,"Soya Bazar Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.380865,89.928013,coordinates,https://www.openstreetmap.org/node/12617931218
+9731,mosque,Station Mosque ষ্টেশন মসজিদ,Station Mosque ষ্টেশন মসজিদ,,,,,Mirzapur,মির্জাপুর,,,24.105629,90.100582,coordinates,https://www.openstreetmap.org/node/5119160850
+9732,mosque,"T Road Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.451793,89.829309,coordinates,https://www.openstreetmap.org/node/12635314704
+9733,mosque,Takuria Jame Mosque,,,,,,Dhanbari,ধনবাড়ী,,,24.673308,89.939055,coordinates,https://www.openstreetmap.org/node/8265501825
+9734,mosque,"Talim Islam Darbar Sharif, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.406094,89.817462,coordinates,https://www.openstreetmap.org/node/12635307699
+9735,mosque,Talukdarbari Jame Maszid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.239789,89.919083,coordinates,https://www.openstreetmap.org/node/13137380221
+9736,mosque,"Tangail Cemetery Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.242620,89.909324,coordinates,https://www.openstreetmap.org/node/12595514685
+9737,mosque,Tangail Central Mosque,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249092,89.915199,coordinates,https://www.openstreetmap.org/way/275463425
+9738,mosque,"Tangail Old Bus Stand Mosque, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251844,89.919435,coordinates,https://www.openstreetmap.org/node/12615579996
+9739,mosque,Tara Mosque,,,,,,Madhupur,মধুপুর,,,24.613312,90.028809,coordinates,https://www.openstreetmap.org/way/540616094
+9740,mosque,"Tarabari Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.392588,89.919770,coordinates,https://www.openstreetmap.org/node/12623140308
+9741,mosque,"Tartia Central Jame Masjid, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.240269,89.947993,coordinates,https://www.openstreetmap.org/node/12390071925
+9742,mosque,"Tatihara Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.387781,89.923960,coordinates,https://www.openstreetmap.org/node/12623099690
+9743,mosque,"Telangana Jama Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,,,24.498778,89.972772,coordinates,https://www.openstreetmap.org/node/12406975694
+9744,mosque,"Thana Jame Masjid, Mosque",,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.387428,89.823451,coordinates,https://www.openstreetmap.org/node/12618002740
+9745,mosque,Thana Masjid,থানা মসজিদ,,,,,Basail,বাসাইল,Basail,বাসাইল,24.230291,90.052720,coordinates,https://www.openstreetmap.org/node/7457176338
+9746,mosque,"Thana, Ghatail Thana Mosque",,,,,,Ghatail,ঘাটাইল,,,24.483950,89.973058,coordinates,https://www.openstreetmap.org/node/12407018993
+9747,mosque,"Tircha Jame Mosjid, Mosque",,,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.020886,89.851695,coordinates,https://www.openstreetmap.org/node/12584924986
+9748,mosque,"Upazila Masjid, Upazila Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,,,24.456844,89.874736,coordinates,https://www.openstreetmap.org/node/12620413755
+9749,mosque,"Upazila Mosque, Mosque",,,,,,Ghatail,ঘাটাইল,,,24.476363,89.974163,coordinates,https://www.openstreetmap.org/node/12412362477
+9750,mosque,Upazila Parishad Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.247111,89.932780,coordinates,https://www.openstreetmap.org/node/12378619446
+9751,mosque,"Uttara Abashik Alaka Jama Masjid, Mosque",,,,,,Ghatail,ঘাটাইল,,,24.486410,89.972544,coordinates,https://www.openstreetmap.org/node/12407018006
+9752,mosque,Uttara Spinning Mill Mosque,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.093315,90.169639,coordinates,https://www.openstreetmap.org/node/12373431782
+9753,mosque,"Uzan Bari Masjid, Mosque",,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.128889,90.036584,coordinates,https://www.openstreetmap.org/node/12376104793
+9754,mosque,"Valkutia Dakshin Para Jame Masjid, Mosque",,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.440033,89.821286,coordinates,https://www.openstreetmap.org/node/12632645307
+9755,mosque,"Valkutia East Ward Jame Masjid, Mosque",,,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.028794,89.859479,coordinates,https://www.openstreetmap.org/node/12581934657
+9756,mosque,Vatkura karigor para Jame Mosque,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.240150,89.952627,coordinates,https://www.openstreetmap.org/node/12390068211
+9757,mosque,Virpushiya Purwapara Jannatul Makam Jame Masjid,,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.215427,89.968860,coordinates,https://www.openstreetmap.org/node/12378589568
+9758,mosque,"Womans Prayer Hall, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251791,89.919475,coordinates,https://www.openstreetmap.org/node/12615641765
+9759,mosque,"Zila Sadar Zame Mosque, Tangail",,,,,"Zilla Sadar Road, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.261929,89.918109,coordinates,https://www.openstreetmap.org/node/12862858431
+9760,mosque,উপজেলা জামে মসজিদ,উপজেলা জামে মসজিদ,,,,,Basail,বাসাইল,Basail,বাসাইল,24.228048,90.052728,coordinates,https://www.openstreetmap.org/node/7457587392
+9761,mosque,করাতিপারা পশ্চিম পারা জামে মসজিদ,করাতিপারা পশ্চিম পারা জামে মসজিদ,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.210883,89.977309,coordinates,https://www.openstreetmap.org/node/5119428462
+9762,mosque,ছাতা মসজিদ,ছাতা মসজিদ,,,,,Basail,বাসাইল,Basail,বাসাইল,24.230822,90.049936,coordinates,https://www.openstreetmap.org/node/7457587429
+9763,mosque,ধলাপাড়া মারকাজ মসজিদ,ধলাপাড়া মারকাজ মসজিদ,,,,,Ghatail,ঘাটাইল,Dhalapara,ধলাপাড়া,24.463160,90.090170,coordinates,https://www.openstreetmap.org/way/1524510832
+9764,mosque,নাগরপুর জামে মসজিদ,নাগরপুর জামে মসজিদ,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.059445,89.878045,coordinates,https://www.openstreetmap.org/way/1049203927
+9765,mosque,নাগরপুর থানা মসজিদ,নাগরপুর থানা মসজিদ,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.061587,89.879573,coordinates,https://www.openstreetmap.org/way/1049203938
+9766,mosque,পুলিশ লাইনস জামে মসজিদ,পুলিশ লাইনস জামে মসজিদ,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.266024,89.916013,coordinates,https://www.openstreetmap.org/node/9696621733
+9767,mosque,বড়বাইড এতিম খানা মসজিদ,বড়বাইড এতিম খানা মসজিদ,,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.660533,90.089887,coordinates,https://www.openstreetmap.org/node/5210335144
+9768,mosque,বাসাইল হাসপাতাল মসজিদ,বাসাইল হাসপাতাল মসজিদ,,,,,Basail,বাসাইল,Basail,বাসাইল,24.228579,90.054676,coordinates,https://www.openstreetmap.org/node/7442792797
+9769,mosque,মাইলজানী মাদ্রাছা,মাইলজানী মাদ্রাছা,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.090896,89.874663,coordinates,https://www.openstreetmap.org/node/9647438573
+9770,museum,Jamuna Resort Wild Life Meseum,,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.389545,89.815999,coordinates,https://www.openstreetmap.org/way/526959404
+9771,museum,Karatia Rajbari,করটিয়া রাজবাড়ি,,,,"করটিয়া, Karatia",Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.223499,89.978692,coordinates,https://www.openstreetmap.org/node/7387222878
+9772,museum,Mohera Jamidar Bari Museum,,,,,"Mohera jamidar bari, Mirzapur",Mirzapur,মির্জাপুর,Mahera,মহেড়া,24.163026,90.042861,coordinates,https://www.openstreetmap.org/node/12951085422
+9773,museum,নাগরপুর সরকারী কলেজ শহীদ মিনার,নাগরপুর সরকারী কলেজ শহীদ মিনার,,,,,Nagarpur,নাগরপুর,Goyhata,গয়হাটা,24.060754,89.873982,coordinates,https://www.openstreetmap.org/node/9689329420
+9774,other,"Alloa Bhavani Eidgah Maidan, Mosque",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.218083,89.899369,coordinates,https://www.openstreetmap.org/node/12615677015
+9775,other,Bangabandhu Textile Engineering College বঙ্গবন্ধু টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ,Bangabandhu Textile Engineering College বঙ্গবন্ধু টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.375823,89.969328,coordinates,https://www.openstreetmap.org/node/5356609216
+9776,other,"Brakshan Rule Eidgah Ground, Mosque",,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.437866,89.986465,coordinates,https://www.openstreetmap.org/node/12412282731
+9777,other,Central Eidgah,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251637,89.911019,coordinates,https://www.openstreetmap.org/node/2419809177
+9778,other,"Doulatpur upazila, Place of worship",,,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.017496,89.850809,coordinates,https://www.openstreetmap.org/node/12584959057
+9779,other,"Eidgah Matha, Mosque",,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.647311,89.966848,coordinates,https://www.openstreetmap.org/node/12647108144
+9780,other,"Halim Shah Mazar, Shrine",,,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.990196,89.845496,coordinates,https://www.openstreetmap.org/node/12582054951
+9781,other,"Mirhamzani Tikuria para Eidgah, Mosque",,,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.379644,89.856005,coordinates,https://www.openstreetmap.org/node/12617974872
+9782,other,Pir Bari,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249876,89.908490,coordinates,https://www.openstreetmap.org/way/344948307
+9783,other,Poliata Eidgah and Madrasha,,,,,,Madhupur,মধুপুর,Aushnara,আউশনারা,24.572061,90.080489,coordinates,https://www.openstreetmap.org/way/826434076
+9784,other,Riyajul Jannah Eidgah Jame Masjid,,,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.375932,89.864160,coordinates,https://www.openstreetmap.org/node/12617996715
+9785,other,"Sagor Munsi Mazar, Place of worship",,,,,,Dhanbari,ধনবাড়ী,Baniajan,বানিয়াজান,24.755890,89.933947,coordinates,https://www.openstreetmap.org/node/12651844993
+9786,other,"Tanjid (topu), Place of worship",,,,,,Basail,বাসাইল,Habla,হাবলা,24.187939,89.993471,coordinates,https://www.openstreetmap.org/node/12378527030
+9787,other,Tikri,,,,,"Tikri, Madhupur",Madhupur,মধুপুর,Aushnara,আউশনারা,24.572447,90.069767,coordinates,https://www.openstreetmap.org/node/7815191146
+9788,other,দেওহাটা ঈদগাহ,দেওহাটা ঈদগাহ,,,,,Mirzapur,মির্জাপুর,,,24.097358,90.116129,coordinates,https://www.openstreetmap.org/node/5119108505
+9789,other,মধুপুর ঈদগাহ মাঠ,মধুপুর ঈদগাহ মাঠ,,,,"উপজেলা সড়ক, মধুপুর, Madhupur",Madhupur,মধুপুর,,,24.604990,90.030152,coordinates,https://www.openstreetmap.org/way/826281609
+9790,park,DC Lake,,,,,Tangail,Tangail Sadar,টাঙ্গাইল সদর,,,24.261992,89.919610,coordinates,https://www.openstreetmap.org/node/4346986265
+9791,park,DC Lake and Park,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.264409,89.922333,coordinates,https://www.openstreetmap.org/node/9696541112
+9792,park,"East Guide Bank, Garden",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.397450,89.800004,coordinates,https://www.openstreetmap.org/node/12615629565
+9793,park,Elenga Resort,,,,,,Kalihati,কালিহাতী,,,24.337392,89.924430,coordinates,https://www.openstreetmap.org/way/293909496
+9794,park,Forest Observation Tower,,,,,Madhupur,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.708584,90.069332,coordinates,https://www.openstreetmap.org/node/5205535207
+9795,park,Jamuna Ananda Park,যমুনা আনন্দ পার্ক,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.393841,89.806224,coordinates,https://www.openstreetmap.org/way/714694309
+9796,park,Kalihati Forest Rest House,,,,,,Kalihati,কালিহাতী,,,24.383137,89.986023,coordinates,https://www.openstreetmap.org/node/5356594303
+9797,park,kazi park,,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.047132,89.868532,coordinates,https://www.openstreetmap.org/way/456703088
+9798,park,Madhupur National Park,মধুপুর জাতীয় উদ্যান,,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.689784,90.091976,coordinates,https://www.openstreetmap.org/way/1012210636
+9799,park,"Madhupur National Park, National park",,,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.664371,90.083745,coordinates,https://www.openstreetmap.org/node/12433146297
+9800,park,Madhupur Rubber Garden,,,,,Madhupur,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.687093,90.024553,coordinates,https://www.openstreetmap.org/node/5205530892
+9801,park,parque de alejandro,,,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,24.109395,90.103375,coordinates,https://www.openstreetmap.org/way/568474945
+9802,park,"Setu East Park, Park",,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.392845,89.814989,coordinates,https://www.openstreetmap.org/node/12615623377
+9803,park,Shahid Smrity Pouro Udyan,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251730,89.915066,coordinates,https://www.openstreetmap.org/way/275463176
+9804,park,SP Park,,,,,"Hazraghat Road, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.263949,89.915316,coordinates,https://www.openstreetmap.org/node/9696621730
+9805,park,SP Park,,,,,"Police Lines Road, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.266571,89.914766,coordinates,https://www.openstreetmap.org/way/1442589672
+9806,park,ডিসি লেক শিশু পার্ক,ডিসি লেক শিশু পার্ক,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.264013,89.923465,coordinates,https://www.openstreetmap.org/node/9696541113
+9807,stadium,MBSTU Central Field,,,,,"Gate-04 MBSTU, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.239461,89.889318,coordinates,https://www.openstreetmap.org/way/1017189881
+9808,stadium,Tangail Stadium,টাঙ্গাইল স্টেডিয়াম,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253040,89.912401,coordinates,https://www.openstreetmap.org/way/233535792
+9809,temple,Bakalipara Temple,,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095276,90.119879,coordinates,https://www.openstreetmap.org/node/5119072572
+9810,temple,"Banik Bari, Durga Mandir, Hindu temple",,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.058504,89.875581,coordinates,https://www.openstreetmap.org/node/12598088857
+9811,temple,"Bhadra Harishava, Hindu temple",,,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.991693,89.846702,coordinates,https://www.openstreetmap.org/node/12581950658
+9812,temple,"Bhuapur Bazar Central Kali Mondir, Hindu temple",,,,,,Bhuanpur,ভুয়াপুর,,,24.463678,89.872510,coordinates,https://www.openstreetmap.org/node/12623080003
+9813,temple,Boro Kalibari Temple,,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249876,89.916672,coordinates,https://www.openstreetmap.org/way/432052588
+9814,temple,"Dhlatenggar Sarvajanin Sri Sri Radha Govinda Mandir, Hindu temple",,,,,,Kalihati,কালিহাতী,Dashokia,দশকিয়া,24.352822,89.897166,coordinates,https://www.openstreetmap.org/node/12615670833
+9815,temple,"Elashin Kali-Mandir, Hindu temple",,,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.134201,89.894358,coordinates,https://www.openstreetmap.org/node/12598169845
+9816,temple,"Gharinda Maha soshan ghat, Hindu temple",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.271043,89.937252,coordinates,https://www.openstreetmap.org/node/12393480452
+9817,temple,Gopalpur Kali Bari,,,,,,Gopalpur,গোপালপুর,,,24.565035,89.925861,coordinates,https://www.openstreetmap.org/way/406362328
+9818,temple,"Janani Durga Mandir, Hindu temple",,,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.139082,89.901090,coordinates,https://www.openstreetmap.org/node/12592879251
+9819,temple,"Kali Mondir, Hindu temple",,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.048456,89.868929,coordinates,https://www.openstreetmap.org/node/12584918292
+9820,temple,Kumar Hindu temple,,,,,,Kalihati,কালিহাতী,Dashokia,দশকিয়া,24.356686,89.891638,coordinates,https://www.openstreetmap.org/node/12615632419
+9821,temple,"Mamudpore Durga Puja Temple, Hindu temple",,,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.179407,89.900705,coordinates,https://www.openstreetmap.org/node/12612721678
+9822,temple,Pakutia Hindu Crematorium,,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.530904,89.981417,coordinates,https://www.openstreetmap.org/node/12407022904
+9823,temple,"Rani Deenmani Mahashashman Ghat, Hindu temple",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.237284,89.902421,coordinates,https://www.openstreetmap.org/node/12595371503
+9824,temple,"Saha Bhaban Durga Mandir, Hindu temple",,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.058695,89.874017,coordinates,https://www.openstreetmap.org/node/12584885354
+9825,temple,Sahabatpur Central Jame Temple,,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.087495,89.878644,coordinates,https://www.openstreetmap.org/way/1047778158
+9826,temple,"Satyachra Barabari, Hindu temple",,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.137052,90.021597,coordinates,https://www.openstreetmap.org/node/12376119732
+9827,temple,"Shiva Temple, Hindu temple",,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.221539,89.905473,coordinates,https://www.openstreetmap.org/node/12595380378
+9828,temple,"Shivpur Kalimandir, Hindu temple",,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.283842,89.923043,coordinates,https://www.openstreetmap.org/node/12393531267
+9829,temple,"Shyam Smriti Seva Ashram, Hamidpur, Hindu temple",,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.393184,89.993029,coordinates,https://www.openstreetmap.org/node/12404565798
+9830,temple,Sree Sree Kali Mondir Banibari Shahebkhan,,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.522959,89.975332,coordinates,https://www.openstreetmap.org/node/12406995233
+9831,temple,"Sri Sri Durga Mandir, Hindu temple",,,,,,Madhupur,মধুপুর,Alokdia,আলোকদিয়া,24.565763,90.005228,coordinates,https://www.openstreetmap.org/node/12409235918
+9832,temple,Sri Sri Jai Baba Hera Brahmachari International Bhakta Sangh,,,,,,Kalihati,কালিহাতী,,,24.392277,89.999338,coordinates,https://www.openstreetmap.org/node/12409330344
+9833,temple,"Sri Sri Kalakshrudra Shivabari, Hindu temple",,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.053042,89.870385,coordinates,https://www.openstreetmap.org/node/12584928182
+9834,temple,"Tagore Bari Kali Mandir, Hindu temple",,,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.136778,89.896286,coordinates,https://www.openstreetmap.org/node/12598166572
+9835,temple,"Volanath shitti Seba-archom, Hindu temple",,,,,,Kalihati,কালিহাতী,,,24.392437,89.996795,coordinates,https://www.openstreetmap.org/node/12409300852
+9836,temple,নাগরপুর কেন্দ্রিয় কালী মন্দ্রির,নাগরপুর কেন্দ্রিয় কালী মন্দ্রির,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.057834,89.875558,coordinates,https://www.openstreetmap.org/node/9689329430
+9837,temple,নাগরপুর মহা শ্মশান,নাগরপুর মহা শ্মশান,,,,,Nagarpur,নাগরপুর,Goyhata,গয়হাটা,24.060788,89.873317,coordinates,https://www.openstreetmap.org/node/9689329421
+9838,temple,বাসাইল শ্মসান,বাসাইল শ্মসান,,,,,Basail,বাসাইল,Basail,বাসাইল,24.229580,90.055613,coordinates,https://www.openstreetmap.org/node/7442792802
+9839,tourist_attraction,Jamuna Resort,,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.389446,89.814181,coordinates,https://www.openstreetmap.org/node/1470336195
+9840,tourist_attraction,JOYKALI MISTANNA BHANDAR,,+88092163136,joykalimistannabhandar@gmail.com,http://www.joykalimistannabhandar.com,"Joykali Avenue, Pachani Bazar",Tangail Sadar,টাঙ্গাইল সদর,,,24.249270,89.914689,coordinates,https://www.openstreetmap.org/node/5570431821
+9841,tourist_attraction,JOYKALI MISTANNA BHANDAR,,+88092161559,joykalimistannabhandar@gmail.com,http://www.joykalimistannabhandar.com,"Old Bus Stand, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.252671,89.920292,coordinates,https://www.openstreetmap.org/node/5571556423
+9842,tourist_attraction,JOYKALI MISTANNA BHANDAR,,+88092162081,joykalimistannabhandar@gmail.com,http://www.joykalimistannabhandar.com,"New Bus Stand, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.267924,89.926051,coordinates,https://www.openstreetmap.org/node/5571587321
+9843,tourist_attraction,Pakutia Zamindar Bari,,,,,,Nagarpur,নাগরপুর,Pakutia,পাকুটিয়া,24.020565,89.990264,coordinates,https://www.openstreetmap.org/node/9365732051

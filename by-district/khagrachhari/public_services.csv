@@ -1,0 +1,71 @@
+﻿source_id,category,name,bn_name,phone,email,website,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1449,digital_centre,Golabari Union Digital Centre,গোলাবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Khagrachhari Sadar,খাগড়াছড়ি সদর,Golabari,গোলাবাড়ী,,,source,https://golabariup.khagrachhari.gov.bd/
+1450,digital_centre,Kamalchari Union Digital Centre,কমলছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Khagrachhari Sadar,খাগড়াছড়ি সদর,Kamalchari,কমলছড়ি,,,source,https://kamalchariup.khagrachhari.gov.bd/
+1451,digital_centre,Khagrachhari Sadar Union Digital Centre,খাগরাছড়ি সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,Khagrachhari Sadar,খাগড়াছড়ি সদর,Khagrachhari Sadar,খাগরাছড়ি সদর,,,source,https://sadarup.khagrachhari.gov.bd/
+1452,digital_centre,Parachara Union Digital Centre,পেরাছড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Khagrachhari Sadar,খাগড়াছড়ি সদর,Parachara,পেরাছড়া,,,source,https://paracharaup.khagrachhari.gov.bd/
+1453,post_office,Khagrachari Sadar,,,,,Khagrachhari Sadar,খাগড়াছড়ি সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1454,digital_centre,Babuchara Union Digital Centre,বাবুছড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Dighinala,দিঘীনালা,Babuchara,বাবুছড়া,,,source,https://babucharaup.khagrachhari.gov.bd/
+1455,digital_centre,Boalkhali Union Digital Centre,বোয়ালখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,Dighinala,দিঘীনালা,Boalkhali,বোয়ালখালী,,,source,https://boalkhaliup.khagrachhari.gov.bd/
+1456,digital_centre,Dighinala Union Digital Centre,দিঘীনালা ইউনিয়ন ডিজিটাল সেন্টার,,,,Dighinala,দিঘীনালা,Dighinala,দিঘীনালা,,,source,https://dighinalaup.khagrachhari.gov.bd/
+1457,digital_centre,Kabakhali Union Digital Centre,কবাখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,Dighinala,দিঘীনালা,Kabakhali,কবাখালী,,,source,https://kabakhaliup.khagrachhari.gov.bd/
+1458,digital_centre,Merung Union Digital Centre,মেরুং ইউনিয়ন ডিজিটাল সেন্টার,,,,Dighinala,দিঘীনালা,Merung,মেরুং,,,source,https://merungup.khagrachhari.gov.bd/
+1459,post_office,Diginala,,,,,Dighinala,দিঘীনালা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1460,post_office,উপজেলা ডাকঘর,উপজেলা ডাকঘর,,,https://post.dighinala.khagrachhari.gov.bd/,Dighinala,দিঘীনালা,,,,,source,https://post.dighinala.khagrachhari.gov.bd/
+1461,telecom_office,"বাংলাদেশ টেলিকমিউনিকেশন্স কোম্পানি লিমিটেড, দীঘিনালা","বাংলাদেশ টেলিকমিউনিকেশন্স কোম্পানি লিমিটেড, দীঘিনালা",0371-81000,,https://btcl.dighinala.khagrachhari.gov.bd/,Dighinala,দিঘীনালা,,,,,source,https://btcl.dighinala.khagrachhari.gov.bd/pages/static-pages/699124ce516a96d4de403fa0
+1462,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল কার্যালয়,উপজেলা জনস্বাস্থ্য প্রকৌশল কার্যালয়,,,https://dphe.dighinala.khagrachhari.gov.bd/,Dighinala,দিঘীনালা,,,,,source,https://dphe.dighinala.khagrachhari.gov.bd/
+1463,digital_centre,Latiban Union Digital Centre,লতিবান ইউনিয়ন ডিজিটাল সেন্টার,,,,Panchhari,পানছড়ি,Latiban,লতিবান,,,source,https://latibanup.khagrachhari.gov.bd/
+1464,digital_centre,Logang Union Digital Centre,লোগাং ইউনিয়ন ডিজিটাল সেন্টার,,,,Panchhari,পানছড়ি,Logang,লোগাং,,,source,https://logangup.khagrachhari.gov.bd/
+1465,digital_centre,Panchari Union Digital Centre,পানছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Panchhari,পানছড়ি,Panchari,পানছড়ি,,,source,https://panchariup.khagrachhari.gov.bd/
+1466,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.panchari.khagrachhari.gov.bd/,Panchhari,পানছড়ি,,,,,source,https://pbs.panchari.khagrachhari.gov.bd/
+1467,post_office,Panchhari,,,,,Panchhari,পানছড়ি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1468,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.panchari.khagrachhari.gov.bd/,Panchhari,পানছড়ি,,,,,source,https://post.panchari.khagrachhari.gov.bd/
+1469,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,zafar617757@gmail.com,https://dphe.panchari.khagrachhari.gov.bd/,Panchhari,পানছড়ি,,,,,source,https://dphe.panchari.khagrachhari.gov.bd/pages/static-pages/online-ar845y-6ab376ad8a3ca1dcdabdfd6e
+1470,digital_centre,Barmachari Union Digital Centre,বর্মাছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Lakkhichhari,লক্ষীছড়ি,Barmachari,বর্মাছড়ি,,,source,https://barmachariup.khagrachhari.gov.bd/
+1471,digital_centre,Dullyatali Union Digital Centre,দুল্যাতলী ইউনিয়ন ডিজিটাল সেন্টার,,,,Lakkhichhari,লক্ষীছড়ি,Dullyatali,দুল্যাতলী,,,source,https://dullyataliup.khagrachhari.gov.bd/
+1472,digital_centre,Laxmichhari Union Digital Centre,লক্ষীছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Lakkhichhari,লক্ষীছড়ি,Laxmichhari,লক্ষীছড়ি,,,source,https://laxmichhariup.khagrachhari.gov.bd/
+1473,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.laxmichhari.khagrachhari.gov.bd/,Lakkhichhari,লক্ষীছড়ি,,,,,source,https://post.laxmichhari.khagrachhari.gov.bd/
+1474,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,sae.kha.lak@dphe.gov.bd,https://dphe.laxmichhari.khagrachhari.gov.bd/,Lakkhichhari,লক্ষীছড়ি,,,,,source,https://dphe.laxmichhari.khagrachhari.gov.bd/pages/static-pages/6991218a516a96d4de403435
+1475,digital_centre,Bhaibonchara Union Digital Centre,ভাইবোনছড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Mahalchhari,মহালছড়ি,Bhaibonchara,ভাইবোনছড়া,,,source,https://bhaiboncharaup.khagrachhari.gov.bd/
+1476,digital_centre,Kayanghat Union Digital Centre,ক্যায়াংঘাট ইউনিয়ন ডিজিটাল সেন্টার,,,,Mahalchhari,মহালছড়ি,Kayanghat,ক্যায়াংঘাট,,,source,https://kayanghatup.khagrachhari.gov.bd/
+1477,digital_centre,Mahalchari Union Digital Centre,মহালছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Mahalchhari,মহালছড়ি,Mahalchari,মহালছড়ি,,,source,https://mahalchariup.khagrachhari.gov.bd/
+1478,digital_centre,Maischari Union Digital Centre,মাইসছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Mahalchhari,মহালছড়ি,Maischari,মাইসছড়ি,,,source,https://maischariup.khagrachhari.gov.bd/
+1479,digital_centre,Mobachari Union Digital Centre,মুবাছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Mahalchhari,মহালছড়ি,Mobachari,মুবাছড়ি,,,source,https://mobachariup.khagrachhari.gov.bd/
+1480,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.mohalchari.khagrachhari.gov.bd/,Mahalchhari,মহালছড়ি,,,,,source,https://pbs.mohalchari.khagrachhari.gov.bd/
+1481,post_office,Mahalchhari,,,,,Mahalchhari,মহালছড়ি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1482,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.mohalchari.khagrachhari.gov.bd/,Mahalchhari,মহালছড়ি,,,,,source,https://post.mohalchari.khagrachhari.gov.bd/
+1483,telecom_office,"বিটিসিএল অফিস, মহালছড়ি","বিটিসিএল অফিস, মহালছড়ি",,,https://btcl.mohalchari.khagrachhari.gov.bd/,Mahalchhari,মহালছড়ি,,,,,source,https://btcl.mohalchari.khagrachhari.gov.bd/
+1484,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.mohalchari.khagrachhari.gov.bd/,Mahalchhari,মহালছড়ি,,,,,source,https://dphe.mohalchari.khagrachhari.gov.bd/
+1485,digital_centre,Batnatali Union Digital Centre,বাটনাতলী ইউনিয়ন ডিজিটাল সেন্টার,,,,Manikchhari,মানিকছড়ি,Batnatali,বাটনাতলী,,,source,https://batnataliup.khagrachhari.gov.bd/
+1486,digital_centre,Jogyachola Union Digital Centre,যোগ্যছোলা ইউনিয়ন ডিজিটাল সেন্টার,,,,Manikchhari,মানিকছড়ি,Jogyachola,যোগ্যছোলা,,,source,https://jogyacholaup.khagrachhari.gov.bd/
+1487,digital_centre,Manikchari Union Digital Centre,মানিকছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Manikchhari,মানিকছড়ি,Manikchari,মানিকছড়ি,,,source,https://manikchariup.khagrachhari.gov.bd/
+1488,digital_centre,Tintahari Union Digital Centre,তিনটহরী ইউনিয়ন ডিজিটাল সেন্টার,,,,Manikchhari,মানিকছড়ি,Tintahari,তিনটহরী,,,source,https://tintahariup.khagrachhari.gov.bd/
+1489,electricity_office,মানিকছড়ি বিদ্যুৎ সরবরাহ,মানিকছড়ি বিদ্যুৎ সরবরাহ,,remanikcharipdb@gmail.com,https://pdb.manikchari.khagrachhari.gov.bd/,Manikchhari,মানিকছড়ি,,,,,source,https://pdb.manikchari.khagrachhari.gov.bd/pages/static-pages/699145be516a96d4de414bbf
+1490,post_office,Manikchhari,,,,,Manikchhari,মানিকছড়ি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1491,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.manikchari.khagrachhari.gov.bd/,Manikchhari,মানিকছড়ি,,,,,source,https://post.manikchari.khagrachhari.gov.bd/
+1492,digital_centre,Patachara Union Digital Centre,পাতাছড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Ramgarh,রামগড়,Patachara,পাতাছড়া,,,source,https://patacharaup.khagrachhari.gov.bd/
+1493,digital_centre,Ramgarh Union Digital Centre,রামগড় ইউনিয়ন ডিজিটাল সেন্টার,,,,Ramgarh,রামগড়,Ramgarh,রামগড়,,,source,https://ramgarhup.khagrachhari.gov.bd/
+1494,electricity_office,বিদ্যুৎ উন্নয়ন বোর্ড,বিদ্যুৎ উন্নয়ন বোর্ড,,,https://pdb.ramgarh.khagrachhari.gov.bd/,Ramgarh,রামগড়,,,,,source,https://pdb.ramgarh.khagrachhari.gov.bd/
+1495,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল দপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল দপ্তর,,,https://dphe.ramgarh.khagrachhari.gov.bd/,Ramgarh,রামগড়,,,,,source,https://dphe.ramgarh.khagrachhari.gov.bd/
+1496,digital_centre,Amtali Union Digital Centre,আমতলি ইউনিয়ন ডিজিটাল সেন্টার,,,,Matiranga,মাটিরাঙ্গা,Amtali,আমতলি,,,source,https://amtaliup.khagrachhari.gov.bd/
+1497,digital_centre,Balchari Union Digital Centre,বেলছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Matiranga,মাটিরাঙ্গা,Balchari,বেলছড়ি,,,source,https://balchariup.khagrachhari.gov.bd/
+1498,digital_centre,Barnal Union Digital Centre,বর্ণাল ইউনিয়ন ডিজিটাল সেন্টার,,,,Matiranga,মাটিরাঙ্গা,Barnal,বর্ণাল,,,source,https://barnalup.khagrachhari.gov.bd/
+1499,digital_centre,Guimara Union Digital Centre,গুইমারা ইউনিয়ন ডিজিটাল সেন্টার,,,,Matiranga,মাটিরাঙ্গা,Guimara,গুইমারা,,,source,https://guimaraup.khagrachhari.gov.bd/
+1500,digital_centre,Matiranga Union Digital Centre,মাটিরাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,Matiranga,মাটিরাঙ্গা,Matiranga,মাটিরাঙ্গা,,,source,https://matirangaup.khagrachhari.gov.bd/
+1501,digital_centre,Tabalchari Union Digital Centre,তবলছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Matiranga,মাটিরাঙ্গা,Tabalchari,তবলছড়ি,,,source,https://tabalchariup.khagrachhari.gov.bd/
+1502,digital_centre,Taindong Union Digital Centre,তাইন্দং ইউনিয়ন ডিজিটাল সেন্টার,,,,Matiranga,মাটিরাঙ্গা,Taindong,তাইন্দং,,,source,https://taindongup.khagrachhari.gov.bd/
+1503,electricity_office,উপজলা বিদ্যুৎ উন্নয়ন বোর্ড,উপজলা বিদ্যুৎ উন্নয়ন বোর্ড,,,https://pdb.matiranga.khagrachhari.gov.bd/,Matiranga,মাটিরাঙ্গা,,,,,source,https://pdb.matiranga.khagrachhari.gov.bd/
+1504,post_office,Matiranga,,,,,Matiranga,মাটিরাঙ্গা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1505,post_office,উপজেলা ডাকঘর,উপজেলা ডাকঘর,,,https://post.matiranga.khagrachhari.gov.bd/,Matiranga,মাটিরাঙ্গা,,,,,source,https://post.matiranga.khagrachhari.gov.bd/
+1506,telecom_office,উপজেলা বিটিসিএল অফিস,উপজেলা বিটিসিএল অফিস,,,https://btcl.matiranga.khagrachhari.gov.bd/,Matiranga,মাটিরাঙ্গা,,,,,source,https://btcl.matiranga.khagrachhari.gov.bd/
+1507,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.matiranga.khagrachhari.gov.bd/,Matiranga,মাটিরাঙ্গা,,,,,source,https://dphe.matiranga.khagrachhari.gov.bd/
+1508,post_office,Laxmichhari,,,,,Guimara,গুইমারা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1509,post_office,Ramghar Head Office,,,,,Guimara,গুইমারা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+1510,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.guimara.khagrachhari.gov.bd/,Guimara,গুইমারা,,,,,source,https://post.guimara.khagrachhari.gov.bd/
+1511,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.guimara.khagrachhari.gov.bd/,Guimara,গুইমারা,,,,,source,https://dphe.guimara.khagrachhari.gov.bd/
+1512,electricity_office,"বিদ্যুৎ উন্নয়ন বোর্ড, খাগড়াছড়ি","বিদ্যুৎ উন্নয়ন বোর্ড, খাগড়াছড়ি",0371-61072,xenkhagra.ctg@bpdb.gov.bd,https://pdb.khagrachhari.gov.bd/,,,,,,,source,https://pdb.khagrachhari.gov.bd/pages/static-pages/%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97-137f0c-6990df6635ce18e1c0721fc1
+1513,post_office,Dighinala Post Office দীঘিনালা পোস্ট অফিস,Dighinala Post Office দীঘিনালা পোস্ট অফিস,,,,Dighinala,দিঘীনালা,Dighinala,দিঘীনালা,23.251434,92.067430,coordinates,https://www.openstreetmap.org/node/5160184998
+1514,post_office,Manikchari Post Office মানিকছড়ি ডাকঘর Chittagong-Khagrachari Rd Manikchari 4460,Manikchari Post Office মানিকছড়ি ডাকঘর Chittagong-Khagrachari Rd Manikchari 4460,,,,Manikchhari,মানিকছড়ি,Manikchari,মানিকছড়ি,22.851523,91.845168,coordinates,https://www.openstreetmap.org/node/5158583191
+1515,post_office,Panchari Post Office,,,,,Panchhari,পানছড়ি,Panchari,পানছড়ি,23.298660,91.896720,coordinates,https://www.openstreetmap.org/node/5160143894
+1516,post_office,"খাগড়াছড়ি প্রধান ডাকঘর, খাগড়াছড়ি","খাগড়াছড়ি প্রধান ডাকঘর, খাগড়াছড়ি",0371-61870,,https://post.khagrachhari.gov.bd/,,,,,,,source,https://post.khagrachhari.gov.bd/pages/static-pages/%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%AF%E0%A7%8B%E0%A6%97-f96ba5-6990df7335ce18e1c072257f
+1517,telecom_office,"বিটিসিএল, খাগড়াছড়ি","বিটিসিএল, খাগড়াছড়ি",02333343001,am.khabtcl@gmail.com,https://btcl.khagrachhari.gov.bd/,,,,,,,source,https://btcl.khagrachhari.gov.bd/pages/static-pages/6991132e35ce18e1c073ae85
+1518,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, খাগড়াছড়ি","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, খাগড়াছড়ি",,,https://dphe.khagrachhari.gov.bd/,,,,,,,source,https://dphe.khagrachhari.gov.bd/

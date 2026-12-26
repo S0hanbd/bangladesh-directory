@@ -1,0 +1,15 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+849,bus_terminal,"Mollarhat Bus Stand, Shopping mall, Shariatpur - Bhedarganj Hwy, Shakhipur",,Bhedarganj,ভেদরগঞ্জ,Charkumaria,চরকুমারিয়া,23.171688,90.506209,coordinates,https://www.openstreetmap.org/node/11898292966
+850,bus_terminal,Mongol Majhir Ghat,,Zajira,জাজিরা,Nawdoba,নাওডোবা,23.407701,90.280492,coordinates,https://www.openstreetmap.org/node/11609527351
+851,bus_terminal,"Nawdoba Bus Stand, Naodoba, Zajira",,Zajira,জাজিরা,Nawdoba,নাওডোবা,23.400094,90.242269,coordinates,https://www.openstreetmap.org/node/11597377255
+852,bus_terminal,"Nawduba Bus Stand, Padma Brg Rd, Naodoba",,Zajira,জাজিরা,Nawdoba,নাওডোবা,23.400571,90.244566,coordinates,https://www.openstreetmap.org/node/11597433872
+853,bus_terminal,Rupbabu Hut Stand,,Zajira,জাজিরা,Purba Nawdoba,পুর্ব নাওডোবা,23.384987,90.294868,coordinates,https://www.openstreetmap.org/node/11883466823
+854,ferry_ghat,Damudya Launch Terminal,,Damudya,ডামুড্যা,,,23.136612,90.443358,coordinates,https://www.openstreetmap.org/node/5314699941
+855,ferry_ghat,"Mangal Majhirghat-Sattar Madbar 2 No. Ferry Ghat, Port Authority, Majhirghat-Kazirhat Rd, Naodoba",,Zajira,জাজিরা,Nawdoba,নাওডোবা,23.407569,90.280314,coordinates,https://www.openstreetmap.org/node/11609509265
+856,ferry_ghat,Mazir Ghat,,Zajira,জাজিরা,Nawdoba,নাওডোবা,23.407092,90.281958,coordinates,https://www.openstreetmap.org/node/3711548461
+857,ferry_ghat,"Mongol Mazir Ferry Ghat, Ferry Ghat Rd, Naodoba",,Zajira,জাজিরা,Nawdoba,নাওডোবা,23.407175,90.281996,coordinates,https://www.openstreetmap.org/node/11609528490
+858,other,"Balar Bazar Bus Stop, Shariatpur - Bhedarganj Hwy",,Bhedarganj,ভেদরগঞ্জ,,,23.191571,90.552322,coordinates,https://www.openstreetmap.org/node/11898414063
+859,other,"BRTC Bus STOP, Bhedarganj",,Bhedarganj,ভেদরগঞ্জ,,,23.194705,90.448354,coordinates,https://www.openstreetmap.org/node/11891255777
+860,other,"Burir Haat Bus Stop, Vedorgonj - Shariatpur Rd",,Shariatpur Sadar,শরিয়তপুর সদর,Rudrakar,রুদ্রকর,23.180611,90.387078,coordinates,https://www.openstreetmap.org/node/11891226584
+861,other,"Kashimpur Bazar Bus Stop, Shariatpur - Bhedarganj Hwy",,Bhedarganj,ভেদরগঞ্জ,D.M Khali,ডি.এম খালি,23.198466,90.510372,coordinates,https://www.openstreetmap.org/node/11898346450
+862,river_port,Gosairhat-Patti River Port,গোসাইরহাট-পট্টি নদী বন্দর,Gosairhat,গোসাইরহাট,,,,,text,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

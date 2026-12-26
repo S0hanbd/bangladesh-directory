@@ -1,0 +1,24 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1278,bus_terminal,Badarganj Bus Stand,বদরগঞ্জ বাস স্ট্যান্ড,,,,Badarganj,বদরগঞ্জ,,,25.674114,89.060924,coordinates,https://www.openstreetmap.org/way/1425047267
+1279,bus_terminal,BRTC Bus Depot,,,,,,,,,25.727202,89.240515,coordinates,https://www.openstreetmap.org/node/5195873160
+1280,bus_terminal,BRTC Rangpur Dhap,,,,,,,,,25.764857,89.231196,coordinates,https://www.openstreetmap.org/node/1904554967
+1281,bus_terminal,Bus terminal Pond,,,,,Rangpur Sadar,রংপুর সদর,Satgara,সাতগারা,25.743273,89.231437,coordinates,https://www.openstreetmap.org/way/536335709
+1282,bus_terminal,"Central Bus Terminal Mor, Bus depot",,,,,,,,,25.742399,89.233098,coordinates,https://www.openstreetmap.org/node/13065174438
+1283,bus_terminal,Dhaka Bus Terminal,,,,,,,,,25.740316,89.249639,coordinates,https://www.openstreetmap.org/way/440708985
+1284,bus_terminal,"Dinajpur Bus Stand, Transportation service",,,,,,,,,25.744588,89.231747,coordinates,https://www.openstreetmap.org/node/13065182351
+1285,bus_terminal,Kurigram Bus and Truck Stand,,,,,,,,,25.734520,89.254657,coordinates,https://www.openstreetmap.org/node/4464870383
+1286,bus_terminal,Mithapukur bus stand,,,,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.571465,89.274378,coordinates,https://www.openstreetmap.org/node/5195444261
+1287,bus_terminal,Rangpur Bus Terminal কেন্দ্রিয় বাস টার্মিনাল,Rangpur Bus Terminal কেন্দ্রিয় বাস টার্মিনাল,,,,,,,,25.743648,89.232106,coordinates,https://www.openstreetmap.org/way/536335863
+1288,bus_terminal,Soleyasha Bus Stopage,,,,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,25.811620,89.111915,coordinates,https://www.openstreetmap.org/node/5197932445
+1289,bus_terminal,গড়ের মাথা বাস স্টেশন,গড়ের মাথা বাস স্টেশন,,,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,25.580125,89.273448,coordinates,https://www.openstreetmap.org/node/5195463501
+1290,bus_terminal,রংপুর ট্রাক স্টান্ড,রংপুর ট্রাক স্টান্ড,,,,,,,,25.727924,89.240680,coordinates,https://www.openstreetmap.org/way/536332300
+1291,other,Baldipukur Bus Stop,,,,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,25.637053,89.270142,coordinates,https://www.openstreetmap.org/node/5195564182
+1292,other,BRTC Rangpur Bus Depot,বিআরটিসি রংপুর বাস ডিপো,02-052164110,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+1293,railway_station,Badarganj,বদরগঞ্জ,,,"Rangpur - Badarganj Rd, Badarganj, 5430",Badarganj,বদরগঞ্জ,,,25.672026,89.058069,coordinates,https://www.openstreetmap.org/node/2381262696
+1294,railway_station,Badarganj,বদরগঞ্জ,,,,Rangpur Sadar,রংপুর সদর,Chandanpat,চন্দনপাট,25.707126,89.180828,coordinates,https://www.openstreetmap.org/node/2571203280
+1295,railway_station,Kaunia Junction,কাউনিয়া জংশন,,,,Kaunia,কাউনিয়া,Balapara,বালাপাড়া,25.777790,89.423625,coordinates,https://www.openstreetmap.org/node/1430006596
+1296,railway_station,Pirgacha,পীরগাছা,,,,Pirgachha,পীরগাছা,Pirgacha,পীরগাছা,25.659328,89.407802,coordinates,https://www.openstreetmap.org/node/2571898000
+1297,railway_station,Rangpur,রংপুর,63006,,,,,,,25.728403,89.264018,coordinates,
+1298,railway_station,Shyampur,,,,"Rangpur - Badarganj Rd, Chandanpat, 5431",Rangpur Sadar,রংপুর সদর,Chandanpat,চন্দনপাট,25.694314,89.148845,coordinates,https://www.openstreetmap.org/node/11294581121
+1299,railway_station,অন্নদানগর,অন্নদানগর,,,,Pirgachha,পীরগাছা,Annodanagar,অন্নদানগর,25.733805,89.409605,coordinates,https://www.openstreetmap.org/node/7521827357
+1300,railway_station,চৌধুরাণী,চৌধুরাণী,,,,Pirgachha,পীরগাছা,Koikuri,কৈকুড়ী,25.607280,89.420203,coordinates,https://www.openstreetmap.org/node/7521827335

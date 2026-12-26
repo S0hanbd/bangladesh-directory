@@ -1,0 +1,48 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+4455,canal,Boular Khal,,Ishwarganj,ঈশ্বরগঞ্জ,Maijbagh,মাইজবাগ,24.594595,90.626997,coordinates,https://www.openstreetmap.org/way/579374568
+4456,nature_reserve,Kadigarh National Park,কাদিগড় জাতীয় উদ্যান,Bhaluka,ভালুকা,Kachina,কাচিনা,24.337463,90.327118,coordinates,https://www.openstreetmap.org/way/1012210641
+4457,river,Aymon River,আয়মন নদী,Muktagachha,মুক্তাগাছা,Basati,বাশাটি,24.721112,90.268678,coordinates,https://www.openstreetmap.org/way/101459731
+4458,river,Brahmaputra River,ব্রহ্মপুত্র,Gafargaon,গফরগাঁও,Tangabo,টাংগাব,24.307574,90.631706,coordinates,https://www.openstreetmap.org/way/321520913
+4459,river,Brahmaputra River,,Trishal,ত্রিশাল,Kanihari,কানিহারী,24.579830,90.462867,coordinates,https://www.openstreetmap.org/way/622181033
+4460,river,Brahmaputra River,ব্রহ্মপুত্র নদ,Muktagachha,মুক্তাগাছা,Borogram,বড়গ্রাম,24.776627,90.158947,coordinates,https://www.openstreetmap.org/relation/12564166
+4461,river,kacamatiya river,,Ishwarganj,ঈশ্বরগঞ্জ,Barahit,বড়হিত,24.663760,90.563624,coordinates,https://www.openstreetmap.org/way/587428275
+4462,river,Kharia River,,Fulpur,ফুলপুর,Payari,পয়ারী,24.933729,90.333762,coordinates,https://www.openstreetmap.org/way/232954981
+4463,river,Khirak River,,Fulbaria,ফুলবাড়ীয়া,,,24.639647,90.264047,coordinates,https://www.openstreetmap.org/way/441385531
+4464,river,Sutia River,সুতিয়া নদী,Trishal,ত্রিশাল,Bailor,বৈলর,24.601669,90.404392,coordinates,https://www.openstreetmap.org/way/101359398
+4465,river,Sutia River,,Muktagachha,মুক্তাগাছা,Kumargata,কুমারগাতা,24.798169,90.298650,coordinates,https://www.openstreetmap.org/way/645606381
+4466,river,নরসুন্দা নদী,নরসুন্দা নদী,Nandail,নান্দাইল,Nandail,নান্দাইল,24.608354,90.684475,coordinates,https://www.openstreetmap.org/way/729797631
+4468,water_body,AMC Pond,,,,,,24.759903,90.394886,coordinates,https://www.openstreetmap.org/way/277253861
+4469,water_body,Bayhe Beel,,Mymensingh Sadar,ময়মনসিংহ সদর,Dapunia,দাপুনিয়া,24.705627,90.326533,coordinates,https://www.openstreetmap.org/way/442881963
+4470,water_body,BINA pond,,,,,,24.724328,90.430410,coordinates,https://www.openstreetmap.org/way/552581424
+4471,water_body,Central Pool,কেন্দ্রীয় পুকুর,Trishal,ত্রিশাল,,,24.581553,90.374406,coordinates,https://www.openstreetmap.org/way/290586968
+4472,water_body,Charu Dip pond,,Trishal,ত্রিশাল,,,24.579933,90.378356,coordinates,https://www.openstreetmap.org/way/1179937234
+4473,water_body,Charu dip Pond 2,,Trishal,ত্রিশাল,,,24.579521,90.378198,coordinates,https://www.openstreetmap.org/way/1179937235
+4474,water_body,Dewramara Beel,,Fulpur,ফুলপুর,Vaitkandi,ভাইটকান্দি,24.949335,90.291117,coordinates,https://www.openstreetmap.org/node/2798123096
+4475,water_body,E-shakha lake,,,,,,24.720300,90.441376,coordinates,https://www.openstreetmap.org/way/441263552
+4476,water_body,Fishery's Pond,,,,,,24.725085,90.427972,coordinates,https://www.openstreetmap.org/way/552586325
+4477,water_body,Foraji Bari Pond,,Fulbaria,ফুলবাড়ীয়া,Balian,বালিয়ান,24.712449,90.298314,coordinates,https://www.openstreetmap.org/way/585340981
+4478,water_body,Fulbaria Parishad Pond,,Fulbaria,ফুলবাড়ীয়া,,,24.636614,90.270743,coordinates,https://www.openstreetmap.org/way/1093321096
+4479,water_body,Gafargaon Govt. College Pond,,Gafargaon,গফরগাঁও,,,24.449611,90.558240,coordinates,https://www.openstreetmap.org/way/541642286
+4480,water_body,Jail Pond,,,,,,24.771580,90.382749,coordinates,https://www.openstreetmap.org/way/583197208
+4481,water_body,Katla Bil,,Ishwarganj,ঈশ্বরগঞ্জ,Maijbagh,মাইজবাগ,24.620481,90.601062,coordinates,https://www.openstreetmap.org/way/579444766
+4482,water_body,"Khan Bari, Pond",,Gouripur,গৌরীপুর,Gouripur,গৌরীপুর,24.767740,90.537938,coordinates,https://www.openstreetmap.org/way/473499871
+4483,water_body,Laboratory High School Pond,,,,,,24.762809,90.402714,coordinates,https://www.openstreetmap.org/way/133404855
+4484,water_body,Laxmiganj Bazar Jame Mosjid Pond,,Ishwarganj,ঈশ্বরগঞ্জ,Maijbagh,মাইজবাগ,24.631003,90.609435,coordinates,https://www.openstreetmap.org/way/561589157
+4485,water_body,Liakat Fishari,,Ishwarganj,ঈশ্বরগঞ্জ,Maijbagh,মাইজবাগ,24.625166,90.599878,coordinates,https://www.openstreetmap.org/way/698168125
+4486,water_body,Madrasah Pond,,Ishwarganj,ঈশ্বরগঞ্জ,Magtula,মগটুলা,24.594998,90.612234,coordinates,https://www.openstreetmap.org/way/599376408
+4487,water_body,Mymensingh Eidgah Pond,,,,,,24.764720,90.397196,coordinates,https://www.openstreetmap.org/way/133404850
+4488,water_body,Mymensingh Zilla School Pond,,,,,,24.759619,90.398919,coordinates,https://www.openstreetmap.org/way/566941753
+4489,water_body,Police Line Pond,,,,,,24.771487,90.388384,coordinates,https://www.openstreetmap.org/way/570632494
+4490,water_body,Railway Station Pond,,,,,,24.753017,90.409128,coordinates,https://www.openstreetmap.org/way/441795778
+4491,water_body,Rajbari Pond,,,,,,24.760958,90.403047,coordinates,https://www.openstreetmap.org/way/133404832
+4492,water_body,School Pond,,,,,,24.757628,90.405060,coordinates,https://www.openstreetmap.org/way/367208640
+4493,water_body,Shepherd ETP Plants,,Bhaluka,ভালুকা,,,24.394555,90.385293,coordinates,https://www.openstreetmap.org/way/1314142516
+4494,water_body,Tinkona Pukur,,,,,,24.764661,90.385293,coordinates,https://www.openstreetmap.org/way/568633217
+4495,water_body,TSC Lake,,,,,,24.722428,90.439144,coordinates,https://www.openstreetmap.org/way/1484234283
+4496,water_body,Vortex Pond,,Mymensingh Sadar,ময়মনসিংহ সদর,Dapunia,দাপুনিয়া,24.707576,90.314040,coordinates,https://www.openstreetmap.org/way/585416661
+4497,water_body,Zilla School Hostel Pond,,,,,,24.758077,90.397270,coordinates,https://www.openstreetmap.org/way/1043110279
+4498,water_body,পুরাতন ব্রহ্মপুত্র নদী,পুরাতন ব্রহ্মপুত্র নদী,Mymensingh Sadar,ময়মনসিংহ সদর,Paranganj,পরানগঞ্জ,24.808389,90.321670,coordinates,https://www.openstreetmap.org/way/101125540
+4499,water_body,পুরাতন ব্রহ্মপুত্র নদী,পুরাতন ব্রহ্মপুত্র নদী,Mymensingh Sadar,ময়মনসিংহ সদর,Austadhar,অষ্টধার,24.866841,90.238396,coordinates,https://www.openstreetmap.org/way/264756523
+4500,water_body,পুরাতন ব্রহ্মপুত্র নদী,পুরাতন ব্রহ্মপুত্র নদী,Trishal,ত্রিশাল,Balipara,বালিপাড়া,24.548835,90.511956,coordinates,https://www.openstreetmap.org/way/604834097
+4501,wetland,Deul Bari,,Ishwarganj,ঈশ্বরগঞ্জ,Rajibpur,রাজিবপুর,24.611620,90.565238,coordinates,https://www.openstreetmap.org/node/14357871722
+4502,wetland,Subi bill(সুবি বিল),Subi bill(সুবি বিল),Gafargaon,গফরগাঁও,Usthi,উস্থি,24.397719,90.591365,coordinates,https://www.openstreetmap.org/way/640479962

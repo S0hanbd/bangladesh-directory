@@ -1,0 +1,12 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+574,bus_terminal,Jhinaidaha BRTA Bus Terminal,,Jhenaidah Sadar,ঝিনাইদহ সদর,,,23.543441,89.191007,coordinates,https://www.openstreetmap.org/way/275871408
+575,bus_terminal,Kaliganj Bus Stand কালীগঞ্জ বাস স্ট্যান্ড,Kaliganj Bus Stand কালীগঞ্জ বাস স্ট্যান্ড,Kaliganj,কালীগঞ্জ,,,23.408684,89.134871,coordinates,https://www.openstreetmap.org/way/1396656488
+576,bus_terminal,New Truck Terminal নিউ ট্রাক টার্মিনাল,New Truck Terminal নিউ ট্রাক টার্মিনাল,Jhenaidah Sadar,ঝিনাইদহ সদর,,,23.548928,89.185700,coordinates,https://www.openstreetmap.org/way/532659164
+577,bus_terminal,Truck Terminal ট্রাক টার্মিনাল,Truck Terminal ট্রাক টার্মিনাল,Jhenaidah Sadar,ঝিনাইদহ সদর,,,23.536659,89.167809,coordinates,https://www.openstreetmap.org/way/533099274
+578,other,Barobazar Bus Stop,,Kaliganj,কালীগঞ্জ,Barabazar,বারবাজার,23.303206,89.152650,coordinates,https://www.openstreetmap.org/node/5172625705
+579,other,Bidyadharpur Bus Stop,,Maheshpur,মহেশপুর,Azampur,আজমপুর,23.359627,89.003023,coordinates,https://www.openstreetmap.org/node/5524959536
+580,railway_station,Barobazar Railway Station,বারোবাজার রেলওয়ে স্টেশন,Kaliganj,কালীগঞ্জ,Barabazar,বারবাজার,23.306102,89.149941,coordinates,https://www.openstreetmap.org/way/533119048
+581,railway_station,Kotchadpur,কোটচাঁদপুর,Kotchandpur,কোটচাঁদপুর,,,23.415567,89.014037,coordinates,https://www.openstreetmap.org/way/1408317377
+582,railway_station,Mubarakganj Railway Station,,Kaliganj,কালীগঞ্জ,,,23.400427,89.124614,coordinates,https://www.openstreetmap.org/way/1396549912
+583,railway_station,Safdarpur,সাফদারপুর,Kotchandpur,কোটচাঁদপুর,Sabdalpur,সাবদালপুর,23.462410,88.961449,coordinates,https://www.openstreetmap.org/node/6273553499
+584,railway_station,Sundarpur,সুন্দরপুর,Kaliganj,কালীগঞ্জ,Trilochanpur,ত্রিলোচনপুর,23.415988,89.082350,coordinates,https://www.openstreetmap.org/node/6273543191

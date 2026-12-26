@@ -1,0 +1,36 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+790,bus_terminal,chalakchar bus station,,,,"44, chalakchar bus stop, 1652",Manohardi,মনোহরদী,Khidirpur,খিদিরপুর,24.190171,90.730947,coordinates,https://www.openstreetmap.org/node/5507358522
+791,bus_terminal,"Chalakchar, monohordi, narsingdi",,,,,Manohardi,মনোহরদী,Khidirpur,খিদিরপুর,24.190353,90.730813,coordinates,https://www.openstreetmap.org/node/5846842386
+792,bus_terminal,Daulatkandi railway station,দৌলতকান্দি রেল স্টেশন,,,,Raipura,রায়পুরা,Maheshpur,মহেষপুর,24.023055,90.948804,coordinates,https://www.openstreetmap.org/node/11738301669
+793,bus_terminal,Hatirdia Bus Stand,,,,,Manohardi,মনোহরদী,Ekduaria,একদুয়ারিয়া,24.104233,90.708696,coordinates,https://www.openstreetmap.org/node/3745258351
+794,bus_terminal,Itakhola Bus Stand,,,,,Shibpur,শিবপুর,Putia,পুটিয়া,23.979991,90.733525,coordinates,https://www.openstreetmap.org/node/5179318951
+795,bus_terminal,Kandail Bus Station,,,,,Narsingdi Sadar,নরসিংদী সদর,Amdia,আমদিয়া ২,23.840539,90.620499,coordinates,https://www.openstreetmap.org/node/5205559406
+796,bus_terminal,Kundarpara Bus Stand,,,,,Shibpur,শিবপুর,Baghabo,বাঘাব,23.998081,90.767504,coordinates,https://www.openstreetmap.org/node/5179297770
+797,bus_terminal,Madhabdi Old Bus Stand,,,,,Narsingdi Sadar,নরসিংদী সদর,,,23.853055,90.670677,coordinates,https://www.openstreetmap.org/node/5199361585
+798,bus_terminal,Narandi Bus Stand,,,,,Manohardi,মনোহরদী,Shukundi,শুকুন্দি,24.116668,90.701915,coordinates,https://www.openstreetmap.org/node/3745263329
+799,bus_terminal,Narshingdi Notun Bus Stand Road,,,,,Narsingdi Sadar,নরসিংদী সদর,,,23.912381,90.699018,coordinates,https://www.openstreetmap.org/node/5779513177
+800,bus_terminal,Sekerchar Majar Bus Station,,,,,Narsingdi Sadar,নরসিংদী সদর,Meherpara,মেহেড়পাড়া,23.867914,90.668158,coordinates,https://www.openstreetmap.org/node/5183161254
+801,bus_terminal,Sristigor Bus Station,,,,,Shibpur,শিবপুর,Joshar,যোশর,24.011330,90.796136,coordinates,https://www.openstreetmap.org/node/5176162496
+802,bus_terminal,সাহেপ্রতাব বাস স্টেশন,সাহেপ্রতাব বাস স্টেশন,,,,Narsingdi Sadar,নরসিংদী সদর,Chinishpur,চিনিশপুর,23.909778,90.687720,coordinates,https://www.openstreetmap.org/node/5182966949
+803,bus_terminal,সেকেরচর গোডাউন,সেকেরচর গোডাউন,,,,Narsingdi Sadar,নরসিংদী সদর,Meherpara,মেহেড়পাড়া,23.876269,90.666643,coordinates,https://www.openstreetmap.org/node/5183142659
+804,ferry_ghat,Narshingdi Launch Terminal,,,,,Narsingdi Sadar,নরসিংদী সদর,,,23.914513,90.719371,coordinates,https://www.openstreetmap.org/node/5782301865
+805,other,Babur Hat Seker Chor Bus Stop,,,,,Narsingdi Sadar,নরসিংদী সদর,Meherpara,মেহেড়পাড়া,23.870527,90.667644,coordinates,https://www.openstreetmap.org/node/5183159523
+806,other,Baroicha Bus Stop,,,,,Belabo,বেলাবো,Charuzilab,চরউজিলাব,24.051258,90.869561,coordinates,https://www.openstreetmap.org/node/5175847647
+807,other,BRTC Narsingdi Bus Depot,বিআরটিসি নরসিংদী বাস ডিপো,,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+808,other,Caitaba bus stop,,,,,Narsingdi Sadar,নরসিংদী সদর,Silmandi,শিলমান্দী,23.882936,90.666374,coordinates,https://www.openstreetmap.org/node/5183079619
+809,other,Chaitanya Bus Stop,,,,,Shibpur,শিবপুর,Joshar,যোশর,24.019992,90.809331,coordinates,https://www.openstreetmap.org/node/5175996345
+810,other,Madhabdi Bus Stop মাধবদী বাস স্টপ,Madhabdi Bus Stop মাধবদী বাস স্টপ,,,,Narsingdi Sadar,নরসিংদী সদর,,,23.854786,90.673292,coordinates,https://www.openstreetmap.org/node/5197932761
+811,other,Marjal Bus Stop,,,,,Raipura,রায়পুরা,Marjal,মরজাল,24.034334,90.832505,coordinates,https://www.openstreetmap.org/node/5175882573
+812,other,Panchdona Bus Stop,,,,,Narsingdi Sadar,নরসিংদী সদর,Panchdona,পাঁচদোনা,23.893549,90.664826,coordinates,https://www.openstreetmap.org/node/5183021388
+813,other,Shibpur Bazar Bus Stop,,,,,Belabo,বেলাবো,Charuzilab,চরউজিলাব,24.048163,90.863616,coordinates,https://www.openstreetmap.org/node/5175852221
+814,other,Srifulia Bus Stop,,,,,Shibpur,শিবপুর,Baghabo,বাঘাব,24.002354,90.778160,coordinates,https://www.openstreetmap.org/node/5179289567
+815,railway_station,Amirganj,,,,,Raipura,রায়পুরা,Daukarchar,ডৌকারচর,23.935582,90.772617,coordinates,https://www.openstreetmap.org/node/12520587006
+816,railway_station,Ghorashal,ঘোড়াশাল,,,,Palash,পলাশ,,,23.937802,90.633880,coordinates,https://www.openstreetmap.org/node/7278458807
+817,railway_station,Ghorashal Flag,ঘোড়াশাল ফ্ল্যাগ,,,,Palash,পলাশ,,,23.940599,90.619907,coordinates,https://www.openstreetmap.org/node/5798481056
+818,railway_station,Hatubhanga,,,,,Raipura,রায়পুরা,Mirzanagar,মির্জানগর,23.969681,90.824514,coordinates,https://www.openstreetmap.org/node/12520596261
+819,railway_station,Jinardi,জিনারদী,,,,Palash,পলাশ,Jinardi,জিনারদী,23.930440,90.674370,coordinates,https://www.openstreetmap.org/node/2545059305
+820,railway_station,Khanabari railway station,খানাবাড়ি রেল স্টেশন,,,,Raipura,রায়পুরা,Mirzanagar,মির্জানগর,23.953488,90.798539,coordinates,https://www.openstreetmap.org/node/11738293269
+821,railway_station,"Methikanda railway station, raipura",,,,,Raipura,রায়পুরা,Palashtali,পলাশতলী,23.992582,90.867022,coordinates,https://www.openstreetmap.org/node/11738295269
+822,railway_station,Narshingdi Railway Station,নরসিংদী রেলওয়ে স্টেশন,062862046,,,Narsingdi Sadar,নরসিংদী সদর,,,23.930824,90.721158,coordinates,
+823,railway_station,Srinidi Railstation,,,,,Raipura,রায়পুরা,Chanderkandi,চান্দেরকান্দি,24.005584,90.902303,coordinates,https://www.openstreetmap.org/way/853805630
+824,river_port,Narsingdi River Port,নরসিংদী নদী বন্দর,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

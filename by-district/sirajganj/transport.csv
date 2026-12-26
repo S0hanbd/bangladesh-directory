@@ -1,0 +1,22 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+240,bus_terminal,Chala Bus Station,,,Belkuchi,বেলকুচি,Belkuchi Sadar,বেলকুচি সদর,24.300455,89.697173,coordinates,https://www.openstreetmap.org/node/3360220593
+241,bus_terminal,Koddar Mor,,,Sirajganj Sadar,সিরাজগঞ্জ সদর,Soydabad,সয়দাবাদ,24.395167,89.692028,coordinates,https://www.openstreetmap.org/node/4755787419
+242,bus_terminal,Sirajganj Central Bus Terminal,সিরাজগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.451760,89.697676,coordinates,https://www.openstreetmap.org/way/620432100
+243,bus_terminal,হেদার খাল,হেদার খাল,"তাড়াশ, সিরাজগঞ্জ, 6780",Tarash,তাড়াশ,Baruhas,বারুহাস,24.460885,89.302505,coordinates,https://www.openstreetmap.org/node/5942701059
+244,ferry_ghat,Motin Shaheber Ghat,,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.461409,89.721702,coordinates,https://www.openstreetmap.org/node/8679717424
+245,other,Belkuchi Bus Stop,বেলকুচি বাস স্টপ,,Belkuchi,বেলকুচি,Belkuchi Sadar,বেলকুচি সদর,24.293434,89.697524,coordinates,https://www.openstreetmap.org/way/532922121
+246,railway_station,Bahirgola,বাহিরগোলা,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.462742,89.700205,coordinates,https://www.openstreetmap.org/node/7520900165
+247,railway_station,Jamtoil,জামতৈল,,Kamarkhanda,কামারখন্দ,Jamtail,জামতৈল,24.361269,89.660434,coordinates,https://www.openstreetmap.org/node/2571440313
+248,railway_station,Saidabad Railway Station,সায়দাবাদ রেল স্টেশন,Sirajganj,Sirajganj Sadar,সিরাজগঞ্জ সদর,Soydabad,সয়দাবাদ,24.396119,89.733473,coordinates,https://www.openstreetmap.org/node/306469779
+249,railway_station,Shahid M Monsur Ali Rail Station,শহীদ এম মনসুর আলী রেল স্টেশন,,Sirajganj Sadar,সিরাজগঞ্জ সদর,Soydabad,সয়দাবাদ,24.397360,89.690137,coordinates,https://www.openstreetmap.org/relation/7113406
+250,railway_station,Sirajganj,সিরাজগঞ্জ,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.449959,89.705351,coordinates,https://www.openstreetmap.org/node/6197525652
+251,railway_station,Sirajganj Bazar,সিরাজগঞ্জ বাজার,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.451041,89.702328,coordinates,https://www.openstreetmap.org/node/5862118170
+252,railway_station,Sirajganj Ghat,সিরাজগঞ্জ ঘাট,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.477686,89.706155,coordinates,https://www.openstreetmap.org/node/7520900164
+253,railway_station,Sirajganj Raypur,সিরাজগঞ্জ রায়পুর,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.438969,89.701345,coordinates,https://www.openstreetmap.org/node/7472684596
+254,railway_station,Solop Rail Station,সলপ,,Ullapara,উল্লাপাড়া,Ponchocroshi,পঞ্চক্রোশী,24.316133,89.612314,coordinates,https://www.openstreetmap.org/node/4146906492
+255,railway_station,Ullapra,উল্লাপাড়া,,Ullapara,উল্লাপাড়া,Durga Nagar,দুর্গা নগর,24.290074,89.570121,coordinates,https://www.openstreetmap.org/node/2545379113
+256,railway_station,কালিয়া হরিপুর,কালিয়া হরিপুর,,Kamarkhanda,কামারখন্দ,Jhawail,ঝাঐল,24.410987,89.680462,coordinates,https://www.openstreetmap.org/node/7472684595
+257,railway_station,মহিষাখোলা,মহিষাখোলা,,Ullapara,উল্লাপাড়া,Durga Nagar,দুর্গা নগর,24.272878,89.530395,coordinates,https://www.openstreetmap.org/node/7520900163
+258,railway_station,লাহিড়ী মোহনপুর,লাহিড়ী মোহনপুর,,Ullapara,উল্লাপাড়া,Mohonpur,মোহনপুর,24.261218,89.499578,coordinates,https://www.openstreetmap.org/node/7520900162
+259,river_port,Baghabari River Port,বাঘাবাড়ী নদী বন্দর,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+260,river_port,Meghai Ghat-Natuarpara River Port,মেঘাইঘাট-নাটুয়ারপাড়া নদী বন্দর,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

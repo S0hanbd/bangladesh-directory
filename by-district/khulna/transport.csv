@@ -1,0 +1,77 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+474,bus_terminal,250 Bed,,,,,,,,,22.827621,89.536802,coordinates,https://www.openstreetmap.org/node/6338894782
+475,bus_terminal,Abu Naser,,,,,,,,,22.851727,89.528656,coordinates,https://www.openstreetmap.org/node/3603425199
+476,bus_terminal,Afil Gate,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.934850,89.488458,coordinates,https://www.openstreetmap.org/node/6337927939
+477,bus_terminal,Arongghata Bazar,,,,,Dighalia,দিঘলিয়া,Aronghata,আড়ংঘাটা,22.871968,89.503113,coordinates,https://www.openstreetmap.org/node/6338894783
+478,bus_terminal,Badamtola,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.908260,89.507506,coordinates,https://www.openstreetmap.org/node/6337927944
+479,bus_terminal,Boikali,,,,,,,,,22.841846,89.539270,coordinates,https://www.openstreetmap.org/node/6337927953
+480,bus_terminal,Boroitola Bypass,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.896540,89.482125,coordinates,https://www.openstreetmap.org/node/6338894784
+481,bus_terminal,Boyra Bazar,,,,,,,,,22.832679,89.530152,coordinates,https://www.openstreetmap.org/node/5760120190
+482,bus_terminal,Boyra College Morh,,,,,,,,,22.837397,89.540147,coordinates,https://www.openstreetmap.org/node/6337927956
+483,bus_terminal,Daktar Bari,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.931678,89.491576,coordinates,https://www.openstreetmap.org/node/6337927940
+484,bus_terminal,Daulatpur Bus Station,,,,,,,,,22.868349,89.526347,coordinates,https://www.openstreetmap.org/node/3494318439
+485,bus_terminal,Ferry Ghat Morh,,,,,,,,,22.818140,89.559554,coordinates,https://www.openstreetmap.org/node/6337927963
+486,bus_terminal,Glaxo Morh,,,,,,,,,22.804575,89.573050,coordinates,https://www.openstreetmap.org/node/6337927968
+487,bus_terminal,Goalkhali,,,,,,,,,22.854316,89.534939,coordinates,https://www.openstreetmap.org/node/6337927948
+488,bus_terminal,Jora Gate,,,,,,,,,22.829332,89.549180,coordinates,https://www.openstreetmap.org/node/6337927958
+489,bus_terminal,Maniktola,,,,,,,,,22.889578,89.513992,coordinates,https://www.openstreetmap.org/node/6337927945
+490,bus_terminal,Mir Bari,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.919753,89.500297,coordinates,https://www.openstreetmap.org/node/6337927942
+491,bus_terminal,Mohsin Morh,,,,,,,,,22.873437,89.523430,coordinates,https://www.openstreetmap.org/node/6337927946
+492,bus_terminal,Mujgunni,,,,,,,,,22.847317,89.538157,coordinates,https://www.openstreetmap.org/node/6337927952
+493,bus_terminal,New Market,,,,,,,,,22.825079,89.551495,coordinates,https://www.openstreetmap.org/node/6337927959
+494,bus_terminal,Notun Rastar Morh,,,,,,,,,22.862746,89.529980,coordinates,https://www.openstreetmap.org/node/6337927947
+495,bus_terminal,Power House Morh,,,,,,,,,22.818921,89.558022,coordinates,https://www.openstreetmap.org/node/6337927962
+496,bus_terminal,PTI Mor,,,,,,,,,22.808131,89.566315,coordinates,https://www.openstreetmap.org/node/6337927966
+497,bus_terminal,Raligate,রেলি গেট,,,,,,,,22.883242,89.517302,coordinates,https://www.openstreetmap.org/node/3600649535
+498,bus_terminal,Rupsha East,,,,,Rupsa,রূপসা,Noihati,নৈহাটি,22.800750,89.585456,coordinates,https://www.openstreetmap.org/node/6337927975
+499,bus_terminal,Rupsha Ghat,,,,,,,,,22.801700,89.580689,coordinates,https://www.openstreetmap.org/node/6337927974
+500,bus_terminal,Rupsha Traffic Morh,,,,,,,,,22.802080,89.578348,coordinates,https://www.openstreetmap.org/node/6337927969
+501,bus_terminal,Shanti Dham Morh,,,,,,,,,22.812219,89.561306,coordinates,https://www.openstreetmap.org/node/6337927964
+502,bus_terminal,Sheikh Para More,শেখপাড়া মোড়,,,Sreekanthopur,Paikgachha,পাইকগাছা,Raruli,রাড়ুলী,22.580955,89.265324,coordinates,https://www.openstreetmap.org/node/5758237349
+503,bus_terminal,Shib Bari,,,,,,,,,22.821846,89.553146,coordinates,https://www.openstreetmap.org/node/5924101310
+504,bus_terminal,Shiromoni,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.914502,89.503163,coordinates,https://www.openstreetmap.org/node/6337927943
+505,bus_terminal,Sonadanga Bus Terminal,সোনাডাঙ্গা বাস টার্মিনাল,,,,,,,,22.815892,89.541327,coordinates,https://www.openstreetmap.org/way/328470000
+506,bus_terminal,Terokhada New Bus Stand,"তেরখাদা নতুন বাস স্টান্ড, তেরখাদা, খুলনা",,,,Terokhada,তেরখাদা,Terokhada,তেরখাদা,22.936395,89.666680,coordinates,https://www.openstreetmap.org/way/1097488098
+507,bus_terminal,Tootpara Graveyard,,,,,,,,,22.806626,89.569047,coordinates,https://www.openstreetmap.org/node/6337927967
+508,ferry_ghat,Amtola Ktakhali Majhimollha Somobai Somety Ferry Ghat,,,,,Dacope,দাকোপ,Banishanta,বানিশান্তা,22.477872,89.582112,coordinates,https://www.openstreetmap.org/node/6089401238
+509,ferry_ghat,Angtihata,,,,,Koyra,কয়রা,South Bedkashi,দক্ষিণ বেদকাশী,22.214516,89.312223,coordinates,https://www.openstreetmap.org/node/8655704999
+510,ferry_ghat,Banishanta Boat Ghat,,,,,Dacope,দাকোপ,Banishanta,বানিশান্তা,22.458883,89.584296,coordinates,https://www.openstreetmap.org/node/5179358871
+511,ferry_ghat,Bararkpur Sonnyasir Ghat,বারাকপুর বাজার সন্ন্যাসির ঘাট,,,,Dighalia,দিঘলিয়া,Barakpur,বারাকপুর,22.918179,89.517885,coordinates,https://www.openstreetmap.org/node/3566572674
+512,ferry_ghat,baroikhali feri ghat,,,,,Dacope,দাকোপ,,,22.581572,89.511303,coordinates,https://www.openstreetmap.org/node/6126763105
+513,ferry_ghat,BIWTA Area,,,,,,,,,22.824850,89.557711,coordinates,https://www.openstreetmap.org/way/133751365
+514,ferry_ghat,Chalna Launch Ghat,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.600260,89.522066,coordinates,https://www.openstreetmap.org/node/3301866790
+515,ferry_ghat,Chorar launch ghat,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.395764,89.352915,coordinates,https://www.openstreetmap.org/node/6112892216
+516,ferry_ghat,Digholia Ferry Terminal,দিঘলিয়া ফেরি টার্মিনাল,,,,Dighalia,দিঘলিয়া,Digholia,দিঘলিয়া,22.884891,89.522699,coordinates,https://www.openstreetmap.org/node/5330767291
+517,ferry_ghat,Ferry Ghat(Puraton Up bavan ar samne),,,,,Dacope,দাকোপ,Banishanta,বানিশান্তা,22.504528,89.579794,coordinates,https://www.openstreetmap.org/node/6089402369
+518,ferry_ghat,From Sutir Bazar to Mothbari Launch ghat,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.348175,89.330634,coordinates,https://www.openstreetmap.org/node/6126372919
+519,ferry_ghat,Joy Nagar ferry Ghat,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.538032,89.447285,coordinates,https://www.openstreetmap.org/node/6031472184
+520,ferry_ghat,Kalabagi Kacha Ghat,,,,,Dacope,দাকোপ,Sutarkhali,সুতারখালী,22.435934,89.452893,coordinates,https://www.openstreetmap.org/node/4592468482
+521,ferry_ghat,Kalibari Launch Terminal,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.430068,89.344938,coordinates,https://www.openstreetmap.org/node/6112891146
+522,ferry_ghat,Katkata Launchghat,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.295547,89.311013,coordinates,https://www.openstreetmap.org/node/8655817346
+523,ferry_ghat,Khashiabad Forest Station Ghat,,,,,Koyra,কয়রা,Koyra,কয়রা,22.347772,89.330931,coordinates,https://www.openstreetmap.org/node/6126372920
+524,ferry_ghat,Nagor Ghat,নগর ঘাট,,,,Dighalia,দিঘলিয়া,Digholia,দিঘলিয়া,22.883198,89.524044,coordinates,https://www.openstreetmap.org/node/11009977933
+525,ferry_ghat,Naliyan Launch Ghat,,,,,Dacope,দাকোপ,Sutarkhali,সুতারখালী,22.460840,89.435333,coordinates,https://www.openstreetmap.org/node/4599204211
+526,ferry_ghat,Noyani Launch Ghat,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.443986,89.363895,coordinates,https://www.openstreetmap.org/node/6112891145
+527,ferry_ghat,Posnatun Gilabari Launch Ghat,,,,,Koyra,কয়রা,,,22.429982,89.364078,coordinates,https://www.openstreetmap.org/node/6112892200
+528,ferry_ghat,Rupsha Ferry Ghat,,,,,,,,,22.801754,89.581474,coordinates,https://www.openstreetmap.org/node/1412141811
+529,ferry_ghat,Rupsha Ferry Terminal,,,,,Rupsa,রূপসা,Noihati,নৈহাটি,22.801033,89.584522,coordinates,https://www.openstreetmap.org/node/5950324393
+530,ferry_ghat,Rupsha Ferry Terminal 2,,,,,Rupsa,রূপসা,Noihati,নৈহাটি,22.801015,89.584535,coordinates,https://www.openstreetmap.org/way/550568830
+531,ferry_ghat,Shekh Para Launch Terminal,,,,,Koyra,কয়রা,,,22.428479,89.362157,coordinates,https://www.openstreetmap.org/node/6112892201
+532,ferry_ghat,Shiromoni Ghat,শিরোমনি ঘাট,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.917632,89.515428,coordinates,https://www.openstreetmap.org/node/3566572675
+533,ferry_ghat,Thursday Hut ghat Paltan,,,,,Dacope,দাকোপ,Sutarkhali,সুতারখালী,22.424496,89.449646,coordinates,https://www.openstreetmap.org/node/5289719729
+534,ferry_ghat,রেলিগেট ঘাট,রেলিগেট ঘাট,,,,,,,,22.882852,89.522756,coordinates,https://www.openstreetmap.org/node/4599861677
+535,other,BRTC Khulna Bus Depot,বিআরটিসি খুলনা বাস ডিপো,02-041786143,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+536,railway_station,Arangghata Railway Station,আড়ংঘাটা,,,,Dumuria,ডুমুরিয়া,Rongpur,রংপুর,22.880012,89.484669,coordinates,https://www.openstreetmap.org/node/5998375245
+537,railway_station,Bejerdanga Railway Station,বেজেরডাঙ্গা,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.978404,89.446894,coordinates,https://www.openstreetmap.org/node/5788596999
+538,railway_station,Daulatpur College,দৌলতপুর কলেজ,,,,,,,,22.868385,89.527054,coordinates,https://www.openstreetmap.org/node/5752307332
+539,railway_station,Daulatpur Rail Station,দৌলতপুর,,,,,,,,22.876632,89.522307,coordinates,https://www.openstreetmap.org/node/3494309852
+540,railway_station,Karnapur,কর্ণপুর,,,,Rupsa,রূপসা,Noihati,নৈহাটি,22.799764,89.609659,coordinates,https://www.openstreetmap.org/node/6146539756
+541,railway_station,Khulna Junction Rail Station,খুলনা জংশন,+88041760691,,,,,,,22.841473,89.542618,coordinates,https://www.openstreetmap.org/node/5752306686
+542,railway_station,Khulna Old Railway Station,খুলনা পুরান রেলওয়ে স্টেশন,,,"Jabbar Sarani, Khulna, 9100",,,,,22.822521,89.557946,coordinates,https://www.openstreetmap.org/node/2669110107
+543,railway_station,Khulna Railway Station,খুলনা রেলওয়ে স্টেশন,+88041760691,,"Jabbar Sarani, Khulna, 9100",,,,,22.820304,89.557947,coordinates,https://www.openstreetmap.org/way/1226487760
+544,railway_station,Mohammadnagar Railway Station,মোহাম্মাদনগর,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.791614,89.520278,coordinates,https://www.openstreetmap.org/node/5998375244
+545,railway_station,Phultala Junction,ফুলতলা জংশন,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.950935,89.474697,coordinates,https://www.openstreetmap.org/node/5788596998
+546,railway_station,Purba Rupsha,পূর্ব রূপসা,,,,Rupsa,রূপসা,Noihati,নৈহাটি,22.803512,89.586201,coordinates,https://www.openstreetmap.org/node/6081144002
+547,railway_station,Samantasena,সামন্তসেনা,,,,Rupsa,রূপসা,Noihati,নৈহাটি,22.795919,89.639697,coordinates,https://www.openstreetmap.org/node/6275715379
+548,railway_station,Shiromoni Old Station,শিরোমনি পুরাতন স্টেশন,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.912847,89.500888,coordinates,https://www.openstreetmap.org/node/6018699010
+549,river_port,Khulna River Port,খুলনা নদী বন্দর,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

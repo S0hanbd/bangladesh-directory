@@ -1,0 +1,4 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+235,land_port,Ramgarh Land Port,রামগড় স্থলবন্দর,,Ramgarh,রামগড়,,,,,source,https://blpa.gov.bd/pages/office-contents/6922d89b933eb65569df9168
+236,bus_terminal,Khagrachhari Bus Terminal,,Chittagong - Khagrachhari Highway,Khagrachhari Sadar,খাগড়াছড়ি সদর,Parachara,পেরাছড়া,23.110723,91.974295,coordinates,https://www.openstreetmap.org/node/4609763100
+237,bus_terminal,Mohalchari Bus Station,,,Mahalchhari,মহালছড়ি,Mahalchari,মহালছড়ি,22.933006,92.030084,coordinates,https://www.openstreetmap.org/node/6746032933

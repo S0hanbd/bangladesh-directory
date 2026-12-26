@@ -1,0 +1,782 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+22230,atm,DBBL Fast Track ATM Booth,ডিবিবিএল ফাস্ট ট্র্যাক এটিএম বুথ,,,,,,,,,23.615028,90.509987,coordinates,https://www.openstreetmap.org/node/3370370633
+22231,atm,Dutch-Bangla Bank Limited,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.586889,90.526194,coordinates,https://www.openstreetmap.org/node/6163655171
+22232,atm,Shajalal Islami Bank,শাহজালাল ইসলামী ব্যাংক,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.631195,90.476494,coordinates,https://www.openstreetmap.org/node/6054205681
+22233,atm,Trust Bank ATM,ট্রাস্ট ব্যাংক এটিএম,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.707756,90.519419,coordinates,https://www.openstreetmap.org/node/6146883086
+22234,bureau_de_change,Nabiganj money exchange নবীগঞ্জে টাকা বিনিময়,Nabiganj money exchange নবীগঞ্জে টাকা বিনিময়,,,,,,,,,23.620061,90.501467,coordinates,https://www.openstreetmap.org/node/5189819509
+22235,cafe,Cafe 16,,,,,,,,,,23.622409,90.500842,coordinates,https://www.openstreetmap.org/node/5187800499
+22236,cafe,Cafe Karagar,,,,,,,,,,23.621896,90.497885,coordinates,https://www.openstreetmap.org/node/13954126553
+22237,cafe,Fortune Cafe,,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.847289,90.478918,coordinates,https://www.openstreetmap.org/node/9981875606
+22238,cinema,Banani Cinema Hall বনানী সিনেমা হল,Banani Cinema Hall বনানী সিনেমা হল,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.634781,90.475777,coordinates,https://www.openstreetmap.org/way/536334326
+22239,cinema,Chand Mahal Cinema Hall চাঁদ মহল সিনেমা হলের,Chand Mahal Cinema Hall চাঁদ মহল সিনেমা হলের,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.703001,90.527238,coordinates,https://www.openstreetmap.org/way/513028065
+22240,cinema,CineMaker,,,,,Narayanganj,,,,,23.625189,90.501906,coordinates,https://www.openstreetmap.org/way/537048564
+22241,cinema,CineScope,,,,,"বঙ্গবন্ধু সড়ক, Narayanganj",,,,,23.614788,90.501502,coordinates,https://www.openstreetmap.org/way/1410023014
+22242,cinema,Gulshan Cinema Hall গুলশান সিনেমা হল,Gulshan Cinema Hall গুলশান সিনেমা হল,,,,Narayanganj,,,,,23.614470,90.502151,coordinates,https://www.openstreetmap.org/way/536252352
+22243,cinema,Lovely Cinema Hall,,,,,Dhaka - Sylhet Hwy,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.708557,90.520081,coordinates,https://www.openstreetmap.org/way/538967714
+22244,cinema,New Metro Hall নিউ মেট্রো হলের,New Metro Hall নিউ মেট্রো হলের,,,,Narayanganj,,,,,23.624342,90.504791,coordinates,https://www.openstreetmap.org/way/537045819
+22245,cinema,Suruj Mohol সূরুজ মহল,Suruj Mohol সূরুজ মহল,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.662218,90.457178,coordinates,https://www.openstreetmap.org/way/536547360
+22246,cinema,Swarna Mahal,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.740474,90.526917,coordinates,https://www.openstreetmap.org/way/538915643
+22247,cinema,শহীদ জিয়া হল Shahid Zia Hall,শহীদ জিয়া হল Shahid Zia Hall,,,,,,,,,23.624049,90.499856,coordinates,https://www.openstreetmap.org/node/4109720268
+22248,community_centre,Amonton Convention center,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.637868,90.494455,coordinates,https://www.openstreetmap.org/way/534793272
+22249,community_centre,Habib Convention Center,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.740776,90.525676,coordinates,https://www.openstreetmap.org/node/5215613921
+22250,community_centre,Himaloy Chinese and Community Center হিমালয় চাইনিজ এন্ড কমনিউটি সেন্টার,Himaloy Chinese and Community Center হিমালয় চাইনিজ এন্ড কমনিউটি সেন্টার,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.633544,90.495295,coordinates,https://www.openstreetmap.org/way/534817417
+22251,community_centre,New Badhon Community Center,,,,,Narayanganj,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.618174,90.492946,coordinates,https://www.openstreetmap.org/way/510635719
+22252,community_centre,Purbachal Club,,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.839360,90.485241,coordinates,https://www.openstreetmap.org/node/14312072701
+22253,community_centre,Ridom Community Center রিদম কমিউনিটি সেন্টার,Ridom Community Center রিদম কমিউনিটি সেন্টার,,,,Narayanganj,,,,,23.614318,90.501414,coordinates,https://www.openstreetmap.org/way/536251923
+22254,community_centre,Tarabanu Community Centerm,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.595435,90.492221,coordinates,https://www.openstreetmap.org/way/536307246
+22255,factory,Abanti Colour Tex Ltd. অবন্তি কালার টেক্স লিঃ,Abanti Colour Tex Ltd. অবন্তি কালার টেক্স লিঃ,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.610190,90.480214,coordinates,https://www.openstreetmap.org/node/6056511237
+22256,factory,Akij Ready Mix Concrete Limited,আকিজ রেডি মিক্স কংক্রিট লিমিটেড,,,https://www.akijresources.com/,,Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.775320,90.510421,coordinates,https://www.openstreetmap.org/node/11533268693
+22257,factory,Allah Varasha Bread And Biscut Factory,,,,,Dhaka - Sylhet Hwy,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.707127,90.520956,coordinates,https://www.openstreetmap.org/node/5217461980
+22258,factory,Aman poultry feed mill,,,,,,Sonargaon,সোনারগাঁ,Baidyerbazar,বৈদ্যেরবাজার,23.656954,90.628878,coordinates,https://www.openstreetmap.org/node/13075325955
+22259,factory,Amber Paper Mill,,,,,,,,,,23.693901,90.521612,coordinates,https://www.openstreetmap.org/node/6056761185
+22260,factory,Anik Composite,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.779299,90.561533,coordinates,https://www.openstreetmap.org/node/5213697286
+22261,factory,Arrow Apparels Limited,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.714038,90.518177,coordinates,https://www.openstreetmap.org/node/6146840780
+22262,factory,Bashunhdara Paper Mills Limited (Unit-1),,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.618693,90.610557,coordinates,https://www.openstreetmap.org/node/6154875599
+22263,factory,"BSCIC Industrial Estate, Kanchpur বিসিক শিল্প, কাঁচপুর","BSCIC Industrial Estate, Kanchpur বিসিক শিল্প, কাঁচপুর",,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.699806,90.529146,coordinates,https://www.openstreetmap.org/node/6157970094
+22264,factory,BSRM Regional Sales Office- Jungal,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.674079,90.556684,coordinates,https://www.openstreetmap.org/node/6155670599
+22265,factory,City Sugar Industries Limited,সিটি চিনি ইন্ডাস্ট্রিজ লিমিটেড,,,https://www.citygroup.com.bd/,,Rupganj,রূপগঞ্জ,,,23.750886,90.514806,coordinates,https://www.openstreetmap.org/way/1241284679
+22266,factory,CMB Sourcing Ltd.,,,hello@clothingmanufacturerbangladesh.com,https://clothingmanufacturerbangladesh.com/,"Plot-A-132, Road No. 02, Narayanganj",Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.620245,90.482615,coordinates,https://www.openstreetmap.org/node/14503113204
+22267,factory,coll.venomous868@dralias.com,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.620106,90.482943,coordinates,https://www.openstreetmap.org/way/510352418
+22268,factory,Collective Studio Ltd,,,,https://collectivestudioltd.com/,"Plot-A-132, Road No. 02 BISCIC Industrial Area, BISCIC Industrial Area, Ponchabati, Narayanganj",Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.620313,90.482583,coordinates,https://www.openstreetmap.org/node/14113279292
+22269,factory,Crown Cement,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Gognagar,গোগনগর,23.576428,90.508463,coordinates,https://www.openstreetmap.org/node/4329788020
+22270,factory,Crown Cement,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Gognagar,গোগনগর,23.575982,90.508507,coordinates,https://www.openstreetmap.org/way/435041828
+22271,factory,Esquire Group,,,,,,Rupganj,রূপগঞ্জ,,,23.719354,90.502849,coordinates,https://www.openstreetmap.org/node/3605259362
+22272,factory,Globe Edible Oil,গ্লোব ভোজ্য তেল,,,https://www.globe.com.bd/edible-oil/,"Ganganagar, Murapara, Rupgonj, Narayangonj",Rupganj,রূপগঞ্জ,Murapara,মুড়াপাড়া,23.767346,90.512052,coordinates,https://www.openstreetmap.org/node/11533234841
+22273,factory,Hafeez Packaging Industries হাফিজ প্যাকেজিং শিল্প,Hafeez Packaging Industries হাফিজ প্যাকেজিং শিল্প,,,,,Sonargaon,সোনারগাঁ,,,23.642694,90.591649,coordinates,https://www.openstreetmap.org/node/5117104344
+22274,factory,Magura Paper Mills Ltd. মাগুড়া পেপার মিলস লিমিটেড,Magura Paper Mills Ltd. মাগুড়া পেপার মিলস লিমিটেড,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.615786,90.612906,coordinates,https://www.openstreetmap.org/node/6158012045
+22275,factory,Mir Cement Limited,মীর সিমেন্ট লিমিটেড,,,https://mircement.com/,"Ganganagar, Murapara, Rupgonj, Narayangonj",Rupganj,রূপগঞ্জ,Murapara,মুড়াপাড়া,23.770571,90.512872,coordinates,https://www.openstreetmap.org/node/11533234379
+22276,factory,Nassa Taipei Textile Mills Limited,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.711550,90.517515,coordinates,https://www.openstreetmap.org/node/6146883099
+22277,factory,Noab Spinning Mills Ltd.,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.714654,90.518650,coordinates,https://www.openstreetmap.org/node/6146840782
+22278,factory,Noab Spinning Mills Ltd.,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.714787,90.519167,coordinates,https://www.openstreetmap.org/node/6146840799
+22279,factory,Pacific Pharmaceuticals Ltd. Factory,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.699120,90.528427,coordinates,https://www.openstreetmap.org/node/6157970091
+22280,factory,R.R. Imperial Electricals Limited,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.707121,90.518517,coordinates,https://www.openstreetmap.org/way/829250124
+22281,factory,S S Cap products,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.687261,90.476902,coordinates,https://www.openstreetmap.org/node/3821170050
+22282,factory,Scan Cement - Heidelberg Cement Group,,,,,,Rupganj,রূপগঞ্জ,,,23.712636,90.514394,coordinates,https://www.openstreetmap.org/way/538937455
+22283,factory,Shezan Juice Factory,,,,,,Rupganj,রূপগঞ্জ,,,23.764636,90.552467,coordinates,https://www.openstreetmap.org/node/10127665205
+22284,factory,Shimba Fashions Ltd,,,,,,,,,,23.672772,90.528843,coordinates,https://www.openstreetmap.org/node/6189717083
+22285,factory,Shugondha Bakery - Factory,,,,,,,,,,23.620373,90.499451,coordinates,https://www.openstreetmap.org/node/13969363230
+22286,factory,Sinha Textile & Opex Group,,,,,,Rupganj,রূপগঞ্জ,,,23.718225,90.504367,coordinates,https://www.openstreetmap.org/node/5127978002
+22287,factory,Sinha Yarn Dyeing Unit (SYDU),,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.707852,90.517224,coordinates,https://www.openstreetmap.org/node/6146883096
+22288,factory,Sky Apparels Limited (Jaya Group),,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.711326,90.516502,coordinates,https://www.openstreetmap.org/node/6146883098
+22289,factory,SQ Wire and Cable Co. Ltd,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.677388,90.557089,coordinates,https://www.openstreetmap.org/node/6153209930
+22290,factory,Wood Factory,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.693086,90.540036,coordinates,https://www.openstreetmap.org/node/6149149597
+22291,factory,Yunusco (BD) Limited,,,,,,,,,,23.677249,90.520343,coordinates,https://www.openstreetmap.org/way/536805348
+22292,factory,Zaheen Knitwears Limited,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.688134,90.549508,coordinates,https://www.openstreetmap.org/node/6149460222
+22293,fast_food,Aqib Fast Food,,,,,Dhaka- chittagong Highway.,,,,,23.693769,90.538714,coordinates,https://www.openstreetmap.org/node/5116837688
+22294,fast_food,Fastfood Shop,,,,,,Sonargaon,সোনারগাঁ,,,23.635665,90.594866,coordinates,https://www.openstreetmap.org/node/5118660111
+22295,fast_food,Surid Coffee & Fastfood সুহৃদ কফি ও ফাস্টফুডের,Surid Coffee & Fastfood সুহৃদ কফি ও ফাস্টফুডের,,,,,Sonargaon,সোনারগাঁ,,,23.636692,90.595539,coordinates,https://www.openstreetmap.org/way/526346561
+22296,fast_food,Yum Tour,,,,,"Syed Khaza Najmul Hasan RD, Narayanganj",Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.610970,90.493207,coordinates,https://www.openstreetmap.org/node/7374002106
+22297,food_court,CP Five Star সিপি ফাইভ স্টার,CP Five Star সিপি ফাইভ স্টার,,,,,,,,,23.689317,90.513999,coordinates,https://www.openstreetmap.org/node/5199235085
+22298,food_court,Rsm Canteen,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.702483,90.531868,coordinates,https://www.openstreetmap.org/node/6157965861
+22299,fuel_station,AB Computer Scale এবি কম্পিউটার স্কেল,AB Computer Scale এবি কম্পিউটার স্কেল,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.636636,90.474815,coordinates,https://www.openstreetmap.org/way/536336067
+22300,fuel_station,Abdullah Al Zakir Filling Station,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.697718,90.534422,coordinates,https://www.openstreetmap.org/way/657482261
+22301,fuel_station,ABM Jobayar CNG Filling Station এবিএম জোবায়ের সিএনজি ফিলিং স্টেশন,ABM Jobayar CNG Filling Station এবিএম জোবায়ের সিএনজি ফিলিং স্টেশন,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.650827,90.466658,coordinates,https://www.openstreetmap.org/way/536539052
+22302,fuel_station,Afia CNG & Filling Station Co. Ltd. -2 আফিয়া সিএনজি এন্ড ফিলিং ষ্টেশন -২,Afia CNG & Filling Station Co. Ltd. -2 আফিয়া সিএনজি এন্ড ফিলিং ষ্টেশন -২,,,,Sonargaon,Sonargaon,সোনারগাঁ,,,23.639158,90.592673,coordinates,https://www.openstreetmap.org/way/526145871
+22303,fuel_station,Agomon CNG & Filling Station আগমন সি এন জি এন্ড ফাইলিং ফীলিং স্টেশন,Agomon CNG & Filling Station আগমন সি এন জি এন্ড ফাইলিং ফীলিং স্টেশন,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.628695,90.601917,coordinates,https://www.openstreetmap.org/node/6165707422
+22304,fuel_station,Akib Filling Station,,,,,Dhaka- chittagong Highway.,,,,,23.693712,90.538912,coordinates,https://www.openstreetmap.org/node/6149148693
+22305,fuel_station,Al Sultan Petrol Pump,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.712062,90.518548,coordinates,https://www.openstreetmap.org/node/6146840604
+22306,fuel_station,Allah Bharasha CNG & Petrol Station Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.744412,90.534915,coordinates,https://www.openstreetmap.org/way/538910147
+22307,fuel_station,Allah Vorosa CNG Refueling Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.744296,90.534664,coordinates,https://www.openstreetmap.org/way/538910230
+22308,fuel_station,Asha Filling Station,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Gognagar,গোগনগর,23.591707,90.496931,coordinates,https://www.openstreetmap.org/way/536305874
+22309,fuel_station,Bhulta Filling Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.785895,90.570174,coordinates,https://www.openstreetmap.org/way/538147021
+22310,fuel_station,Bismillah Filling Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.787411,90.572107,coordinates,https://www.openstreetmap.org/way/538145833
+22311,fuel_station,Bismillah Filling Station বিসমিল্লাহ ফিলিং স্টেশন,Bismillah Filling Station বিসমিল্লাহ ফিলিং স্টেশন,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.621705,90.606748,coordinates,https://www.openstreetmap.org/relation/9143370
+22312,fuel_station,Chourongi Filling Station,,,,,,,,,,23.693401,90.481007,coordinates,https://www.openstreetmap.org/node/5128128777
+22313,fuel_station,CNG Station,,,,,,Bandar,বন্দর,Musapur,মুছাপুর,23.663149,90.563663,coordinates,https://www.openstreetmap.org/way/526129882
+22314,fuel_station,CNG Station,,,,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.652817,90.578897,coordinates,https://www.openstreetmap.org/way/526136536
+22315,fuel_station,Firoj Filling Station ফিরোজ ফিলিং স্টেশন,Firoj Filling Station ফিরোজ ফিলিং স্টেশন,,,,,,,,,23.668022,90.485885,coordinates,https://www.openstreetmap.org/way/534754065
+22316,fuel_station,Gas Station,,,,,,Bandar,বন্দর,Dhamgar,ধামগর,23.663186,90.563465,coordinates,https://www.openstreetmap.org/node/5116464480
+22317,fuel_station,Gas Station,,,,,,Sonargaon,সোনারগাঁ,,,23.638479,90.593570,coordinates,https://www.openstreetmap.org/way/526146275
+22318,fuel_station,Hemalaya Re-Fueling Center,,,,,Dhaka- chittagong Highway.,Bandar,বন্দর,Modonpur,মদনপুর,23.692745,90.540434,coordinates,https://www.openstreetmap.org/node/6149149363
+22319,fuel_station,Hoque CNG Station হক সিএনজি স্টেশন,Hoque CNG Station হক সিএনজি স্টেশন,,,,Dhaka- chittagong Highway.,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.699589,90.531312,coordinates,https://www.openstreetmap.org/way/526095988
+22320,fuel_station,Janani Filling Station জননী ফিলিং স্টেশন,Janani Filling Station জননী ফিলিং স্টেশন,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.657836,90.460631,coordinates,https://www.openstreetmap.org/way/536540175
+22321,fuel_station,M/s A.B & Sons,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.661051,90.456469,coordinates,https://www.openstreetmap.org/way/536542063
+22322,fuel_station,M/S N. K. Filling & CNG Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.748117,90.541958,coordinates,https://www.openstreetmap.org/way/539141391
+22323,fuel_station,M/S Sagar Filling Stalion,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.705354,90.524144,coordinates,https://www.openstreetmap.org/way/526080622
+22324,fuel_station,Maas CNG Station,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.636629,90.495583,coordinates,https://www.openstreetmap.org/way/534798729
+22325,fuel_station,Mahanagar Filling Station and CNG Centre,,,,,ঢাকা-চট্টগ্রাম মহাসড়ক,,,,,23.693531,90.479984,coordinates,https://www.openstreetmap.org/node/5128102778
+22326,fuel_station,Mega City CNG & Re-Fueling Station,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.678562,90.556043,coordinates,https://www.openstreetmap.org/node/5116452221
+22327,fuel_station,Metro CNG and Filling Station মেট্রো সিএনজি এবং ফিলিং স্টেশনে,Metro CNG and Filling Station মেট্রো সিএনজি এবং ফিলিং স্টেশনে,,,,Dhaka- chittagong Highway.,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.698387,90.532003,coordinates,https://www.openstreetmap.org/way/526097616
+22328,fuel_station,Navana CNG & Re-Fueling Station,,,,,Navana CNG & Re-Fueling Station,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.698751,90.532463,coordinates,https://www.openstreetmap.org/way/526098267
+22329,fuel_station,Navana CNG Filling Station নাভানা সিএনজি ফিলিং স্টেশন,Navana CNG Filling Station নাভানা সিএনজি ফিলিং স্টেশন,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Gognagar,গোগনগর,23.580305,90.503712,coordinates,https://www.openstreetmap.org/way/536303474
+22330,fuel_station,Navana CNG Station,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.698771,90.532598,coordinates,https://www.openstreetmap.org/way/657481993
+22331,fuel_station,PDK Filling Station,,,,,,,,,,23.694673,90.486149,coordinates,https://www.openstreetmap.org/node/5128123040
+22332,fuel_station,Plana Filling Station ফ্লাট ফিলিং স্টেশন,Plana Filling Station ফ্লাট ফিলিং স্টেশন,,,,,Bandar,বন্দর,Musapur,মুছাপুর,23.662858,90.564249,coordinates,https://www.openstreetmap.org/way/526129521
+22333,fuel_station,Plana Filling Stationফ্লাট ফিলিং স্টেশন,Plana Filling Stationফ্লাট ফিলিং স্টেশন,,,,,Bandar,বন্দর,Musapur,মুছাপুর,23.662958,90.564288,coordinates,https://www.openstreetmap.org/node/5116469966
+22334,fuel_station,Prime Re-Fueling Station প্রাইম রি-ফুয়েলিং স্টেশন,Prime Re-Fueling Station প্রাইম রি-ফুয়েলিং স্টেশন,,,,,,,,,23.665529,90.485966,coordinates,https://www.openstreetmap.org/way/534754544
+22335,fuel_station,Rafi Filling Stationপেট্রোল পাম্প,Rafi Filling Stationপেট্রোল পাম্প,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.688920,90.547919,coordinates,https://www.openstreetmap.org/node/5116433430
+22336,fuel_station,Rojonigandha CNG & Fuling Station,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.678753,90.555057,coordinates,https://www.openstreetmap.org/node/5116441540
+22337,fuel_station,S H S Filling Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.742063,90.529197,coordinates,https://www.openstreetmap.org/way/538911807
+22338,fuel_station,S International CNG & Filling Station,,,,,Dhaka - Sylhet Hwy,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.706731,90.520449,coordinates,https://www.openstreetmap.org/way/539156958
+22339,fuel_station,Sahajalal CNG & Feeling Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.795924,90.578970,coordinates,https://www.openstreetmap.org/way/537695441
+22340,fuel_station,Sakendar Filling Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.727455,90.515284,coordinates,https://www.openstreetmap.org/way/538933367
+22341,fuel_station,Shams Filling Station,,,,,Dhaka–Chittagong Highway,,,,,23.695200,90.495976,coordinates,https://www.openstreetmap.org/way/344941363
+22342,fuel_station,Sheba CNG and Filling Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.745167,90.536758,coordinates,https://www.openstreetmap.org/way/538909955
+22343,fuel_station,Shuktara Gas Station শুকতারা গ্যাস স্টেশন,Shuktara Gas Station শুকতারা গ্যাস স্টেশন,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.632632,90.599661,coordinates,https://www.openstreetmap.org/node/6165504759
+22344,fuel_station,Shuvo CNG Filling Station,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.762195,90.549513,coordinates,https://www.openstreetmap.org/way/538698323
+22345,fuel_station,Siam CNG & Re-Fueling Station,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.676252,90.557279,coordinates,https://www.openstreetmap.org/node/5116454430
+22346,fuel_station,SS CNG & Re-Fuelling Center(Gas Station),,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.704007,90.525736,coordinates,https://www.openstreetmap.org/way/526080954
+22347,fuel_station,Sundarban Re-Fueling Station,,,,,,Bandar,বন্দর,Dhamgar,ধামগর,23.671242,90.560002,coordinates,https://www.openstreetmap.org/node/5116459168
+22348,fuel_station,Talukdar CNG & Re-Fuelling Station,,,,,Dhaka- chittagong Highway.,,,,,23.694856,90.537406,coordinates,https://www.openstreetmap.org/node/6146843181
+22349,fuel_station,The Sun Filling Station,,,,,,,,,,23.694379,90.483250,coordinates,https://www.openstreetmap.org/node/5128132831
+22350,fuel_station,Titas Fuel Station তিতাস জ্বালানীর স্টেশন,Titas Fuel Station তিতাস জ্বালানীর স্টেশন,,,,Dhaka- chittagong Highway.,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.698210,90.533162,coordinates,https://www.openstreetmap.org/way/526098398
+22351,fuel_station,Zaker CNG Filling Station,,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.699814,90.531011,coordinates,https://www.openstreetmap.org/way/526095735
+22352,fuel_station,আফিয়া সিএনজি এন্ড ফিলিং ষ্টেশন -1,আফিয়া সিএনজি এন্ড ফিলিং ষ্টেশন -1,,,,Sonargaon,Sonargaon,সোনারগাঁ,,,23.638660,90.593565,coordinates,https://www.openstreetmap.org/node/6189100443
+22353,graveyard,Baag a Jannat Nabigonj Graveyard,,,,,"MADANGANJ - MADANPUR ROAD, Narayanganj",Bandar,বন্দর,Musapur,মুছাপুর,23.631186,90.524133,coordinates,https://www.openstreetmap.org/way/538744098
+22354,graveyard,Chanpara Graveyard,চনপাড়া কবরস্থান,,,,,Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.731811,90.501621,coordinates,https://www.openstreetmap.org/node/7404478032
+22355,graveyard,Paikpara Boro Koborsthan,,,,,,,,,,23.604833,90.495264,coordinates,https://www.openstreetmap.org/node/13443896602
+22356,graveyard,বন্দর কেন্দ্রীয় কবরস্থান,বন্দর কেন্দ্রীয় কবরস্থান,,,,"Bandar Chitasal Road, NARAYANGANJ",,,,,23.617680,90.517004,coordinates,https://www.openstreetmap.org/way/539213062
+22357,graveyard,বন্দর কেন্দ্রীয় শ্বশান ঘাট,বন্দর কেন্দ্রীয় শ্বশান ঘাট,,,,"Bandar Chitasal Road, NARAYANGANJ",,,,,23.618260,90.516826,coordinates,https://www.openstreetmap.org/way/539213063
+22358,guest_house,Khal Par Vhuigar,,,,,,,,,,23.676409,90.491485,coordinates,https://www.openstreetmap.org/node/10099122417
+22359,guest_house,Shiddhirganj Power Station Rest House সিদ্ধিরগঞ্জ পাওয়ার স্টেশন বিশ্রাম হাউস,Shiddhirganj Power Station Rest House সিদ্ধিরগঞ্জ পাওয়ার স্টেশন বিশ্রাম হাউস,,,,,,,,,23.682671,90.520574,coordinates,https://www.openstreetmap.org/way/536798936
+22360,hotel,Al-modina mobile galary,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.661578,90.456217,coordinates,https://www.openstreetmap.org/way/536544460
+22361,hotel,Bondhu Hotel বন্ধু হোটেল,Bondhu Hotel বন্ধু হোটেল,,,,,,,,,23.673557,90.519935,coordinates,https://www.openstreetmap.org/way/536809123
+22362,hotel,Sonargaon Hotel & Restaurant,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.661519,90.456650,coordinates,https://www.openstreetmap.org/way/536543385
+22363,industrial_area,ABC Building Products Limited Stockyard,,,,,,Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.774294,90.509761,coordinates,https://www.openstreetmap.org/way/1320117334
+22364,industrial_area,Adamjee Export Processing Zone,আদমজী রপ্তানি প্রক্রিয়াকরণ অঞ্চল,,,,,,,,,23.676728,90.523346,coordinates,https://www.openstreetmap.org/way/928996334
+22365,industrial_area,Akij Cement Industries Ltd,,,,,Narayanganj,,,,,23.625498,90.513890,coordinates,https://www.openstreetmap.org/way/538745308
+22366,industrial_area,Aman Cement Mills Unit-2,,,,,,Sonargaon,সোনারগাঁ,Baidyerbazar,বৈদ্যেরবাজার,23.665942,90.634425,coordinates,https://www.openstreetmap.org/way/657133121
+22367,industrial_area,Bangladesh Jute Mills Corporation (BJMC),বাংলাদেশ জুট মিলস কর্পোরেশন (বিজেএমসি),,,,Narayanganj,,,,,23.653332,90.517913,coordinates,https://www.openstreetmap.org/way/578828353
+22368,industrial_area,Bangladesh Melamine Industries Limited,,,,,,Rupganj,রূপগঞ্জ,,,23.729860,90.518817,coordinates,https://www.openstreetmap.org/way/538932982
+22369,industrial_area,Bangladesh Special Economic Zone,বাংলাদেশ স্পেশাল ইকোনোমিক জোন,,,,,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.825525,90.617795,coordinates,https://www.openstreetmap.org/way/1511293436
+22370,industrial_area,Benetex Industries Ltd.,,,,,,Rupganj,রূপগঞ্জ,Murapara,মুড়াপাড়া,23.771746,90.557786,coordinates,https://www.openstreetmap.org/way/538688156
+22371,industrial_area,Depot of Dhaka Metro (MRT-1),ঢাকা মেট্রোর ডিপো (MRT-1),,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.826349,90.544967,coordinates,https://www.openstreetmap.org/way/1324097422
+22372,industrial_area,Harvest Rich Agro Industries Ltd,,,,,,Rupganj,রূপগঞ্জ,Murapara,মুড়াপাড়া,23.770737,90.554522,coordinates,https://www.openstreetmap.org/way/538688962
+22373,industrial_area,Kumudini,,,,,,,,,,23.623196,90.507392,coordinates,https://www.openstreetmap.org/way/68579104
+22374,industrial_area,litun fabrics,,,,,,Rupganj,রূপগঞ্জ,,,23.745481,90.546547,coordinates,https://www.openstreetmap.org/way/537917813
+22375,industrial_area,Magura Paper Mills Ltd. মাগুড়া পেপার মিলস লিমিটেড,Magura Paper Mills Ltd. মাগুড়া পেপার মিলস লিমিটেড,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.615852,90.612955,coordinates,https://www.openstreetmap.org/way/526352256
+22376,industrial_area,Max Sweater (BD) Ltd,,,,,,Rupganj,রূপগঞ্জ,,,23.731384,90.518510,coordinates,https://www.openstreetmap.org/way/538920723
+22377,industrial_area,Meghna Industrial Economic Zone,,,,https://directorsdirectory.com/meghna-industrial-economic-zone/,,Sonargaon,সোনারগাঁ,,,23.643584,90.587810,coordinates,https://www.openstreetmap.org/way/1372941215
+22378,industrial_area,Meghnaghat power plants,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.609882,90.597469,coordinates,https://www.openstreetmap.org/way/211045468
+22379,industrial_area,MKK Logistics,,,,,,Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.774794,90.509999,coordinates,https://www.openstreetmap.org/way/1320116675
+22380,industrial_area,Navana Pharmaceuticals,,,,,,Rupganj,রূপগঞ্জ,,,23.744097,90.515405,coordinates,https://www.openstreetmap.org/way/512567512
+22381,industrial_area,Padma Industrial Park,,,,,,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.773480,90.560888,coordinates,https://www.openstreetmap.org/way/538681184
+22382,industrial_area,Pagla Electricity Center পাগলা বিদ্যুৎ কেন্দ্র,Pagla Electricity Center পাগলা বিদ্যুৎ কেন্দ্র,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.658607,90.458587,coordinates,https://www.openstreetmap.org/way/536540883
+22383,industrial_area,Premier Cement Factory শাহ সিমেন্ট ফ্যাক্টরি,Premier Cement Factory শাহ সিমেন্ট ফ্যাক্টরি,,,,,,,,,23.579984,90.512843,coordinates,https://www.openstreetmap.org/relation/7448684
+22384,industrial_area,SAPL ICD,,,,,,,,,,23.573971,90.512101,coordinates,https://www.openstreetmap.org/way/1546085698
+22385,industrial_area,Sharif Melamine Industries Limited,,,,,,Rupganj,রূপগঞ্জ,,,23.730023,90.516306,coordinates,https://www.openstreetmap.org/way/538932792
+22386,industrial_area,SIF Textile Industries Limited,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.745298,90.535990,coordinates,https://www.openstreetmap.org/way/538910103
+22387,industrial_area,Sumaiya's Home - Pubali Tower,,,,,,,,,,23.621836,90.497637,coordinates,https://www.openstreetmap.org/way/509542635
+22388,industrial_area,Tiger Cement Factory,,,,http://tigercementbd.com/,"Sonargoan, Narayonganj",Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.612124,90.606016,coordinates,https://www.openstreetmap.org/way/1550985219
+22389,industrial_area,vata,,,,,,Rupganj,রূপগঞ্জ,,,23.751979,90.541748,coordinates,https://www.openstreetmap.org/way/537919651
+22390,industrial_area,vata,,,,,,Rupganj,রূপগঞ্জ,,,23.750841,90.542540,coordinates,https://www.openstreetmap.org/way/537922982
+22391,industrial_area,vata,,,,,,Rupganj,রূপগঞ্জ,,,23.753222,90.543446,coordinates,https://www.openstreetmap.org/way/537923672
+22392,industrial_area,vata,,,,,,Rupganj,রূপগঞ্জ,,,23.754256,90.542679,coordinates,https://www.openstreetmap.org/way/537924583
+22393,industrial_area,vata,,,,,,Rupganj,রূপগঞ্জ,,,23.754684,90.544139,coordinates,https://www.openstreetmap.org/way/537924598
+22394,industrial_area,vata,,,,,,Rupganj,রূপগঞ্জ,,,23.755857,90.544574,coordinates,https://www.openstreetmap.org/way/537924702
+22395,industrial_area,vata,,,,,,Rupganj,রূপগঞ্জ,,,23.756613,90.545438,coordinates,https://www.openstreetmap.org/way/537924954
+22396,industrial_area,vata,,,,,,Rupganj,রূপগঞ্জ,,,23.757582,90.544474,coordinates,https://www.openstreetmap.org/way/537925045
+22397,industrial_area,vata,,,,,,Rupganj,রূপগঞ্জ,,,23.757521,90.542516,coordinates,https://www.openstreetmap.org/way/537925092
+22398,industrial_area,vata,,,,,,Araihazar,আড়াইহাজার,Duptara,দুপ্তারা,23.786809,90.589886,coordinates,https://www.openstreetmap.org/way/538431788
+22399,industrial_area,Water Intake,,,,,,Araihazar,আড়াইহাজার,Bishnandi,বিশনন্দী,23.767165,90.722120,coordinates,https://www.openstreetmap.org/way/512561910
+22400,industrial_area,বন্দর স্টিল ইন্ডাস্ট্রিজ লিমিটেড,বন্দর স্টিল ইন্ডাস্ট্রিজ লিমিটেড,,,,,,,,,23.691004,90.538072,coordinates,https://www.openstreetmap.org/way/928996336
+22401,marketplace,1 No.Shukkur Super Market,,,,,,,,,,23.688689,90.514319,coordinates,https://www.openstreetmap.org/way/536796465
+22402,marketplace,Alhaj Afser Korim Plaza আলহাজ্ব আফসার করিম প্লাজা,Alhaj Afser Korim Plaza আলহাজ্ব আফসার করিম প্লাজা,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.662291,90.456092,coordinates,https://www.openstreetmap.org/way/536549350
+22403,marketplace,Almas Point,,,,,,,,,,23.615271,90.501583,coordinates,https://www.openstreetmap.org/node/13443896601
+22404,marketplace,Amir Super Market আমির সুপার মার্কেট,Amir Super Market আমির সুপার মার্কেট,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.638489,90.473563,coordinates,https://www.openstreetmap.org/way/511204278
+22405,marketplace,Asgar Super Market আসগর সুপার মার্কেট,Asgar Super Market আসগর সুপার মার্কেট,,,,Narayanganj,,,,,23.615895,90.503561,coordinates,https://www.openstreetmap.org/way/536249419
+22406,marketplace,Aukhabo Bazar,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.776537,90.560238,coordinates,https://www.openstreetmap.org/node/5213708816
+22407,marketplace,Bagbari Market,,,,,,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.855663,90.646856,coordinates,https://www.openstreetmap.org/node/2815588588
+22408,marketplace,Banti Bazar,,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Duptara,দুপ্তারা,23.814464,90.595608,coordinates,https://www.openstreetmap.org/node/5206046616
+22409,marketplace,Baradi Bazar,,,,,,Sonargaon,সোনারগাঁ,Baradi,বারদী,23.704516,90.635852,coordinates,https://www.openstreetmap.org/node/6152936812
+22410,marketplace,Bata Shop বাটা দোকান,Bata Shop বাটা দোকান,,,,,,,,,23.673485,90.519127,coordinates,https://www.openstreetmap.org/way/536808688
+22411,marketplace,Bepari Market,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.616688,90.611077,coordinates,https://www.openstreetmap.org/way/526351942
+22412,marketplace,Borabo Bazar,,,,,Dhaka-Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.728466,90.517334,coordinates,https://www.openstreetmap.org/node/5215729764
+22413,marketplace,Chowdhurygaon Bazar,,,,,,Sonargaon,সোনারগাঁ,Mograpara,মোগরাপাড়া,23.623639,90.573919,coordinates,https://www.openstreetmap.org/node/6162865810
+22414,marketplace,City Madhabi Plaza সিটি মাধবী প্লাজা,City Madhabi Plaza সিটি মাধবী প্লাজা,,,,Narayanganj,,,,,23.623820,90.501032,coordinates,https://www.openstreetmap.org/way/537051136
+22415,marketplace,City Madhabi Plaza সিটি মাধবী প্লাজা,City Madhabi Plaza সিটি মাধবী প্লাজা,,,,Narayanganj,,,,,23.623662,90.500888,coordinates,https://www.openstreetmap.org/way/1119088013
+22416,marketplace,DIT Market ডিআইটি মার্কেট,DIT Market ডিআইটি মার্কেট,,,,Narayanganj,,,,,23.613709,90.501875,coordinates,https://www.openstreetmap.org/way/536252019
+22417,marketplace,F Rahman Super Market এফ রহমান সুপার মার্কেট,F Rahman Super Market এফ রহমান সুপার মার্কেট,,,,Narayanganj,,,,,23.614026,90.502199,coordinates,https://www.openstreetmap.org/way/536252217
+22418,marketplace,Forajikanda Bazar,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.596399,90.515822,coordinates,https://www.openstreetmap.org/node/6177715126
+22419,marketplace,Friends Market ফ্রেন্ডস মার্কেট,Friends Market ফ্রেন্ডস মার্কেট,,,,Narayanganj,,,,,23.619217,90.503687,coordinates,https://www.openstreetmap.org/way/535504579
+22420,marketplace,Gausia Market 2,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785545,90.567004,coordinates,https://www.openstreetmap.org/node/5213551802
+22421,marketplace,Gausia Market-1,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785159,90.565319,coordinates,https://www.openstreetmap.org/way/538657347
+22422,marketplace,Gawsia Market,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.786086,90.570560,coordinates,https://www.openstreetmap.org/way/538147009
+22423,marketplace,Gulsan Market গুলশান মার্কেট,Gulsan Market গুলশান মার্কেট,,,,,,,,,23.614808,90.502026,coordinates,https://www.openstreetmap.org/node/5195325543
+22424,marketplace,Haji Ali Ahamed super market,,,,,,,,,,23.639244,90.510773,coordinates,https://www.openstreetmap.org/way/511399786
+22425,marketplace,Haji Eunuch Super Market,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.662193,90.456893,coordinates,https://www.openstreetmap.org/way/536546353
+22426,marketplace,Haji Younus Supermarket হাজী ইউনুস সুপারমার্কেট,Haji Younus Supermarket হাজী ইউনুস সুপারমার্কেট,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.662112,90.456476,coordinates,https://www.openstreetmap.org/way/510686455
+22427,marketplace,Hazi Barek Molla Super Market,,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Duptara,দুপ্তারা,23.814759,90.595183,coordinates,https://www.openstreetmap.org/node/5206036035
+22428,marketplace,Hazi Store,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.690320,90.545923,coordinates,https://www.openstreetmap.org/node/6147011427
+22429,marketplace,High Super Market উচ্চ সুপার মার্কেট,High Super Market উচ্চ সুপার মার্কেট,,,,,,,,,23.689380,90.514268,coordinates,https://www.openstreetmap.org/way/536793551
+22430,marketplace,Jasim Market জসিম মার্কেট,Jasim Market জসিম মার্কেট,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.661901,90.456541,coordinates,https://www.openstreetmap.org/way/510686453
+22431,marketplace,Kanchpur Kacha Bazar,,,,,Dhaka - Sylhet Hwy,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.706776,90.521976,coordinates,https://www.openstreetmap.org/node/5217461774
+22432,marketplace,Kazi Para Bazar,,,,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.684772,90.576351,coordinates,https://www.openstreetmap.org/node/6163404035
+22433,marketplace,Mamun Super Market,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.632987,90.475759,coordinates,https://www.openstreetmap.org/way/536332338
+22434,marketplace,Modonpur Bazar,,,,,"Bostail - Madanpur Hwy, Bandar",Bandar,বন্দর,Modonpur,মদনপুর,23.690511,90.547145,coordinates,https://www.openstreetmap.org/node/6147011401
+22435,marketplace,Mofiz Market মফিজ বাজার,Mofiz Market মফিজ বাজার,,,,,,,,,23.617221,90.502282,coordinates,https://www.openstreetmap.org/node/5195285250
+22436,marketplace,Mollah Market,,,,,,Sonargaon,সোনারগাঁ,,,23.656632,90.601938,coordinates,https://www.openstreetmap.org/way/1414820047
+22437,marketplace,Murapara Bazar,মুড়াপাড়া বাজার,,,,,Rupganj,রূপগঞ্জ,Murapara,মুড়াপাড়া,23.786573,90.523023,coordinates,https://www.openstreetmap.org/node/12252759189
+22438,marketplace,Narayanganj Hakars Markert,,,,,Narayanganj,,,,,23.624095,90.501261,coordinates,https://www.openstreetmap.org/way/537050671
+22439,marketplace,NEW SONARGAON FASHION,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.615058,90.610474,coordinates,https://www.openstreetmap.org/way/526352156
+22440,marketplace,Pacamrukhi Market,,,,,Dhaka-Sylhet Hwy,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.818837,90.598984,coordinates,https://www.openstreetmap.org/node/5206025792
+22441,marketplace,Pagla Masjid Market,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.661920,90.456643,coordinates,https://www.openstreetmap.org/node/5197391968
+22442,marketplace,Pangaon Shopping Complex পানগাঁও শপিং কমপ্লেক্স,Pangaon Shopping Complex পানগাঁও শপিং কমপ্লেক্স,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.662491,90.456480,coordinates,https://www.openstreetmap.org/way/536549353
+22443,marketplace,Power Station Cooperative Market Shiddhirganj Power Station Market (বালুর মাঠ),Power Station Cooperative Market Shiddhirganj Power Station Market (বালুর মাঠ),,,,,,,,,23.682936,90.518874,coordinates,https://www.openstreetmap.org/way/510082798
+22444,marketplace,Purinda Market,,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.846951,90.629438,coordinates,https://www.openstreetmap.org/node/5205520934
+22445,marketplace,"Ranima Plazza, Shibu Market",,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.644113,90.493485,coordinates,https://www.openstreetmap.org/way/511394610
+22446,marketplace,S.M Market এস.এম মার্কেট,S.M Market এস.এম মার্কেট,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.662547,90.457637,coordinates,https://www.openstreetmap.org/way/536548820
+22447,marketplace,Sahi Market Dhaka - Narayanganj Rd,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.628809,90.496831,coordinates,https://www.openstreetmap.org/way/535080235
+22448,marketplace,Sonakanda Hat,,,,,,,,,,23.602836,90.509051,coordinates,https://www.openstreetmap.org/node/6177715128
+22449,marketplace,Sonpara Bazar,,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.831826,90.611262,coordinates,https://www.openstreetmap.org/node/5205564731
+22450,marketplace,Tarabo Bazar,,,,,,Rupganj,রূপগঞ্জ,,,23.724335,90.511752,coordinates,https://www.openstreetmap.org/node/5217510789
+22451,marketplace,Vulta Bazar,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784275,90.564189,coordinates,https://www.openstreetmap.org/node/5213650658
+22452,motel,CH Castle & Resortসিএইচ ক্যাসল এন্ড রিজোর্ট,CH Castle & Resortসিএইচ ক্যাসল এন্ড রিজোর্ট,,,,,Bandar,বন্দর,Dhamgar,ধামগর,23.668163,90.560721,coordinates,https://www.openstreetmap.org/node/5116469342
+22454,office,27 NO BISHNANDI GOVERNMENT PRIMARY SCHOOL,,,,,,Araihazar,আড়াইহাজার,Bishnandi,বিশনন্দী,23.776990,90.722958,coordinates,https://www.openstreetmap.org/node/13506426805
+22455,office,36 no. Golachipa Girls' School,,,,,"College Road, Narayanganj",,,,,23.620350,90.498919,coordinates,https://www.openstreetmap.org/node/13969313631
+22456,office,A M BADRUZZAMAN HIGH SCHOOL,,,,,,Araihazar,আড়াইহাজার,Brahammandi,ব্রাহ্মন্দী,23.759663,90.619514,coordinates,https://www.openstreetmap.org/node/9530634423
+22457,office,Al Mostafa Printing & Packaging Ltd.,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.609507,90.604591,coordinates,https://www.openstreetmap.org/node/5118633080
+22458,office,ALHAJ ABU TALEB MOLLAH JUNIOR SCHOOL,,,,,,Araihazar,আড়াইহাজার,Fatepur,ফতেপুর,23.795548,90.675931,coordinates,https://www.openstreetmap.org/node/9530634426
+22459,office,ARAIHAZAR PILOT MODEL GOVT. HIGH SCHOOL,,,,,,Araihazar,আড়াইহাজার,Fatepur,ফতেপুর,23.791328,90.662373,coordinates,https://www.openstreetmap.org/node/9530634424
+22460,office,BAIDYER BAZAR N A M PILOT HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Baidyerbazar,বৈদ্যেরবাজার,23.658523,90.624578,coordinates,https://www.openstreetmap.org/node/9530594614
+22461,office,Bangla News,,,,,,,,,,23.623396,90.500552,coordinates,https://www.openstreetmap.org/node/5187738027
+22462,office,BARRISTER RABIA BHUIYAN MODEL SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Sadipur,সাদীপুর,23.712302,90.578031,coordinates,https://www.openstreetmap.org/node/9530634419
+22463,office,CHOWDHURY GAON HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.622131,90.573396,coordinates,https://www.openstreetmap.org/node/9530594610
+22464,office,Gazi Auto Tyres (Factory),,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.738399,90.525164,coordinates,https://www.openstreetmap.org/way/538918799
+22465,office,GOPALDI GIRLS HIGH SCHOOL,,,,,,Araihazar,আড়াইহাজার,,,23.801837,90.711579,coordinates,https://www.openstreetmap.org/node/9530634428
+22466,office,Hashem Foods Ltd.,,,,,Dhaka-Sylhet hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.764421,90.553367,coordinates,https://www.openstreetmap.org/way/538698089
+22467,office,HAZI MATIUR RAHMAN SARKER HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Baidyerbazar,বৈদ্যেরবাজার,23.676559,90.627263,coordinates,https://www.openstreetmap.org/node/9530594616
+22468,office,HOSSAINPUR S P UNION HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Shambhupura,শম্ভুপুরা,23.613195,90.561236,coordinates,https://www.openstreetmap.org/node/9530594609
+22469,office,"IDLC Finance Ltd, Bhulta Branch",,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.782441,90.564063,coordinates,https://www.openstreetmap.org/way/538677453
+22470,office,Impressive Textile Mills Ltd,,,,,Narayanganj,,,,,23.614236,90.504798,coordinates,https://www.openstreetmap.org/way/536266877
+22471,office,IPDC Finance Ltd. আইপিডিসি ফাইন্যান্স লিমিটেড,IPDC Finance Ltd. আইপিডিসি ফাইন্যান্স লিমিটেড,,,,Narayanganj,,,,,23.613583,90.504556,coordinates,https://www.openstreetmap.org/way/536266436
+22472,office,Islampur Shipyard,ইসলামপুরে শিপইয়ার্ড,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.607985,90.607282,coordinates,https://www.openstreetmap.org/way/526353176
+22473,office,ISMAIL TELECOM,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.615329,90.610248,coordinates,https://www.openstreetmap.org/node/6165266558
+22474,office,IT Bangladesh,,,support@itbd.info,https://www.itbd.info/,"19/9, Mokroba Road, Nogorkhanpur, Pokour Par, Goalpara., Narayanganj",Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.630015,90.508748,coordinates,https://www.openstreetmap.org/node/7413141839
+22475,office,J M Knitwear Limited জে এম নিটওয়্যার লিমিটেড,J M Knitwear Limited জে এম নিটওয়্যার লিমিটেড,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.636661,90.474975,coordinates,https://www.openstreetmap.org/way/536336230
+22476,office,JALAKANDI GOVT. PRIMARY SCHOOL,,,,,,Araihazar,আড়াইহাজার,,,23.795130,90.690230,coordinates,https://www.openstreetmap.org/node/9530634427
+22477,office,Jameya Gausia Taoibia Taheria Madrasha,জামেয়া গাউছিয়া তৈয়্যবিয়া তাহেরিয়া মাদ্রাসা,,,,,,,,,23.619269,90.517810,coordinates,https://www.openstreetmap.org/node/9747782969
+22478,office,Japan Bangladesh Security Printing & Papers Ltd,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.786748,90.571575,coordinates,https://www.openstreetmap.org/way/538146532
+22479,office,Jatiyo Party Office জাতীয় পার্টি অফিস,Jatiyo Party Office জাতীয় পার্টি অফিস,,,,Narayanganj,,,,,23.619718,90.501287,coordinates,https://www.openstreetmap.org/way/535418798
+22480,office,Jolshiri Site Office,,,,,,Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.807163,90.502416,coordinates,https://www.openstreetmap.org/node/9902607797
+22481,office,KALAGACHIA R.F. HIGH SCHOOL,,,,,,Araihazar,আড়াইহাজার,,,23.816182,90.696768,coordinates,https://www.openstreetmap.org/node/9530634430
+22482,office,Knit Syndicate BD (100% Export Oriented Knit Garments) নিট সিন্ডিকেট বিডি (100% এক্সপোর্ট ওরিয়েন্টেড নিট গার্মেন্টস),Knit Syndicate BD (100% Export Oriented Knit Garments) নিট সিন্ডিকেট বিডি (100% এক্সপোর্ট ওরিয়েন্টেড নিট গার্মেন্টস),,,,,,,,,23.656569,90.488267,coordinates,https://www.openstreetmap.org/way/534764371
+22483,office,MADHYA CHAR HOGLA HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Shambhupura,শম্ভুপুরা,23.560055,90.565927,coordinates,https://www.openstreetmap.org/node/9530594607
+22484,office,MAHAJAM PUR M.L.HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Noagaon,নোয়াগাঁও,23.732758,90.606581,coordinates,https://www.openstreetmap.org/node/9530634422
+22485,office,MOGRAPARA H. G. G. S. SMIRITI GOVT. BIDDYATON,,,,,,Sonargaon,সোনারগাঁ,Mograpara,মোগরাপাড়া,23.634479,90.588070,coordinates,https://www.openstreetmap.org/node/9530594612
+22486,office,Mousumi Industries Ltd.,,,,,Dhaka- chittagong Highway.,,,,,23.693098,90.536812,coordinates,https://www.openstreetmap.org/node/6146843322
+22487,office,Murapara Govt. Pilot Model High School,,,,https://deb112487.dhakaeducationboard.gov.bd/index.php/content/index/1,Rupganj,Rupganj,রূপগঞ্জ,Murapara,মুড়াপাড়া,23.779636,90.518980,coordinates,https://www.openstreetmap.org/node/12811951999
+22488,office,"N.R.Group Factory, Fatulla, Bholail",,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.619520,90.478164,coordinates,https://www.openstreetmap.org/way/536322912
+22489,office,Nayamati Central Mosque,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.667045,90.463352,coordinates,https://www.openstreetmap.org/node/10079255799
+22490,office,Prime Jeans Culture Limited প্রাইম জিন্স কালচার লিমিটেড,Prime Jeans Culture Limited প্রাইম জিন্স কালচার লিমিটেড,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.630041,90.510980,coordinates,https://www.openstreetmap.org/way/537043864
+22491,office,Prottoy Academy - প্রত্যয় একাডেমি,Prottoy Academy - প্রত্যয় একাডেমি,,,,"5 No. Sahid Sabbir Alam Khandokar Road, Aucto Office, ঢাকা-নারায়ণগঞ্জ সড়ক, Narayanganj",Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.625785,90.492171,coordinates,https://www.openstreetmap.org/node/7466615040
+22492,office,Purbachal Probashi Palli Ltd.,,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.834008,90.613138,coordinates,https://www.openstreetmap.org/way/537596734
+22493,office,Quranic Shifa Center,ক্বোরআনিক শিফা সেন্টার,+8809639217058,,https://www.qshifa.com,"00, Abdullah Hujur, Nurbag, Madaninagar, Siddir Ganj",,,,,23.700238,90.500543,coordinates,https://www.openstreetmap.org/node/13018980696
+22494,office,RIBOR PILOT GIRLS HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Baradi,বারদী,23.704359,90.632426,coordinates,https://www.openstreetmap.org/node/9530634418
+22495,office,ROKANUDDIN PILOT GIRLS HIGH SCHOOL,,,,,,Araihazar,আড়াইহাজার,Fatepur,ফতেপুর,23.793427,90.661077,coordinates,https://www.openstreetmap.org/node/9530634425
+22496,office,"S A Paribahan Courier Service, Narayanganj Branch",,,,,Narayanganj,,,,,23.619465,90.501309,coordinates,https://www.openstreetmap.org/way/535499425
+22497,office,SADASADI M.L.HIGH SCHOOL,,,,,,Araihazar,আড়াইহাজার,,,23.801191,90.712401,coordinates,https://www.openstreetmap.org/node/9530634429
+22498,office,SADI PUR HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Jampur,জামপুর,23.726803,90.578593,coordinates,https://www.openstreetmap.org/node/9530634420
+22499,office,SANMADI HASAN KHAN HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.688476,90.611783,coordinates,https://www.openstreetmap.org/node/9530634417
+22500,office,Satgram Union Parishad সাতগ্রাম ইউনিয়ন পরিষদ,Satgram Union Parishad সাতগ্রাম ইউনিয়ন পরিষদ,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.848172,90.629867,coordinates,https://www.openstreetmap.org/node/5205506205
+22501,office,SHAMBHUPURA HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Shambhupura,শম্ভুপুরা,23.583988,90.552108,coordinates,https://www.openstreetmap.org/node/9530594608
+22502,office,Shoeb Knit Composite. শোয়েব নিট কম্পোজিট,Shoeb Knit Composite. শোয়েব নিট কম্পোজিট,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.647672,90.493142,coordinates,https://www.openstreetmap.org/way/534782059
+22503,office,Siddirganj News Club,,,,,,,,,,23.689324,90.514160,coordinates,https://www.openstreetmap.org/node/5199240740
+22504,office,SONAR BANGLA HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.671222,90.588205,coordinates,https://www.openstreetmap.org/node/9530594615
+22505,office,"SONARGAON IDEAL HIGH SCHOOL, SONARGAON",,,,,,Sonargaon,সোনারগাঁ,Jampur,জামপুর,23.734780,90.586676,coordinates,https://www.openstreetmap.org/node/9530634421
+22506,office,SONARGAON PILOT GIRLS HIGH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,,,23.646722,90.607295,coordinates,https://www.openstreetmap.org/node/9530594613
+22507,office,Sundarban Courier Service (Pvt) Ltd. Narayangonj Branch সুন্দরবন কুরিয়ার সার্ভিস (প্রাঃ) লিমিটেড নারায়ণগঞ্জ,Sundarban Courier Service (Pvt) Ltd. Narayangonj Branch সুন্দরবন কুরিয়ার সার্ভিস (প্রাঃ) লিমিটেড নারায়ণগঞ্জ,,,,,,,,,23.606592,90.502633,coordinates,https://www.openstreetmap.org/node/5195384227
+22508,office,TAHERPUR HAZI LAL MIAH SCHOOL,,,,,,Sonargaon,সোনারগাঁ,Shambhupura,শম্ভুপুরা,23.618846,90.582862,coordinates,https://www.openstreetmap.org/node/9530594611
+22509,office,Titas Gas Distribution Compant Limited,,,,,Dhaka-Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.716988,90.516521,coordinates,https://www.openstreetmap.org/way/539147665
+22510,office,United Apparels,,,,,"Bandar folhor modonpur, Bandar",Bandar,বন্দর,Modonpur,মদনপুর,23.686606,90.549097,coordinates,https://www.openstreetmap.org/node/6149242830
+22511,office,Western Engineering Pvt. Ltd. (RAJUK Purabchal Site Office),,,,,,Rupganj,রূপগঞ্জ,Daudpur,দাউদপুর,23.853761,90.499483,coordinates,https://www.openstreetmap.org/node/9979197666
+22512,office,আ জিজু রিসাইক্লিং এন্ড ই-ওয়েস্ট কোম্পানী লিমিডেট,আ জিজু রিসাইক্লিং এন্ড ই-ওয়েস্ট কোম্পানী লিমিডেট,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.670982,90.483639,coordinates,https://www.openstreetmap.org/way/534748221
+22513,office,"তারাব পৌরসভা, রূপগঞ্জ, নারায়ণগঞ্জ","তারাব পৌরসভা, রূপগঞ্জ, নারায়ণগঞ্জ",,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.736004,90.523322,coordinates,https://www.openstreetmap.org/way/538919842
+22514,office,মুন্সীগঞ্জের কাগজ,মুন্সীগঞ্জের কাগজ,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.724794,90.513921,coordinates,https://www.openstreetmap.org/node/5215733864
+22515,pharmacy,Akiz Match Factory Ltd. আকিজ ম্যাচ ফ্যাক্টরি,Akiz Match Factory Ltd. আকিজ ম্যাচ ফ্যাক্টরি,,,,,,,,,23.575231,90.514928,coordinates,https://www.openstreetmap.org/node/5195605992
+22516,pharmacy,Alif Homoeo Hall,,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Duptara,দুপ্তারা,23.814924,90.595428,coordinates,https://www.openstreetmap.org/node/5206043441
+22517,pharmacy,Apon MedicineCorner,,,,,Narayanganj,,,,,23.625808,90.507080,coordinates,https://www.openstreetmap.org/way/537044839
+22518,pharmacy,Ashfi Pharmacy,,,,,,,,,,23.693395,90.514595,coordinates,https://www.openstreetmap.org/way/536623122
+22519,pharmacy,Atik Pharmacy আতিক ফার্মেসী,Atik Pharmacy আতিক ফার্মেসী,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.640018,90.472969,coordinates,https://www.openstreetmap.org/way/511204244
+22520,pharmacy,Bismillah Pharmacy বিসমিল্লাহ ফার্মেসী,Bismillah Pharmacy বিসমিল্লাহ ফার্মেসী,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.616390,90.479267,coordinates,https://www.openstreetmap.org/node/5195792985
+22521,pharmacy,Hossain Pharmacy হোসেন ফার্মেসী,Hossain Pharmacy হোসেন ফার্মেসী,,,,Narayanganj,,,,,23.619520,90.501647,coordinates,https://www.openstreetmap.org/way/535500422
+22522,pharmacy,M/S Mayer Doya Pharmacy,,,,,,,,,,23.693597,90.514194,coordinates,https://www.openstreetmap.org/node/5197923431
+22523,pharmacy,Maa Medicine Corner,,,,,,Rupganj,রূপগঞ্জ,,,23.722121,90.503722,coordinates,https://www.openstreetmap.org/node/5217516599
+22524,pharmacy,Mukul Pharmacy,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.592529,90.520260,coordinates,https://www.openstreetmap.org/node/6163509317
+22525,pharmacy,Rana Drug House রানা ঔষধ হাউস,Rana Drug House রানা ঔষধ হাউস,,,,,,,,,23.648717,90.512980,coordinates,https://www.openstreetmap.org/way/536855155
+22526,pharmacy,Sharif Medical Hall,,,,,,,,,,23.693537,90.513699,coordinates,https://www.openstreetmap.org/way/536621974
+22527,pharmacy,Suma Pharmacy সোমা ফার্মেসি,Suma Pharmacy সোমা ফার্মেসি,,,,,,,,,23.673522,90.518650,coordinates,https://www.openstreetmap.org/node/5199348274
+22528,pharmacy,মা মেডিসিন কর্নার,মা মেডিসিন কর্নার,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784371,90.565835,coordinates,https://www.openstreetmap.org/node/5213559559
+22529,pitch,300 Feet Taltola Cricket Ground,৩০০ ফুট তালতলা ক্রিকেট মাঠ,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.841241,90.490168,coordinates,https://www.openstreetmap.org/way/1089658307
+22530,pitch,Kick off Football Ground,,,,,"3, 103",Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.837817,90.487938,coordinates,https://www.openstreetmap.org/way/1080437106
+22531,pitch,Narayanganj Osmani Stadium,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.627689,90.493218,coordinates,https://www.openstreetmap.org/way/1028684710
+22532,pitch,Purbachal Cricket Stadium,পূর্বাচল ক্রিকেট স্টেডিয়াম,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.835093,90.482183,coordinates,https://www.openstreetmap.org/way/1307180278
+22533,playground,1 no. Word Football Field,,,,,,Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.727870,90.502200,coordinates,https://www.openstreetmap.org/way/1231699570
+22534,playground,A.H.B. International College Playground,,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.823318,90.540489,coordinates,https://www.openstreetmap.org/way/1231461832
+22535,playground,Adamjee Model High School Playground,,,,,,,,,,23.670211,90.521685,coordinates,https://www.openstreetmap.org/way/1229728102
+22536,playground,Adarsha Biddyaniketon School Playground,,,,,,Bandar,বন্দর,Musapur,মুছাপুর,23.633921,90.529951,coordinates,https://www.openstreetmap.org/way/1231664186
+22537,playground,Adarsha Girls' High School & College Playground,,,,,,,,,,23.606590,90.501254,coordinates,https://www.openstreetmap.org/way/1229658158
+22538,playground,Ali Ahammed Chunka City Stadium,,,,,,,,,,23.599461,90.494277,coordinates,https://www.openstreetmap.org/way/1231492655
+22539,playground,Ali Shaheb Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.647197,90.471790,coordinates,https://www.openstreetmap.org/way/850830084
+22540,playground,Aligonj High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.654288,90.462978,coordinates,https://www.openstreetmap.org/way/1229499651
+22541,playground,Aminpur Playground,,,,,,Sonargaon,সোনারগাঁ,,,23.657017,90.603463,coordinates,https://www.openstreetmap.org/way/1231726252
+22542,playground,Arafat Nagor Math,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.684725,90.483488,coordinates,https://www.openstreetmap.org/node/7843310597
+22543,playground,Ashraf Jute Mills Adarsha High School Playground,,,,,,Rupganj,রূপগঞ্জ,,,23.834141,90.551821,coordinates,https://www.openstreetmap.org/way/1231378610
+22544,playground,Bandar Girls School and College Playground,,,,,,,,,,23.613400,90.512561,coordinates,https://www.openstreetmap.org/way/1231663999
+22545,playground,Baraipara Field,,,,,,,,,,23.612468,90.513859,coordinates,https://www.openstreetmap.org/way/1231693922
+22546,playground,Bhuigor Kazipara Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.672744,90.483688,coordinates,https://www.openstreetmap.org/way/887993887
+22547,playground,Biddya Niketon High School Playground,,,,,,,,,,23.617886,90.496324,coordinates,https://www.openstreetmap.org/way/1230705157
+22548,playground,BIWTA Staff Quarter Field,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.660138,90.457273,coordinates,https://www.openstreetmap.org/way/1231512046
+22549,playground,Cambrian School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.634521,90.494992,coordinates,https://www.openstreetmap.org/way/1231661768
+22550,playground,Changavita Playground,,,,,,Sonargaon,সোনারগাঁ,,,23.645850,90.594076,coordinates,https://www.openstreetmap.org/way/1231726686
+22551,playground,Dapa Adarsha High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.653584,90.474710,coordinates,https://www.openstreetmap.org/way/1229714897
+22552,playground,Dargah Playground,,,,,,,,,,23.630633,90.518131,coordinates,https://www.openstreetmap.org/way/1231664987
+22553,playground,Deobhog Hazi Uzir Ali High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.610237,90.487017,coordinates,https://www.openstreetmap.org/way/1229506403
+22554,playground,DHAKESHWARI MILLS SCHOOL AND COLLEGE Playground,,,,,,,,,,23.660643,90.523633,coordinates,https://www.openstreetmap.org/way/1230381574
+22555,playground,Dhankunda Popular High School Playground,,,,,,,,,,23.659676,90.511612,coordinates,https://www.openstreetmap.org/way/1229658676
+22556,playground,DPL Ground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.630933,90.512617,coordinates,https://www.openstreetmap.org/way/1231518242
+22557,playground,Dudhghata Playground,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.621068,90.587851,coordinates,https://www.openstreetmap.org/way/1231727676
+22558,playground,Eidgha Math,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.625271,90.492866,coordinates,https://www.openstreetmap.org/way/706351560
+22559,playground,Fatullah DIT Field,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.640960,90.474063,coordinates,https://www.openstreetmap.org/node/4459271090
+22560,playground,Fatullah Pilot High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.646165,90.475352,coordinates,https://www.openstreetmap.org/way/1229494393
+22561,playground,Field - for Hide & Seek,,,,,,,,,,23.622675,90.496684,coordinates,https://www.openstreetmap.org/node/13969363238
+22562,playground,Genius Pre - Cadet International School & College Playground,,,,,,,,,,23.676166,90.516482,coordinates,https://www.openstreetmap.org/way/1230373708
+22563,playground,Goalbandh Govt. Primary School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.605983,90.486486,coordinates,https://www.openstreetmap.org/way/1230709667
+22564,playground,Gopaldi Girls High School Playground,,,,,,Araihazar,আড়াইহাজার,,,23.801762,90.711612,coordinates,https://www.openstreetmap.org/way/1231461020
+22565,playground,Ground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.626480,90.485737,coordinates,https://www.openstreetmap.org/way/1230139058
+22566,playground,Ground,,,,,,Bandar,বন্দর,Bandar,বন্দর,23.614989,90.526307,coordinates,https://www.openstreetmap.org/way/1230374506
+22567,playground,Ground,,,,,,,,,,23.683001,90.489284,coordinates,https://www.openstreetmap.org/way/1230380828
+22568,playground,Ground,,,,,,,,,,23.682259,90.489193,coordinates,https://www.openstreetmap.org/way/1230380859
+22569,playground,Ground,,,,,,,,,,23.604751,90.496127,coordinates,https://www.openstreetmap.org/way/1230708997
+22570,playground,Ground,,,,,,,,,,23.624621,90.516904,coordinates,https://www.openstreetmap.org/way/1231373923
+22571,playground,Ground,,,,,,Araihazar,আড়াইহাজার,,,23.801084,90.711613,coordinates,https://www.openstreetmap.org/way/1231459947
+22572,playground,Ground,,,,,,,,,,23.698752,90.499922,coordinates,https://www.openstreetmap.org/way/1231463102
+22573,playground,Ground,,,,,,,,,,23.609803,90.498883,coordinates,https://www.openstreetmap.org/way/1231483986
+22574,playground,Habibpur Eidgaon,,,,,,Sonargaon,সোনারগাঁ,,,23.637266,90.597848,coordinates,https://www.openstreetmap.org/way/1231380132
+22575,playground,Hajee Balayet Hossion College Playground,,,,,,Araihazar,আড়াইহাজার,Mahmudpur,মাহমুদপুর,23.757995,90.689102,coordinates,https://www.openstreetmap.org/way/1231375908
+22576,playground,Haji Aman Ullah Model School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.649356,90.493434,coordinates,https://www.openstreetmap.org/way/1229712842
+22577,playground,Hatkhola High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.601115,90.490129,coordinates,https://www.openstreetmap.org/way/1229657197
+22578,playground,Hazi Abdul Malek High School Playground,,,,,,Bandar,বন্দর,Bandar,বন্দর,23.629387,90.532555,coordinates,https://www.openstreetmap.org/way/1231664337
+22579,playground,Hazi Misir Ali Degree College Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.666826,90.474084,coordinates,https://www.openstreetmap.org/way/1231373119
+22580,playground,Hazi Samsun Nahar Ideal High School Playground,,,,,,,,,,23.595441,90.504828,coordinates,https://www.openstreetmap.org/way/1229660784
+22581,playground,Heritage School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.629036,90.496857,coordinates,https://www.openstreetmap.org/way/1231660903
+22582,playground,Hossainpur S.P. Union College Playground,,,,,,Sonargaon,সোনারগাঁ,Shambhupura,শম্ভুপুরা,23.612869,90.561164,coordinates,https://www.openstreetmap.org/way/1231373473
+22583,playground,I.E.T High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.634318,90.510916,coordinates,https://www.openstreetmap.org/way/1229506133
+22584,playground,Isdair Rabeya Hossain High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.629940,90.493468,coordinates,https://www.openstreetmap.org/way/1229725372
+22585,playground,Jainpur Playground,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.634266,90.604674,coordinates,https://www.openstreetmap.org/way/1231454123
+22586,playground,Jalkuri High School and College Playground,,,,,,,,,,23.662898,90.489894,coordinates,https://www.openstreetmap.org/way/1229663244
+22587,playground,Jalkuri Taltola Ideal High School Playground,,,,,,,,,,23.661584,90.499013,coordinates,https://www.openstreetmap.org/way/1230372069
+22588,playground,Joy Govinda High School Playground,,,,,,,,,,23.606345,90.499799,coordinates,https://www.openstreetmap.org/way/1229507802
+22589,playground,Kalagachia Union High School Playground,,,,,,Sonargaon,সোনারগাঁ,Shambhupura,শম্ভুপুরা,23.583394,90.542598,coordinates,https://www.openstreetmap.org/way/1230383305
+22590,playground,Kamar Ali College Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.641627,90.492288,coordinates,https://www.openstreetmap.org/way/1229726786
+22591,playground,Kamar Ali High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.641768,90.491898,coordinates,https://www.openstreetmap.org/way/1229727054
+22592,playground,kanchan bharat chandra high school Playground,,,,,,Rupganj,রূপগঞ্জ,,,23.831159,90.554770,coordinates,https://www.openstreetmap.org/way/1231455836
+22593,playground,Kanchan Govt. Primary School Playground,,,,,,Rupganj,রূপগঞ্জ,,,23.831789,90.558275,coordinates,https://www.openstreetmap.org/way/1231455667
+22594,playground,Kandipara Govt. Primary School Playground,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.595265,90.534053,coordinates,https://www.openstreetmap.org/way/1231664586
+22595,playground,Kazi Fazlul Haque Women’s College Playground,,,,,,Sonargaon,সোনারগাঁ,,,23.638495,90.598722,coordinates,https://www.openstreetmap.org/way/1231379838
+22596,playground,Khanpur Children Park,,,,,,,,,,23.626859,90.505415,coordinates,https://www.openstreetmap.org/way/67797491
+22597,playground,Khokon Market Melar Math,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.684048,90.480240,coordinates,https://www.openstreetmap.org/way/509559252
+22598,playground,Khokon Market Melar Math,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.683925,90.480198,coordinates,https://www.openstreetmap.org/way/840547951
+22599,playground,M.W School Playground,,,,,,,,,,23.674500,90.516295,coordinates,https://www.openstreetmap.org/way/1229502485
+22600,playground,madanpur rahmania high school Playground,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.698779,90.550864,coordinates,https://www.openstreetmap.org/way/1231374640
+22601,playground,Magnus School Playground,,,,,,,,,,23.603924,90.496929,coordinates,https://www.openstreetmap.org/way/1230708386
+22602,playground,Mamudpur Balur Math,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.684069,90.484730,coordinates,https://www.openstreetmap.org/way/509827302
+22603,playground,Mamudpur Balur Math,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.683726,90.484727,coordinates,https://www.openstreetmap.org/way/840977281
+22604,playground,Mamudpur Playzone,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.684016,90.483993,coordinates,https://www.openstreetmap.org/way/509827303
+22605,playground,Mashdair Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.622933,90.492729,coordinates,https://www.openstreetmap.org/way/1230134193
+22606,playground,Mirkundi High School Playground,,,,,,Bandar,বন্দর,Bandar,বন্দর,23.617156,90.550034,coordinates,https://www.openstreetmap.org/way/1230404379
+22607,playground,Mizmizi Painadi Rekmot Ali High School Playground,,,,,,,,,,23.690151,90.505765,coordinates,https://www.openstreetmap.org/way/1229708940
+22608,playground,Morgan Girls' School & College Playground,,,,,,,,,,23.614719,90.501078,coordinates,https://www.openstreetmap.org/way/1229657479
+22609,playground,Mosque Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.624535,90.486759,coordinates,https://www.openstreetmap.org/way/1230134623
+22610,playground,Mosque Playground,,,,,,,,,,23.605187,90.511828,coordinates,https://www.openstreetmap.org/way/1230383822
+22611,playground,Murapara Govt. Pilot Model High School & College Playground,,,,,,Rupganj,রূপগঞ্জ,Murapara,মুড়াপাড়া,23.779578,90.518935,coordinates,https://www.openstreetmap.org/way/1231376691
+22612,playground,Nabiganj Playground,,,,,,,,,,23.631438,90.518562,coordinates,https://www.openstreetmap.org/way/1231664850
+22613,playground,Najim Uddin Fakir Chan High School Playground,,,,,,,,,,23.639011,90.522129,coordinates,https://www.openstreetmap.org/way/1231693784
+22614,playground,NandalapurModel School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.661853,90.472260,coordinates,https://www.openstreetmap.org/way/1230711220
+22615,playground,Narayanganj College Playground,,,,,,,,,,23.617311,90.503870,coordinates,https://www.openstreetmap.org/way/1231380331
+22616,playground,Narayanganj Govt. Girls' High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.625798,90.490400,coordinates,https://www.openstreetmap.org/way/1229505181
+22617,playground,Narayanganj High School and College Playground,,,,,,,,,,23.618503,90.504008,coordinates,https://www.openstreetmap.org/way/1231662212
+22618,playground,Narayanganj Ideal School Playground,,,,,,,,,,23.620705,90.502937,coordinates,https://www.openstreetmap.org/way/1231660717
+22619,playground,Narayanganj Preparatory School Playground,,,,,,,,,,23.622469,90.501389,coordinates,https://www.openstreetmap.org/way/1231661659
+22620,playground,Narayanganj Technical School & College Playground,,,,,,,,,,23.639679,90.508691,coordinates,https://www.openstreetmap.org/way/1230383257
+22621,playground,Nasim osman model high school Playground,,,,,,Bandar,বন্দর,Bandar,বন্দর,23.615184,90.527402,coordinates,https://www.openstreetmap.org/way/1230374113
+22622,playground,Nazimuddin Bhuiyan College Playground,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.699509,90.551160,coordinates,https://www.openstreetmap.org/way/1231375012
+22623,playground,Nondolapur Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.664600,90.470643,coordinates,https://www.openstreetmap.org/way/1230711362
+22624,playground,NorthLakkhonkhola Field,,,,,,,,,,23.656419,90.521795,coordinates,https://www.openstreetmap.org/way/1231694579
+22625,playground,Nurul Hoque High School Playground,,,,,,Rupganj,রূপগঞ্জ,Bholobo,ভোলাব,23.850175,90.581757,coordinates,https://www.openstreetmap.org/way/1231374293
+22626,playground,Osmani Powro Stadium,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.626004,90.494914,coordinates,https://www.openstreetmap.org/way/1230382952
+22627,playground,Pagla High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.663879,90.463238,coordinates,https://www.openstreetmap.org/way/1229503355
+22628,playground,Pagla High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.665637,90.461311,coordinates,https://www.openstreetmap.org/way/1230711450
+22629,playground,Panam Nagar Lake Park,,,,,,Sonargaon,সোনারগাঁ,,,23.656340,90.604977,coordinates,https://www.openstreetmap.org/way/1231726393
+22630,playground,PANCHRUKHI BEGUM ANOWARA COLLEGE Playground,,,,,,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.828093,90.607084,coordinates,https://www.openstreetmap.org/way/1231454952
+22631,playground,PANCHRUKHI High School Playground,,,,,,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.828821,90.608039,coordinates,https://www.openstreetmap.org/way/1231455064
+22632,playground,Patalpara Playground,,,,,,Sonargaon,সোনারগাঁ,,,23.656149,90.600133,coordinates,https://www.openstreetmap.org/way/1231727501
+22633,playground,PDB Play Ground,,,,,,,,,,23.683015,90.517107,coordinates,https://www.openstreetmap.org/node/5199269209
+22634,playground,Philosophia School Playground,,,,,,,,,,23.626233,90.503819,coordinates,https://www.openstreetmap.org/way/1231659933
+22635,playground,Play Field - For Boys,,,,,,,,,,23.620695,90.497550,coordinates,https://www.openstreetmap.org/node/13969313634
+22636,playground,Play Field - For Girls,,,,,,,,,,23.620643,90.497330,coordinates,https://www.openstreetmap.org/node/13969313635
+22637,playground,Play Field - to Play with Cousins,,,,,,,,,,23.620845,90.498682,coordinates,https://www.openstreetmap.org/node/13969313636
+22638,playground,Police Lines School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.628981,90.483435,coordinates,https://www.openstreetmap.org/way/1230143449
+22639,playground,Post Office Field,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.642428,90.474083,coordinates,https://www.openstreetmap.org/way/1231472591
+22640,playground,pubergaon polytechnic institute Playground,,,,,,Rupganj,রূপগঞ্জ,Bholobo,ভোলাব,23.849377,90.580890,coordinates,https://www.openstreetmap.org/way/1231374265
+22641,playground,Purbo Masdair Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.624116,90.489851,coordinates,https://www.openstreetmap.org/way/1230134505
+22642,playground,Purbo Nawdoba Public High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.625986,90.493860,coordinates,https://www.openstreetmap.org/way/1230384085
+22643,playground,Purbo Siachar Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.649512,90.485055,coordinates,https://www.openstreetmap.org/way/850858735
+22644,playground,Rokon Uddin Girl’s College Playground,,,,,,Araihazar,আড়াইহাজার,Fatepur,ফতেপুর,23.793576,90.661628,coordinates,https://www.openstreetmap.org/way/1231375305
+22645,playground,Rupayan Town Balur Math,,,,,,,,,,23.674473,90.487160,coordinates,https://www.openstreetmap.org/way/840326763
+22646,playground,Rupgonj Upzilla Playground,,,,,,Rupganj,রূপগঞ্জ,Murapara,মুড়াপাড়া,23.780525,90.519552,coordinates,https://www.openstreetmap.org/way/1231376925
+22647,playground,Safar Ali College Playground,,,,,,Araihazar,আড়াইহাজার,,,23.787223,90.659719,coordinates,https://www.openstreetmap.org/way/1231380547
+22648,playground,Salimuddin Chowdhury College Playground,,,,,,Rupganj,রূপগঞ্জ,,,23.836599,90.554269,coordinates,https://www.openstreetmap.org/way/1231378156
+22649,playground,School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.627284,90.474989,coordinates,https://www.openstreetmap.org/way/1230402229
+22650,playground,Shahi Mosjid School Playground,,,,,,,,,,23.612432,90.517246,coordinates,https://www.openstreetmap.org/way/1231662457
+22651,playground,Shanarpar Sheikh Mortoza Ali High School Playground,,,,,,,,,,23.700389,90.494331,coordinates,https://www.openstreetmap.org/way/1229707631
+22652,playground,Sheikh Rasel Stadium,,,,,,Sonargaon,সোনারগাঁ,,,23.652942,90.600340,coordinates,https://www.openstreetmap.org/way/1231698003
+22653,playground,Shekh Jamal High School Playground,,,,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.675293,90.572780,coordinates,https://www.openstreetmap.org/way/1230372375
+22654,playground,Sikdar Playground,,,,,,,,,,23.612750,90.517608,coordinates,https://www.openstreetmap.org/way/1231663537
+22655,playground,SIKDER ABDUL MALEK HIGH SCHOOL Playground,,,,,,,,,,23.626373,90.517739,coordinates,https://www.openstreetmap.org/way/1229724620
+22656,playground,SIRAJ_UDDOULA PLAY GROUND,,,,,,,,,,23.615589,90.512806,coordinates,https://www.openstreetmap.org/way/330070579
+22657,playground,Sofura Khatun Girls' School Playground,,,,,,,,,,23.664970,90.515020,coordinates,https://www.openstreetmap.org/way/1229726284
+22658,playground,Sona Mia Stadium,,,,,,,,,,23.691236,90.521523,coordinates,https://www.openstreetmap.org/way/1231522015
+22659,playground,Sonakhali Govt. School Playground,,,,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.654169,90.578431,coordinates,https://www.openstreetmap.org/way/1231454318
+22660,playground,Sonargaon Govt. Degree College Playground,,,,,,Sonargaon,সোনারগাঁ,Mograpara,মোগরাপাড়া,23.632958,90.584134,coordinates,https://www.openstreetmap.org/way/1231380867
+22661,playground,Sonargaon Govt. Degree College Shahid Minar Playground,,,,,,Sonargaon,সোনারগাঁ,Mograpara,মোগরাপাড়া,23.633159,90.584826,coordinates,https://www.openstreetmap.org/way/1231727163
+22662,playground,Syedpur Bangabandhu High School Playground,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Gognagar,গোগনগর,23.590933,90.501506,coordinates,https://www.openstreetmap.org/way/1229656730
+22663,playground,Taherpur Haji Lal Mia Model School Playground,,,,,,Sonargaon,সোনারগাঁ,Shambhupura,শম্ভুপুরা,23.618817,90.582790,coordinates,https://www.openstreetmap.org/way/1231728022
+22664,playground,TOKKARMATH,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.653523,90.482013,coordinates,https://www.openstreetmap.org/way/841064607
+22665,playground,United School and College Playground,,,,,,Araihazar,আড়াইহাজার,,,23.791665,90.658708,coordinates,https://www.openstreetmap.org/way/1231375615
+22666,playground,Water Development Board High School Playground,,,,,,,,,,23.699409,90.515783,coordinates,https://www.openstreetmap.org/way/1229662093
+22667,power_plant,Banco Energy Kamalaghat Power Plant,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Alirtek,আলিরটেক,23.573385,90.490312,coordinates,https://www.openstreetmap.org/way/1046915375
+22668,power_plant,Digital Power & Associates Ltd.,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.597709,90.485452,coordinates,https://www.openstreetmap.org/way/1042509086
+22669,power_plant,Dutch Bangla Siddhirganj Power Plant,,,,,,,,,,23.669577,90.525187,coordinates,https://www.openstreetmap.org/way/928996332
+22670,power_plant,Haripur 412 MW Combined Cycle Power Plant,,,,,,,,,,23.685252,90.529576,coordinates,https://www.openstreetmap.org/way/656133060
+22671,power_plant,Haripur GT Power Plant,,,,,,,,,,23.684239,90.530096,coordinates,https://www.openstreetmap.org/way/961153189
+22672,power_plant,Haripur Power Limited,,,,,,,,,,23.678206,90.532957,coordinates,https://www.openstreetmap.org/way/147998623
+22673,power_plant,Kanchan Purbachal Power Generation,,,,,,Rupganj,রূপগঞ্জ,,,23.820108,90.548053,coordinates,https://www.openstreetmap.org/way/1046915372
+22674,power_plant,Kathpotti Power Plant,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Alirtek,আলিরটেক,23.569721,90.480375,coordinates,https://www.openstreetmap.org/way/1046915368
+22675,power_plant,Meghnaghat Power Limited,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.608568,90.601360,coordinates,https://www.openstreetmap.org/way/1041851998
+22676,power_plant,Narayanganj power station,,,,,,,,,,23.682120,90.523198,coordinates,https://www.openstreetmap.org/way/1296168782
+22677,power_plant,NEPC Consortium Power Barge,,,,,,,,,,23.686227,90.527883,coordinates,https://www.openstreetmap.org/way/1138874230
+22678,power_plant,Orion Power Meghnaghat power plant,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.611078,90.592680,coordinates,https://www.openstreetmap.org/way/210729641
+22679,power_plant,Orion Sonargaon Power Plant,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.606834,90.572780,coordinates,https://www.openstreetmap.org/way/1041852001
+22680,power_plant,Rupganj Power Plant,,,,,Dhaka-Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.755593,90.550147,coordinates,https://www.openstreetmap.org/way/537926890
+22681,power_plant,Siddhirganj Combined Cycle Power Plant,,,,,,,,,,23.684680,90.516439,coordinates,https://www.openstreetmap.org/way/829250128
+22682,power_plant,Siddhirganj EGCB (Electricity Generation Company of Bangladesh),,,,,,,,,,23.684190,90.520970,coordinates,https://www.openstreetmap.org/relation/20462359
+22683,power_plant,Siddhirganj Peaking Power Plant,,,,,,,,,,23.683351,90.525726,coordinates,https://www.openstreetmap.org/way/1042509089
+22684,power_plant,Siddhirganj Thermal Power Plant,,,,,,,,,,23.682500,90.526195,coordinates,https://www.openstreetmap.org/way/1042509088
+22685,power_plant,Summit Madanganj Power Plant,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.590054,90.514854,coordinates,https://www.openstreetmap.org/way/943631555
+22686,power_plant,Summit Meghnaghat I & II Power Complex,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.608459,90.597794,coordinates,https://www.openstreetmap.org/relation/19652192
+22687,power_plant,Unique Meghnaghat Combined Cycle power station,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.616229,90.590662,coordinates,https://www.openstreetmap.org/way/1319954546
+22688,power_plant,Unique Power Plant Limited Meghna Bridge,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.613052,90.609313,coordinates,https://www.openstreetmap.org/way/526352720
+22689,power_substation,Bhulta 400/230kV Grid Substation,,,,,,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.763583,90.572681,coordinates,https://www.openstreetmap.org/way/585464109
+22690,power_substation,Fatulla Substation,ফতুল্লা বৈদ্যুতিক উপকেন্দ্র,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.633725,90.476550,coordinates,https://www.openstreetmap.org/way/1422101066
+22691,power_substation,Haripur,,,,,,,,,,23.683518,90.532583,coordinates,https://www.openstreetmap.org/way/148002192
+22692,power_substation,Meghnaghat,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.611268,90.600601,coordinates,https://www.openstreetmap.org/way/210729643
+22693,power_substation,"Shitalakkha Substation, DPDC",,,,,,,,,,23.601402,90.494489,coordinates,https://www.openstreetmap.org/way/1042509091
+22694,power_substation,Siddhirganj,,,,,,,,,,23.684985,90.517796,coordinates,https://www.openstreetmap.org/way/147998706
+22695,power_substation,Sonargaon,,,,,,Sonargaon,সোনারগাঁ,,,23.641385,90.590510,coordinates,https://www.openstreetmap.org/way/210993454
+22696,power_substation,Summit Narayanganj Power Limited,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.590056,90.515319,coordinates,https://www.openstreetmap.org/way/1041852020
+22697,restaurant,51 WEST Restaurent,,,,,"51, K C Nag Road, Amlapara, Narayanganj",,,,,23.621909,90.502556,coordinates,https://www.openstreetmap.org/node/13163212566
+22698,restaurant,Abadi Highway Restaurant,,,,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.652613,90.578651,coordinates,https://www.openstreetmap.org/way/526136804
+22699,restaurant,AG Food,,,,,Narayanganj,,,,,23.624998,90.498370,coordinates,https://www.openstreetmap.org/way/509739332
+22700,restaurant,ajmahal Chinese Restaurant and Community Center,আজমহল চাইনিজ রেস্টুরেন্ট এন্ড কমিউনিটি সেন্টার,,,,,,,,,23.696680,90.506556,coordinates,https://www.openstreetmap.org/node/5128157785
+22701,restaurant,Akhi Priya Sweetmeat আখি প্রিয়া সুইটমিট,Akhi Priya Sweetmeat আখি প্রিয়া সুইটমিট,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.662491,90.455903,coordinates,https://www.openstreetmap.org/way/510660718
+22702,restaurant,Al-modina Hotel,,,,,Dhaka-Sylhet Hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.801465,90.584519,coordinates,https://www.openstreetmap.org/node/5206065585
+22703,restaurant,Alam Cabin আলম কেবিন,Alam Cabin আলম কেবিন,,,,,,,,,23.619842,90.501237,coordinates,https://www.openstreetmap.org/node/5189820260
+22704,restaurant,Ali restaurant,,,,,Narayanganj,,,,,23.611521,90.504644,coordinates,https://www.openstreetmap.org/way/510477194
+22705,restaurant,Anada Bekary & Restaurant,,,,,,,,,,23.615671,90.502274,coordinates,https://www.openstreetmap.org/node/5195298166
+22706,restaurant,Ananda Restaurant - 2 আনন্দ রেস্তোরা - ২,Ananda Restaurant - 2 আনন্দ রেস্তোরা - ২,,,,,,,,,23.618260,90.501488,coordinates,https://www.openstreetmap.org/node/5195270715
+22707,restaurant,Anondo Food আনন্দ ফুড,Anondo Food আনন্দ ফুড,,,,,,,,,23.619406,90.501291,coordinates,https://www.openstreetmap.org/node/5190284915
+22708,restaurant,Appayon Confectionary,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.642571,90.473205,coordinates,https://www.openstreetmap.org/way/536536792
+22709,restaurant,Arabian,,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.840487,90.481279,coordinates,https://www.openstreetmap.org/node/5674328922
+22710,restaurant,Aytel Mati Restaurant এটেল মাটি রেস্টুরেন্ট,Aytel Mati Restaurant এটেল মাটি রেস্টুরেন্ট,,,,,,,,,23.622792,90.501315,coordinates,https://www.openstreetmap.org/node/5201352351
+22711,restaurant,Baily Sharma House বেইলি শর্মা হাউস,Baily Sharma House বেইলি শর্মা হাউস,,,,,,,,,23.663545,90.486679,coordinates,https://www.openstreetmap.org/node/5185371486
+22712,restaurant,Banquet Chinese Restaurant,,,,,,,,,,23.622258,90.500885,coordinates,https://www.openstreetmap.org/node/5187823979
+22713,restaurant,Bhuiyan Hotel & Restaurant. ভূঁইয়া হোটেল এন্ড রেঁস্তোরা,Bhuiyan Hotel & Restaurant. ভূঁইয়া হোটেল এন্ড রেঁস্তোরা,,,,Dhaka- chittagong Highway.,,,,,23.693435,90.539265,coordinates,https://www.openstreetmap.org/node/6149148374
+22714,restaurant,Bhuiyan Hotel and Restaurant,,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.836160,90.539084,coordinates,https://www.openstreetmap.org/node/7292505924
+22715,restaurant,Bhulta Community Centre and Restaurant,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784120,90.565340,coordinates,https://www.openstreetmap.org/node/5213569449
+22716,restaurant,Cadet College Club,,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.840179,90.486520,coordinates,https://www.openstreetmap.org/node/9557207873
+22717,restaurant,Captain's Table,,,,,,,,,,23.622133,90.497854,coordinates,https://www.openstreetmap.org/node/13954126552
+22718,restaurant,Captain's Table,,,,,Narayanganj,,,,,23.622130,90.497856,coordinates,https://www.openstreetmap.org/way/509548209
+22719,restaurant,Chaaderpahar Restaurant,,,,,Narayanganj,,,,,23.621419,90.501258,coordinates,https://www.openstreetmap.org/way/535125691
+22720,restaurant,Chinese First Food And Bangla Restaurant,,,,,,,,,,23.624809,90.498416,coordinates,https://www.openstreetmap.org/node/5187639400
+22721,restaurant,Chittagong Restaurant & Mama Hotel চট্টগ্রাম রেঁস্তোরা & মামা হোটেলে,Chittagong Restaurant & Mama Hotel চট্টগ্রাম রেঁস্তোরা & মামা হোটেলে,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.632409,90.599818,coordinates,https://www.openstreetmap.org/node/5118670036
+22722,restaurant,CoffeeKing cafe কফি কিং ক্যাফে,CoffeeKing cafe কফি কিং ক্যাফে,,,,,,,,,23.622300,90.500879,coordinates,https://www.openstreetmap.org/node/5187822957
+22723,restaurant,Confectionari Corner,,,,,,,,,,23.615879,90.503344,coordinates,https://www.openstreetmap.org/node/5195303081
+22724,restaurant,Country Style Coffee House,,,,,,,,,,23.663183,90.486506,coordinates,https://www.openstreetmap.org/node/5185383826
+22725,restaurant,Dada Vai Restora দাদা ভাই রেস্তোরাঁ,Dada Vai Restora দাদা ভাই রেস্তোরাঁ,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.630775,90.511262,coordinates,https://www.openstreetmap.org/way/536883849
+22726,restaurant,Drink & Dine Chinese Restaurant ড্রিংক এন্ড ডাইন চাইনিজ রেস্টুরেন্ট,Drink & Dine Chinese Restaurant ড্রিংক এন্ড ডাইন চাইনিজ রেস্টুরেন্ট,,,,Narayanganj,,,,,23.624447,90.501061,coordinates,https://www.openstreetmap.org/way/537050745
+22727,restaurant,Fakir Restaurant ফকির রেস্তোরা,Fakir Restaurant ফকির রেস্তোরা,,,,,,,,,23.663111,90.486687,coordinates,https://www.openstreetmap.org/way/511913016
+22728,restaurant,Food Garden ফুড গার্ডেন,Food Garden ফুড গার্ডেন,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.641832,90.493583,coordinates,https://www.openstreetmap.org/way/534791001
+22729,restaurant,Food Land Bakery,,,,,,,,,,23.688996,90.480662,coordinates,https://www.openstreetmap.org/way/497337460
+22730,restaurant,Food Land Bakery & Sweets,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.632001,90.476058,coordinates,https://www.openstreetmap.org/way/510085341
+22731,restaurant,Food Land Bakery & Sweets ফুড ল্যান্ড বেকারি ও সুইটস,Food Land Bakery & Sweets ফুড ল্যান্ড বেকারি ও সুইটস,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.662172,90.456208,coordinates,https://www.openstreetmap.org/node/5197416721
+22733,restaurant,Fun Club,,,,,,,,,,23.622683,90.500709,coordinates,https://www.openstreetmap.org/node/5187788592
+22734,restaurant,Grameen Mishtanno Bhandar গ্রামীন মিষ্টান্ন ভান্ডার,Grameen Mishtanno Bhandar গ্রামীন মিষ্টান্ন ভান্ডার,,,,,,,,,23.617594,90.501101,coordinates,https://www.openstreetmap.org/node/5195261406
+22735,restaurant,Hirajil Hotel & Restaurant,,,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.630564,90.601670,coordinates,https://www.openstreetmap.org/way/526349599
+22736,restaurant,Ice Corner,,,,,,,,,,23.623810,90.500270,coordinates,https://www.openstreetmap.org/node/5187690775
+22737,restaurant,Ittadi Restaurant Sonargaon,,,,,"Sonargaon Rd, Sonargaon",Sonargaon,সোনারগাঁ,,,23.636045,90.595264,coordinates,https://www.openstreetmap.org/way/526346601
+22738,restaurant,Jolshiri Restaurant,,,,,,Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.807424,90.497865,coordinates,https://www.openstreetmap.org/way/1080339583
+22739,restaurant,Kabir Chotpoti House,,,,,,,,,,23.673593,90.518893,coordinates,https://www.openstreetmap.org/way/536808392
+22740,restaurant,Kalapata Restaurant (কলাপাতা রেস্তরাঁ),Kalapata Restaurant (কলাপাতা রেস্তরাঁ),,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784151,90.564869,coordinates,https://www.openstreetmap.org/node/5213639320
+22741,restaurant,Katabon Sweets Store,,,,,Narayanganj,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.626810,90.497136,coordinates,https://www.openstreetmap.org/way/535081745
+22742,restaurant,Khaja Restaurent,,,,,,Sonargaon,সোনারগাঁ,,,23.635923,90.594332,coordinates,https://www.openstreetmap.org/way/526148569
+22743,restaurant,Khan Tea Cafe খান চা ক্যাফে,Khan Tea Cafe খান চা ক্যাফে,,,,,,,,,23.624279,90.500145,coordinates,https://www.openstreetmap.org/node/5201573142
+22744,restaurant,Kolapata Restaurent,,,,,,Sonargaon,সোনারগাঁ,,,23.636112,90.594164,coordinates,https://www.openstreetmap.org/way/526146539
+22745,restaurant,Kutum Bari Hotel & Restora,,,,,Sonargaon,Sonargaon,সোনারগাঁ,,,23.636196,90.594155,coordinates,https://www.openstreetmap.org/way/526147055
+22746,restaurant,Lake Valley,,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.840830,90.488566,coordinates,https://www.openstreetmap.org/way/1089658308
+22747,restaurant,Laxmi Narayan Sweet Met,,,,,Narayanganj,,,,,23.615808,90.503203,coordinates,https://www.openstreetmap.org/way/536249341
+22748,restaurant,Lokhnath Sweets,,,,,,,,,,23.624613,90.498568,coordinates,https://www.openstreetmap.org/node/5187657082
+22749,restaurant,Mayer Dowa Confeqtionary & Restaurant,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784542,90.564772,coordinates,https://www.openstreetmap.org/node/5213644082
+22750,restaurant,MIDGLOBE CHINESE,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.740654,90.525535,coordinates,https://www.openstreetmap.org/node/5215606222
+22751,restaurant,Millennium Pizza 🍕 মিলেনিয়াম পিজা 🍕,Millennium Pizza 🍕 মিলেনিয়াম পিজা 🍕,,,,Narayanganj,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.626223,90.497866,coordinates,https://www.openstreetmap.org/way/509860920
+22752,restaurant,Mishti Baree,,,,,Narayanganj,,,,,23.625283,90.498659,coordinates,https://www.openstreetmap.org/way/510078717
+22753,restaurant,Mohammadia Hotel and Restaurant মোহাম্মদীয়া হোটেল রেস্টুরেন্টে,Mohammadia Hotel and Restaurant মোহাম্মদীয়া হোটেল রেস্টুরেন্টে,,,,,,,,,23.687915,90.514429,coordinates,https://www.openstreetmap.org/way/536796832
+22754,restaurant,Mojibar Hotel মজিবর হোটেল,Mojibar Hotel মজিবর হোটেল,,,,Narayanganj,,,,,23.624192,90.504845,coordinates,https://www.openstreetmap.org/way/537046052
+22755,restaurant,Nababi Chinese & Party Center,,,,,,,,,,23.648456,90.513358,coordinates,https://www.openstreetmap.org/way/536854165
+22756,restaurant,New Bose Cabin বোস কেবিন,New Bose Cabin বোস কেবিন,,,,Narayanganj,,,,,23.616304,90.503863,coordinates,https://www.openstreetmap.org/way/536246735
+22757,restaurant,New Pacific Restaurant নিউ প্যাসিফিক রেঁস্তোরা,New Pacific Restaurant নিউ প্যাসিফিক রেঁস্তোরা,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.623286,90.477033,coordinates,https://www.openstreetmap.org/node/5195831332
+22758,restaurant,Organic Sweets Store,,,,,Narayanganj,,,,,23.625312,90.498130,coordinates,https://www.openstreetmap.org/way/535087742
+22759,restaurant,Pacific Fast Food প্যাসিফিক ফাস্ট ফুড,Pacific Fast Food প্যাসিফিক ফাস্ট ফুড,,,,,,,,,23.623153,90.500684,coordinates,https://www.openstreetmap.org/node/5187742704
+22760,restaurant,Paris Baguette,,,,,Narayanganj,,,,,23.625420,90.498116,coordinates,https://www.openstreetmap.org/way/535087706
+22761,restaurant,PFC,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785060,90.568666,coordinates,https://www.openstreetmap.org/node/5209606432
+22762,restaurant,PRIVEE RESORT & RESTAURANT,প্রিভি রিসোর্ট ও রেস্টুরেন্ট,,priveebd@gmail.com,https://privee.com.bd/,"RFMP+77Q, সেক্টর ১, Purbachal New Tow Project",Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.833273,90.485734,coordinates,https://www.openstreetmap.org/node/13860635876
+22763,restaurant,Purbachal Misti Bazar,,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.836431,90.483992,coordinates,https://www.openstreetmap.org/node/5039327150
+22764,restaurant,Radhuni Chinese Restaurant,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785496,90.567206,coordinates,https://www.openstreetmap.org/node/5213551448
+22765,restaurant,Raj Restura রাজ রেস্তোরা,Raj Restura রাজ রেস্তোরা,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.632156,90.476080,coordinates,https://www.openstreetmap.org/node/5195867242
+22766,restaurant,Safe Garden Hotel & Restaurant,,,,,,Sonargaon,সোনারগাঁ,Baidyerbazar,বৈদ্যেরবাজার,23.645529,90.613260,coordinates,https://www.openstreetmap.org/node/6163528413
+22767,restaurant,SARKAR Restaurant,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.739642,90.524557,coordinates,https://www.openstreetmap.org/way/538918438
+22768,restaurant,Shathi Khabar Ghor,,,,,Narayanganj,,,,,23.624664,90.504644,coordinates,https://www.openstreetmap.org/way/537045533
+22769,restaurant,Shugondha Plus সুগন্ধা প্লাস,Shugondha Plus সুগন্ধা প্লাস,,,,Narayanganj,,,,,23.620513,90.501284,coordinates,https://www.openstreetmap.org/way/509416703
+22770,restaurant,Silviya restaurant,,,,,,,,,,23.610700,90.504619,coordinates,https://www.openstreetmap.org/node/5195391382
+22771,restaurant,Sonargaon Rajdani Hotel & Restaurant,,,,,,Sonargaon,সোনারগাঁ,,,23.648678,90.586899,coordinates,https://www.openstreetmap.org/way/526141322
+22772,restaurant,Sri Gondhessori Sweatmeat,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.643888,90.492998,coordinates,https://www.openstreetmap.org/way/511394607
+22773,restaurant,Sugonda Fast Food,,,,,,,,,,23.623830,90.500357,coordinates,https://www.openstreetmap.org/node/5187696215
+22774,restaurant,Sugondha Laschi,,,,,,,,,,23.615373,90.501610,coordinates,https://www.openstreetmap.org/node/5195317838
+22775,restaurant,Sundorban Plus,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.644264,90.493160,coordinates,https://www.openstreetmap.org/node/5185565338
+22776,restaurant,Sundorban Restaurant,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.643392,90.493720,coordinates,https://www.openstreetmap.org/node/5185597848
+22777,restaurant,Sundorban Restaurant সুন্দরবন রেস্টুরেন্ট,Sundorban Restaurant সুন্দরবন রেস্টুরেন্ট,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.634521,90.495817,coordinates,https://www.openstreetmap.org/way/534810127
+22778,restaurant,Tania Munia Restaurant তানিয়া মুনিয়া রেস্তোরাঁ,Tania Munia Restaurant তানিয়া মুনিয়া রেস্তোরাঁ,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.632694,90.475846,coordinates,https://www.openstreetmap.org/way/510073051
+22779,restaurant,Tittle Tattle Coffee & Juice Parlor,,,,,,,,,,23.601722,90.496829,coordinates,https://www.openstreetmap.org/node/5195626766
+22780,restaurant,University Cafetaria,,,,,,,,,,23.601603,90.496954,coordinates,https://www.openstreetmap.org/node/5195620990
+22781,restaurant,আড়াইহাজার হোটেল,আড়াইহাজার হোটেল,,,,,,,,,23.692642,90.501496,coordinates,https://www.openstreetmap.org/node/10240279434
+22783,restaurant,নিরিবিলি রেস্টুরেন্ট,নিরিবিলি রেস্টুরেন্ট,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.843028,90.490519,coordinates,https://www.openstreetmap.org/way/1089658306
+22784,restaurant,পানসি রেস্টুরেন্ট,পানসি রেস্টুরেন্ট,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784387,90.565590,coordinates,https://www.openstreetmap.org/node/5213559566
+22785,restaurant,বাসমতী রেস্তুরা,বাসমতী রেস্তুরা,,,,Narayanganj,,,,,23.606816,90.502577,coordinates,https://www.openstreetmap.org/node/6056569312
+22786,restaurant,বৈসাবী রেস্তোরাঁ এন্ড পার্টি সেন্টার,বৈসাবী রেস্তোরাঁ এন্ড পার্টি সেন্টার,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.846590,90.481358,coordinates,https://www.openstreetmap.org/node/9981875605
+22787,restaurant,রেসিপি চাইনিজ রেস্টুরেন্ট,রেসিপি চাইনিজ রেস্টুরেন্ট,,,,,,,,,23.674257,90.518527,coordinates,https://www.openstreetmap.org/way/536806810
+22788,restaurant,সাথী হোটেল এন্ড রেস্টুরেন্ট,সাথী হোটেল এন্ড রেস্টুরেন্ট,,,,,,,,,23.673263,90.518907,coordinates,https://www.openstreetmap.org/way/536808027
+22789,restaurant,সুগন্ধা ফাস্টফুড,সুগন্ধা ফাস্টফুড,,,,,,,,,23.624131,90.499998,coordinates,https://www.openstreetmap.org/node/5187665327
+22790,shop,5 Star Rice agency 5 রাশি ধান সংস্থা,5 Star Rice agency 5 রাশি ধান সংস্থা,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.639688,90.473094,coordinates,https://www.openstreetmap.org/way/536534396
+22791,shop,A to Z,,,,,"College Road, Narayanganj",,,,,23.621917,90.497863,coordinates,https://www.openstreetmap.org/node/13954211946
+22792,shop,A. Latif cottage,,,,,"house 031, road 405",Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.842626,90.481727,coordinates,https://www.openstreetmap.org/node/5658032321
+22793,shop,A.B.R Printing & Packaging,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.687423,90.481168,coordinates,https://www.openstreetmap.org/node/5185259829
+22794,shop,Aarushi Enterprise,,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.690445,90.547181,coordinates,https://www.openstreetmap.org/node/5116875562
+22795,shop,AB COMMERCIAL,,,,,,,,,,23.673410,90.518656,coordinates,https://www.openstreetmap.org/way/536807779
+22796,shop,Adi MistiMukh,,,,,,,,,,23.616521,90.504494,coordinates,https://www.openstreetmap.org/node/5195285174
+22797,shop,Airtel Relationship Center এয়ারটেল ব্যাংকিং পয়েন্ট,Airtel Relationship Center এয়ারটেল ব্যাংকিং পয়েন্ট,,,,Narayanganj,,,,,23.624449,90.502494,coordinates,https://www.openstreetmap.org/way/537048362
+22798,shop,Akhter Furniture Dhaka-Narayanganj Link Rd,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.636110,90.495065,coordinates,https://www.openstreetmap.org/node/5185659791
+22799,shop,Al Jainal Jewelry Plaza অলংকার প্লাজা,Al Jainal Jewelry Plaza অলংকার প্লাজা,,,,,,,,,23.610774,90.504425,coordinates,https://www.openstreetmap.org/node/5195391194
+22800,shop,Al Nur Fashion,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.611967,90.482209,coordinates,https://www.openstreetmap.org/node/5195783372
+22801,shop,Al-Amin Jewelers আল-আমিন জুয়েলার্স,Al-Amin Jewelers আল-আমিন জুয়েলার্স,,,,Narayanganj,,,,,23.619654,90.501637,coordinates,https://www.openstreetmap.org/way/509416718
+22802,shop,Al-haz Nurul Islam Molla Shopping Complex,,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Duptara,দুপ্তারা,23.813903,90.594320,coordinates,https://www.openstreetmap.org/way/537675770
+22803,shop,Al-Joynal Plaza আল-জয়নাল প্লাজা,Al-Joynal Plaza আল-জয়নাল প্লাজা,,,,,,,,,23.614967,90.504348,coordinates,https://www.openstreetmap.org/node/5195415660
+22804,shop,Alexander bakery আলেক্সান্ডার বেকারি,Alexander bakery আলেক্সান্ডার বেকারি,,,,Narayanganj,,,,,23.616896,90.503900,coordinates,https://www.openstreetmap.org/way/509411243
+22805,shop,Amiz Tower Complex আমিজ টাওয়ার কমপ্লেক্স,Amiz Tower Complex আমিজ টাওয়ার কমপ্লেক্স,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.636160,90.494833,coordinates,https://www.openstreetmap.org/way/534799157
+22806,shop,Apurbo General Store অপুর্ব জেনারেল স্টোর,Apurbo General Store অপুর্ব জেনারেল স্টোর,,,,,,,,,23.693809,90.514050,coordinates,https://www.openstreetmap.org/way/536621301
+22807,shop,Apurbo General Store অপুর্ব জেনারেল স্টোর,Apurbo General Store অপুর্ব জেনারেল স্টোর,,,,,,,,,23.693826,90.513867,coordinates,https://www.openstreetmap.org/way/536622394
+22808,shop,AR Computer,,,,,,,,,,23.623447,90.500756,coordinates,https://www.openstreetmap.org/node/5187738767
+22809,shop,AR Market,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.789180,90.573946,coordinates,https://www.openstreetmap.org/way/538144312
+22810,shop,Arian office,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.614720,90.486704,coordinates,https://www.openstreetmap.org/node/4720616689
+22811,shop,Asraf Tea Store,,,,,Dhaka-Sylhet Hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.801316,90.584293,coordinates,https://www.openstreetmap.org/node/5206074811
+22812,shop,ATLAS FABRICS LTD.,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.601422,90.491165,coordinates,https://www.openstreetmap.org/node/5195713193
+22813,shop,Aziz Bhaban আজিজ ভবন,Aziz Bhaban আজিজ ভবন,,,,,,,,,23.673333,90.519560,coordinates,https://www.openstreetmap.org/way/536809041
+22814,shop,Aziz Super Market,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.782179,90.564013,coordinates,https://www.openstreetmap.org/way/538678317
+22815,shop,Azmir Printing Press & Card Gallery,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784333,90.565482,coordinates,https://www.openstreetmap.org/node/5213569164
+22816,shop,Badol Store বাদল স্টোর,Badol Store বাদল স্টোর,,,,,,,,,23.618433,90.504850,coordinates,https://www.openstreetmap.org/node/5195482792
+22817,shop,Badsha Store বাদশা স্টোর,Badsha Store বাদশা স্টোর,,,,,,,,,23.615155,90.501670,coordinates,https://www.openstreetmap.org/node/5195317839
+22818,shop,BATA,,,,,,Sonargaon,সোনারগাঁ,,,23.635956,90.595088,coordinates,https://www.openstreetmap.org/way/526346658
+22819,shop,Bata,,,,,Narayanganj,,,,,23.615889,90.503460,coordinates,https://www.openstreetmap.org/way/536249417
+22820,shop,Bhai Bhai Batasra Bitan,,,,,"Madanpur Bus Stand, Highway, Dhaka",Bandar,বন্দর,Modonpur,মদনপুর,23.689939,90.546889,coordinates,https://www.openstreetmap.org/node/5115229527
+22821,shop,Bhuiya motors ভূঁইয়া মোটর,Bhuiya motors ভূঁইয়া মোটর,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.626448,90.497337,coordinates,https://www.openstreetmap.org/node/5187603460
+22822,shop,Billal and MAa treders,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.634416,90.475349,coordinates,https://www.openstreetmap.org/node/5195881612
+22823,shop,Binodon Super Market,,,,,,,,,,23.615078,90.501680,coordinates,https://www.openstreetmap.org/node/5195317618
+22824,shop,Biplob Electronics Service,,,,,,,,,,23.693675,90.513585,coordinates,https://www.openstreetmap.org/way/536622046
+22825,shop,Bishwo Rang Fashion House,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.646714,90.492362,coordinates,https://www.openstreetmap.org/way/534784264
+22826,shop,Bismillah Parts store,,,,,,,,,,23.623834,90.500435,coordinates,https://www.openstreetmap.org/node/5187696061
+22827,shop,Bithi Jewellers,,,,,Narayanganj,,,,,23.619407,90.503228,coordinates,https://www.openstreetmap.org/way/535509718
+22828,shop,Bithi Telecom,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785450,90.567143,coordinates,https://www.openstreetmap.org/node/5213541436
+22829,shop,"bKash Plus - Rupganj, Narayanganj",,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.740869,90.526408,coordinates,https://www.openstreetmap.org/node/5215607949
+22830,shop,Char sayedpur road,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Gognagar,গোগনগর,23.580472,90.503836,coordinates,https://www.openstreetmap.org/node/5195674079
+22831,shop,"Charsayedpur Substation, DPDC চরসৈয়দপুর বৈদ্যুতিক উপকেন্দ্র, ডিপিডিসি","Charsayedpur Substation, DPDC চরসৈয়দপুর বৈদ্যুতিক উপকেন্দ্র, ডিপিডিসি",,,,,,,,,23.580252,90.509717,coordinates,https://www.openstreetmap.org/way/536299712
+22832,shop,Chittagonj Bekary 2,,,,,,,,,,23.615223,90.501660,coordinates,https://www.openstreetmap.org/node/5195318195
+22833,shop,Chitto babu super sweets,,,,,"01, purbachal",Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.836550,90.483764,coordinates,https://www.openstreetmap.org/node/4806979422
+22834,shop,Crony Apparels Ltd. ক্রোনী এপ্যারেলস লিঃ,Crony Apparels Ltd. ক্রোনী এপ্যারেলস লিঃ,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.600975,90.491180,coordinates,https://www.openstreetmap.org/node/5195703296
+22835,shop,"Crown Cement, Narayanganj",,,,,Narayanganj,,,,,23.624566,90.501413,coordinates,https://www.openstreetmap.org/way/537050483
+22836,shop,Daily Needs 17,,,,,"Sector 17, জলসিঁড়ি আবাসন, Narayanganj",Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.810036,90.490070,coordinates,https://www.openstreetmap.org/way/1558741606
+22837,shop,Darikandi Bazar দাড়িকান্দি বাজার,Darikandi Bazar দাড়িকান্দি বাজার,,,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.656483,90.573940,coordinates,https://www.openstreetmap.org/node/5117025765
+22838,shop,Dip Anika Trade International আনিকা ট্রেড ইন্টারন্যাশনাল ডিপ,Dip Anika Trade International আনিকা ট্রেড ইন্টারন্যাশনাল ডিপ,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.614227,90.480995,coordinates,https://www.openstreetmap.org/node/5195784756
+22839,shop,Dipa Sweetmeet দীপা সুইটমিট,Dipa Sweetmeet দীপা সুইটমিট,,,,Narayanganj,,,,,23.619643,90.501295,coordinates,https://www.openstreetmap.org/way/535496945
+22840,shop,Dolphin Tower ডলফিন টাওয়ার,Dolphin Tower ডলফিন টাওয়ার,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.636938,90.474982,coordinates,https://www.openstreetmap.org/way/536336391
+22841,shop,DR. Telecom Center (ডি.আর. টেলিকম সেন্টার),,,mdshahinsarker9@gmail.com,,"210, Bhulta Highway",Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.784187,90.570558,coordinates,https://www.openstreetmap.org/node/4634501289
+22842,shop,Dreamland Computer স্বপ্নরাজ্য কম্পিউটার,Dreamland Computer স্বপ্নরাজ্য কম্পিউটার,,,,,,,,,23.623273,90.500564,coordinates,https://www.openstreetmap.org/node/5187734364
+22843,shop,Dulal Telecom,,,,,,Rupganj,রূপগঞ্জ,,,23.714253,90.517210,coordinates,https://www.openstreetmap.org/node/6146883100
+22844,shop,DV PLAZA ডিভি প্লাজা,DV PLAZA ডিভি প্লাজা,,,,Narayanganj,,,,,23.616067,90.504214,coordinates,https://www.openstreetmap.org/way/536250007
+22845,shop,"Easy Fashion, Narayanganj",,,,,"বঙ্গবন্ধু সড়ক, Narayanganj",,,,,23.621875,90.500928,coordinates,https://www.openstreetmap.org/node/13051876535
+22846,shop,Ebna Hasan,,,,,,,,,,23.654542,90.511344,coordinates,https://www.openstreetmap.org/node/5199701186
+22847,shop,Electra International ইলেক্ট্রা ইন্টারন্যাশনাল,Electra International ইলেক্ট্রা ইন্টারন্যাশনাল,,,,,,,,,23.689864,90.513906,coordinates,https://www.openstreetmap.org/node/5199227904
+22848,shop,Fahim Department Stort,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.609689,90.476500,coordinates,https://www.openstreetmap.org/node/6056511228
+22849,shop,Family Point ( A RFL Exclusive Outlet ) পারিবারিক পয়েন্ট (একটি আরএফএল এক্সক্লুসিভ আউটলেট),Family Point ( A RFL Exclusive Outlet ) পারিবারিক পয়েন্ট (একটি আরএফএল এক্সক্লুসিভ আউটলেট),,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.627310,90.497219,coordinates,https://www.openstreetmap.org/way/535081414
+22850,shop,Firoza Market ফিরোজা বাজার,Firoza Market ফিরোজা বাজার,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.632005,90.475913,coordinates,https://www.openstreetmap.org/way/510085342
+22851,shop,Five Star Engineering Works,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.620831,90.477069,coordinates,https://www.openstreetmap.org/node/5195814850
+22852,shop,FLOWER FASHION EMBROIDERY,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.625826,90.476330,coordinates,https://www.openstreetmap.org/way/509861820
+22853,shop,Food Land Bakery ফুড ল্যান্ড বেকারি,Food Land Bakery ফুড ল্যান্ড বেকারি,,,,,,,,,23.624292,90.500667,coordinates,https://www.openstreetmap.org/node/5201349093
+22854,shop,Gloria - Great Cake Shop,,,,,,,,,,23.624145,90.497005,coordinates,https://www.openstreetmap.org/node/13954144032
+22855,shop,Gloria - Great Cake Shop,,,,,,,,,,23.624137,90.496916,coordinates,https://www.openstreetmap.org/way/1119792151
+22856,shop,Government Food Store সরকারি খাবারের দোকান,Government Food Store সরকারি খাবারের দোকান,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.649679,90.466537,coordinates,https://www.openstreetmap.org/way/536538868
+22857,shop,GrameenPhone Center গ্রামীণফোন সেন্টার,GrameenPhone Center গ্রামীণফোন সেন্টার,,,,,,,,,23.620219,90.501180,coordinates,https://www.openstreetmap.org/node/5188285923
+22858,shop,Gurodeb Store,,,,,,,,,,23.619583,90.502493,coordinates,https://www.openstreetmap.org/node/5190368061
+22859,shop,Habib Shopping Complex হাবিব শপিং কমপ্লেক্স,Habib Shopping Complex হাবিব শপিং কমপ্লেক্স,,,,Narayanganj,,,,,23.615838,90.504529,coordinates,https://www.openstreetmap.org/way/536276212
+22860,shop,HAFEZ TEXTILE হাফেজ টেক্সটাইল,HAFEZ TEXTILE হাফেজ টেক্সটাইল,,,,,,,,,23.616582,90.501914,coordinates,https://www.openstreetmap.org/node/5195266600
+22861,shop,Haji A.Mannan Plaza,,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Duptara,দুপ্তারা,23.813597,90.594201,coordinates,https://www.openstreetmap.org/node/5206050783
+22862,shop,Haq Jewelers হক জুয়েলার্স,Haq Jewelers হক জুয়েলার্স,,,,Narayanganj,,,,,23.619675,90.502151,coordinates,https://www.openstreetmap.org/way/535511225
+22863,shop,Haque Center হক সেন্টার,Haque Center হক সেন্টার,,,,,,,,,23.673324,90.519726,coordinates,https://www.openstreetmap.org/way/536809091
+22864,shop,Hatil Furniture,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.636693,90.494845,coordinates,https://www.openstreetmap.org/node/6056448482
+22865,shop,Hazi Abdul Motaleb Market হাজী আব্দুল মোতালেব বাজার,Hazi Abdul Motaleb Market হাজী আব্দুল মোতালেব বাজার,,,,Narayanganj,,,,,23.612158,90.502048,coordinates,https://www.openstreetmap.org/way/510459597
+22866,shop,Hedayet Store হেদায়েত স্টোর,Hedayet Store হেদায়েত স্টোর,,,,Narayanganj,,,,,23.616822,90.504161,coordinates,https://www.openstreetmap.org/way/536246311
+22867,shop,Home Graphic,,,,https://www.facebook.com/solo.sajidrahmn,"31/2, শহীদ সোহরাওয়ার্দী সড়ক, Narayanganj",,,,,23.616045,90.502308,coordinates,https://www.openstreetmap.org/node/8412236952
+22868,shop,Housing Super Shop হাউজিং সুপার শপ,Housing Super Shop হাউজিং সুপার শপ,,,,,,,,,23.693434,90.514465,coordinates,https://www.openstreetmap.org/way/476240497
+22869,shop,Hridom Plaza,,,,,,,,,,23.614259,90.501166,coordinates,https://www.openstreetmap.org/node/5195319471
+22870,shop,"Jagatbondhu Mishtanna Bhandar, Narayanganj",,,,,"বঙ্গবন্ধু সড়ক, Narayanganj",,,,,23.617430,90.501229,coordinates,https://www.openstreetmap.org/node/13014838418
+22871,shop,Jaman Medicine Corner জামান মেডিসিন কর্নার,Jaman Medicine Corner জামান মেডিসিন কর্নার,,,,,Sonargaon,সোনারগাঁ,,,23.636741,90.595924,coordinates,https://www.openstreetmap.org/node/6177961409
+22872,shop,Jennys,,,,,,,,,,23.616068,90.501740,coordinates,https://www.openstreetmap.org/node/5195277276
+22873,shop,K.S. Tower কে.এস. মিনার,K.S. Tower কে.এস. মিনার,,,,Narayanganj,,,,,23.619209,90.501785,coordinates,https://www.openstreetmap.org/way/535504315
+22874,shop,Kamal Steel Corporation,,,osmangony07@gmail.com,,"Nandolal Pur, Bottola",Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.662854,90.470621,coordinates,https://www.openstreetmap.org/node/4563086289
+22875,shop,Kazi Fabrics কাজী ফেব্রিক্স,Kazi Fabrics কাজী ফেব্রিক্স,,,,,,,,,23.619183,90.503899,coordinates,https://www.openstreetmap.org/node/5190325265
+22876,shop,Khaza Super Market খাজা সুপার মার্কেট,Khaza Super Market খাজা সুপার মার্কেট,,,,,,,,,23.623767,90.500252,coordinates,https://www.openstreetmap.org/node/5187703585
+22877,shop,Khaza Super Market খাজা সুপার মার্কেট,Khaza Super Market খাজা সুপার মার্কেট,,,,Narayanganj,,,,,23.623857,90.500286,coordinates,https://www.openstreetmap.org/way/535098307
+22878,shop,Khoab Fashion & Embroidery,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.745731,90.539284,coordinates,https://www.openstreetmap.org/node/5215565626
+22879,shop,KMS Gerden City কেএম এস গার্ডেন সিটি,KMS Gerden City কেএম এস গার্ডেন সিটি,,,,,,,,,23.689655,90.480571,coordinates,https://www.openstreetmap.org/way/534737672
+22880,shop,Loknath Sweets লোকনাথ মিষ্টি,Loknath Sweets লোকনাথ মিষ্টি,,,,,,,,,23.657663,90.512076,coordinates,https://www.openstreetmap.org/way/536848881
+22881,shop,M Hossain Complex এম হোসেন কমপ্লেক্স,M Hossain Complex এম হোসেন কমপ্লেক্স,,,,,,,,,23.673711,90.519278,coordinates,https://www.openstreetmap.org/way/536808928
+22882,shop,M/S KAMAL ELECTRIC & PAINT SUP,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784552,90.565459,coordinates,https://www.openstreetmap.org/node/5213564973
+22883,shop,M/s. Saber Traders,,,,,"Tarabo Pourobazar, Rupgonj, Narayangonj, Dhaka",Rupganj,রূপগঞ্জ,,,23.722147,90.503411,coordinates,https://www.openstreetmap.org/node/5217519609
+22884,shop,M/S. Shahadat & Sons,,,,,"Tarab Bazar, Primary School Road, Rupganj, Narayanganj, Dhaka 1360",Rupganj,রূপগঞ্জ,,,23.722111,90.503539,coordinates,https://www.openstreetmap.org/node/5217517501
+22885,shop,Ma Telecom,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.586914,90.519280,coordinates,https://www.openstreetmap.org/node/6163414483
+22886,shop,Maa Hair Dresser,,,,,"Tarabo Pourobazar, Rupgonj, Narayangonj, Dhaka",Rupganj,রূপগঞ্জ,,,23.721826,90.503334,coordinates,https://www.openstreetmap.org/node/5217521200
+22887,shop,Mahamudul Computer @ Syber Shop .Borpa Kacha Bazar,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.746549,90.541134,coordinates,https://www.openstreetmap.org/node/5217380984
+22888,shop,Mahim Tyre soles,,,,,,,,,,23.693748,90.482188,coordinates,https://www.openstreetmap.org/way/948957520
+22889,shop,"Mama Bhagina Glass & H/W, Madonpur Shopping Complex Madonpur, Bondor, Narayangonj, Bondor - Modonpur Hwy, Bandar 1400",,,,,,Bandar,বন্দর,Modonpur,মদনপুর,23.690323,90.546028,coordinates,https://www.openstreetmap.org/node/5116867221
+22890,shop,"Mark Tower Shopping Centre, Narayanganj",,,,,"বঙ্গবন্ধু সড়ক, Narayanganj",,,,,23.623166,90.499912,coordinates,https://www.openstreetmap.org/node/13047914099
+22891,shop,Mayer Doya Store,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.639217,90.473215,coordinates,https://www.openstreetmap.org/way/536533758
+22892,shop,MEHEDI TELECOM,,,,,"1461, Kanchan Bazar Road, RUPGANJ",Rupganj,রূপগঞ্জ,,,23.830617,90.555081,coordinates,https://www.openstreetmap.org/node/7404358057
+22893,shop,Messrs Mahfuz Traders মেসার্স মাহফুজ ট্রেডার্স,Messrs Mahfuz Traders মেসার্স মাহফুজ ট্রেডার্স,,,,Singra,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.677316,90.483072,coordinates,https://www.openstreetmap.org/way/509551787
+22894,shop,Mithu Motors মিঠু মটরস,Mithu Motors মিঠু মটরস,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.625861,90.498164,coordinates,https://www.openstreetmap.org/node/5187625466
+22895,shop,Mitu Jeweler মিতু গহণা,Mitu Jeweler মিতু গহণা,,,,,,,,,23.610684,90.504421,coordinates,https://www.openstreetmap.org/node/5195395040
+22896,shop,Mobile Market Anis telecom,,,,,Narayanganj,,,,,23.615911,90.504789,coordinates,https://www.openstreetmap.org/way/536277526
+22897,shop,Mograpara Kacha Bazar.,,,,,"Sonargaon Rd, Sonargaon",Sonargaon,সোনারগাঁ,,,23.635408,90.595880,coordinates,https://www.openstreetmap.org/way/526347038
+22898,shop,Mokter jewellers,,,,,,,,,,23.610590,90.504627,coordinates,https://www.openstreetmap.org/node/5195394814
+22899,shop,Monir Kakar Hotel,,,,,Nayamti Jame Masque Road,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.667003,90.463265,coordinates,https://www.openstreetmap.org/node/10296719167
+22900,shop,Monir Telecom,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785053,90.565258,coordinates,https://www.openstreetmap.org/node/5213585116
+22901,shop,Mosjid Market মসজিদ মার্কেট,Mosjid Market মসজিদ মার্কেট,,,,,,,,,23.614683,90.504165,coordinates,https://www.openstreetmap.org/node/5195409379
+22902,shop,Moyuri Supermarket,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.644067,90.493310,coordinates,https://www.openstreetmap.org/way/511394619
+22903,shop,Mozasin Super Market,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.654878,90.464925,coordinates,https://www.openstreetmap.org/way/511210051
+22904,shop,"MP Tower, Panchrukhi, Arayhazar, Narayangonj",,,,,Dhaka-Sylhet Hwy,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.819249,90.600295,coordinates,https://www.openstreetmap.org/way/537666097
+22905,shop,MPM Trading,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785688,90.566874,coordinates,https://www.openstreetmap.org/node/5213552066
+22906,shop,MRF Tyres,,,,,,,,,,23.693343,90.483625,coordinates,https://www.openstreetmap.org/way/512468320
+22907,shop,Mridha Telecom,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.588331,90.518215,coordinates,https://www.openstreetmap.org/node/6163439310
+22908,shop,MS R.K TRADERS,,,,,Dhaka-Sylhet Hwy,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.819263,90.599002,coordinates,https://www.openstreetmap.org/way/537668701
+22909,shop,Munshiganj iT মুন্সিগঞ্জ আইটি,Munshiganj iT মুন্সিগঞ্জ আইটি,,,,,,,,,23.623235,90.500430,coordinates,https://www.openstreetmap.org/node/5187730434
+22910,shop,Munshigonj Electronic,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785546,90.568029,coordinates,https://www.openstreetmap.org/way/538149878
+22911,shop,N. Islam Railway Market এন ইসলাম রেলওয়ে বাজার,N. Islam Railway Market এন ইসলাম রেলওয়ে বাজার,,,,Narayanganj,,,,,23.618454,90.504557,coordinates,https://www.openstreetmap.org/way/536279184
+22912,shop,N.R. Group,,,,,Narayanganj,,,,,23.616850,90.501967,coordinates,https://www.openstreetmap.org/way/536245926
+22913,shop,Nabila Computer & Electronics,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785661,90.566999,coordinates,https://www.openstreetmap.org/node/5213553327
+22914,shop,Nasim Latif Enterprise নাসিম লতিফ এন্টারপ্রাইজ,Nasim Latif Enterprise নাসিম লতিফ এন্টারপ্রাইজ,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.632113,90.476051,coordinates,https://www.openstreetmap.org/way/510085344
+22915,shop,Nayan Super Market নয়ন সুপার মার্কেট,Nayan Super Market নয়ন সুপার মার্কেট,,,,Narayanganj,,,,,23.617468,90.501613,coordinates,https://www.openstreetmap.org/way/535548792
+22916,shop,Nepal travel from Bangladesh,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.782952,90.564306,coordinates,https://www.openstreetmap.org/way/538676040
+22917,shop,New Pran Ballav Sweets,,,,,,,,,,23.688760,90.514232,coordinates,https://www.openstreetmap.org/node/5199254110
+22918,shop,Nirob Rice agency নিরব রাইস এজেন্সি,Nirob Rice agency নিরব রাইস এজেন্সি,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.639471,90.473579,coordinates,https://www.openstreetmap.org/way/536534382
+22919,shop,Nitcom System,,,,,,,,,,23.689832,90.513919,coordinates,https://www.openstreetmap.org/node/5199229764
+22920,shop,Nitol Motors,,,,,,Bandar,বন্দর,Dhamgar,ধামগর,23.668250,90.561593,coordinates,https://www.openstreetmap.org/node/5116465337
+22921,shop,OISHI ELECTRO FAIR (ঐশী ইলেকট্রো ফেয়ার),OISHI ELECTRO FAIR (ঐশী ইলেকট্রো ফেয়ার),,,,Dhaka-Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.718693,90.515752,coordinates,https://www.openstreetmap.org/node/5217398520
+22922,shop,omex courier service narayanganj,,,,,,,,,,23.611949,90.502366,coordinates,https://www.openstreetmap.org/node/5195332434
+22923,shop,One To Ninety Nine & Sanjid Electronic,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.586822,90.526288,coordinates,https://www.openstreetmap.org/node/6163655170
+22924,shop,Ornob Store,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.746314,90.541194,coordinates,https://www.openstreetmap.org/node/5217383444
+22925,shop,Orpar Sweater Ltd,,,,,,,,,,23.610560,90.504452,coordinates,https://www.openstreetmap.org/node/5195394808
+22926,shop,OTOBI Furniture অটবি ফার্নিচার,OTOBI Furniture অটবি ফার্নিচার,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.626155,90.497976,coordinates,https://www.openstreetmap.org/node/5187623415
+22927,shop,OTOBI অটবি,OTOBI অটবি,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.632651,90.495490,coordinates,https://www.openstreetmap.org/way/509741393
+22928,shop,Palash Collection,,,,,,,,,,23.673375,90.519805,coordinates,https://www.openstreetmap.org/node/5199361551
+22929,shop,Paradise Cables Ltd.(Bhulta Showroom),,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784386,90.565231,coordinates,https://www.openstreetmap.org/node/5213573019
+22930,shop,Parbin Battery Store,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.626208,90.497923,coordinates,https://www.openstreetmap.org/node/5187624392
+22931,shop,PC CUST COMPUTER পিসি কাস্ট কম্পিউটার,PC CUST COMPUTER পিসি কাস্ট কম্পিউটার,,,,Narayanganj,,,,,23.624172,90.500294,coordinates,https://www.openstreetmap.org/way/537051404
+22932,shop,Photo-Copy Shop,,,,,Narayanganj,,,,,23.623822,90.497384,coordinates,https://www.openstreetmap.org/way/955559119
+22933,shop,Polygon Motors,,,,,,,,,,23.692047,90.481332,coordinates,https://www.openstreetmap.org/way/497332150
+22934,shop,Purbachal Shitalakshaya Electronics (Walton Distribution),পূর্বাচল শীতলক্ষয় ইলেকট্রনিক্স (ওয়াল্টন ডিস্ট্রিবিউশন),,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.831235,90.542227,coordinates,https://www.openstreetmap.org/way/1229251115
+22935,shop,Purbacol Nursery,,,,,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.839173,90.483954,coordinates,https://www.openstreetmap.org/node/9981462449
+22936,shop,R-Tel,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785346,90.567298,coordinates,https://www.openstreetmap.org/node/5213550989
+22937,shop,Rabet Al Hasan Shopping Center,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.783352,90.564508,coordinates,https://www.openstreetmap.org/way/538671308
+22938,shop,Rafi Computer,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785539,90.566839,coordinates,https://www.openstreetmap.org/node/5213552067
+22939,shop,Rahman Tower রহমান টাওয়ার,Rahman Tower রহমান টাওয়ার,,,,,,,,,23.694425,90.513350,coordinates,https://www.openstreetmap.org/way/476268676
+22940,shop,Raiyhan General Store,,,,,,,,,,23.693570,90.514319,coordinates,https://www.openstreetmap.org/way/536622515
+22941,shop,Rajon Mobile Shop রাজন মোবাইল দোকান,Rajon Mobile Shop রাজন মোবাইল দোকান,,,,,Sonargaon,সোনারগাঁ,,,23.636571,90.595420,coordinates,https://www.openstreetmap.org/node/5118659877
+22942,shop,Reaz Super Market রিয়াজ সুপার মার্কেট,Reaz Super Market রিয়াজ সুপার মার্কেট,,,,,,,,,23.619710,90.501235,coordinates,https://www.openstreetmap.org/node/5190278846
+22943,shop,Resule Embroidery & Printing,,,,,,,,,,23.646019,90.514120,coordinates,https://www.openstreetmap.org/way/536858396
+22944,shop,River View Complex,,,,,Narayanganj,,,,,23.615709,90.504609,coordinates,https://www.openstreetmap.org/way/536276061
+22945,shop,Robin Cosmetics & Varieties Store,,,,,"Tarabo Pourobazar, Rupgonj, Narayangonj, Dhaka",Rupganj,রূপগঞ্জ,,,23.722130,90.503357,coordinates,https://www.openstreetmap.org/way/539163154
+22946,shop,Rohim Store,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.776241,90.560494,coordinates,https://www.openstreetmap.org/node/5213709974
+22947,shop,Rupali Photostat রূপালী ফটোস্ট্যাস্ট,Rupali Photostat রূপালী ফটোস্ট্যাস্ট,,,,Narayanganj,,,,,23.619409,90.502434,coordinates,https://www.openstreetmap.org/way/509416177
+22948,shop,Russell Store,,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.587993,90.518541,coordinates,https://www.openstreetmap.org/node/6163439315
+22949,shop,S R Electric & Suppliers এস আর ইলেকট্রিক & সরবরাহকারী,S R Electric & Suppliers এস আর ইলেকট্রিক & সরবরাহকারী,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.639399,90.473523,coordinates,https://www.openstreetmap.org/way/511421205
+22950,shop,S-Six Fashions (Pvt.) Limited,,,,,Narayanganj,,,,,23.615601,90.504657,coordinates,https://www.openstreetmap.org/way/536275847
+22951,shop,S.amin Trading,,,,,,,,,,23.692231,90.481295,coordinates,https://www.openstreetmap.org/way/534736719
+22952,shop,S.K Plaza(এস.কে প্লাজা),S.K Plaza(এস.কে প্লাজা),,,,,,,,,23.673541,90.519481,coordinates,https://www.openstreetmap.org/way/536808950
+22953,shop,Samad-Banu Complex সামাদ-বানু কমপ্লেক্স,Samad-Banu Complex সামাদ-বানু কমপ্লেক্স,,,,,,,,,23.692182,90.481221,coordinates,https://www.openstreetmap.org/node/5185247499
+22954,shop,SAMSUDDINSUPERMARKET,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.626633,90.476534,coordinates,https://www.openstreetmap.org/node/5195849362
+22955,shop,Samsung,,,,,,,,,,23.623887,90.499018,coordinates,https://www.openstreetmap.org/node/5187661432
+22956,shop,Samsung cafe স্যামসাং কাফে,Samsung cafe স্যামসাং কাফে,,,,Narayanganj,,,,,23.620348,90.501171,coordinates,https://www.openstreetmap.org/way/509416705
+22957,shop,Shaheen Telecom শাহিন টেলিকম,Shaheen Telecom শাহিন টেলিকম,,,,,,,,,23.616010,90.504071,coordinates,https://www.openstreetmap.org/node/5195308460
+22958,shop,Shakil Telecom,,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.847499,90.630104,coordinates,https://www.openstreetmap.org/way/537589737
+22959,shop,Shapla Battery House শাপলা ব্যাটারি হাউস,Shapla Battery House শাপলা ব্যাটারি হাউস,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.635606,90.475298,coordinates,https://www.openstreetmap.org/way/536335849
+22960,shop,Shomobay Market সমবায় বাজার,Shomobay Market সমবায় বাজার,,,,,,,,,23.623307,90.500453,coordinates,https://www.openstreetmap.org/node/5187732913
+22961,shop,Shopping Mall,,,,,"Sonargaon Rd, Sonargaon",Sonargaon,সোনারগাঁ,,,23.636353,90.595593,coordinates,https://www.openstreetmap.org/way/526346388
+22962,shop,"Shopping Mall - সমবায় মার্কেট, চাষাড়া, নারায়ণগঞ্জ","Shopping Mall - সমবায় মার্কেট, চাষাড়া, নারায়ণগঞ্জ",,,,Narayanganj,,,,,23.623429,90.500465,coordinates,https://www.openstreetmap.org/way/535107156
+22963,shop,Shopping Mall - সায়েম প্লাজা -নারায়ণগঞ্জ,Shopping Mall - সায়েম প্লাজা -নারায়ণগঞ্জ,,,,Narayanganj,,,,,23.622400,90.500972,coordinates,https://www.openstreetmap.org/way/535119507
+22964,shop,Shopping Mall.শাহাবুদ্দিন শপিং সেন্টার,Shopping Mall.শাহাবুদ্দিন শপিং সেন্টার,,,,,Sonargaon,সোনারগাঁ,,,23.635202,90.595297,coordinates,https://www.openstreetmap.org/way/526346865
+22965,shop,Shugondha Bakery - Factory,,,,,,,,,,23.620352,90.499460,coordinates,https://www.openstreetmap.org/way/952559484
+22966,shop,Shugondha Bakery - very Popular,,,,,,,,,,23.620597,90.499555,coordinates,https://www.openstreetmap.org/node/13969363229
+22967,shop,Shugondha Bakery - very Popular,,,,,Narayanganj,,,,,23.620563,90.499524,coordinates,https://www.openstreetmap.org/way/509548106
+22968,shop,Singer Plus,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785072,90.565039,coordinates,https://www.openstreetmap.org/node/5213639116
+22969,shop,Singer Plus Borpa Branch,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.746393,90.539409,coordinates,https://www.openstreetmap.org/way/538909226
+22970,shop,SINGER Plus সিঙ্গার প্লাস,SINGER Plus সিঙ্গার প্লাস,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.636078,90.494952,coordinates,https://www.openstreetmap.org/node/5185663865
+22971,shop,Singer Plus সিঙ্গার প্লাস,Singer Plus সিঙ্গার প্লাস,,,,,,,,,23.606395,90.502900,coordinates,https://www.openstreetmap.org/node/5195386974
+22972,shop,Singer Plus সিঙ্গার প্লাস,Singer Plus সিঙ্গার প্লাস,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Enayetnagor,এনায়েত নগর,23.631964,90.476000,coordinates,https://www.openstreetmap.org/node/5195811649
+22973,shop,"Singer Plus, Godnail সিঙ্গার প্লাস","Singer Plus, Godnail সিঙ্গার প্লাস",,,,,,,,,23.657893,90.512132,coordinates,https://www.openstreetmap.org/way/536848161
+22974,shop,Sonali jamdani kothir,,,,,Sonargaon Museum,Sonargaon,সোনারগাঁ,,,23.649259,90.601179,coordinates,https://www.openstreetmap.org/node/5425389621
+22975,shop,Sonali Market সোনালী বাজার,Sonali Market সোনালী বাজার,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Kutubpur,কুতুবপুর,23.685609,90.482103,coordinates,https://www.openstreetmap.org/way/497322185
+22976,shop,Square Toiletries,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,,,23.740609,90.525771,coordinates,https://www.openstreetmap.org/node/5215608648
+22977,shop,Sufia Furniture Enterprise,,,,,,,,,,23.694474,90.512287,coordinates,https://www.openstreetmap.org/way/536585803
+22978,shop,"sughondha Bakery, Narayanganj",,,,,"ঢাকা-নারায়ণগঞ্জ সড়ক, Narayanganj",,,,,23.624112,90.500201,coordinates,https://www.openstreetmap.org/node/13023203264
+22979,shop,"Sugondha Bakery, Narayanganj",,,,,"বঙ্গবন্ধু সড়ক, Narayanganj",,,,,23.615564,90.501910,coordinates,https://www.openstreetmap.org/node/13020129909
+22980,shop,Sumon Telecom,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784333,90.565758,coordinates,https://www.openstreetmap.org/node/5213563593
+22981,shop,Surprise Super Shop,,,,,,,,,,23.648242,90.513596,coordinates,https://www.openstreetmap.org/node/5199745610
+22982,shop,Sweet Nation,,,,,Narayanganj,,,,,23.624291,90.496994,coordinates,https://www.openstreetmap.org/node/13954232660
+22983,shop,Symphony Mobile Phone সিম্ফনি মোবাইল ফোন,Symphony Mobile Phone সিম্ফনি মোবাইল ফোন,,,,,,,,,23.623152,90.500531,coordinates,https://www.openstreetmap.org/node/5187740407
+22984,shop,"TATBAZAR, BHULTA DR. TELECOM CENTER",,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784427,90.565821,coordinates,https://www.openstreetmap.org/node/5213559378
+22985,shop,Tayoba Telecom,,,,,"Tarabo Pourobazar, Rupgonj, Narayangonj, Dhaka",Rupganj,রূপগঞ্জ,,,23.721822,90.503132,coordinates,https://www.openstreetmap.org/node/5217521887
+22986,shop,Taz Information Technology,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.643807,90.493495,coordinates,https://www.openstreetmap.org/way/511393985
+22987,shop,The Decco World ডেকো বিশ্ব,The Decco World ডেকো বিশ্ব,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.627516,90.497062,coordinates,https://www.openstreetmap.org/way/535081326
+22988,shop,Three Rings Cement Dealer Outlet তিন রিং সিমেন্ট ডিলার আউটলেট,Three Rings Cement Dealer Outlet তিন রিং সিমেন্ট ডিলার আউটলেট,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.628361,90.496350,coordinates,https://www.openstreetmap.org/node/5187596199
+22989,shop,Time Zone সময় অঞ্চল,Time Zone সময় অঞ্চল,,,,,,,,,23.618337,90.501484,coordinates,https://www.openstreetmap.org/node/5195261405
+22990,shop,Tm Top Ten Tailor and Fabrics,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785587,90.567104,coordinates,https://www.openstreetmap.org/node/5213550558
+22991,shop,Tokyo Plaza,,,,,Narayanganj,,,,,23.612422,90.502436,coordinates,https://www.openstreetmap.org/way/536254062
+22992,shop,Toyota friends motors টয়োটা বন্ধুদের মোটর,Toyota friends motors টয়োটা বন্ধুদের মোটর,,,,,Sonargaon,সোনারগাঁ,,,23.649003,90.585522,coordinates,https://www.openstreetmap.org/node/5117079207
+22993,shop,Union Bank,ইউনিয়ন ব্য্ংক লিমিটেড; Marcel Electronics মার্সেল ইলেক্ট্রনিক্স,,,,,,,,,23.617642,90.501168,coordinates,https://www.openstreetmap.org/node/5190527104
+22994,shop,"Uttara Motors Ltd, Bajaj Plus উত্তরা মটরস লিমিটেড, বাজাজ প্লাস","Uttara Motors Ltd, Bajaj Plus উত্তরা মটরস লিমিটেড, বাজাজ প্লাস",,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.633303,90.495259,coordinates,https://www.openstreetmap.org/way/509741381
+22995,shop,Vai Vai Computer,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784609,90.565678,coordinates,https://www.openstreetmap.org/node/5213559552
+22996,shop,Vai Vai Parts Store,,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.625771,90.498222,coordinates,https://www.openstreetmap.org/node/5187629923
+22997,shop,Walton Electronics ওয়ালটন ইলেক্ট্রনিক্স,Walton Electronics ওয়ালটন ইলেক্ট্রনিক্স,,,,,,,,,23.663530,90.486635,coordinates,https://www.openstreetmap.org/node/5185372953
+22998,shop,Walton Exclusive Showroom,,,,,Dhaka - Sylhet Hwy,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.707088,90.521264,coordinates,https://www.openstreetmap.org/node/5217465213
+22999,shop,Walton Plaza,,,,,,,,,,23.689486,90.513983,coordinates,https://www.openstreetmap.org/node/5199230669
+23000,shop,Walton Plaza,,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785071,90.565152,coordinates,https://www.openstreetmap.org/node/5213639322
+23001,shop,Walton Smart Point ওয়ালটন স্মার্ট পয়েন্ট,Walton Smart Point ওয়ালটন স্মার্ট পয়েন্ট,,,,Narayanganj,,,,,23.621266,90.501031,coordinates,https://www.openstreetmap.org/way/535124985
+23002,shop,Yousuf Variety Store,,,,,,,,,,23.693946,90.513801,coordinates,https://www.openstreetmap.org/way/536621216
+23003,shop,zakir super market জাকির সুপার মার্কেট,zakir super market জাকির সুপার মার্কেট,,,,,,,,,23.621269,90.501020,coordinates,https://www.openstreetmap.org/node/5187824061
+23004,shop,আঃ জাব্বার ফকির মার্কেট,আঃ জাব্বার ফকির মার্কেট,,,,Dhaka - Sylhet Hwy,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.831640,90.611350,coordinates,https://www.openstreetmap.org/node/5205564889
+23005,shop,এম পি এম ট্রেডিং,এম পি এম ট্রেডিং,,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785352,90.567435,coordinates,https://www.openstreetmap.org/node/5213544799
+23006,shop,বিসমিল্লাহ্ ট্রেডার্স,,,,,"Shahid Khokhon Biswas Baburail Road, Bangla Bazar, West, ফতুল্লা",Narayanganj Sadar,নারায়নগঞ্জ সদর,Kashipur,কাশীপুর,23.609912,90.487671,coordinates,https://www.openstreetmap.org/node/9580604417
+23007,shop,মনের মত টেইলাস',মনের মত টেইলাস',,,,Dhaka - Sylhet Hwy,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.788871,90.574406,coordinates,https://www.openstreetmap.org/way/538144423
+23008,shop,সেঞ্চুরী টিউব ইন্ডাস্ট্রিজ লিমিটেড,সেঞ্চুরী টিউব ইন্ডাস্ট্রিজ লিমিটেড,,,,,,,,,23.656227,90.487846,coordinates,https://www.openstreetmap.org/way/534766088
+23009,shop,"সৈয়দপুর, ফকিরবাড়ি","সৈয়দপুর, ফকিরবাড়ি",,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Gognagar,গোগনগর,23.589602,90.500285,coordinates,https://www.openstreetmap.org/node/5195688667
+23010,theatre,Open Theater,,,,,,Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.807828,90.498520,coordinates,https://www.openstreetmap.org/way/1080339584
+23011,townhall,Nagar Bhaban,,,info@ncc.gov.bd,https://ncc.gov.bd/,"10, Bangabandhu Sarak, Narayanganj",,,,,23.607946,90.503273,coordinates,https://www.openstreetmap.org/way/689287638
+23012,workshop,Him khan homes,,,,,,Sonargaon,সোনারগাঁ,,,23.646971,90.608419,coordinates,https://www.openstreetmap.org/node/13705005301
+23013,workshop,Momo Jamadni House,,,,,"South Rupshi, Tarabo",Rupganj,রূপগঞ্জ,,,23.734855,90.512010,coordinates,https://www.openstreetmap.org/relation/11292736

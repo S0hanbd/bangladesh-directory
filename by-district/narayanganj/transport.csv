@@ -1,0 +1,44 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+863,bus_terminal,Adhuria Bus Stand,,,,,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.801590,90.584421,coordinates,https://www.openstreetmap.org/node/5206028263
+864,bus_terminal,Bhulta Bus Stand,,,,,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.784585,90.565284,coordinates,https://www.openstreetmap.org/node/5213639643
+865,bus_terminal,Bishwaroad Bus Stand,,,,,Rupganj,রূপগঞ্জ,,,23.724843,90.513452,coordinates,https://www.openstreetmap.org/node/5215740094
+866,bus_terminal,Borabo Bus Stand,,,,,Rupganj,রূপগঞ্জ,,,23.728668,90.516542,coordinates,https://www.openstreetmap.org/node/5215728462
+867,bus_terminal,BRTC Passenger Platform,,,,,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.801462,90.584418,coordinates,https://www.openstreetmap.org/node/5206075224
+868,bus_terminal,Chittagong Road Bus station,চিটাগং রোড বাস স্টেশন,,,,,,,,23.697745,90.509252,coordinates,https://www.openstreetmap.org/node/10308611782
+869,bus_terminal,Fatullah Bus Stand ফতুল্লা বাসস্ট্যান্ড,Fatullah Bus Stand ফতুল্লা বাসস্ট্যান্ড,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.640789,90.473033,coordinates,https://www.openstreetmap.org/way/511203600
+870,bus_terminal,Golakandail Bus Stand,,,,,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.785358,90.568579,coordinates,https://www.openstreetmap.org/node/5209602292
+871,bus_terminal,Kanchpur (North-Bound),কাঁচপুর (উত্তর),,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.706211,90.521160,coordinates,https://www.openstreetmap.org/node/5217468321
+872,bus_terminal,Mograpara Bus Station,,,,,Sonargaon,সোনারগাঁ,,,23.636194,90.594777,coordinates,https://www.openstreetmap.org/node/6512038823
+873,bus_terminal,Narayanganj Bus Stand,,,,,,,,,23.616907,90.505383,coordinates,https://www.openstreetmap.org/node/5195481519
+874,bus_terminal,Purinda Bus Station,,,,,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.846863,90.629251,coordinates,https://www.openstreetmap.org/node/5205520669
+875,bus_terminal,Saoghat Bus Stand,,,,,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.785544,90.570517,coordinates,https://www.openstreetmap.org/node/5209598169
+876,ferry_ghat,Aman Group Ferry Ghat,,,,,Sonargaon,সোনারগাঁ,Baidyerbazar,বৈদ্যেরবাজার,23.663820,90.633841,coordinates,https://www.openstreetmap.org/node/6189104206
+878,ferry_ghat,Bishnandi Ferry Ghat,,,,,Araihazar,আড়াইহাজার,Bishnandi,বিশনন্দী,23.768312,90.725112,coordinates,https://www.openstreetmap.org/node/4631403754
+879,ferry_ghat,Fatullah Gudara Ghat,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.640388,90.472796,coordinates,https://www.openstreetmap.org/node/5197334341
+880,ferry_ghat,Katputti Ferry Terminal,,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Alirtek,আলিরটেক,23.574278,90.494175,coordinates,https://www.openstreetmap.org/node/1749592509
+881,ferry_ghat,Meghna Ferry Ghat মেঘনা ফেরি ঘাট,Meghna Ferry Ghat মেঘনা ফেরি ঘাট,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.610076,90.615166,coordinates,https://www.openstreetmap.org/way/526353397
+882,ferry_ghat,Narayanganj Launch Terminal,নারায়ণগঞ্জ লঞ্চ টার্মিনাল,,,"Port Road, Narayanganj",,,,,23.616531,90.505609,coordinates,https://www.openstreetmap.org/way/264622353
+883,ferry_ghat,Nawra Boat Ghat,,,,,Rupganj,রূপগঞ্জ,Kayetpara,কায়েতপাড়া,23.801261,90.482911,coordinates,https://www.openstreetmap.org/node/8014927953
+884,ferry_ghat,নারায়ণগঞ্জ ১নং খেয়া ঘাট / নৌ ঘাট,নারায়ণগঞ্জ ১নং খেয়া ঘাট / নৌ ঘাট,,,,,,,,23.615300,90.505628,coordinates,https://www.openstreetmap.org/node/2702816596
+885,other,B Brothers Garments Bus Stop,,,,,Rupganj,রূপগঞ্জ,,,23.743435,90.532866,coordinates,https://www.openstreetmap.org/node/5215567978
+886,other,Bansherpool Bus Stop,,,,,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.855069,90.653418,coordinates,https://www.openstreetmap.org/node/5199385358
+887,other,Banti Bazzar Bus Stop,,,,,Araihazar,আড়াইহাজার,Duptara,দুপ্তারা,23.815290,90.595777,coordinates,https://www.openstreetmap.org/node/5206032203
+888,other,Bishwaroad South Bound Bus Stop,,,,,Rupganj,রূপগঞ্জ,,,23.725530,90.513735,coordinates,https://www.openstreetmap.org/node/5215734981
+889,other,Borpa Bus Stop,,,,,Rupganj,রূপগঞ্জ,,,23.747158,90.541422,coordinates,https://www.openstreetmap.org/node/5217380960
+890,other,BRTC Narayanganj Bus Depot,বিআরটিসি নারায়ণগঞ্জ বাস ডিপো,02-7646915,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+891,other,Fatulla Post Office Bus Stop ফতুল্লার পোস্ট অফিস বাস স্টপ,Fatulla Post Office Bus Stop ফতুল্লার পোস্ট অফিস বাস স্টপ,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.642859,90.472733,coordinates,https://www.openstreetmap.org/node/5197343930
+892,other,Kanchpur Bus Stop,কাঁচপুর বাস স্টপ,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.705841,90.521740,coordinates,https://www.openstreetmap.org/node/5116389415
+893,other,Lovely Bus Stop,,,,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.708281,90.519463,coordinates,https://www.openstreetmap.org/node/5215995314
+894,other,Mahona Bus Stop,,,,,Rupganj,রূপগঞ্জ,Golakandail,গোলাকান্দাইল,23.801078,90.584481,coordinates,https://www.openstreetmap.org/node/5206160285
+895,other,Meghna Ghat Bus Stop মেঘনা ঘাট বাস স্টপ,Meghna Ghat Bus Stop মেঘনা ঘাট বাস স্টপ,,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.618455,90.609676,coordinates,https://www.openstreetmap.org/way/526351654
+896,other,Modonganj Bus Stop,,,,,Bandar,বন্দর,Kolagathia,কলাগাছিয়া,23.596717,90.516432,coordinates,https://www.openstreetmap.org/node/6177715125
+897,other,Nobiganj Bus Stop,,,,,Bandar,বন্দর,Musapur,মুছাপুর,23.633086,90.525802,coordinates,https://www.openstreetmap.org/node/6177893422
+898,other,Pachrukhi Bus Stop,,,,,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.818877,90.599569,coordinates,https://www.openstreetmap.org/node/5206026248
+899,other,Rupshi North Bound Bus Stop,,,,,Rupganj,রূপগঞ্জ,,,23.740015,90.525055,coordinates,https://www.openstreetmap.org/node/5215626276
+900,other,Rupshi South Bound Bus Stop,,,,,Rupganj,রূপগঞ্জ,,,23.740298,90.525439,coordinates,https://www.openstreetmap.org/node/5215615035
+901,other,Sign Board Bus Stop,,,,ঢাকা-চট্টগ্রাম মহাসড়ক,,,,,23.693583,90.480441,coordinates,https://www.openstreetmap.org/node/6119642723
+902,other,Sonpara Bus Stop,,,,,Araihazar,আড়াইহাজার,Satgram,সাতগ্রাম,23.831486,90.611451,coordinates,https://www.openstreetmap.org/node/5205564733
+903,railway_station,Chasara,চাষাড়া,,,,,,,,23.624469,90.498301,coordinates,https://www.openstreetmap.org/node/819613071
+904,railway_station,Narayanganj Railway station,নারায়ণগঞ্জ,,,,,,,,23.617983,90.505575,coordinates,https://www.openstreetmap.org/node/4104184789
+905,railway_station,ফতুল্লা,ফতুল্লা,,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.650769,90.473872,coordinates,https://www.openstreetmap.org/node/7551955995
+906,river_port,Narayanganj River Port,নারায়ণগঞ্জ নদী বন্দর,,,,Bandar,বন্দর,,,,,text,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

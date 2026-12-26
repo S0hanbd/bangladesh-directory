@@ -1,0 +1,6 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+585,bus_terminal,Jhalokathi Inter-District Bus Terminal,ঝালকাঠী আন্তঃজেলা বাস টার্মিনাল,"Jhalokati, 8400",Jhalokathi Sadar,ঝালকাঠি সদর,Basanda,বাসন্ডা,22.642445,90.211123,coordinates,https://www.openstreetmap.org/way/514201598
+586,bus_terminal,Shaturia Howladar Bari Bus Station.,,,Rajapur,রাজাপুর,Saturia,সাতুরিয়া,22.580616,90.070812,coordinates,https://www.openstreetmap.org/way/440315091
+587,ferry_ghat,Atul Majhi Kheyaghat,,,Jhalokathi Sadar,ঝালকাঠি সদর,,,22.643686,90.192275,coordinates,https://www.openstreetmap.org/node/5024148755
+588,ferry_ghat,দপদপিয়া খেয়া ঘাট উত্তর,দপদপিয়া খেয়া ঘাট উত্তর,"Dhaka - Barisal Hwy, Barisal",Nalchhity,নলছিটি,Dapdapia,দপদপিয়া,22.647031,90.342737,coordinates,https://www.openstreetmap.org/node/5721645752
+589,ferry_ghat,দপদপিয়া খেয়া ঘাট দক্ষিন,দপদপিয়া খেয়া ঘাট দক্ষিন,,Nalchhity,নলছিটি,Dapdapia,দপদপিয়া,22.644614,90.343281,coordinates,https://www.openstreetmap.org/node/6024564177

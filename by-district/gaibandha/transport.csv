@@ -1,0 +1,17 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1250,railway_station,Bamandanga,বামনডাঙ্গা,,,Sundarganj,সুন্দরগঞ্জ,Bamondanga,বামনডাঙ্গা,25.533746,89.445664,coordinates,https://www.openstreetmap.org/node/2571223722
+1251,railway_station,Bonarpara,বোনারপাড়া,64018,,Saghata,সাঘাটা,Bonarpara,বোনারপাড়া,25.164394,89.523337,coordinates,
+1252,railway_station,Gaibandha,গাইবান্ধা,61338,,Gaibandha Sadar,গাইবান্ধা সদর,,,25.332309,89.542466,coordinates,
+1253,railway_station,Kamarpara Rail Station,কামারপাড়া,,,Sadullapur,সাদুল্লাপুর,Kamarpara,কামারপাড়া,25.440252,89.495840,coordinates,https://www.openstreetmap.org/node/3370268742
+1254,railway_station,Kuptala Railway Station,কুপতলা রেলওয়ে স্টেশন,,"Kuptala, Gaibandha, Rangpur, 5700",Gaibandha Sadar,গাইবান্ধা সদর,Kuptola,কুপতলা,25.394533,89.519970,coordinates,https://www.openstreetmap.org/way/584732261
+1255,railway_station,Naldanga Rail Station,নলডাঙ্গা,,,Sadullapur,সাদুল্লাপুর,Noldanga,নলডাঙ্গা,25.481705,89.473959,coordinates,https://www.openstreetmap.org/node/3370070833
+1256,railway_station,আনন্দ বাজার,আনন্দ বাজার,,,Gaibandha Sadar,গাইবান্ধা সদর,Boali,বোয়ালী,25.293435,89.556828,coordinates,https://www.openstreetmap.org/node/7521827331
+1257,railway_station,কাঞ্চিপাড়া,কাঞ্চিপাড়া,,,Fulchhari,ফুলছড়ি,Udakhali,উদাখালী,25.299230,89.579969,coordinates,https://www.openstreetmap.org/node/7521827330
+1258,railway_station,ত্রিমোহনী জংশন,ত্রিমোহনী জংশন,,,Gaibandha Sadar,গাইবান্ধা সদর,Boali,বোয়ালী,25.281975,89.543206,coordinates,https://www.openstreetmap.org/node/7521827329
+1259,railway_station,ফুলছড়ি,ফুলছড়ি,,,Fulchhari,ফুলছড়ি,Gazaria,গজারিয়া,25.190147,89.593810,coordinates,https://www.openstreetmap.org/node/7521827327
+1260,railway_station,বাদিয়াখালী রোড,বাদিয়াখালী রোড,,,Gaibandha Sadar,গাইবান্ধা সদর,Badiakhali,বাদিয়াখালী,25.236294,89.542822,coordinates,https://www.openstreetmap.org/node/7521827328
+1261,railway_station,বালাসী ঘাট,বালাসী ঘাট,,,Fulchhari,ফুলছড়ি,Kanchipara,কঞ্চিপাড়া,25.310049,89.614570,coordinates,https://www.openstreetmap.org/node/7521827332
+1262,railway_station,ভরতখালী,ভরতখালী,,,Saghata,সাঘাটা,Varotkhali,ভরতখালী,25.189485,89.580663,coordinates,https://www.openstreetmap.org/node/7521827326
+1263,railway_station,মহিমাগঞ্জ,মহিমাগঞ্জ,,,Gobindaganj,গোবিন্দগঞ্জ,Mahimaganj,মহিমাগঞ্জ,25.104468,89.493806,coordinates,https://www.openstreetmap.org/node/7521827324
+1264,railway_station,শালমারা,শালমারা,,,Gobindaganj,গোবিন্দগঞ্জ,Shalmara,শালমারা,25.074817,89.493742,coordinates,https://www.openstreetmap.org/node/7521827323
+1265,railway_station,হাসানগঞ্জ,হাসানগঞ্জ,,,Sundarganj,সুন্দরগঞ্জ,Bamondanga,বামনডাঙ্গা,25.571733,89.429977,coordinates,https://www.openstreetmap.org/node/7521827334

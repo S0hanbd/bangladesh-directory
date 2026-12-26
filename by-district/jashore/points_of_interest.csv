@@ -1,0 +1,550 @@
+﻿source_id,category,name,bn_name,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+13673,atm,Brac Bank,ব্র্যাক ব্যাংক,,,,Abhaynagar,অভয়নগর,,,23.032584,89.396730,coordinates,https://www.openstreetmap.org/node/3607046377
+13674,atm,Islami Bank ATM,ইসলামী ব্যাংক এটিএম,,,,Jashore Sadar,যশোর সদর,,,23.158272,89.206238,coordinates,https://www.openstreetmap.org/node/4392204189
+13675,cafe,Barinagar Cafee House বারীনগর কফি হাউজ,Barinagar Cafee House বারীনগর কফি হাউজ,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.252544,89.165128,coordinates,https://www.openstreetmap.org/node/5172678603
+13676,cafe,Cafe Jhotpot,,,,,Jashore Sadar,যশোর সদর,,,23.163073,89.207577,coordinates,https://www.openstreetmap.org/node/5170536834
+13677,cafe,Cafe Monihar,,,,,Jashore Sadar,যশোর সদর,,,23.160819,89.223082,coordinates,https://www.openstreetmap.org/node/5170920133
+13678,cafe,IQBAL TEA STALL ইকবাল চায়ের দোকান,IQBAL TEA STALL ইকবাল চায়ের দোকান,,,,Jashore Sadar,যশোর সদর,Ichhali,ইছালী,23.219780,89.228020,coordinates,https://www.openstreetmap.org/node/5174046079
+13679,cafe,New Cafe Shaan নিউ ক্যাফে শান,New Cafe Shaan নিউ ক্যাফে শান,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.142982,89.237739,coordinates,https://www.openstreetmap.org/node/5188125251
+13680,cafe,Taz Snacks,,,,,Jashore Sadar,যশোর সদর,,,23.166338,89.209482,coordinates,https://www.openstreetmap.org/node/5170556464
+13681,cafe,হুযায়ফা এস্টোর,হুযায়ফা এস্টোর,,,Jessore,Jashore Sadar,যশোর সদর,,,23.147734,89.201156,coordinates,https://www.openstreetmap.org/way/532693101
+13682,cinema,Barnali Cinema Hall,,,,,Abhaynagar,অভয়নগর,,,23.028448,89.401401,coordinates,https://www.openstreetmap.org/way/534842745
+13683,cinema,Monihar,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.161239,89.223136,coordinates,https://www.openstreetmap.org/way/268854344
+13684,cinema,Moniher Cinema Hall,,,,,Jashore Sadar,যশোর সদর,,,23.160297,89.223191,coordinates,https://www.openstreetmap.org/node/11068190195
+13685,cinema,Rupali Cinema Hall,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.058200,89.003561,coordinates,https://www.openstreetmap.org/way/532670625
+13686,cinema,Tasbir Mohol,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164109,89.209796,coordinates,https://www.openstreetmap.org/way/269778451
+13687,community_centre,Haque Community Center হক কমিউনিটি সেন্টারে,Haque Community Center হক কমিউনিটি সেন্টারে,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057448,88.986052,coordinates,https://www.openstreetmap.org/way/532661636
+13688,community_centre,Royal Community Center রয়েল কমিউনিটি সেন্টার,Royal Community Center রয়েল কমিউনিটি সেন্টার,,,Jessore,Jashore Sadar,যশোর সদর,,,23.179972,89.194460,coordinates,https://www.openstreetmap.org/way/533521979
+13689,factory,Carpeting Jute Mills Limited কার্পেটিং জুট মিলস লি,Carpeting Jute Mills Limited কার্পেটিং জুট মিলস লি,,,,Abhaynagar,অভয়নগর,,,23.006166,89.423105,coordinates,https://www.openstreetmap.org/way/534838304
+13690,factory,Jessore Feed যশোর ফিড,Jessore Feed যশোর ফিড,,,,Jashore Sadar,যশোর সদর,Basundia,বসুন্দিয়া,23.126716,89.335332,coordinates,https://www.openstreetmap.org/relation/8158572
+13691,factory,Jessore Jute Industries Limited যশোর পাট ইন্ডাস্ট্রিজ লিমিটেড,Jessore Jute Industries Limited যশোর পাট ইন্ডাস্ট্রিজ লিমিটেড,,,,Abhaynagar,অভয়নগর,,,23.002378,89.427208,coordinates,https://www.openstreetmap.org/node/5185811237
+13692,factory,Raz Textile Mills Ltd.,,,,,Abhaynagar,অভয়নগর,,,23.060295,89.377141,coordinates,https://www.openstreetmap.org/node/5186007107
+13693,factory,"অাফিল জুট মিল, Sharsha","অাফিল জুট মিল, Sharsha",,,,Sharsha,শার্শা,Sharsha,শার্শা,23.052444,88.943703,coordinates,https://www.openstreetmap.org/relation/8229268
+13694,factory,ঢাকা ট্রেডিং সিন্ডিকেট কয়লা সাপ্লাইয়ার,ঢাকা ট্রেডিং সিন্ডিকেট কয়লা সাপ্লাইয়ার,,,,Abhaynagar,অভয়নগর,,,23.035355,89.395524,coordinates,https://www.openstreetmap.org/way/534846308
+13695,fitness_centre,Fitness Life Multi Gym,,,,,Jashore Sadar,যশোর সদর,,,23.164331,89.216381,coordinates,https://www.openstreetmap.org/node/12692607488
+13696,fitness_centre,Jessore Gymnasium,,,,,Jashore Sadar,যশোর সদর,,,23.164687,89.202265,coordinates,https://www.openstreetmap.org/node/2739004280
+13697,fitness_centre,Medha Gym Center,,,,,Jashore Sadar,যশোর সদর,,,23.162989,89.212699,coordinates,https://www.openstreetmap.org/node/12692593578
+13698,fuel_station,Aleya Filing Station আলেয়া ফিলিং স্টেশন,Aleya Filing Station আলেয়া ফিলিং স্টেশন,,,,Abhaynagar,অভয়নগর,,,23.065485,89.373510,coordinates,https://www.openstreetmap.org/way/535119286
+13699,fuel_station,Amin Petroleum আমিন পেট্রোলিয়াম,Amin Petroleum আমিন পেট্রোলিয়াম,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.138544,89.249941,coordinates,https://www.openstreetmap.org/way/535149551
+13700,fuel_station,Biswas Filling Station,,,,"Jessore - Benapole Hwy, Jhikargacha",Jhikargachha,ঝিকরগাছা,,,23.096863,89.089764,coordinates,https://www.openstreetmap.org/way/532677757
+13701,fuel_station,Chainika Petroleum Service,,,,,Jashore Sadar,যশোর সদর,,,23.158766,89.223308,coordinates,https://www.openstreetmap.org/way/535177801
+13702,fuel_station,CNG,,,,,Sharsha,শার্শা,,,23.048260,88.917215,coordinates,https://www.openstreetmap.org/relation/8229433
+13703,fuel_station,Eagle Petrol Pump,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.128978,89.298471,coordinates,https://www.openstreetmap.org/way/535125045
+13704,fuel_station,Filling station,,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.132712,89.255116,coordinates,https://www.openstreetmap.org/way/535149064
+13705,fuel_station,Filling Station,,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.143286,89.237161,coordinates,https://www.openstreetmap.org/way/535171688
+13706,fuel_station,Gas field,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.128399,89.271699,coordinates,https://www.openstreetmap.org/way/535146970
+13707,fuel_station,Gazi'r Dorgah Filling Station,,,,,Jashore Sadar,যশোর সদর,Chanchra,চাঁচড়া,23.121499,89.130679,coordinates,https://www.openstreetmap.org/way/532688406
+13708,fuel_station,Jessore Fueling Station,,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.210687,89.170872,coordinates,https://www.openstreetmap.org/way/533131932
+13709,fuel_station,JHM Filling Station,,,,,Abhaynagar,অভয়নগর,,,23.074009,89.369097,coordinates,https://www.openstreetmap.org/way/535119528
+13710,fuel_station,Lucas Fuel Pump Testing Service লুকাস জ্বালানি পাম্প টেস্টিং সার্ভিস,Lucas Fuel Pump Testing Service লুকাস জ্বালানি পাম্প টেস্টিং সার্ভিস,,,,Jashore Sadar,যশোর সদর,,,23.157377,89.225167,coordinates,https://www.openstreetmap.org/node/5188158713
+13711,fuel_station,M.K filling station,,,,,Jashore Sadar,যশোর সদর,Ichhali,ইছালী,23.252293,89.234313,coordinates,https://www.openstreetmap.org/way/533297806
+13712,fuel_station,M/S Morshed Brothers এম / এস মোর্শেদ ব্রাদার্স,M/S Morshed Brothers এম / এস মোর্শেদ ব্রাদার্স,,,,Jhikargachha,ঝিকরগাছা,,,23.104284,89.103853,coordinates,https://www.openstreetmap.org/way/532686100
+13713,fuel_station,M/S. SAHIDA FILLING STATION,,,,,Abhaynagar,অভয়নগর,Prambag,প্রেমবাগ,23.106987,89.353522,coordinates,https://www.openstreetmap.org/node/5187821671
+13714,fuel_station,MS. Nurjahan Filling Stations মেসার্স নূরজাহান ফিলিং স্টেশন,MS. Nurjahan Filling Stations মেসার্স নূরজাহান ফিলিং স্টেশন,,,,Abhaynagar,অভয়নগর,,,23.000534,89.427677,coordinates,https://www.openstreetmap.org/way/534824274
+13715,fuel_station,Noapara Filling Station নওয়াপাড়া ফিলিং স্টেশনে,Noapara Filling Station নওয়াপাড়া ফিলিং স্টেশনে,,,,Abhaynagar,অভয়নগর,,,23.051435,89.382012,coordinates,https://www.openstreetmap.org/way/534848514
+13716,fuel_station,Prantik Petrol Pump প্রান্তিক পেট্রোল পাম্প,Prantik Petrol Pump প্রান্তিক পেট্রোল পাম্প,,,,Jashore Sadar,যশোর সদর,Upasahar,উপশহর,23.177353,89.215205,coordinates,https://www.openstreetmap.org/way/533295552
+13717,fuel_station,Prime Filling Station প্রাইম ফিলিং স্টেশন,Prime Filling Station প্রাইম ফিলিং স্টেশন,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.143586,89.242007,coordinates,https://www.openstreetmap.org/way/535171437
+13718,fuel_station,Samiulllah Fuel Pump Testing,,,,,Jashore Sadar,যশোর সদর,,,23.155504,89.226299,coordinates,https://www.openstreetmap.org/node/5188156813
+13719,fuel_station,Siddique Biswas Filling Station,,,,,Jashore Sadar,যশোর সদর,Ichhali,ইছালী,23.236710,89.231937,coordinates,https://www.openstreetmap.org/way/533297549
+13720,fuel_station,Surma Fuel Pump Testing Services,,,,,Jashore Sadar,যশোর সদর,,,23.157168,89.225663,coordinates,https://www.openstreetmap.org/way/535176236
+13721,fuel_station,Upohar Filling Station উপহার ফিলিং স্টেশন,Upohar Filling Station উপহার ফিলিং স্টেশন,,,,Abhaynagar,অভয়নগর,,,23.068482,89.372075,coordinates,https://www.openstreetmap.org/node/5444846422
+13722,graveyard,Ghop Koborsthan,,,,"ghop Central Road, Jessore",Jashore Sadar,যশোর সদর,,,23.175778,89.210729,coordinates,https://www.openstreetmap.org/way/367206178
+13723,graveyard,কারবালা গোরস্থান,কারবালা গোরস্থান,,,,Jashore Sadar,যশোর সদর,,,23.163875,89.195935,coordinates,https://www.openstreetmap.org/way/1519670877
+13724,hotel,Golpata Hotel Jessore,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.159399,89.206463,coordinates,https://www.openstreetmap.org/way/439535356
+13725,hotel,Hotel al selim হোটেল আল সেলিম,Hotel al selim হোটেল আল সেলিম,,,,Abhaynagar,অভয়নগর,,,23.030922,89.398536,coordinates,https://www.openstreetmap.org/way/534844569
+13726,hotel,Hotel Mahbub International হোটেল মাহবুব ইন্টারন্যাশনাল,Hotel Mahbub International হোটেল মাহবুব ইন্টারন্যাশনাল,,,"Jessore - Benapole Hwy, Benapole",Sharsha,শার্শা,,,23.041413,88.891411,coordinates,https://www.openstreetmap.org/way/532656638
+13727,hotel,Hotel Max হোটেল ম্যাক্স,Hotel Max হোটেল ম্যাক্স,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166448,89.209722,coordinates,https://www.openstreetmap.org/way/532863681
+13728,hotel,Hotel Rajanigondha হোটেল রজনীগন্ধা,Hotel Rajanigondha হোটেল রজনীগন্ধা,,,,Sharsha,শার্শা,,,23.044910,88.903121,coordinates,https://www.openstreetmap.org/way/532658290
+13729,hotel,"Hotel Shams International, Jessore",,,,Jessore,Jashore Sadar,যশোর সদর,,,23.162419,89.220355,coordinates,https://www.openstreetmap.org/way/532899971
+13730,hotel,Hotel Sonali,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166802,89.209979,coordinates,https://www.openstreetmap.org/way/532864751
+13731,hotel,Hotel Sun City International,,,,,Sharsha,শার্শা,,,23.044730,88.901827,coordinates,https://www.openstreetmap.org/node/6566878185
+13732,hotel,Joyoti Hotel,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.156767,89.205108,coordinates,https://www.openstreetmap.org/way/532858320
+13733,hotel,Midtown Hotel মিডটাউন হোটেল,Midtown Hotel মিডটাউন হোটেল,,,Jessore,Jashore Sadar,যশোর সদর,,,23.165423,89.213075,coordinates,https://www.openstreetmap.org/way/532877248
+13734,hotel,Parjatan motel Benapole,,,,,Sharsha,শার্শা,,,23.045643,88.908236,coordinates,https://www.openstreetmap.org/way/532659110
+13735,hotel,Raihan Cottage রায়হান কুটির,Raihan Cottage রায়হান কুটির,,,Jessore,Jashore Sadar,যশোর সদর,,,23.152215,89.203904,coordinates,https://www.openstreetmap.org/way/532857521
+13736,hotel,Saddam Hotel সাদ্দাম হোটেল,Saddam Hotel সাদ্দাম হোটেল,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127993,89.285460,coordinates,https://www.openstreetmap.org/node/5187951615
+13737,hotel,হোটেল নাইচ,হোটেল নাইচ,,,Jessore,Jashore Sadar,যশোর সদর,,,23.162330,89.221998,coordinates,https://www.openstreetmap.org/way/532902089
+13738,industrial_area,Akiz Packaging And Printers,,,,,Jashore Sadar,যশোর সদর,,,23.145409,89.197287,coordinates,https://www.openstreetmap.org/relation/8158973
+13739,industrial_area,Benapole Land Port,বেনাপোল স্থল বন্দর,,,,Sharsha,শার্শা,,,23.041228,88.892851,coordinates,https://www.openstreetmap.org/relation/8229450
+13740,industrial_area,City Brick,,,,,Bagharpara,বাঘারপাড়া,Basuari,বাসুয়াড়ী,23.158422,89.339650,coordinates,https://www.openstreetmap.org/way/1307889636
+13741,industrial_area,Commercial area,,,,,Abhaynagar,অভয়নগর,Prambag,প্রেমবাগ,23.082521,89.362334,coordinates,https://www.openstreetmap.org/relation/8167495
+13742,industrial_area,Noapara Jute Mill Mosque নওয়াপাড়া জুটমিল জামে মসজিদ,Noapara Jute Mill Mosque নওয়াপাড়া জুটমিল জামে মসজিদ,,,,Abhaynagar,অভয়নগর,,,23.048671,89.386710,coordinates,https://www.openstreetmap.org/relation/8151856
+13743,industrial_area,Noapara Power Station,,,,,Abhaynagar,অভয়নগর,,,23.024598,89.405519,coordinates,https://www.openstreetmap.org/way/1041851966
+13744,industrial_area,SAF Leather Limited সাফ লেদার লিমিটেড,SAF Leather Limited সাফ লেদার লিমিটেড,,,,Abhaynagar,অভয়নগর,,,23.017874,89.408329,coordinates,https://www.openstreetmap.org/relation/8167590
+13745,industrial_area,Super Brick,,,,,Bagharpara,বাঘারপাড়া,Basuari,বাসুয়াড়ী,23.160185,89.340161,coordinates,https://www.openstreetmap.org/way/568950974
+13746,industrial_area,Taltola Power Station,,,,,Abhaynagar,অভয়নগর,Chalishia,চলিশিয়া,23.013334,89.413734,coordinates,https://www.openstreetmap.org/way/534838703
+13747,marketplace,1 To 120 Market,,,,,Abhaynagar,অভয়নগর,,,23.029357,89.399349,coordinates,https://www.openstreetmap.org/node/5185970854
+13748,marketplace,ABU ZAFOR SORDAR MARKET,,,,HIGH COURT MOR,Jashore Sadar,যশোর সদর,Upasahar,উপশহর,23.175873,89.219106,coordinates,https://www.openstreetmap.org/way/1567612775
+13749,marketplace,Aloka IT and Digital Studio,,,,,Jashore Sadar,যশোর সদর,Lebutala,লেবুতলা,23.271280,89.243452,coordinates,https://www.openstreetmap.org/way/533298371
+13750,marketplace,Barinagar Bazar বারিনগর বাজার,Barinagar Bazar বারিনগর বাজার,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.252127,89.165848,coordinates,https://www.openstreetmap.org/node/5172679115
+13751,marketplace,Best Collection New Market,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057582,88.992323,coordinates,https://www.openstreetmap.org/way/532662074
+13752,marketplace,Board Market বোর্ড বাজার,Board Market বোর্ড বাজার,,,Jessore,Jashore Sadar,যশোর সদর,,,23.176725,89.214401,coordinates,https://www.openstreetmap.org/way/533294305
+13753,marketplace,Charatala Bazar চারাতলা বাজার,Charatala Bazar চারাতলা বাজার,,,,Jhikargachha,ঝিকরগাছা,Nabharan,নাভারন,23.070823,89.032383,coordinates,https://www.openstreetmap.org/way/532673316
+13754,marketplace,Chuadanga Bajar,চুয়াডাঙ্গা বাস স্ট্যান্ড বাজার,,,,Jashore Sadar,যশোর সদর,,,23.168531,89.203199,coordinates,https://www.openstreetmap.org/node/11005668046
+13755,marketplace,Churamankathi Bazar,,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.217467,89.166190,coordinates,https://www.openstreetmap.org/node/5172691917
+13756,marketplace,Churamonkati Bazar চূড়ামনকাটি বাজার,Churamonkati Bazar চূড়ামনকাটি বাজার,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.223789,89.163999,coordinates,https://www.openstreetmap.org/node/5172688595
+13757,marketplace,Du Du Market,,,,,Jhikargachha,ঝিকরগাছা,,,23.101056,89.099691,coordinates,https://www.openstreetmap.org/way/532682391
+13758,marketplace,Golden Tower Noapara Bazar গোল্ডেন টাওয়ার নওয়াপাড়া বাজার,Golden Tower Noapara Bazar গোল্ডেন টাওয়ার নওয়াপাড়া বাজার,,,,Abhaynagar,অভয়নগর,,,23.030938,89.399332,coordinates,https://www.openstreetmap.org/node/5185976723
+13759,marketplace,Haji Market হাজী মার্কেট,Haji Market হাজী মার্কেট,,,,Abhaynagar,অভয়নগর,,,23.056851,89.378829,coordinates,https://www.openstreetmap.org/node/5186001231
+13760,marketplace,Hashimpur Bazar,,,,,Jashore Sadar,যশোর সদর,Ichhali,ইছালী,23.219270,89.228843,coordinates,https://www.openstreetmap.org/way/533297146
+13761,marketplace,Hazi Mostofa Market হাজী মোস্তফা বাজার,Hazi Mostofa Market হাজী মোস্তফা বাজার,,,,Jashore Sadar,যশোর সদর,,,23.158441,89.223866,coordinates,https://www.openstreetmap.org/node/5188163026
+13762,marketplace,Helal Super Market হেলাল সুপার মার্কেট,Helal Super Market হেলাল সুপার মার্কেট,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057326,88.990746,coordinates,https://www.openstreetmap.org/way/532661784
+13763,marketplace,Jolil Sordar Market জলিল সরদার মার্কেট,Jolil Sordar Market জলিল সরদার মার্কেট,,,,Jhikargachha,ঝিকরগাছা,Gadkhali,গদখালী,23.079893,89.058391,coordinates,https://www.openstreetmap.org/way/532675337
+13764,marketplace,Kacha Bazar,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127519,89.290411,coordinates,https://www.openstreetmap.org/node/5187841140
+13765,marketplace,Khairtala Bazar খয়েরতলা বাজার,Khairtala Bazar খয়েরতলা বাজার,,,,Jashore Sadar,যশোর সদর,,,23.189476,89.184563,coordinates,https://www.openstreetmap.org/node/5172721011
+13766,marketplace,Kousor Market,,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.141130,89.246354,coordinates,https://www.openstreetmap.org/node/5188121906
+13767,marketplace,Malanchi Bazar মালঞ্চী বাজার,Malanchi Bazar মালঞ্চী বাজার,,,,Jashore Sadar,যশোর সদর,Arabpur,আরবপুর,23.134419,89.168466,coordinates,https://www.openstreetmap.org/way/532688824
+13768,marketplace,"Manoharpur Bazar, Jessore মনোহরপুর বাজার, যশোর","Manoharpur Bazar, Jessore মনোহরপুর বাজার, যশোর",,,,Jashore Sadar,যশোর সদর,Ichhali,ইছালী,23.232383,89.231651,coordinates,https://www.openstreetmap.org/way/533297495
+13769,marketplace,Mobilefairbd.com,,,,Jessore,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.143489,89.239603,coordinates,https://www.openstreetmap.org/way/535171572
+13770,marketplace,Munir market,,,,,Jhikargachha,ঝিকরগাছা,,,23.105164,89.105034,coordinates,https://www.openstreetmap.org/node/5168756163
+13771,marketplace,Murad Gar Bazar,,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.281483,89.156168,coordinates,https://www.openstreetmap.org/node/5172677327
+13772,marketplace,Navaran Pashu Haat,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057353,88.991400,coordinates,https://www.openstreetmap.org/way/532661999
+13773,marketplace,Noapara Mach Bazaar,,,,,Abhaynagar,অভয়নগর,,,23.029063,89.400994,coordinates,https://www.openstreetmap.org/node/5185970212
+13774,marketplace,Notun Khoyertola Kacha Bazar,,,,,Jashore Sadar,যশোর সদর,,,23.182256,89.190441,coordinates,https://www.openstreetmap.org/node/5172743534
+13775,marketplace,Rail Station Bajar,রেল বাজার,,,,Jashore Sadar,যশোর সদর,,,23.154412,89.209158,coordinates,https://www.openstreetmap.org/node/11005660752
+13776,marketplace,Rajarhut Bazar,,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.140369,89.248506,coordinates,https://www.openstreetmap.org/node/5187993550
+13777,marketplace,Rajarhut Meat Market,,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.140206,89.248533,coordinates,https://www.openstreetmap.org/node/5187993687
+13778,marketplace,Razzak Market রাজ্জাক মার্কেট,Razzak Market রাজ্জাক মার্কেট,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.217692,89.165902,coordinates,https://www.openstreetmap.org/node/5172688042
+13779,marketplace,Samad Market সামাদ বাজার,Samad Market সামাদ বাজার,,,,Jhikargachha,ঝিকরগাছা,Panisara,পানিসারা,23.098790,89.097165,coordinates,https://www.openstreetmap.org/way/532677962
+13780,marketplace,Satkhira New Market,,,,,Jhikargachha,ঝিকরগাছা,,,23.103774,89.103305,coordinates,https://www.openstreetmap.org/way/532686069
+13781,marketplace,Satmile Bazaar সাতমাইল বাজার,Satmile Bazaar সাতমাইল বাজার,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.252021,89.165296,coordinates,https://www.openstreetmap.org/node/5172681121
+13782,marketplace,Shonali Market,,,,,Jhikargachha,ঝিকরগাছা,,,23.101930,89.101571,coordinates,https://www.openstreetmap.org/way/532685757
+13783,marketplace,Sk super market শেখ সুপার মার্কেট,Sk super market শেখ সুপার মার্কেট,,,,Jhikargachha,ঝিকরগাছা,,,23.101799,89.100705,coordinates,https://www.openstreetmap.org/way/532685463
+13784,marketplace,Vangagate Bazar,,,,,Abhaynagar,অভয়নগর,,,23.057748,89.378807,coordinates,https://www.openstreetmap.org/node/5186001568
+13785,marketplace,Vatar Amtala Bazar Hat,,,,,Bagharpara,বাঘারপাড়া,Bandabilla,বন্দবিলা,23.281961,89.267853,coordinates,https://www.openstreetmap.org/way/533301868
+13786,marketplace,"মনোহরপুর বাজার, যশোরে","মনোহরপুর বাজার, যশোরে",,,Jessore,Jashore Sadar,যশোর সদর,Upasahar,উপশহর,23.185407,89.214239,coordinates,https://www.openstreetmap.org/way/533296022
+13787,marketplace,মাছ বাজার,মাছ বাজার,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258352,88.926484,coordinates,https://www.openstreetmap.org/node/8789209757
+13788,marketplace,রাজারহাট চামড়ার বাজার,রাজারহাট চামড়ার বাজার,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.140243,89.247922,coordinates,https://www.openstreetmap.org/way/535152410
+13789,marketplace,লেবুতলা বাজার,লেবুতলা বাজার,,,,Jashore Sadar,যশোর সদর,Lebutala,লেবুতলা,23.271447,89.243074,coordinates,https://www.openstreetmap.org/way/533298354
+13790,office,Bar Council,,,,,Jashore Sadar,যশোর সদর,,,23.163349,89.207687,coordinates,https://www.openstreetmap.org/node/2749142280
+13791,office,Brac Office ব্র্যাক অফিস,Brac Office ব্র্যাক অফিস,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.143290,89.241312,coordinates,https://www.openstreetmap.org/node/5188124440
+13792,office,Churamankati Union Council,,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.216721,89.166119,coordinates,https://www.openstreetmap.org/way/533131692
+13793,office,Computer Training by semicolon,,info@semicolonit.com,https://training.semicolonit.com/,"Level-11, Sheikh Hasina Software Technology Park Jessore",Jashore Sadar,যশোর সদর,,,23.156170,89.221818,coordinates,https://www.openstreetmap.org/node/8190339317
+13794,office,"I.T.Park, Jessore যশোর আইটি পার্ক","I.T.Park, Jessore যশোর আইটি পার্ক",,,,Jashore Sadar,যশোর সদর,,,23.156486,89.222270,coordinates,https://www.openstreetmap.org/node/5188148316
+13795,office,Islam brothers & co,,,,,Abhaynagar,অভয়নগর,,,23.032318,89.397376,coordinates,https://www.openstreetmap.org/way/534845070
+13796,office,Lanka Bangla Finance Bank Ltd,লংকা বাংলা ফাইনান্স ব্যাংক লি,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164098,89.218850,coordinates,https://www.openstreetmap.org/node/5170839667
+13797,office,Midas Financing Ltd ( মাইডাস ফাইন্যান্সিং লিমিটেড),Midas Financing Ltd ( মাইডাস ফাইন্যান্সিং লিমিটেড),,,,Jashore Sadar,যশোর সদর,,,23.165710,89.211546,coordinates,https://www.openstreetmap.org/node/5170626788
+13798,office,PTI,,,,,Jashore Sadar,যশোর সদর,,,23.159168,89.208290,coordinates,https://www.openstreetmap.org/way/269778442
+13799,office,R R Papers,,,,,Jashore Sadar,যশোর সদর,,,23.166081,89.210549,coordinates,https://www.openstreetmap.org/node/5170590908
+13800,office,Runner Motors Ltd,,,,Jessore,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.142703,89.237556,coordinates,https://www.openstreetmap.org/way/535171672
+13801,office,S A Paribohon,,,,,Jashore Sadar,যশোর সদর,,,23.165337,89.213260,coordinates,https://www.openstreetmap.org/node/5170683319
+13802,office,Sundarban Courier Service Uposohor,,,,,Jashore Sadar,যশোর সদর,,,23.177087,89.212257,coordinates,https://www.openstreetmap.org/node/5174029917
+13803,office,Sunderbon Courier Service,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164550,89.216653,coordinates,https://www.openstreetmap.org/way/532891930
+13804,office,ইসলামী পাঠাগার,ইসলামী পাঠাগার,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.257575,88.926671,coordinates,https://www.openstreetmap.org/way/575934153
+13805,office,১১ নং সুখপুকুরিয়া ইউনিয়ন পরিষদ,১১ নং সুখপুকুরিয়া ইউনিয়ন পরিষদ,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.257725,88.925678,coordinates,https://www.openstreetmap.org/node/5223002180
+13806,pharmacy,Abir Pharmacy,,,,,Chaugachha,চৌগাছা,Singhajhuli,সিংহঝুলি,23.249033,89.058381,coordinates,https://www.openstreetmap.org/node/9603778620
+13807,pharmacy,Adil Pharmacy,,,,,Chaugachha,চৌগাছা,Fulsara,ফুলসারা,23.238103,89.101531,coordinates,https://www.openstreetmap.org/node/9603778629
+13808,pharmacy,Al Amin Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.168212,89.208920,coordinates,https://www.openstreetmap.org/node/9590420502
+13809,pharmacy,Allahar Dan Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.168102,89.209652,coordinates,https://www.openstreetmap.org/node/9579853905
+13810,pharmacy,Ambottola Pharmacy,,,,,Chaugachha,চৌগাছা,,,23.271585,89.011282,coordinates,https://www.openstreetmap.org/node/9590532214
+13811,pharmacy,Anil Pharmacy,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.128044,89.285226,coordinates,https://www.openstreetmap.org/node/5187952376
+13812,pharmacy,Annesha Medico Center,,,,,Jashore Sadar,যশোর সদর,,,23.167913,89.209553,coordinates,https://www.openstreetmap.org/node/9579853903
+13813,pharmacy,Arobi Pharmacy,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.280446,88.950074,coordinates,https://www.openstreetmap.org/node/9576872905
+13814,pharmacy,Asad Pharmacy,,,,,Jhikargachha,ঝিকরগাছা,,,23.100636,89.099401,coordinates,https://www.openstreetmap.org/node/9587817380
+13815,pharmacy,Asha Harbal,,,,,Jashore Sadar,যশোর সদর,,,23.181055,89.190996,coordinates,https://www.openstreetmap.org/node/9590448557
+13816,pharmacy,Asif Pharma,,,,,Jashore Sadar,যশোর সদর,,,23.168624,89.211471,coordinates,https://www.openstreetmap.org/node/9590420514
+13817,pharmacy,Asif Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.164419,89.193923,coordinates,https://www.openstreetmap.org/node/9579940149
+13818,pharmacy,Aziz Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.156677,89.205407,coordinates,https://www.openstreetmap.org/node/9590441320
+13819,pharmacy,Aziz Pharmacy,,,,,Chaugachha,চৌগাছা,Narayanpur,নারায়নপুর,23.331782,88.986897,coordinates,https://www.openstreetmap.org/node/9602996999
+13820,pharmacy,Barsha Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.168014,89.209755,coordinates,https://www.openstreetmap.org/node/9579853909
+13821,pharmacy,Bishash Medical Hall,,,,,Jashore Sadar,যশোর সদর,,,23.171706,89.192445,coordinates,https://www.openstreetmap.org/node/9579940146
+13822,pharmacy,Bismillah Pharmacy,,,,,Abhaynagar,অভয়নগর,,,23.028279,89.396099,coordinates,https://www.openstreetmap.org/node/10128181668
+13823,pharmacy,Chuadanga Bus Stand Drug House,,,,,Jashore Sadar,যশোর সদর,,,23.170158,89.203223,coordinates,https://www.openstreetmap.org/node/9590448554
+13824,pharmacy,Fahim Medicin,,,,,Jashore Sadar,যশোর সদর,,,23.181010,89.191026,coordinates,https://www.openstreetmap.org/node/5174120058
+13825,pharmacy,Femous Dental,,,,,Jashore Sadar,যশোর সদর,,,23.167973,89.209907,coordinates,https://www.openstreetmap.org/node/9579856318
+13826,pharmacy,Gazi Medical Hall,,,,,Abhaynagar,অভয়নগর,,,23.029156,89.396550,coordinates,https://www.openstreetmap.org/node/10128248136
+13827,pharmacy,Govt Primary School,,,,,Chaugachha,চৌগাছা,Fulsara,ফুলসারা,23.256247,89.079003,coordinates,https://www.openstreetmap.org/node/9603778625
+13828,pharmacy,HANEMANN PHARMACY,,,,,Jashore Sadar,যশোর সদর,,,23.165153,89.214027,coordinates,https://www.openstreetmap.org/node/5170686359
+13829,pharmacy,Huda Homeo Pharmacy,,,,,Abhaynagar,অভয়নগর,,,23.030514,89.398809,coordinates,https://www.openstreetmap.org/node/5185973701
+13830,pharmacy,Ibncine Pharamcy,,,,,Jashore Sadar,যশোর সদর,,,23.168063,89.210098,coordinates,https://www.openstreetmap.org/node/9579856321
+13831,pharmacy,Iran Medical Hall,,,,,Abhaynagar,অভয়নগর,,,23.028859,89.396279,coordinates,https://www.openstreetmap.org/node/10128253463
+13832,pharmacy,Jaman Medicine,,,,,Chaugachha,চৌগাছা,,,23.259901,89.025555,coordinates,https://www.openstreetmap.org/node/9590420496
+13833,pharmacy,Jaman Medico,,,,,Jashore Sadar,যশোর সদর,,,23.167782,89.209775,coordinates,https://www.openstreetmap.org/node/9579853913
+13834,pharmacy,Jamjam Madical,,,,,Jashore Sadar,যশোর সদর,,,23.182418,89.190436,coordinates,https://www.openstreetmap.org/node/5172738000
+13835,pharmacy,Jarkin Pharmacy,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258488,88.925928,coordinates,https://www.openstreetmap.org/node/9576872908
+13836,pharmacy,Jashore Drugs House,,,,,Jashore Sadar,যশোর সদর,,,23.168306,89.210408,coordinates,https://www.openstreetmap.org/node/9590420516
+13837,pharmacy,Jashore Medical Hall,,,,,Jashore Sadar,যশোর সদর,,,23.167894,89.209835,coordinates,https://www.openstreetmap.org/node/9579853916
+13838,pharmacy,Jibon Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.168248,89.208852,coordinates,https://www.openstreetmap.org/node/9590420503
+13839,pharmacy,Jinia Pharmacy,,,,,Jhikargachha,ঝিকরগাছা,,,23.100307,89.098994,coordinates,https://www.openstreetmap.org/node/9587817377
+13840,pharmacy,Kabir Pharmacy,,,,,Chaugachha,চৌগাছা,,,23.260042,89.025261,coordinates,https://www.openstreetmap.org/node/9579063782
+13841,pharmacy,Kanon Pharmacy,,,,,Chaugachha,চৌগাছা,Singhajhuli,সিংহঝুলি,23.248733,89.059385,coordinates,https://www.openstreetmap.org/node/9603778623
+13842,pharmacy,Kapatakkho Pharmacy,,,,,Chaugachha,চৌগাছা,Fulsara,ফুলসারা,23.237965,89.101952,coordinates,https://www.openstreetmap.org/node/9603778630
+13843,pharmacy,Katgora Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.164323,89.193758,coordinates,https://www.openstreetmap.org/node/9579940148
+13844,pharmacy,Kayum Medicine Corner,,,,,Jashore Sadar,যশোর সদর,,,23.168293,89.210291,coordinates,https://www.openstreetmap.org/node/9590420515
+13845,pharmacy,Khalekq Pharmacy,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258597,88.926236,coordinates,https://www.openstreetmap.org/node/9576872910
+13846,pharmacy,Khandokar Medical Hol খন্দকার মেডিকেল হল,Khandokar Medical Hol খন্দকার মেডিকেল হল,,,,Jashore Sadar,যশোর সদর,Ichhali,ইছালী,23.219054,89.228719,coordinates,https://www.openstreetmap.org/way/533297024
+13847,pharmacy,Kholil Pharmacy খলিল ফার্মেসী,Kholil Pharmacy খলিল ফার্মেসী,,,,Abhaynagar,অভয়নগর,,,23.004656,89.422854,coordinates,https://www.openstreetmap.org/node/5185934186
+13848,pharmacy,Kornio Medicine,,,,,Jashore Sadar,যশোর সদর,,,23.167813,89.209784,coordinates,https://www.openstreetmap.org/node/9579853914
+13849,pharmacy,Koyarpara Govt Primary School,,,,,Chaugachha,চৌগাছা,Fulsara,ফুলসারা,23.257392,89.068966,coordinates,https://www.openstreetmap.org/node/9603778624
+13850,pharmacy,Lopa Medicine & Surgical,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057749,88.991009,coordinates,https://www.openstreetmap.org/way/532661794
+13851,pharmacy,M K Pharmacy,,,,,Jhikargachha,ঝিকরগাছা,,,23.101190,89.100376,coordinates,https://www.openstreetmap.org/node/9587817381
+13852,pharmacy,M M Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.168072,89.209659,coordinates,https://www.openstreetmap.org/node/9579853907
+13853,pharmacy,Ma Medical,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258383,88.926034,coordinates,https://www.openstreetmap.org/node/9576872909
+13854,pharmacy,Ma Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.167936,89.209869,coordinates,https://www.openstreetmap.org/node/9579856317
+13855,pharmacy,Madhumati Pharmacy,,,,,Chaugachha,চৌগাছা,,,23.260546,89.023904,coordinates,https://www.openstreetmap.org/node/9603772509
+13856,pharmacy,Madina Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.167995,89.209943,coordinates,https://www.openstreetmap.org/node/9579856319
+13857,pharmacy,madraz Harbal,,,,,Jashore Sadar,যশোর সদর,,,23.181020,89.191001,coordinates,https://www.openstreetmap.org/node/9590448558
+13858,pharmacy,Medicine Corner,,,,,Jashore Sadar,যশোর সদর,,,23.168127,89.210178,coordinates,https://www.openstreetmap.org/node/9590441317
+13859,pharmacy,Medicine Ghor,,,,,Jashore Sadar,যশোর সদর,,,23.168007,89.209726,coordinates,https://www.openstreetmap.org/node/9579853908
+13860,pharmacy,Medico Sarjical,,,,,Abhaynagar,অভয়নগর,,,23.028200,89.395969,coordinates,https://www.openstreetmap.org/node/10128247370
+13861,pharmacy,Modern Medical,,,,,Jhikargachha,ঝিকরগাছা,,,23.101369,89.100613,coordinates,https://www.openstreetmap.org/node/9587817383
+13862,pharmacy,Molla Medical Hall,,,,,Abhaynagar,অভয়নগর,,,23.028357,89.396097,coordinates,https://www.openstreetmap.org/node/10128248135
+13863,pharmacy,Nasim Pharmacy,,,,,Chaugachha,চৌগাছা,Fulsara,ফুলসারা,23.238245,89.101031,coordinates,https://www.openstreetmap.org/node/9603778628
+13864,pharmacy,Navaron Dental Care,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.058255,88.999285,coordinates,https://www.openstreetmap.org/node/9590478361
+13865,pharmacy,Nimtala Pharmacy,,,,,Chaugachha,চৌগাছা,Fulsara,ফুলসারা,23.241223,89.085067,coordinates,https://www.openstreetmap.org/node/9603778626
+13866,pharmacy,Nistarini Farmecy,,,,,Jhikargachha,ঝিকরগাছা,,,23.099338,89.097875,coordinates,https://www.openstreetmap.org/way/532678138
+13867,pharmacy,Noyon Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.169282,89.204870,coordinates,https://www.openstreetmap.org/node/9590448553
+13868,pharmacy,Nurjahan Drug House,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.280454,88.950708,coordinates,https://www.openstreetmap.org/node/9576872906
+13869,pharmacy,Pallabi Pharmacy,,,,,Chaugachha,চৌগাছা,,,23.260789,89.023640,coordinates,https://www.openstreetmap.org/node/9603772508
+13870,pharmacy,Parbazar Pharmacy,,,,,Chaugachha,চৌগাছা,,,23.264899,89.016494,coordinates,https://www.openstreetmap.org/node/9603772502
+13871,pharmacy,Podma Sarjical & Clinic,,,,,Abhaynagar,অভয়নগর,,,23.028939,89.396238,coordinates,https://www.openstreetmap.org/node/10128243928
+13872,pharmacy,Prottasha Pharma,,,,,Jashore Sadar,যশোর সদর,,,23.168035,89.209478,coordinates,https://www.openstreetmap.org/node/9579853900
+13873,pharmacy,Purapara Drug House,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.280544,88.950774,coordinates,https://www.openstreetmap.org/node/9586296815
+13874,pharmacy,Purapara Drug House,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.281272,88.951103,coordinates,https://www.openstreetmap.org/node/9590478356
+13875,pharmacy,Purapara Pharmacy,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.281377,88.951476,coordinates,https://www.openstreetmap.org/node/9586296814
+13876,pharmacy,R A Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.168180,89.209001,coordinates,https://www.openstreetmap.org/node/9590420501
+13877,pharmacy,Rahman Medicine,,,,,Jashore Sadar,যশোর সদর,,,23.156655,89.205397,coordinates,https://www.openstreetmap.org/node/9590441321
+13878,pharmacy,Rajib Pharmacy,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.253481,88.931232,coordinates,https://www.openstreetmap.org/node/9576872911
+13879,pharmacy,Regal Pharma,,,,,Jashore Sadar,যশোর সদর,,,23.168603,89.211366,coordinates,https://www.openstreetmap.org/node/9590420513
+13880,pharmacy,Ripon Pharmacy,,,,,Chaugachha,চৌগাছা,Singhajhuli,সিংহঝুলি,23.246958,89.061996,coordinates,https://www.openstreetmap.org/node/9603778618
+13881,pharmacy,Rokeya Pharmacy,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.280570,88.951292,coordinates,https://www.openstreetmap.org/node/9576872907
+13882,pharmacy,Roton Medicine,,,,,Jashore Sadar,যশোর সদর,,,23.180989,89.191008,coordinates,https://www.openstreetmap.org/node/9590448559
+13883,pharmacy,Salam Pharmacy,,,,,Jhikargachha,ঝিকরগাছা,,,23.100377,89.099086,coordinates,https://www.openstreetmap.org/node/9587817378
+13884,pharmacy,Salua West Pharmacy,,,,,Chaugachha,চৌগাছা,Fulsara,ফুলসারা,23.239559,89.096433,coordinates,https://www.openstreetmap.org/node/9603778627
+13885,pharmacy,Sanjibani Pharmacy (সঞ্জীবনী ফার্মেসি),Sanjibani Pharmacy (সঞ্জীবনী ফার্মেসি),,,,Jashore Sadar,যশোর সদর,,,23.161859,89.214797,coordinates,https://www.openstreetmap.org/node/12692562105
+13886,pharmacy,Shakti Homeopathy Pharmacy শক্তি হোমিওপ্যাথি ফার্মেসী,Shakti Homeopathy Pharmacy শক্তি হোমিওপ্যাথি ফার্মেসী,,,,Jhikargachha,ঝিকরগাছা,,,23.100991,89.099017,coordinates,https://www.openstreetmap.org/way/532680922
+13887,pharmacy,Sheba Medical,,,,,Jashore Sadar,যশোর সদর,,,23.171909,89.192422,coordinates,https://www.openstreetmap.org/node/9579940147
+13888,pharmacy,Shoha Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.182678,89.190063,coordinates,https://www.openstreetmap.org/node/5172739492
+13889,pharmacy,Shyamnagar Pharmacy,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.283249,88.952369,coordinates,https://www.openstreetmap.org/node/9590478357
+13890,pharmacy,Singhodhuli Pharmacy,,,,,Chaugachha,চৌগাছা,Singhajhuli,সিংহঝুলি,23.246755,89.062339,coordinates,https://www.openstreetmap.org/node/9603778617
+13891,pharmacy,Srabon Medical Hall,,,,,Abhaynagar,অভয়নগর,,,23.028275,89.396007,coordinates,https://www.openstreetmap.org/node/10128217256
+13892,pharmacy,Star Medicine,,,,,Jashore Sadar,যশোর সদর,,,23.168013,89.209516,coordinates,https://www.openstreetmap.org/node/9579853899
+13893,pharmacy,Sudip Paharmacy,,,,,Jhikargachha,ঝিকরগাছা,,,23.101192,89.100338,coordinates,https://www.openstreetmap.org/node/9587817382
+13894,pharmacy,Sumon Pharmacy,,,,,Chaugachha,চৌগাছা,Narayanpur,নারায়নপুর,23.331771,88.986672,coordinates,https://www.openstreetmap.org/node/9602997000
+13895,pharmacy,Swawkot Owsadhaloi,,,,,Jashore Sadar,যশোর সদর,,,23.167854,89.209807,coordinates,https://www.openstreetmap.org/node/9579853915
+13896,pharmacy,Test Center,,,,,Chaugachha,চৌগাছা,,,23.260142,89.025047,coordinates,https://www.openstreetmap.org/node/9603772516
+13897,pharmacy,Tuhin Pharmacy,,,,,Jashore Sadar,যশোর সদর,,,23.168051,89.209421,coordinates,https://www.openstreetmap.org/node/9579853901
+13898,pitch,Jessore Club Tennis Court,,,,,Jashore Sadar,যশোর সদর,,,23.166538,89.205917,coordinates,https://www.openstreetmap.org/node/2749142287
+13899,playground,Bagdanga School Playground,,,,,Bagharpara,বাঘারপাড়া,Basuari,বাসুয়াড়ী,23.145989,89.340679,coordinates,https://www.openstreetmap.org/way/1307961319
+13900,playground,Benapole Central Playground,,,,,Sharsha,শার্শা,,,23.046397,88.906667,coordinates,https://www.openstreetmap.org/way/729250872
+13901,playground,Charavita School Playground,,,,,Bagharpara,বাঘারপাড়া,Basuari,বাসুয়াড়ী,23.186551,89.352163,coordinates,https://www.openstreetmap.org/way/1307961328
+13902,playground,"Chatiantala Churaman kati High School, Jessore",,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.215694,89.166213,coordinates,https://www.openstreetmap.org/way/533131801
+13903,playground,Churamonkati Govt Primary School Math,,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.230732,89.164468,coordinates,https://www.openstreetmap.org/way/1056379399
+13904,playground,Dogachia Dakhil Madrasa Playground,,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.230350,89.139827,coordinates,https://www.openstreetmap.org/way/1056379401
+13905,playground,Govt. M.M. College Play Ground,,,,,Jashore Sadar,যশোর সদর,,,23.159917,89.201953,coordinates,https://www.openstreetmap.org/way/971060373
+13906,playground,Jashore Zilla School Playground,,,,,Jashore Sadar,যশোর সদর,,,23.160554,89.206114,coordinates,https://www.openstreetmap.org/way/436839466
+13907,playground,Jessore Commerce College Math,,,,,Jashore Sadar,যশোর সদর,Upasahar,উপশহর,23.172799,89.220814,coordinates,https://www.openstreetmap.org/way/1056379375
+13908,playground,Jessore Govt City College Playgound,,,,,Jashore Sadar,যশোর সদর,,,23.161756,89.223586,coordinates,https://www.openstreetmap.org/way/1056379368
+13909,playground,Jessore Polytechnique Institute Playground,,,,,Jashore Sadar,যশোর সদর,Upasahar,উপশহর,23.175659,89.218326,coordinates,https://www.openstreetmap.org/way/1056379374
+13910,playground,JUST Main Playground,,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.233956,89.125203,coordinates,https://www.openstreetmap.org/way/955986235
+13911,playground,JUST Playground,,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.232707,89.126448,coordinates,https://www.openstreetmap.org/way/1056379392
+13912,playground,Noapara Sankarpasa Model Secondary School Playground,,,,,Abhaynagar,অভয়নগর,,,23.027982,89.399692,coordinates,https://www.openstreetmap.org/way/1056150814
+13913,playground,School Playground,,,,,Chaugachha,চৌগাছা,,,23.266397,89.018936,coordinates,https://www.openstreetmap.org/way/727376336
+13914,playground,Upasahar Club,,,,"Upasahar Club more, Jessore",Jashore Sadar,যশোর সদর,Upasahar,উপশহর,23.177572,89.210539,coordinates,https://www.openstreetmap.org/way/367206510
+13915,playground,Upasahar Degree College Math,,,,,Jashore Sadar,যশোর সদর,Upasahar,উপশহর,23.181836,89.208505,coordinates,https://www.openstreetmap.org/way/1056379381
+13916,playground,আবদুর রাজ্জাক কলেজ প্লেগ্রাউন্ড,আবদুর রাজ্জাক কলেজ প্লেগ্রাউন্ড,,,,Jashore Sadar,যশোর সদর,,,23.165336,89.202897,coordinates,https://www.openstreetmap.org/way/971060372
+13917,playground,বর্ণি রামকৃষ্ণপুর মাধ্যমিক বিদ্যালয় মাঠ,বর্ণি রামকৃষ্ণপুর মাধ্যমিক বিদ্যালয় মাঠ,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.257971,88.926096,coordinates,https://www.openstreetmap.org/node/5223002181
+13918,power_plant,Bangla Trac Noapara power plant,,,,,Abhaynagar,অভয়নগর,Baghutia,বাঘুটিয়া,23.017616,89.413963,coordinates,https://www.openstreetmap.org/way/1041851967
+13919,power_substation,Benapole,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057468,88.977055,coordinates,https://www.openstreetmap.org/way/690247581
+13920,power_substation,Jessore,,,,,Jashore Sadar,যশোর সদর,,,23.147182,89.207710,coordinates,https://www.openstreetmap.org/way/232044279
+13921,power_substation,Noapara,,,,,Abhaynagar,অভয়নগর,,,23.023788,89.405699,coordinates,https://www.openstreetmap.org/way/534840823
+13922,restaurant,1st Class Restaurant,,,,,Jashore Sadar,যশোর সদর,Basundia,বসুন্দিয়া,23.116612,89.353458,coordinates,https://www.openstreetmap.org/way/566522642
+13923,restaurant,Ananna Ghosh Dairy,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.162449,89.207334,coordinates,https://www.openstreetmap.org/way/532860581
+13924,restaurant,Angela এ্যাঞ্জেলা,Angela এ্যাঞ্জেলা,,,,Abhaynagar,অভয়নগর,,,23.017031,89.409968,coordinates,https://www.openstreetmap.org/node/5185942316
+13925,restaurant,Arafat Highway In Hotel & Restaurant আরাফাত হাইওয়ে হোটেল এন্ড রেস্তোরায়,Arafat Highway In Hotel & Restaurant আরাফাত হাইওয়ে হোটেল এন্ড রেস্তোরায়,,,,Jashore Sadar,যশোর সদর,Ichhali,ইছালী,23.236671,89.231761,coordinates,https://www.openstreetmap.org/way/533297677
+13926,restaurant,Astoria অ্যাস্টোরিয়া,Astoria অ্যাস্টোরিয়া,,,,Jashore Sadar,যশোর সদর,,,23.163187,89.212707,coordinates,https://www.openstreetmap.org/node/12692576143
+13927,restaurant,Banoful & co,,,,,Abhaynagar,অভয়নগর,,,23.028510,89.400520,coordinates,https://www.openstreetmap.org/node/5185963968
+13928,restaurant,Banolata Restaurant,,,,,Jashore Sadar,যশোর সদর,Basundia,বসুন্দিয়া,23.116718,89.353298,coordinates,https://www.openstreetmap.org/node/5187823021
+13929,restaurant,Boad Ghat,,,,,Jhikargachha,ঝিকরগাছা,,,23.100775,89.099334,coordinates,https://www.openstreetmap.org/way/532680807
+13930,restaurant,Bus Stand Hotel,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127111,89.290195,coordinates,https://www.openstreetmap.org/node/5187842477
+13931,restaurant,Cafe Delight,,,,,Jashore Sadar,যশোর সদর,,,23.166045,89.212515,coordinates,https://www.openstreetmap.org/node/6574907638
+13932,restaurant,Cafe Jazzmon ক্যাফে জ্যাজমোন,Cafe Jazzmon ক্যাফে জ্যাজমোন,,,,Jashore Sadar,যশোর সদর,,,23.163087,89.212720,coordinates,https://www.openstreetmap.org/node/12692564319
+13933,restaurant,Cafe Jessore 7400,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.157767,89.205590,coordinates,https://www.openstreetmap.org/way/532858587
+13934,restaurant,Cafe Mariot ক্যাফে ম্যারিয়ট,Cafe Mariot ক্যাফে ম্যারিয়ট,,,,Jashore Sadar,যশোর সদর,,,23.163169,89.212762,coordinates,https://www.openstreetmap.org/node/12692518592
+13935,restaurant,Cafe Pressclub - ক্যাফে প্রেসক্লাব ক্যাফে প্রেস ক্লাব,Cafe Pressclub - ক্যাফে প্রেসক্লাব ক্যাফে প্রেস ক্লাব,,,,Jashore Sadar,যশোর সদর,,,23.162877,89.207465,coordinates,https://www.openstreetmap.org/node/5170536285
+13936,restaurant,Chili Spicies,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166824,89.209654,coordinates,https://www.openstreetmap.org/way/532906369
+13937,restaurant,city food,,,,,Jashore Sadar,যশোর সদর,,,23.163446,89.207862,coordinates,https://www.openstreetmap.org/node/5170540039
+13938,restaurant,Daruchini Hotel & Restaurant,,,,,Abhaynagar,অভয়নগর,,,23.027981,89.395911,coordinates,https://www.openstreetmap.org/node/10128178386
+13939,restaurant,Dawat Restora,,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.138844,89.250295,coordinates,https://www.openstreetmap.org/node/5187980332
+13940,restaurant,Elegance Restaurant,,,,,Jashore Sadar,যশোর সদর,,,23.163025,89.212653,coordinates,https://www.openstreetmap.org/node/12692591681
+13941,restaurant,Hazi Biroani House Jessore,,,,,Jashore Sadar,যশোর সদর,,,23.165085,89.212907,coordinates,https://www.openstreetmap.org/node/5170679953
+13942,restaurant,Hotel Parbon/ হোটেল পার্বণ,Hotel Parbon/ হোটেল পার্বণ,,,,Abhaynagar,অভয়নগর,,,23.028396,89.400338,coordinates,https://www.openstreetmap.org/node/5185965362
+13943,restaurant,IT park canteen,,,,,Jashore Sadar,যশোর সদর,,,23.156254,89.221535,coordinates,https://www.openstreetmap.org/node/5188148317
+13944,restaurant,Jessore Birwani House,,,,,Jashore Sadar,যশোর সদর,,,23.181721,89.190968,coordinates,https://www.openstreetmap.org/node/5174107650
+13945,restaurant,Jessore Hindu Vegetarian Restaurant যশোর মহাপ্রসাদালয়(একমাত্র অন্নপ্রসাদের প্রতিষ্ঠান যা বিশুদ্ধ বৈষ্ণব দ্বারা পরিচালিত),Jessore Hindu Vegetarian Restaurant যশোর মহাপ্রসাদালয়(একমাত্র অন্নপ্রসাদের প্রতিষ্ঠান যা বিশুদ্ধ বৈষ্ণব দ্বারা পরিচালিত),,,,Jashore Sadar,যশোর সদর,,,23.161937,89.214978,coordinates,https://www.openstreetmap.org/node/12692573594
+13946,restaurant,Konika Hotel & Restaurant কনিকা হোটেল এন্ড রেঁস্তোরা,Konika Hotel & Restaurant কনিকা হোটেল এন্ড রেঁস্তোরা,,,Jessore,Jashore Sadar,যশোর সদর,,,23.161652,89.221574,coordinates,https://www.openstreetmap.org/way/532901620
+13947,restaurant,Kultala Mistanna Bhander,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.165621,89.208847,coordinates,https://www.openstreetmap.org/way/532861626
+13948,restaurant,MA Sweets & Hotel,,,,,Jashore Sadar,যশোর সদর,,,23.181807,89.190397,coordinates,https://www.openstreetmap.org/node/5172744463
+13949,restaurant,Mashuk Kabab & Restaurant,,,,,Jashore Sadar,যশোর সদর,,,23.161691,89.222082,coordinates,https://www.openstreetmap.org/node/5170903441
+13950,restaurant,Narandrapur Road Hotel,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.126348,89.289780,coordinates,https://www.openstreetmap.org/node/5187854627
+13951,restaurant,Nazma Hotel,,,,,Jashore Sadar,যশোর সদর,,,23.164993,89.212907,coordinates,https://www.openstreetmap.org/node/5170679955
+13952,restaurant,Nirob Snacks নিরব খাবার,Nirob Snacks নিরব খাবার,,,,Jhikargachha,ঝিকরগাছা,,,23.101276,89.100749,coordinates,https://www.openstreetmap.org/way/532682864
+13953,restaurant,Palash Hotel,পলাশ হোটেল,,,,Sharsha,শার্শা,,,23.044764,88.902170,coordinates,https://www.openstreetmap.org/node/6832183206
+13954,restaurant,PARK ITALIA,,,,,Abhaynagar,অভয়নগর,,,23.018044,89.408973,coordinates,https://www.openstreetmap.org/node/5185945648
+13955,restaurant,Raju Sweets রাজু মিষ্টি,Raju Sweets রাজু মিষ্টি,,,,Jashore Sadar,যশোর সদর,,,23.181256,89.190952,coordinates,https://www.openstreetmap.org/node/5174117602
+13956,restaurant,RFC food,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.172698,89.213846,coordinates,https://www.openstreetmap.org/way/533293944
+13957,restaurant,Roof Restaurant,,,,,Jashore Sadar,যশোর সদর,,,23.165048,89.212749,coordinates,https://www.openstreetmap.org/node/5170669876
+13958,restaurant,Rose Garden Chinese Restaurant,,,,,Jashore Sadar,যশোর সদর,,,23.164816,89.212934,coordinates,https://www.openstreetmap.org/node/5170680932
+13959,restaurant,Shurot Hotel সুরোত হোটেল,Shurot Hotel সুরোত হোটেল,,,Jessore,Jashore Sadar,যশোর সদর,Arabpur,আরবপুর,23.143521,89.193614,coordinates,https://www.openstreetmap.org/way/532690497
+13960,restaurant,Siddeque Bekary,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166660,89.209652,coordinates,https://www.openstreetmap.org/way/532864740
+13961,restaurant,Star Hotel & Restaurant স্টার হোটেল & রেঁস্তোরা,Star Hotel & Restaurant স্টার হোটেল & রেঁস্তোরা,,,,Jashore Sadar,যশোর সদর,,,23.165946,89.211231,coordinates,https://www.openstreetmap.org/node/5170605771
+13962,restaurant,Tasty Bite Super Shop & Bakery টেস্টি বাইট সুপার শপ & বেকারি,Tasty Bite Super Shop & Bakery টেস্টি বাইট সুপার শপ & বেকারি,,,,Jashore Sadar,যশোর সদর,,,23.163017,89.212971,coordinates,https://www.openstreetmap.org/node/12692564368
+13963,restaurant,Tawaz তাওয়াজ,Tawaz তাওয়াজ,,,,Jashore Sadar,যশোর সদর,,,23.163114,89.212663,coordinates,https://www.openstreetmap.org/node/12692552891
+13964,restaurant,The Music Cafe Jessore,,,,,Jashore Sadar,যশোর সদর,,,23.159169,89.206441,coordinates,https://www.openstreetmap.org/node/5170526231
+13965,restaurant,Waffle Ux ওয়াফেল আক্স,Waffle Ux ওয়াফেল আক্স,,,,Jashore Sadar,যশোর সদর,,,23.162938,89.213190,coordinates,https://www.openstreetmap.org/node/12692540971
+13966,restaurant,ঝটপট,ঝটপট,,,,Jashore Sadar,যশোর সদর,,,23.162976,89.207471,coordinates,https://www.openstreetmap.org/node/5170536399
+13967,restaurant,ঢাকা হাজী বিরানী হাউজ,ঢাকা হাজী বিরানী হাউজ,,,,Jashore Sadar,যশোর সদর,,,23.165105,89.213638,coordinates,https://www.openstreetmap.org/node/5170684022
+13968,restaurant,নান্না বিরিয়ানী হাউস,নান্না বিরিয়ানী হাউস,,,,Sharsha,শার্শা,,,23.043403,88.896349,coordinates,https://www.openstreetmap.org/way/532656839
+13969,restaurant,নিউ মুসলিম সুইটস্,নিউ মুসলিম সুইটস্,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057327,88.999119,coordinates,https://www.openstreetmap.org/way/532670018
+13970,restaurant,মাশুক হোটেল,মাশুক হোটেল,,,,Jashore Sadar,যশোর সদর,,,23.161383,89.222454,coordinates,https://www.openstreetmap.org/node/5170904708
+13971,shop,"Aarong Dairy, Churamonkati Chilling Center",,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.218301,89.165493,coordinates,https://www.openstreetmap.org/node/5172688133
+13972,shop,Adorsho Jewelers আদর্শ জুয়েলার্স,Adorsho Jewelers আদর্শ জুয়েলার্স,,,,Jashore Sadar,যশোর সদর,,,23.166297,89.213619,coordinates,https://www.openstreetmap.org/node/5170715497
+13973,shop,Aioub Auto,,,,,Jashore Sadar,যশোর সদর,,,23.164244,89.218072,coordinates,https://www.openstreetmap.org/node/5170832807
+13974,shop,Airtle Customer Care Service,,,,,Jashore Sadar,যশোর সদর,,,23.181046,89.190933,coordinates,https://www.openstreetmap.org/node/5174120568
+13975,shop,Akash confectionery আকাশ কনফেকশনারী,Akash confectionery আকাশ কনফেকশনারী,,,,Sharsha,শার্শা,,,23.045858,88.905243,coordinates,https://www.openstreetmap.org/node/6833820350
+13976,shop,Akhtar Furnishers আখতার ফার্নিচার,Akhtar Furnishers আখতার ফার্নিচার,,,Jessore,Jashore Sadar,যশোর সদর,,,23.162733,89.207586,coordinates,https://www.openstreetmap.org/way/532860707
+13977,shop,Akhtar General Store,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258304,88.926312,coordinates,https://www.openstreetmap.org/node/9808253282
+13978,shop,AKIB TRADERS,,,,,Jashore Sadar,যশোর সদর,Ichhali,ইছালী,23.219295,89.228886,coordinates,https://www.openstreetmap.org/node/5174045725
+13979,shop,Akij City Center,,,,,Abhaynagar,অভয়নগর,,,23.016631,89.410174,coordinates,https://www.openstreetmap.org/node/5185940674
+13980,shop,Al Amin Plaza,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.163942,89.218030,coordinates,https://www.openstreetmap.org/way/532894131
+13981,shop,Alam Hardware আলম হার্ডওয়্যারের,Alam Hardware আলম হার্ডওয়্যারের,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164413,89.216787,coordinates,https://www.openstreetmap.org/way/532892109
+13982,shop,Alpha Line - Paribahan Ticket Counter আলফা লাইন - পরিবহনের টিকিট কাউন্টারে,Alpha Line - Paribahan Ticket Counter আলফা লাইন - পরিবহনের টিকিট কাউন্টারে,,,,Jashore Sadar,যশোর সদর,Lebutala,লেবুতলা,23.271135,89.242985,coordinates,https://www.openstreetmap.org/way/533298029
+13983,shop,Anjali Jewerllrs,,,,,Jashore Sadar,যশোর সদর,,,23.165758,89.214209,coordinates,https://www.openstreetmap.org/node/5170707603
+13984,shop,Anwar Store,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258557,88.926309,coordinates,https://www.openstreetmap.org/node/9808264602
+13985,shop,Arafat Engineering & Autos আরাফাত প্রকৌশল ও অটোস,Arafat Engineering & Autos আরাফাত প্রকৌশল ও অটোস,,,,Abhaynagar,অভয়নগর,,,23.023151,89.405111,coordinates,https://www.openstreetmap.org/node/5185941325
+13986,shop,ARK AUTO,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.163503,89.219726,coordinates,https://www.openstreetmap.org/way/532898684
+13987,shop,Art Fashion Jessore আর্ট ফ্যাশন যশোর,Art Fashion Jessore আর্ট ফ্যাশন যশোর,,,Jessore,Jashore Sadar,যশোর সদর,,,23.157566,89.205895,coordinates,https://www.openstreetmap.org/way/532858391
+13988,shop,ASB Trade International,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164346,89.216145,coordinates,https://www.openstreetmap.org/way/532891521
+13989,shop,Ashraf Engineering Workshop,,,,,Jashore Sadar,যশোর সদর,Lebutala,লেবুতলা,23.270601,89.242826,coordinates,https://www.openstreetmap.org/way/533297908
+13990,shop,Ayub Hosen and Cong আয়ুব হোসেন এন্ড কোং,Ayub Hosen and Cong আয়ুব হোসেন এন্ড কোং,,,Jessore,Jashore Sadar,যশোর সদর,,,23.144302,89.197576,coordinates,https://www.openstreetmap.org/way/532691068
+13991,shop,Babu Electronics and Sanitary বাবু ইলেকট্রিক এন্ড স্যনেটারি,Babu Electronics and Sanitary বাবু ইলেকট্রিক এন্ড স্যনেটারি,,,Jessore,Jashore Sadar,যশোর সদর,Arabpur,আরবপুর,23.143289,89.191437,coordinates,https://www.openstreetmap.org/way/532690232
+13992,shop,Babu Motors Ltd,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.143868,89.194671,coordinates,https://www.openstreetmap.org/way/532690657
+13993,shop,Bajaj Parts center,,,,,Jashore Sadar,যশোর সদর,,,23.162562,89.220766,coordinates,https://www.openstreetmap.org/node/5170878097
+13994,shop,Bani Jewellers বানি গহনা,Bani Jewellers বানি গহনা,,,Jessore,Jashore Sadar,যশোর সদর,,,23.165795,89.214052,coordinates,https://www.openstreetmap.org/way/532881191
+13995,shop,BAP,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.157894,89.205987,coordinates,https://www.openstreetmap.org/way/532859094
+13996,shop,Bappi Jewelry Store,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.126938,89.290306,coordinates,https://www.openstreetmap.org/node/5187839816
+13997,shop,Bata showroom,,,,,Abhaynagar,অভয়নগর,,,23.028766,89.400000,coordinates,https://www.openstreetmap.org/node/5185969513
+13998,shop,Beeztola,,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.250553,89.165910,coordinates,https://www.openstreetmap.org/node/5172682277
+13999,shop,Bellal Computer বেল্লাল কম্পিউটার,Bellal Computer বেল্লাল কম্পিউটার,,,,Jashore Sadar,যশোর সদর,,,23.164868,89.212675,coordinates,https://www.openstreetmap.org/node/5170664359
+14000,shop,Best Electroics,,,,,Abhaynagar,অভয়নগর,,,23.027267,89.401270,coordinates,https://www.openstreetmap.org/node/5185953799
+14001,shop,Best Electronics Dealer Showroom,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.176164,89.213938,coordinates,https://www.openstreetmap.org/way/533294222
+14002,shop,BikeshopBD,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164368,89.217516,coordinates,https://www.openstreetmap.org/way/532893684
+14003,shop,Billal Tea Stall,,,,,Jashore Sadar,যশোর সদর,,,23.181401,89.191320,coordinates,https://www.openstreetmap.org/node/5174119227
+14004,shop,bismella store,,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.140446,89.247677,coordinates,https://www.openstreetmap.org/node/5187994014
+14005,shop,Bismillah Auto বিসমিল্লাহ অটো,Bismillah Auto বিসমিল্লাহ অটো,,,,Jashore Sadar,যশোর সদর,,,23.162377,89.220711,coordinates,https://www.openstreetmap.org/node/5170877311
+14006,shop,Biswas General Store,,,,,Abhaynagar,অভয়নগর,,,23.028628,89.396174,coordinates,https://www.openstreetmap.org/node/10128254026
+14007,shop,Black Bear shoes,,,,,Abhaynagar,অভয়নগর,,,23.028795,89.400272,coordinates,https://www.openstreetmap.org/node/5185969417
+14008,shop,Bodhuya Beauty parlour,,,,,Abhaynagar,অভয়নগর,,,23.028181,89.395947,coordinates,https://www.openstreetmap.org/node/10128179706
+14009,shop,Bonoful,,,,,Jashore Sadar,যশোর সদর,,,23.164967,89.213803,coordinates,https://www.openstreetmap.org/node/5170685208
+14010,shop,Bonoful Sweets (বনফুল সুইটস),Bonoful Sweets (বনফুল সুইটস),,,,Jashore Sadar,যশোর সদর,,,23.166269,89.209678,coordinates,https://www.openstreetmap.org/node/5170555016
+14011,shop,Book Bithi,,,,,Jashore Sadar,যশোর সদর,,,23.166337,89.209332,coordinates,https://www.openstreetmap.org/node/5170546152
+14012,shop,Bosundia Auto Furniture,,,,,Abhaynagar,অভয়নগর,,,23.028093,89.396056,coordinates,https://www.openstreetmap.org/node/10128181667
+14013,shop,BR Fashion,,,,,Jashore Sadar,যশোর সদর,,,23.163284,89.209262,coordinates,https://www.openstreetmap.org/node/5170542954
+14014,shop,Brac Chilling Center,,,,,Jashore Sadar,যশোর সদর,Churamankati,চূড়ামনকাটি,23.231271,89.163680,coordinates,https://www.openstreetmap.org/node/5172687103
+14015,shop,"Brothers Furniture Ltd, Jessore Show Room",,,,,Jashore Sadar,যশোর সদর,,,23.158434,89.206258,coordinates,https://www.openstreetmap.org/node/5170529923
+14016,shop,Brothers Store ভাই ভাই ষ্টোর,Brothers Store ভাই ভাই ষ্টোর,,,Jessore,Jashore Sadar,যশোর সদর,,,23.143600,89.195109,coordinates,https://www.openstreetmap.org/way/532690683
+14017,shop,Bus Stand Bakery,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127150,89.289619,coordinates,https://www.openstreetmap.org/node/5187929581
+14018,shop,Chaklader Telecom,,,,,Jashore Sadar,যশোর সদর,,,23.181921,89.191121,coordinates,https://www.openstreetmap.org/node/5174113391
+14019,shop,Chapola Complex,,,,,Jashore Sadar,যশোর সদর,,,23.165230,89.214684,coordinates,https://www.openstreetmap.org/node/5170725630
+14020,shop,Chowrongi - চৌরঙ্গী,Chowrongi - চৌরঙ্গী,,,,Jashore Sadar,যশোর সদর,,,23.178608,89.196236,coordinates,https://www.openstreetmap.org/node/5175932340
+14021,shop,"City Electronics, Noapara",,,,,Abhaynagar,অভয়নগর,,,23.026971,89.401535,coordinates,https://www.openstreetmap.org/node/5185954468
+14022,shop,City Plaza,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166130,89.212691,coordinates,https://www.openstreetmap.org/way/268873791
+14023,shop,Cold Store Jessore. কোল্ড স্টোর যশোর,Cold Store Jessore. কোল্ড স্টোর যশোর,,,,Jashore Sadar,যশোর সদর,,,23.156788,89.224661,coordinates,https://www.openstreetmap.org/way/535176047
+14024,shop,computer vision,,,,,Abhaynagar,অভয়নগর,,,23.028119,89.400522,coordinates,https://www.openstreetmap.org/node/5185964157
+14025,shop,Dhaka bostraloy,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.167292,89.213121,coordinates,https://www.openstreetmap.org/way/532868573
+14026,shop,Dorjibari Jessore,,,,,Jashore Sadar,যশোর সদর,,,23.165940,89.210531,coordinates,https://www.openstreetmap.org/node/5170595636
+14027,shop,Egg Shop ডিমের দোকান,Egg Shop ডিমের দোকান,,,,Jashore Sadar,যশোর সদর,,,23.144604,89.197163,coordinates,https://www.openstreetmap.org/node/5168793793
+14028,shop,Electronics Mart,,,,,Jashore Sadar,যশোর সদর,,,23.163054,89.213057,coordinates,https://www.openstreetmap.org/node/12692565846
+14029,shop,Elite Computer এলিট কম্পিউটার,Elite Computer এলিট কম্পিউটার,,,,Jashore Sadar,যশোর সদর,,,23.164745,89.212827,coordinates,https://www.openstreetmap.org/node/5170662521
+14030,shop,eMudi Jessore,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.161910,89.221094,coordinates,https://www.openstreetmap.org/way/532900686
+14031,shop,"Engineer's IT, computer Training, seals & servecing",,,,Jessore,Jashore Sadar,যশোর সদর,,,23.176243,89.214165,coordinates,https://www.openstreetmap.org/way/533294278
+14032,shop,Faruk store,,,,Jessore- Benapole Hwy,Sharsha,শার্শা,Sharsha,শার্শা,23.057669,88.991862,coordinates,https://www.openstreetmap.org/node/4715147090
+14033,shop,Furniture World,,,,,Abhaynagar,অভয়নগর,,,23.028981,89.396358,coordinates,https://www.openstreetmap.org/node/10128226090
+14034,shop,Ghos Dairy,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.126880,89.289655,coordinates,https://www.openstreetmap.org/node/5187929405
+14035,shop,Godkhali Bazar,,,,,Jhikargachha,ঝিকরগাছা,Gadkhali,গদখালী,23.080635,89.058271,coordinates,https://www.openstreetmap.org/node/5168674350
+14036,shop,Godkhali Flower Sales Market গদখালী ফুল বিক্রয় মার্কেট,Godkhali Flower Sales Market গদখালী ফুল বিক্রয় মার্কেট,,,,Jhikargachha,ঝিকরগাছা,Gadkhali,গদখালী,23.081412,89.059632,coordinates,https://www.openstreetmap.org/way/532676080
+14037,shop,Gold Fashion,,,,,Jashore Sadar,যশোর সদর,,,23.165746,89.214229,coordinates,https://www.openstreetmap.org/node/5170709111
+14038,shop,Golden Traders,,,,,Jashore Sadar,যশোর সদর,,,23.162858,89.220440,coordinates,https://www.openstreetmap.org/node/5170874846
+14039,shop,Green Power,,,,,Abhaynagar,অভয়নগর,,,23.021773,89.405885,coordinates,https://www.openstreetmap.org/node/5185945700
+14040,shop,Haji's Shop হাজীর দোকান,Haji's Shop হাজীর দোকান,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127874,89.284865,coordinates,https://www.openstreetmap.org/node/5187953514
+14041,shop,Helal Book Deport,,,,,Jashore Sadar,যশোর সদর,,,23.166939,89.209443,coordinates,https://www.openstreetmap.org/node/5170935370
+14042,shop,Hello Music Jashore হ্যালো মিউজিক যশোর,Hello Music Jashore হ্যালো মিউজিক যশোর,,,,Jashore Sadar,যশোর সদর,,,23.162956,89.213026,coordinates,https://www.openstreetmap.org/node/12692575164
+14043,shop,"Home Mart, Mini Super Shop হোম মার্ট, মিনি সুপার শপ","Home Mart, Mini Super Shop হোম মার্ট, মিনি সুপার শপ",,,,Abhaynagar,অভয়নগর,,,23.037353,89.391965,coordinates,https://www.openstreetmap.org/node/5185989237
+14044,shop,Hotspot,,,,,Jashore Sadar,যশোর সদর,,,23.165349,89.214484,coordinates,https://www.openstreetmap.org/node/5170719570
+14045,shop,HowMow,,,,,Abhaynagar,অভয়নগর,,,23.028228,89.400353,coordinates,https://www.openstreetmap.org/node/5185965335
+14046,shop,Huawei Brand Shop @ Jessore,,,,,Jashore Sadar,যশোর সদর,,,23.165241,89.214589,coordinates,https://www.openstreetmap.org/node/5170723493
+14047,shop,Huawei Experience Shop হুয়াওয়ে অভিজ্ঞতা দোকান,Huawei Experience Shop হুয়াওয়ে অভিজ্ঞতা দোকান,,,,Jashore Sadar,যশোর সদর,,,23.165219,89.212098,coordinates,https://www.openstreetmap.org/node/5170644627
+14048,shop,Hut Bazar,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.165125,89.212573,coordinates,https://www.openstreetmap.org/way/532875127
+14049,shop,Index Showrom,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164429,89.215585,coordinates,https://www.openstreetmap.org/way/532890545
+14050,shop,ISC ABHAYNAGAR ইউ আই এস সি অভয়নগর,ISC ABHAYNAGAR ইউ আই এস সি অভয়নগর,,,,Abhaynagar,অভয়নগর,,,23.022720,89.405034,coordinates,https://www.openstreetmap.org/way/534840453
+14051,shop,Israk Corporation,,,,,Jashore Sadar,যশোর সদর,Noapara,নওয়াপাড়া,23.210548,89.220945,coordinates,https://www.openstreetmap.org/way/533296432
+14052,shop,Jabbar Super Shop,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.167097,89.210901,coordinates,https://www.openstreetmap.org/way/532865090
+14053,shop,Jamtola Bazar,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.129904,89.309135,coordinates,https://www.openstreetmap.org/node/5187827113
+14054,shop,JAMUNA Exclusive Showroom যমুনা এক্সক্লুসিভ শোরুম,JAMUNA Exclusive Showroom যমুনা এক্সক্লুসিভ শোরুম,,,"Jessore - Magura Hwy, Khajura",Jashore Sadar,যশোর সদর,Lebutala,লেবুতলা,23.275332,89.250595,coordinates,https://www.openstreetmap.org/way/533299658
+14055,shop,Jan Computer,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164703,89.215511,coordinates,https://www.openstreetmap.org/way/532890391
+14056,shop,Jaynal Motors জয়নাল মটরস,Jaynal Motors জয়নাল মটরস,,,Jessore,Jashore Sadar,যশোর সদর,,,23.162891,89.219978,coordinates,https://www.openstreetmap.org/way/532899332
+14057,shop,JES Computer,,,,,Jashore Sadar,যশোর সদর,,,23.165073,89.212192,coordinates,https://www.openstreetmap.org/node/5170644985
+14058,shop,Jess Auto জেস অটো,Jess Auto জেস অটো,,,,Jashore Sadar,যশোর সদর,,,23.163448,89.219413,coordinates,https://www.openstreetmap.org/node/5170855380
+14059,shop,Jess Tower Jessore জেস টাওয়ার যশোর,Jess Tower Jessore জেস টাওয়ার যশোর,,,,Jashore Sadar,যশোর সদর,,,23.164906,89.212834,coordinates,https://www.openstreetmap.org/node/5170664321
+14060,shop,Jessore Book Dipo,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166017,89.209394,coordinates,https://www.openstreetmap.org/way/532862080
+14061,shop,Jessore Cloth যশোর কাপড়,Jessore Cloth যশোর কাপড়,,,Jessore,Jashore Sadar,যশোর সদর,,,23.167413,89.211825,coordinates,https://www.openstreetmap.org/way/532865186
+14062,shop,Jessore Optical,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166554,89.210049,coordinates,https://www.openstreetmap.org/way/532863683
+14063,shop,Jessore Sports যশোর স্পোর্টস,Jessore Sports যশোর স্পোর্টস,,,,Jashore Sadar,যশোর সদর,,,23.166440,89.210107,coordinates,https://www.openstreetmap.org/node/5170557690
+14064,shop,Jhalak Jewellers,,,,,Abhaynagar,অভয়নগর,,,23.031074,89.399058,coordinates,https://www.openstreetmap.org/node/5185977007
+14065,shop,Jhikorgacha Gorur Hat,,,,,Jhikargachha,ঝিকরগাছা,Panisara,পানিসারা,23.098770,89.097966,coordinates,https://www.openstreetmap.org/relation/8159223
+14066,shop,Jony Telecom জনি টেলিকম,Jony Telecom জনি টেলিকম,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.252398,89.165562,coordinates,https://www.openstreetmap.org/node/5172678606
+14067,shop,Joy Departmental Store জয় বিভাগীয় স্টোর,Joy Departmental Store জয় বিভাগীয় স্টোর,,,,Jhikargachha,ঝিকরগাছা,,,23.101069,89.100239,coordinates,https://www.openstreetmap.org/way/532682796
+14068,shop,JPBS-1 Warkshop,,,,Jessore,Jashore Sadar,যশোর সদর,Chanchra,চাঁচড়া,23.140866,89.186414,coordinates,https://www.openstreetmap.org/way/532689699
+14069,shop,Kabir Trader's,কবীর ট্রেডার্স,,,,Sharsha,শার্শা,,,23.045658,88.904745,coordinates,https://www.openstreetmap.org/way/532658831
+14070,shop,Kamal Motors কামাল মটরস,Kamal Motors কামাল মটরস,,,Jessore,Jashore Sadar,যশোর সদর,,,23.161810,89.221372,coordinates,https://www.openstreetmap.org/way/532901343
+14071,shop,Kamrul Tea Stall কামরুলের চায়ের দোকান,Kamrul Tea Stall কামরুলের চায়ের দোকান,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.139071,89.250075,coordinates,https://www.openstreetmap.org/node/5187981021
+14072,shop,Khan Shopping Complex,,,,,Jhikargachha,ঝিকরগাছা,Nabharan,নাভারন,23.070626,89.032101,coordinates,https://www.openstreetmap.org/way/532673262
+14073,shop,Kids Club বাচ্চাদের ক্লাব,Kids Club বাচ্চাদের ক্লাব,,,Jessore,Jashore Sadar,যশোর সদর,,,23.167628,89.213286,coordinates,https://www.openstreetmap.org/way/532868575
+14074,shop,Kin Mart কিন মার্ট,Kin Mart কিন মার্ট,,,,Abhaynagar,অভয়নগর,,,23.028018,89.400673,coordinates,https://www.openstreetmap.org/node/5185955239
+14075,shop,Krishi Parts (কৃষি পাটস) কৃষি অংশ (কৃষি পাটস),Krishi Parts (কৃষি পাটস) কৃষি অংশ (কৃষি পাটস),,,Jessore,Jashore Sadar,যশোর সদর,,,23.164584,89.216120,coordinates,https://www.openstreetmap.org/way/532891365
+14076,shop,L.Rahman Green Tower,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164243,89.216364,coordinates,https://www.openstreetmap.org/way/532891753
+14077,shop,Lal Mia Super Market,লাল মিয়া সুপার মার্কেট,,,,Sharsha,শার্শা,,,23.044822,88.902479,coordinates,https://www.openstreetmap.org/way/532658011
+14078,shop,LaptopMuseum,,,,,Jashore Sadar,যশোর সদর,,,23.164975,89.212694,coordinates,https://www.openstreetmap.org/node/5170666746
+14079,shop,Laujani Bazar,,,,,Jhikargachha,ঝিকরগাছা,Jhikargachha,ঝিকরগাছা,23.119165,89.124219,coordinates,https://www.openstreetmap.org/node/5168770853
+14080,shop,LG,,,,,Jashore Sadar,যশোর সদর,,,23.180603,89.191504,coordinates,https://www.openstreetmap.org/node/5507563725
+14081,shop,LG Showroom,,,,,Jashore Sadar,যশোর সদর,,,23.165242,89.214064,coordinates,https://www.openstreetmap.org/node/5170686481
+14082,shop,M/S AL-Modina Trading,,,,,Abhaynagar,অভয়নগর,,,23.033153,89.396280,coordinates,https://www.openstreetmap.org/node/5185974563
+14083,shop,M/S KHAN AUTO এম / এস খান অটো,M/S KHAN AUTO এম / এস খান অটো,,,,Jashore Sadar,যশোর সদর,,,23.159119,89.206232,coordinates,https://www.openstreetmap.org/node/5170517595
+14084,shop,M/S Roy Store এম / এস রায় স্টোর,M/S Roy Store এম / এস রায় স্টোর,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164794,89.213555,coordinates,https://www.openstreetmap.org/way/532877798
+14085,shop,M/S Tanim Trade International,,,,,Abhaynagar,অভয়নগর,,,23.028712,89.396121,coordinates,https://www.openstreetmap.org/node/10128213563
+14086,shop,M/S- IMRAN ENTERPRISE,,,,,Jashore Sadar,যশোর সদর,,,23.160169,89.222523,coordinates,https://www.openstreetmap.org/node/5188175693
+14087,shop,M/s. Quality International,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.163594,89.219665,coordinates,https://www.openstreetmap.org/way/532898515
+14088,shop,M/s. Wosa Foundry,,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.143748,89.243454,coordinates,https://www.openstreetmap.org/node/5188123909
+14089,shop,Manu Paan Bitaan,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.163466,89.219368,coordinates,https://www.openstreetmap.org/way/532895889
+14090,shop,"Milk Collection Center By MDF, Chengutia, Noapara, Jessore",,,,,Abhaynagar,অভয়নগর,,,23.075863,89.367776,coordinates,https://www.openstreetmap.org/node/5187818449
+14091,shop,Milkvita Milk Frizer Center,,,,,Jhikargachha,ঝিকরগাছা,,,23.096594,89.088581,coordinates,https://www.openstreetmap.org/way/532677285
+14092,shop,Mim Confectionary মিম কনফেকশনারী,Mim Confectionary মিম কনফেকশনারী,,,,Sharsha,শার্শা,,,23.045944,88.905708,coordinates,https://www.openstreetmap.org/way/532659066
+14093,shop,Ministet Showroom,,,,,Bagharpara,বাঘারপাড়া,Bandabilla,বন্দবিলা,23.275077,89.251800,coordinates,https://www.openstreetmap.org/way/533300105
+14094,shop,Mizan Media &Mobile Servicing,,,,,Abhaynagar,অভয়নগর,,,23.028309,89.400195,coordinates,https://www.openstreetmap.org/node/5185965363
+14095,shop,Mobile Phone Shop,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127336,89.289486,coordinates,https://www.openstreetmap.org/node/5187937244
+14096,shop,Mobile Plaza 2 মোবাইল প্লাজা 2,Mobile Plaza 2 মোবাইল প্লাজা 2,,,Jessore,Jashore Sadar,যশোর সদর,,,23.165159,89.213019,coordinates,https://www.openstreetmap.org/way/532877110
+14097,shop,Modern agro food,,,,,Jashore Sadar,যশোর সদর,,,23.182369,89.190465,coordinates,https://www.openstreetmap.org/node/5172743007
+14098,shop,Modina Bakery,,,,,Jashore Sadar,যশোর সদর,,,23.165319,89.214308,coordinates,https://www.openstreetmap.org/node/5170686486
+14099,shop,"Modina Store, Noapara Shopping Mall",,,,,Abhaynagar,অভয়নগর,,,23.030572,89.399086,coordinates,https://www.openstreetmap.org/node/5185973418
+14100,shop,Modren Super Market,,,,,Abhaynagar,অভয়নগর,,,23.030415,89.399089,coordinates,https://www.openstreetmap.org/node/5185973340
+14101,shop,Molla Plaza,,,,,Bagharpara,বাঘারপাড়া,Bandabilla,বন্দবিলা,23.275289,89.252020,coordinates,https://www.openstreetmap.org/way/533300109
+14102,shop,Monsur Auto মনসুর অটো,Monsur Auto মনসুর অটো,,,,Jashore Sadar,যশোর সদর,,,23.162123,89.221301,coordinates,https://www.openstreetmap.org/node/5170877735
+14103,shop,"MOONLIGHT MOTORS, JESSORE",,,,,Jashore Sadar,যশোর সদর,,,23.159456,89.223056,coordinates,https://www.openstreetmap.org/node/5188165278
+14104,shop,Mou Traders And 99 Shop মৌ ব্যবসায়ী ও 99 দোকান,Mou Traders And 99 Shop মৌ ব্যবসায়ী ও 99 দোকান,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166835,89.210514,coordinates,https://www.openstreetmap.org/way/532864861
+14105,shop,MS NAHAR TRADERS,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164007,89.218224,coordinates,https://www.openstreetmap.org/way/532895173
+14106,shop,MS Traders,,,https://mstraders.com/,"572, Jessore- Benapole Hwy",Jashore Sadar,যশোর সদর,,,23.151081,89.203623,coordinates,https://www.openstreetmap.org/node/4463595689
+14107,shop,Muktadir tea store,,,,,Jashore Sadar,যশোর সদর,,,23.181473,89.190798,coordinates,https://www.openstreetmap.org/node/5174117726
+14108,shop,Muktijoddha Malake Supermarket,,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.144170,89.235897,coordinates,https://www.openstreetmap.org/node/5188126729
+14109,shop,Munsur Store মুনসুর স্টোর,Munsur Store মুনসুর স্টোর,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.058307,88.994146,coordinates,https://www.openstreetmap.org/way/532668083
+14110,shop,Nadia Furniture,,,,,Jashore Sadar,যশোর সদর,,,23.159205,89.206315,coordinates,https://www.openstreetmap.org/node/5170529399
+14111,shop,Nadim Aluminium নাদিম অ্যালুমিনিয়াম,Nadim Aluminium নাদিম অ্যালুমিনিয়াম,,,Jessore,Jashore Sadar,যশোর সদর,,,23.167041,89.210658,coordinates,https://www.openstreetmap.org/way/532864911
+14112,shop,Nahid Furniture,,,,,Abhaynagar,অভয়নগর,,,23.027582,89.395827,coordinates,https://www.openstreetmap.org/node/10128187828
+14113,shop,Nation Motors Jessor,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.162466,89.221084,coordinates,https://www.openstreetmap.org/way/532900402
+14114,shop,Nawshad Banijjo,,,,,Jashore Sadar,যশোর সদর,,,23.166324,89.209655,coordinates,https://www.openstreetmap.org/node/5170556593
+14115,shop,Next Level নেক্সট লেভেল,Next Level নেক্সট লেভেল,,,,Jashore Sadar,যশোর সদর,,,23.162988,89.212955,coordinates,https://www.openstreetmap.org/node/12692575163
+14116,shop,Nipun Radio Electronics নিপুন রেডিও ইলেক্ট্রনিক্স,Nipun Radio Electronics নিপুন রেডিও ইলেক্ট্রনিক্স,,,Jessore,Jashore Sadar,যশোর সদর,,,23.165693,89.210672,coordinates,https://www.openstreetmap.org/way/532869037
+14117,shop,Nishana Shopping City,,,,,Jhikargachha,ঝিকরগাছা,,,23.101514,89.101213,coordinates,https://www.openstreetmap.org/way/532685362
+14118,shop,Nizam Store,,,,,Abhaynagar,অভয়নগর,,,23.049736,89.384837,coordinates,https://www.openstreetmap.org/node/5185996487
+14119,shop,NJ Technology এনজে প্রযুক্তি,NJ Technology এনজে প্রযুক্তি,,,,Jashore Sadar,যশোর সদর,,,23.164832,89.212824,coordinates,https://www.openstreetmap.org/node/5170664826
+14120,shop,Orna Ghar,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.167134,89.212829,coordinates,https://www.openstreetmap.org/way/381576597
+14121,shop,Orna Palace,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.167202,89.212489,coordinates,https://www.openstreetmap.org/way/381575572
+14122,shop,Partex Furniture & Board Ghor,,,,,Abhaynagar,অভয়নগর,,,23.028852,89.396160,coordinates,https://www.openstreetmap.org/node/10128213458
+14123,shop,Petrol Pump Tea Shop,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.128317,89.271360,coordinates,https://www.openstreetmap.org/node/5187953769
+14124,shop,Pineapple Market আনারস বাজার,Pineapple Market আনারস বাজার,,,,Jashore Sadar,যশোর সদর,,,23.159972,89.223254,coordinates,https://www.openstreetmap.org/node/5188170546
+14125,shop,Pinjor.com,,,,,Jashore Sadar,যশোর সদর,,,23.157868,89.224376,coordinates,https://www.openstreetmap.org/node/5188159234
+14126,shop,Polli Super Market পল্লি সুপার মার্কেট,Polli Super Market পল্লি সুপার মার্কেট,,,,Jashore Sadar,যশোর সদর,Lebutala,লেবুতলা,23.271468,89.242705,coordinates,https://www.openstreetmap.org/way/533298182
+14127,shop,Pronoy Store,,,,,Abhaynagar,অভয়নগর,,,23.028606,89.396160,coordinates,https://www.openstreetmap.org/node/10128216414
+14128,shop,Provat Hair Salon,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127969,89.285705,coordinates,https://www.openstreetmap.org/node/5187944918
+14129,shop,R R Electric & Electronics,আর আর ইলেকট্রিক ও ইলেকট্রনিক্স,,,,Sharsha,শার্শা,,,23.044824,88.902385,coordinates,https://www.openstreetmap.org/way/532657563
+14130,shop,Rajarhat Bus Stand Kamrul Tea Shop রাজারহাটের বাসস্ট্যান্ড কামরুল চা দোকান,Rajarhat Bus Stand Kamrul Tea Shop রাজারহাটের বাসস্ট্যান্ড কামরুল চা দোকান,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.139556,89.249587,coordinates,https://www.openstreetmap.org/node/5187978890
+14131,shop,Raju Variety Store,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258160,88.926635,coordinates,https://www.openstreetmap.org/node/9808200188
+14132,shop,Ram Computer,,,,,Jashore Sadar,যশোর সদর,,,23.152991,89.229369,coordinates,https://www.openstreetmap.org/node/5188132249
+14133,shop,Reb 5mva substation khajura,,,,,Bagharpara,বাঘারপাড়া,Bandabilla,বন্দবিলা,23.276584,89.259814,coordinates,https://www.openstreetmap.org/way/533301607
+14134,shop,Rezaul Tea Store,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127623,89.285650,coordinates,https://www.openstreetmap.org/node/5187938220
+14135,shop,Richman,,,,,Jashore Sadar,যশোর সদর,,,23.165079,89.213781,coordinates,https://www.openstreetmap.org/node/5170684272
+14136,shop,Ripon Enterprise রিপন এন্টারপ্রাইজ,Ripon Enterprise রিপন এন্টারপ্রাইজ,,,,Jashore Sadar,যশোর সদর,,,23.162954,89.222292,coordinates,https://www.openstreetmap.org/node/5188165570
+14137,shop,ROY auto,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057466,88.991539,coordinates,https://www.openstreetmap.org/way/532661996
+14138,shop,Royal enfield New Showroom,,,,,Jashore Sadar,যশোর সদর,,,23.174354,89.197374,coordinates,https://www.openstreetmap.org/node/5175895037
+14139,shop,RUCHIRA ELECTRONICS,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.165388,89.212502,coordinates,https://www.openstreetmap.org/way/532874808
+14140,shop,Ryka Auto রাইকা অটো,Ryka Auto রাইকা অটো,,,,Jashore Sadar,যশোর সদর,,,23.162932,89.220353,coordinates,https://www.openstreetmap.org/node/5170871604
+14141,shop,S.H Rahman Furniture,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.056833,88.999123,coordinates,https://www.openstreetmap.org/way/532670049
+14142,shop,S.S Thai Aluminum & Steel World,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.058094,88.996254,coordinates,https://www.openstreetmap.org/way/532668211
+14143,shop,Sabji Bazar (Polerhat),,,,,Bagharpara,বাঘারপাড়া,Bandabilla,বন্দবিলা,23.306658,89.296616,coordinates,https://www.openstreetmap.org/way/533301964
+14144,shop,Sajid Watch Co. সাজিদ ওয়াচ কোং,Sajid Watch Co. সাজিদ ওয়াচ কোং,,,,Jashore Sadar,যশোর সদর,,,23.165420,89.211969,coordinates,https://www.openstreetmap.org/node/5170630774
+14145,shop,Sajon Interprice Ltd,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.143914,89.194993,coordinates,https://www.openstreetmap.org/way/532690799
+14146,shop,Salam And Sons সালাম এবং সন্স,Salam And Sons সালাম এবং সন্স,,,,Sharsha,শার্শা,,,23.045205,88.902662,coordinates,https://www.openstreetmap.org/way/532658155
+14147,shop,Salam And Sons সালাম এবং সন্স,Salam And Sons সালাম এবং সন্স,,,,Sharsha,শার্শা,,,23.044966,88.902979,coordinates,https://www.openstreetmap.org/way/532658251
+14148,shop,Samsung Showroom (Ronjona Mobile Shop),,,,,Abhaynagar,অভয়নগর,,,23.028508,89.400169,coordinates,https://www.openstreetmap.org/node/5185967895
+14149,shop,Sarafat Motors,,,,,Jashore Sadar,যশোর সদর,,,23.162093,89.221020,coordinates,https://www.openstreetmap.org/node/5170880875
+14150,shop,Sarder Enterprize সরদার এন্টারপ্রাইজের,Sarder Enterprize সরদার এন্টারপ্রাইজের,,,,Jashore Sadar,যশোর সদর,Basundia,বসুন্দিয়া,23.116745,89.352625,coordinates,https://www.openstreetmap.org/node/5187822328
+14151,shop,Selha Jewellars,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166048,89.213817,coordinates,https://www.openstreetmap.org/way/532881273
+14152,shop,Shapla Mobile Corner,শাপলা মোবাইল কর্ণার,,,,Sharsha,শার্শা,,,23.044538,88.901081,coordinates,https://www.openstreetmap.org/node/6833851949
+14153,shop,Shapla Mobile Corner শাপলা মোবাইল কর্ণার,Shapla Mobile Corner শাপলা মোবাইল কর্ণার,,,,Sharsha,শার্শা,,,23.044542,88.901084,coordinates,https://www.openstreetmap.org/way/532657478
+14154,shop,Shapla Store শাপলা স্টোর,Shapla Store শাপলা স্টোর,,,Jessore,Jashore Sadar,যশোর সদর,,,23.167214,89.211115,coordinates,https://www.openstreetmap.org/way/532865109
+14155,shop,Shapla Traders,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127196,89.289217,coordinates,https://www.openstreetmap.org/node/5187937238
+14156,shop,Shoidul Cloth store,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258527,88.926273,coordinates,https://www.openstreetmap.org/node/9808266031
+14157,shop,shopnil fashion,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.157358,89.205799,coordinates,https://www.openstreetmap.org/way/532858363
+14158,shop,Shourav Store,,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.254577,89.164161,coordinates,https://www.openstreetmap.org/node/5172677917
+14159,shop,Shyam Timber House শ্যাম টিম্বার হাউজ,Shyam Timber House শ্যাম টিম্বার হাউজ,,,,Jashore Sadar,যশোর সদর,,,23.163803,89.215776,coordinates,https://www.openstreetmap.org/node/12692600385
+14160,shop,Siddique Automobile Garage,,,,,Jashore Sadar,যশোর সদর,,,23.180256,89.191563,coordinates,https://www.openstreetmap.org/node/5174123944
+14161,shop,Skynet Computers স্কাইনেট কম্পিউটার,Skynet Computers স্কাইনেট কম্পিউটার,,,,Sharsha,শার্শা,,,23.045092,88.902044,coordinates,https://www.openstreetmap.org/node/5168447321
+14162,shop,SMITA MOTORS,,,,,Jashore Sadar,যশোর সদর,,,23.162293,89.220479,coordinates,https://www.openstreetmap.org/node/5170876426
+14163,shop,Somesh Computer,,,,,Abhaynagar,অভয়নগর,,,23.028275,89.400679,coordinates,https://www.openstreetmap.org/node/5185964304
+14164,shop,Sonar Bangla Telecom সোনার বাংলা টেলি,Sonar Bangla Telecom সোনার বাংলা টেলি,,,,Jashore Sadar,যশোর সদর,,,23.166466,89.209626,coordinates,https://www.openstreetmap.org/node/5170556465
+14165,shop,Songee digital studio সঙ্গী ডিজিটাল ষ্টুডিও,Songee digital studio সঙ্গী ডিজিটাল ষ্টুডিও,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.251908,89.165322,coordinates,https://www.openstreetmap.org/node/5172679394
+14166,shop,Sports Corner,স্পোর্টস কর্নার,,,,Sharsha,শার্শা,,,23.046089,88.905948,coordinates,https://www.openstreetmap.org/way/532659083
+14167,shop,Sunco Taylors & Embrodari House,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127074,89.289889,coordinates,https://www.openstreetmap.org/node/5187887215
+14168,shop,"Sundarban Courier Service (Pvt.) Ltd, Rail Road Jashore সুন্দরবন কুরিয়ার সার্ভিস (পিভিটি.) এলটিডি, রেল রোড যশোর","Sundarban Courier Service (Pvt.) Ltd, Rail Road Jashore সুন্দরবন কুরিয়ার সার্ভিস (পিভিটি.) এলটিডি, রেল রোড যশোর",,,,Jashore Sadar,যশোর সদর,,,23.162876,89.212948,coordinates,https://www.openstreetmap.org/node/12692591415
+14169,shop,Sundarban Shopping Center,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057816,88.991597,coordinates,https://www.openstreetmap.org/way/532661994
+14170,shop,Surjodoi Enterprise,,,,,Abhaynagar,অভয়নগর,,,23.027945,89.395975,coordinates,https://www.openstreetmap.org/node/10128166283
+14171,shop,sutipur Bazar,,,,,Jhikargachha,ঝিকরগাছা,,,23.100450,89.099719,coordinates,https://www.openstreetmap.org/way/532678756
+14172,shop,SUVECCHA FEBRIC & KAMAL OPTICAL,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.166826,89.210127,coordinates,https://www.openstreetmap.org/way/532864854
+14173,shop,Tamim Trade International তামিম ট্রেড ইন্টারন্যাশনাল,Tamim Trade International তামিম ট্রেড ইন্টারন্যাশনাল,,,,Abhaynagar,অভয়নগর,,,23.033109,89.396536,coordinates,https://www.openstreetmap.org/node/5185979412
+14174,shop,Tania Garments তানিয়া গার্মেন্টস,Tania Garments তানিয়া গার্মেন্টস,,,,Jashore Sadar,যশোর সদর,,,23.165455,89.208316,coordinates,https://www.openstreetmap.org/node/5170542982
+14175,shop,Tazim Enterprise,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.163642,89.219567,coordinates,https://www.openstreetmap.org/way/532898514
+14176,shop,Tea Shop চায়ের দোকান,Tea Shop চায়ের দোকান,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.128398,89.297163,coordinates,https://www.openstreetmap.org/node/5187835143
+14177,shop,Tea Shop চায়ের দোকান,Tea Shop চায়ের দোকান,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.138596,89.250581,coordinates,https://www.openstreetmap.org/node/5187977688
+14178,shop,Tizaul Tea Store,,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127429,89.289258,coordinates,https://www.openstreetmap.org/node/5187938067
+14179,shop,TN Moibile Corner,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057067,88.999132,coordinates,https://www.openstreetmap.org/way/532670047
+14180,shop,Toha Electronics & Mobile Shop তোহা ইলেকট্রনিক্স ও মোবাইল দোকান,Toha Electronics & Mobile Shop তোহা ইলেকট্রনিক্স ও মোবাইল দোকান,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057537,88.992090,coordinates,https://www.openstreetmap.org/way/532662123
+14181,shop,Touch Point,,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057846,88.992548,coordinates,https://www.openstreetmap.org/node/5168533034
+14182,shop,Transcom Digital,,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164395,89.217297,coordinates,https://www.openstreetmap.org/way/532893307
+14183,shop,Tuhin Furniture তুহিন আসবাবপত্র,Tuhin Furniture তুহিন আসবাবপত্র,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057802,89.000020,coordinates,https://www.openstreetmap.org/way/532670091
+14184,shop,"Utshab Fashion, A, R, plaza উৎসব ফ্যাশন, এ, আর, প্লাজা","Utshab Fashion, A, R, plaza উৎসব ফ্যাশন, এ, আর, প্লাজা",,,,Abhaynagar,অভয়নগর,,,23.029099,89.400104,coordinates,https://www.openstreetmap.org/node/5185970853
+14185,shop,Uttora Motor উত্তরা মোটর,Uttora Motor উত্তরা মোটর,,,,Jashore Sadar,যশোর সদর,,,23.160349,89.224063,coordinates,https://www.openstreetmap.org/node/5188171371
+14186,shop,Vadu Store & Sons,,,,,Jashore Sadar,যশোর সদর,,,23.180517,89.193841,coordinates,https://www.openstreetmap.org/node/5174141102
+14187,shop,Vai vai Store,,,,,Abhaynagar,অভয়নগর,,,23.028382,89.396004,coordinates,https://www.openstreetmap.org/node/10128199212
+14188,shop,Vandary Tea Stall,,,,,Jashore Sadar,যশোর সদর,,,23.180054,89.193741,coordinates,https://www.openstreetmap.org/node/5175865904
+14189,shop,Venus Autos,,,,,Jashore Sadar,যশোর সদর,,,23.164984,89.214903,coordinates,https://www.openstreetmap.org/node/5170728830
+14190,shop,Vision Electric ভিশন ইলেকট্রিক,Vision Electric ভিশন ইলেকট্রিক,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164685,89.215623,coordinates,https://www.openstreetmap.org/way/532890396
+14191,shop,Walton Exclusive Showroom ওয়ালটন এক্সক্লুসিভ শোরুম,Walton Exclusive Showroom ওয়ালটন এক্সক্লুসিভ শোরুম,,,,Bagharpara,বাঘারপাড়া,Bandabilla,বন্দবিলা,23.275259,89.251283,coordinates,https://www.openstreetmap.org/way/533299680
+14192,shop,Walton Plaza ওয়ালটন,Walton Plaza ওয়ালটন,,,,Jashore Sadar,যশোর সদর,,,23.180391,89.191523,coordinates,https://www.openstreetmap.org/node/5174123525
+14193,shop,Walton Plaza ওয়ালটন প্লাজা,Walton Plaza ওয়ালটন প্লাজা,,,,Jashore Sadar,যশোর সদর,,,23.166067,89.209878,coordinates,https://www.openstreetmap.org/node/5170549678
+14194,shop,X Telecom. Jessore. এক্স টেলি। যশোর,X Telecom. Jessore. এক্স টেলি। যশোর,,,,Jashore Sadar,যশোর সদর,,,23.165912,89.211021,coordinates,https://www.openstreetmap.org/node/5170601552
+14195,shop,"Xiaomi Authorised Service Center, Jashore শাওমি অথোরাইজড সার্ভিস সেন্টের, যশোর","Xiaomi Authorised Service Center, Jashore শাওমি অথোরাইজড সার্ভিস সেন্টের, যশোর",,,,Jashore Sadar,যশোর সদর,,,23.164299,89.216369,coordinates,https://www.openstreetmap.org/node/12692613303
+14196,shop,Zahidur Motorcycle Reparing Shop,,,,Jessore,Jashore Sadar,যশোর সদর,Arabpur,আরবপুর,23.141748,89.188078,coordinates,https://www.openstreetmap.org/way/532689801
+14197,shop,আরা ফ্যাশান,আরা ফ্যাশান,,,,Jashore Sadar,যশোর সদর,,,23.168546,89.212216,coordinates,https://www.openstreetmap.org/node/5171017222
+14198,shop,ওহাব ইজ্ঞিনিয়ারিং,ওহাব ইজ্ঞিনিয়ারিং,,,,Jashore Sadar,যশোর সদর,Ramnagar,রামনগর,23.143184,89.243565,coordinates,https://www.openstreetmap.org/node/5188122778
+14199,shop,কালাম স্যানেটারী,কালাম স্যানেটারী,,,Jessore,Jashore Sadar,যশোর সদর,Arabpur,আরবপুর,23.143695,89.191586,coordinates,https://www.openstreetmap.org/way/532690245
+14200,shop,গনেষ সুইটস,গনেষ সুইটস,,,,Jashore Sadar,যশোর সদর,,,23.165668,89.214107,coordinates,https://www.openstreetmap.org/node/5170707600
+14201,shop,পাগলা টি স্টল,পাগলা টি স্টল,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.281516,89.156378,coordinates,https://www.openstreetmap.org/node/5172674276
+14202,shop,ফোঁড় - Shopping Mall,ফোঁড় - Shopping Mall,,,Jessore,Jashore Sadar,যশোর সদর,,,23.165650,89.214215,coordinates,https://www.openstreetmap.org/way/532881059
+14203,shop,মডার্ন বেডিং এন্ড ষ্টিল হাউজ,মডার্ন বেডিং এন্ড ষ্টিল হাউজ,,,,Jashore Sadar,যশোর সদর,Haibatpur,হৈবতপুর,23.251588,89.165353,coordinates,https://www.openstreetmap.org/node/5172674399
+14204,shop,রাকিব ওয়েল্ডিং ওয়ার্কশপ,রাকিব ওয়েল্ডিং ওয়ার্কশপ,,,Jessore,Jashore Sadar,যশোর সদর,Arabpur,আরবপুর,23.140702,89.183003,coordinates,https://www.openstreetmap.org/way/532689653
+14205,shop,রামকৃষ্ণপুর বাজার,রামকৃষ্ণপুর বাজার,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258478,88.926258,coordinates,https://www.openstreetmap.org/node/5237895048
+14206,shop,রুপরেখা জেনারেল স্টোর,রুপরেখা জেনারেল স্টোর,,,,Sharsha,শার্শা,Sharsha,শার্শা,23.057706,88.988356,coordinates,https://www.openstreetmap.org/way/532661658
+14207,shop,শাহ জালাল বস্ত্রালয়,শাহ জালাল বস্ত্রালয়,,,Jessore,Jashore Sadar,যশোর সদর,,,23.167183,89.213193,coordinates,https://www.openstreetmap.org/way/532868368
+14208,shop,শাহিন'স টি হাউজ,শাহিন'স টি হাউজ,,,,Jashore Sadar,যশোর সদর,Narendrapur,নরেন্দ্রপুর,23.127275,89.287554,coordinates,https://www.openstreetmap.org/node/5187938967
+14209,shop,শের আলী টি হাউজ,শের আলী টি হাউজ,,,,Jhikargachha,ঝিকরগাছা,Gadkhali,গদখালী,23.080767,89.058091,coordinates,https://www.openstreetmap.org/way/532675594
+14210,shop,সনাতন ষ্টোর,সনাতন ষ্টোর,,,,Jashore Sadar,যশোর সদর,,,23.160753,89.214429,coordinates,https://www.openstreetmap.org/node/12692574957
+14211,shop,সাইফুল টি স্টল,সাইফুল টি স্টল,,,,Sharsha,শার্শা,,,23.042972,88.896843,coordinates,https://www.openstreetmap.org/way/532657254
+14212,shop,সাজু ফানিচার,সাজু ফানিচার,,,Jessore,Jashore Sadar,যশোর সদর,Arabpur,আরবপুর,23.142105,89.190401,coordinates,https://www.openstreetmap.org/way/532690055
+14213,shop,সান টেইলার্স,সান টেইলার্স,,,,Jashore Sadar,যশোর সদর,,,23.166429,89.210636,coordinates,https://www.openstreetmap.org/node/5170561190
+14214,shop,সেচ যন্ত্র SEACH JANTRA,সেচ যন্ত্র SEACH JANTRA,,,,Jashore Sadar,যশোর সদর,,,23.164297,89.216241,coordinates,https://www.openstreetmap.org/node/12692615549
+14215,shop,সেবা টেলিকম,সেবা টেলিকম,,,,Abhaynagar,অভয়নগর,,,23.029623,89.399557,coordinates,https://www.openstreetmap.org/node/5185971315
+14216,shop,সেলিম মেশীনারী,সেলিম মেশীনারী,,,Jessore,Jashore Sadar,যশোর সদর,,,23.164346,89.217892,coordinates,https://www.openstreetmap.org/way/532893898
+14217,swimming_pool,Jessore Swiming Pool,,,,,Jashore Sadar,যশোর সদর,,,23.164647,89.205799,coordinates,https://www.openstreetmap.org/node/5507563670
+14218,workshop,Chisty Engineering Works,,,,,Jashore Sadar,যশোর সদর,,,23.146229,89.201105,coordinates,https://www.openstreetmap.org/node/2739208834
+14219,workshop,M/S Sajim Engineering workshop,,,,,Abhaynagar,অভয়নগর,,,23.027629,89.395821,coordinates,https://www.openstreetmap.org/node/10128178206
+14220,workshop,Raju Electricity,,,,,Chaugachha,চৌগাছা,Sukpukhuria,সুখপুকুরিয়া,23.258395,88.926222,coordinates,https://www.openstreetmap.org/node/9808227563
+15467,shop,Ma mum Cosmetics,,,,,Bagharpara,বাঘারপাড়া,Bandabilla,বন্দবিলা,23.324733,89.317624,coordinates,https://www.openstreetmap.org/way/533302809

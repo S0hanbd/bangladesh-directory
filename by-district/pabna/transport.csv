@@ -1,0 +1,38 @@
+﻿source_id,category,name,bn_name,phone,website,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+261,bus_terminal,BRTC Stand,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007554,89.254058,coordinates,https://www.openstreetmap.org/way/530740437
+262,bus_terminal,Bus station,,,,Sujanagar,সুজানগর,Dulai,দুলাই,23.961710,89.496054,coordinates,https://www.openstreetmap.org/node/5060561030
+263,bus_terminal,Bypass Bus Terminal বাইপাস বাস টারমিনাল,Bypass Bus Terminal বাইপাস বাস টারমিনাল,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007909,89.257941,coordinates,https://www.openstreetmap.org/way/530740403
+264,bus_terminal,Dashuria Bus Station,,,,Ishwardi,ঈশ্বরদী,Dashuria,দাশুরিয়া,24.112749,89.121641,coordinates,https://www.openstreetmap.org/node/5153226306
+265,bus_terminal,Dulai Bus Stand,,,,Sujanagar,সুজানগর,Ahammadpur,আহম্মদপুর,23.954477,89.524400,coordinates,https://www.openstreetmap.org/node/5149374494
+266,bus_terminal,Ishwardi Bus Terminal,ঈশ্বরদী বাস টার্মিনাল,,,Ishwardi,ঈশ্বরদী,,,24.122737,89.064337,coordinates,https://www.openstreetmap.org/way/531646188
+267,bus_terminal,Pabna Bus Station,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.007348,89.256571,coordinates,https://www.openstreetmap.org/way/530739889
+268,bus_terminal,Pabna-Dhaka Bus Station,,,,Pabna Sadar,পাবনা সদর,Dogachi,দোগাছী,24.008373,89.257241,coordinates,https://www.openstreetmap.org/way/530740405
+269,bus_terminal,Taltola,তালতলা,,,Ishwardi,ঈশ্বরদী,,,24.106914,89.043169,coordinates,https://www.openstreetmap.org/node/5160581372
+270,bus_terminal,পাবনা পুরাতন বাস টার্মিনাল,পাবনা পুরাতন বাস টার্মিনাল,,,Pabna Sadar,পাবনা সদর,,,24.005920,89.235962,coordinates,https://www.openstreetmap.org/node/5221821254
+271,ferry_ghat,Kazir Hat Ferry Terminal,কাজিরহাট ফেরি ঘাট,,,Bera,বেড়া,Ruppur,রূপপুর,23.883485,89.670883,coordinates,
+272,ferry_ghat,Nazirganj Ferry Terminal,নাজিরগঞ্জ ফেরী ঘাট,,,Sujanagar,সুজানগর,Nazirganj,নাজিরগঞ্জ,23.827680,89.529211,coordinates,https://www.openstreetmap.org/node/4123849425
+273,other,Ataikula Bazar Bus Stop,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,24.032831,89.414014,coordinates,https://www.openstreetmap.org/node/5149457560
+274,other,Bonogram Bazar Bus Stop,,,,Santhia,সাঁথিয়া,Ar-Ataikula,আর-আতাইকুলা,23.996527,89.473612,coordinates,https://www.openstreetmap.org/node/2841323559
+275,other,BRTC Pabna Bus Depot,বিআরটিসি পাবনা বাস ডিপো,02-073164768,https://brtc.gov.bd,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+276,railway_station,Chatmohar,চাটমোহর,,,Chatmohar,চাটমোহর,Mulgram,মুলগ্রাম,24.188753,89.275573,coordinates,https://www.openstreetmap.org/node/2571279693
+277,railway_station,Dashuria,দাশুরিয়া,,,Ishwardi,ঈশ্বরদী,Dashuria,দাশুরিয়া,24.112686,89.130372,coordinates,https://www.openstreetmap.org/node/6018702590
+278,railway_station,Ishwardi Junction,ঈশ্বরদী জংশন,,,Ishwardi,ঈশ্বরদী,,,24.130246,89.062786,coordinates,https://www.openstreetmap.org/node/1472122432
+279,railway_station,Muladuli,মূলাডুলি,,,Ishwardi,ঈশ্বরদী,Muladuli,মুলাডুলি,24.163822,89.143280,coordinates,https://www.openstreetmap.org/node/6185338150
+280,railway_station,Pabna Railway Station,পাবনা,,,Pabna Sadar,পাবনা সদর,,,24.015998,89.256107,coordinates,https://www.openstreetmap.org/node/5153076681
+281,railway_station,Pakshi,পাকশী,,,Ishwardi,ঈশ্বরদী,Pakshi,পাকশী,24.070877,89.040686,coordinates,https://www.openstreetmap.org/node/3219870277
+282,railway_station,Tebunia,টেবুনিয়া,,,Pabna Sadar,পাবনা সদর,Maligachha,মালিগাছা,24.074065,89.206135,coordinates,https://www.openstreetmap.org/node/6043075832
+283,railway_station,কাশীনাথপুর,কাশীনাথপুর,,,Santhia,সাঁথিয়া,Kashinathpur,কাশিনাথপুর,23.970236,89.589732,coordinates,https://www.openstreetmap.org/node/7455967017
+284,railway_station,গফুরাবাদ,গফুরাবাদ,,,Chatmohar,চাটমোহর,Danthia Bamangram,দাতিয়া বামনগ্রাম,24.178465,89.219645,coordinates,https://www.openstreetmap.org/node/7520858728
+285,railway_station,গুয়াখড়া,গুয়াখড়া,,,Chatmohar,চাটমোহর,Parshadanga,পার্শ্বডাঙ্গা,24.200682,89.323389,coordinates,https://www.openstreetmap.org/node/7520900157
+286,railway_station,ঢালারচর,ঢালারচর,,,Bera,বেড়া,Dhalar Char,ঢালার চর,23.840702,89.667990,coordinates,https://www.openstreetmap.org/node/7455967013
+287,railway_station,তাঁতীবন্দ,তাঁতীবন্দ,,,Sujanagar,সুজানগর,Tantibonda,তাঁতিবন্দ,23.974951,89.409457,coordinates,https://www.openstreetmap.org/node/7455967019
+288,railway_station,দিলপাশার,দিলপাশার,,,Bhangura,ভাঙ্গুড়া,Dilpasar,দিলপাশার,24.241649,89.451843,coordinates,https://www.openstreetmap.org/node/7520900161
+289,railway_station,দুবলিয়া,দুবলিয়া,,,Pabna Sadar,পাবনা সদর,Sadullahpur,সাদুল্লাপুর,23.977729,89.368149,coordinates,https://www.openstreetmap.org/node/7455967020
+290,railway_station,বড়াল ব্রিজ,বড়াল ব্রিজ,,,Bhangura,ভাঙ্গুড়া,,,24.215031,89.380795,coordinates,https://www.openstreetmap.org/node/7520900159
+291,railway_station,বাঁধেরহাট,বাঁধেরহাট,,,Bera,বেড়া,Ruppur,রূপপুর,23.897441,89.636800,coordinates,https://www.openstreetmap.org/node/7455967015
+292,railway_station,ভাঙ্গুড়া,ভাঙ্গুড়া,,,Bhangura,ভাঙ্গুড়া,,,24.210808,89.364648,coordinates,https://www.openstreetmap.org/node/7520900158
+293,railway_station,রাঘবপুর,রাঘবপুর,,,Pabna Sadar,পাবনা সদর,Bharara,ভাঁড়ারা,23.995326,89.304228,coordinates,https://www.openstreetmap.org/node/7455967021
+294,railway_station,শরৎনগর,শরৎনগর,,,Bhangura,ভাঙ্গুড়া,Bhangura,ভাঙ্গুড়া,24.221539,89.404467,coordinates,https://www.openstreetmap.org/node/7520900160
+295,railway_station,সাঁথিয়া রাজাপুর,সাঁথিয়া রাজাপুর,,,Santhia,সাঁথিয়া,Khetupara,ক্ষেতুপাড়া,23.972626,89.486657,coordinates,https://www.openstreetmap.org/node/7455967018
+296,river_port,Nazirganj River Port,নাজিরগঞ্জ নদী বন্দর,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+297,river_port,Rooppur River Port,রূপপুর নদী বন্দর,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

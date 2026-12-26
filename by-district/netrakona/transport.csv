@@ -1,0 +1,14 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1364,bus_terminal,Kendua Bus Station,,,Netrakona Sadar,নেত্রকোণা সদর,Kailati,কাইলাটি,24.858495,90.732145,coordinates,https://www.openstreetmap.org/node/5742925968
+1365,bus_terminal,kendua new Bustand,কেন্দুয়া নতুন বাসস্ট্যান্ড,,Kendua,কেন্দুয়া,,,24.660307,90.838557,coordinates,https://www.openstreetmap.org/node/5711231167
+1366,bus_terminal,Madan Old Bus Stand,,,Madan,মদন,,,24.717564,90.944146,coordinates,https://www.openstreetmap.org/node/6865453233
+1367,bus_terminal,Modon Bus Station,,,Netrakona Sadar,নেত্রকোণা সদর,Kailati,কাইলাটি,24.859321,90.731822,coordinates,https://www.openstreetmap.org/node/5742925967
+1368,bus_terminal,Netrokona District Bus Station,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.873765,90.718349,coordinates,https://www.openstreetmap.org/node/5734529843
+1369,bus_terminal,Telegati Bus Station,,,Atpara,আটপাড়া,Teligati,তেলিগাতী,24.761389,90.861420,coordinates,https://www.openstreetmap.org/node/5889777774
+1370,railway_station,Barhatta Railway Station,,,Barhatta,বারহাট্টা,Asma,আসমা,24.897734,90.881588,coordinates,https://www.openstreetmap.org/way/624469195
+1371,railway_station,Hironpur Railway Station,হিরনপুর রেলওয়ে স্টেশন,,Purbadhala,পূর্বধলা,Narandia,নারান্দিয়া,24.848749,90.645441,coordinates,https://www.openstreetmap.org/node/10570835848
+1372,railway_station,Jaria Zanjail,জারিয়া ঝাঞ্জাইল,,Purbadhala,পূর্বধলা,Jaria,জারিয়া,25.009533,90.648785,coordinates,https://www.openstreetmap.org/node/1472157688
+1373,railway_station,Mohanganj Railway Station,মোহনগঞ্জ,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.870822,90.973035,coordinates,https://www.openstreetmap.org/node/2409424649
+1374,railway_station,Netrokona Bara Station,নেত্রকোনা বড় স্টেশন,"বিজন স্টোর, purbodila Road",Netrakona Sadar,নেত্রকোণা সদর,,,24.888781,90.720746,coordinates,https://www.openstreetmap.org/way/337545446
+1375,railway_station,Netrokona Court Railway Station,নেত্রকোনা কোর্ট,,Netrakona Sadar,নেত্রকোণা সদর,,,24.887351,90.731244,coordinates,https://www.openstreetmap.org/node/5783958141
+1376,railway_station,Thakrokona Railway Station,ঠাকুরাকোণা রেলওয়ে স্টেশন,,Netrakona Sadar,নেত্রকোণা সদর,Thakurakona,ঠাকুরাকোণা,24.907339,90.817820,coordinates,https://www.openstreetmap.org/way/539948579

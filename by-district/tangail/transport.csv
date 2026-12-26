@@ -1,0 +1,19 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+907,bus_terminal,Bangra Bus Station,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.367769,89.956838,coordinates,https://www.openstreetmap.org/node/5356627723
+908,bus_terminal,Dhanbari,ধনবাড়ী,Dhanbari,ধনবাড়ী,,,24.676392,89.952506,coordinates,https://www.openstreetmap.org/way/217381340
+909,bus_terminal,Dhubaria Battala Bus Stand,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.011150,89.849757,coordinates,https://www.openstreetmap.org/node/12584798487
+910,bus_terminal,Gopalpur Bus Stand,গোপালপুর বাস,Gopalpur,গোপালপুর,,,24.556236,89.928368,coordinates,https://www.openstreetmap.org/node/3740825166
+911,bus_terminal,Jamuna Bridge - Tangail Bus Terminal,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.394122,89.816684,coordinates,https://www.openstreetmap.org/node/12635325713
+912,bus_terminal,Kadim Dhalla Bus Station,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.129953,90.043673,coordinates,https://www.openstreetmap.org/node/5641559922
+913,bus_terminal,Mirzapur Puratan Bus Station,,Mirzapur,মির্জাপুর,,,24.101797,90.095259,coordinates,https://www.openstreetmap.org/way/723028914
+914,bus_terminal,"Nagarpur Bus Station, Bus station",,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.056296,89.873264,coordinates,https://www.openstreetmap.org/node/12592839336
+915,bus_terminal,Tangail New Bus Station,,Tangail Sadar,টাঙ্গাইল সদর,,,24.268290,89.924927,coordinates,https://www.openstreetmap.org/node/4055876986
+916,bus_terminal,ইছাপুর বাসস্ট্যান্ড,ইছাপুর বাসস্ট্যান্ড,Kalihati,কালিহাতী,Bangra,বাংড়া,24.354326,89.937778,coordinates,https://www.openstreetmap.org/node/5356633900
+917,other,Sholakura Bus stop,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.360315,89.948054,coordinates,https://www.openstreetmap.org/node/5356629716
+918,railway_station,Bhuapur,ভূঞাপুর,Bhuanpur,ভুয়াপুর,,,24.467303,89.866673,coordinates,https://www.openstreetmap.org/way/288039799
+919,railway_station,Elenga railway station,,Kalihati,কালিহাতী,,,24.330056,89.928195,coordinates,https://www.openstreetmap.org/node/12393555443
+920,railway_station,Hemnagar Railway Station,হেমনগর,Gopalpur,গোপালপুর,Hemnagor,হেমনগর,24.567975,89.859671,coordinates,https://www.openstreetmap.org/node/2522139441
+921,railway_station,Ibrahimabad Rail Station,ইব্রাহিমাবাদ রেল স্টেশন,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.389511,89.820092,coordinates,https://www.openstreetmap.org/node/306469787
+922,railway_station,Korotia Railway Station,করটিয়া রেল ষ্টেশন,Basail,বাসাইল,Kashil,কাশিল,24.229130,89.986539,coordinates,https://www.openstreetmap.org/node/7743915810
+923,railway_station,Mirjapur Railway Station,মির্জাপুর,Mirzapur,মির্জাপুর,,,24.105532,90.101413,coordinates,https://www.openstreetmap.org/node/5647374047
+924,railway_station,Tangail,টাঙ্গাইল রেলওয়ে স্টেশন,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.273851,89.937591,coordinates,https://www.openstreetmap.org/node/2545364919

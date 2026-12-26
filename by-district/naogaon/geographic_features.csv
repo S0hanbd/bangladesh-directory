@@ -1,0 +1,46 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+921,canal,Canal,,Manda,মান্দা,Tetulia,তেঁতুলিয়া,24.644944,88.661729,coordinates,https://www.openstreetmap.org/way/529376185
+922,forest,Altadighi National Park,,Dhamoirhat,ধামইরহাট,Umar,উমার,25.179087,88.863358,coordinates,https://www.openstreetmap.org/relation/7099949
+923,nature_reserve,Altadighi National Park,আলতাদীঘি জাতীয় উদ্যান,Dhamoirhat,ধামইরহাট,Dhamoirhat,ধামইরহাট,25.177142,88.863422,coordinates,https://www.openstreetmap.org/way/1012210565
+924,river,Atrai River,আত্রেই,Dhamoirhat,ধামইরহাট,Aranagar,আড়ানগর,25.063965,88.819007,coordinates,https://www.openstreetmap.org/way/154887677
+925,river,Little Jamuna River,ছোট যমুনা নদী,Naogaon Sadar,নওগাঁ সদর,Baktiarpur,বক্তারপুর,24.831183,88.928844,coordinates,https://www.openstreetmap.org/way/235153629
+926,river,Nagor River,নাগর নদী,Raninagar,রাণীনগর,Ekdala,একডালা,24.693961,89.125003,coordinates,https://www.openstreetmap.org/way/704723665
+927,river,Saluka,,Naogaon Sadar,নওগাঁ সদর,Hapaniya,হাপানিয়া,24.827557,88.910003,coordinates,https://www.openstreetmap.org/way/393171454
+928,water_body,Abadpukur,আবাদপুকুর,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.717737,89.085867,coordinates,https://www.openstreetmap.org/way/938078246
+929,water_body,Abadpukur Mohavidyalaya Pukur,,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.713905,89.083676,coordinates,https://www.openstreetmap.org/way/1530301484
+930,water_body,Atrai,আত্রাই,Mahadebpur,মহাদেবপুর,Enayetpur,এনায়েতপুর,24.981421,88.736175,coordinates,https://www.openstreetmap.org/way/398197705
+931,water_body,Bari Pukur,বাড়ি পুকুর,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.706361,89.075128,coordinates,https://www.openstreetmap.org/way/1530299318
+932,water_body,Bonpukur,বনপুকুর,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.729444,89.083312,coordinates,https://www.openstreetmap.org/way/1530537157
+933,water_body,Boro Doma,বড় দোমা,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.707009,89.076160,coordinates,https://www.openstreetmap.org/way/1530269329
+934,water_body,Central Mosque Pond,,Naogaon Sadar,নওগাঁ সদর,,,24.811998,88.941488,coordinates,https://www.openstreetmap.org/way/440704804
+935,water_body,Chakchaki Dari,চকচকী ডাঁড়ি,Mahadebpur,মহাদেবপুর,Hatur,হাতুড়,24.977156,88.716807,coordinates,https://www.openstreetmap.org/way/1376417822
+936,water_body,"Chowdhury Pond, Badalgachhi Road, Naogaon",,Mahadebpur,মহাদেবপুর,Roygon,রাইগাঁ,24.977279,88.857442,coordinates,https://www.openstreetmap.org/way/1152335035
+937,water_body,Dhya Pukur,ধোয়া পুকুর,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.704335,89.074893,coordinates,https://www.openstreetmap.org/way/1530258719
+938,water_body,Dibar Dighi,দিবর দীঘি,Patnitala,পত্নিতলা,Dibar,দিবর,25.122271,88.620838,coordinates,https://www.openstreetmap.org/way/235149619
+939,water_body,Dogdogi,ডগডগী,Mahadebpur,মহাদেবপুর,Hatur,হাতুড়,24.976606,88.719358,coordinates,https://www.openstreetmap.org/way/1376416936
+940,water_body,Doptori Pukur,দপ্তরি পুকুর,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.704328,89.077088,coordinates,https://www.openstreetmap.org/way/1530259150
+941,water_body,Gholapukur,ঘোলা পুকুর,Raninagar,রাণীনগর,Ekdala,একডালা,24.719923,89.093354,coordinates,https://www.openstreetmap.org/way/1530537949
+942,water_body,Kathan Pukur,কাঁঠাল পুকুর,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.711735,89.072891,coordinates,https://www.openstreetmap.org/way/1530300433
+943,water_body,"Keshail Dighi, Keshail, Naogaon",,Badalgachhi,বদলগাছী,Kola,কোলা,24.963900,88.977429,coordinates,https://www.openstreetmap.org/way/1151441166
+944,water_body,Khanpukur,খানপুকুর,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.719495,89.056306,coordinates,https://www.openstreetmap.org/way/1530535866
+945,water_body,Lake Mohadevpur,,Mahadebpur,মহাদেবপুর,1 No. Mohadevpur,মহাদেবপুর,24.921696,88.749874,coordinates,https://www.openstreetmap.org/way/403098755
+946,water_body,Lake Mohadevpur,,Mahadebpur,মহাদেবপুর,1 No. Mohadevpur,মহাদেবপুর,24.919982,88.750299,coordinates,https://www.openstreetmap.org/way/403098756
+947,water_body,Majhi Pukur,মাঝি পুকুর,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.705706,89.075334,coordinates,https://www.openstreetmap.org/way/1530259257
+948,water_body,"Mollik Mondol Pond, Mithapur - Khadail Rd, Joypurhat",,Badalgachhi,বদলগাছী,Mothurapur,মথুরাপুর,25.004192,88.956563,coordinates,https://www.openstreetmap.org/way/1148488473
+949,water_body,Mosque Lake,মসজিদের পুকুর,Mahadebpur,মহাদেবপুর,Hatur,হাতুড়,24.976064,88.718097,coordinates,https://www.openstreetmap.org/way/1376417471
+950,water_body,"Moto Pukur, Natore - Naogaon Hwy, Naogaon",,Atrai,আত্রাই,Ahsanganj,আহসানগঞ্জ,24.594259,88.967754,coordinates,https://www.openstreetmap.org/way/1160811114
+951,water_body,Muhuri Pukur,,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.706401,89.074791,coordinates,https://www.openstreetmap.org/way/1530299637
+952,water_body,"Muktir Mor, Water Tank",,Naogaon Sadar,নওগাঁ সদর,,,24.813005,88.939507,coordinates,https://www.openstreetmap.org/way/441215772
+953,water_body,Namani,নামানী,Mahadebpur,মহাদেবপুর,Hatur,হাতুড়,24.975718,88.718560,coordinates,https://www.openstreetmap.org/way/1376417100
+954,water_body,Poi Dighi,,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.712492,89.070754,coordinates,https://www.openstreetmap.org/way/1530300732
+955,water_body,Pond of Naogaon Zilla Porishad Park,,Naogaon Sadar,নওগাঁ সদর,,,24.812767,88.941551,coordinates,https://www.openstreetmap.org/way/440704805
+956,water_body,Rani Dighi,রাণী দিঘী,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.703993,89.078970,coordinates,https://www.openstreetmap.org/way/1530258914
+957,water_body,Shitrama,,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.708514,89.079042,coordinates,https://www.openstreetmap.org/way/1530304791
+958,water_body,Tal Pukur,তাল পুকুর,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.712250,89.084889,coordinates,https://www.openstreetmap.org/way/1530302307
+959,water_body,Thabna,,Raninagar,রাণীনগর,Kaligram,কালিগ্রাম,24.707621,89.074039,coordinates,https://www.openstreetmap.org/way/1530300047
+960,water_body,Upazila Pond,,Dhamoirhat,ধামইরহাট,,,25.149445,88.849903,coordinates,https://www.openstreetmap.org/way/531393659
+961,water_body,Village Pond,,Dhamoirhat,ধামইরহাট,Aranagar,আড়ানগর,25.086219,88.831416,coordinates,https://www.openstreetmap.org/way/797793241
+962,water_body,ডাঁড়ি,ডাঁড়ি,Mahadebpur,মহাদেবপুর,Hatur,হাতুড়,24.965423,88.720764,coordinates,https://www.openstreetmap.org/way/1376416479
+963,water_body,ফল্টুর পুকুর,ফল্টুর পুকুর,Naogaon Sadar,নওগাঁ সদর,,,24.803361,88.936564,coordinates,https://www.openstreetmap.org/way/545161817
+964,water_body,মলপুকুর,মলপুকুর,Raninagar,রাণীনগর,Kashimpur,কাশিমপুর,24.722613,88.926818,coordinates,https://www.openstreetmap.org/way/1159574802
+965,water_body,রাজবাড়ী পুকুর,রাজবাড়ী পুকুর,Mahadebpur,মহাদেবপুর,Enayetpur,এনায়েতপুর,24.925094,88.748836,coordinates,https://www.openstreetmap.org/way/403098754

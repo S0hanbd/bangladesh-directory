@@ -1,0 +1,27 @@
+﻿source_id,category,name,bn_name,phone,email,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+213,thana,Durgapur Thana,দুর্গাপুর থানা,01320122729,,,Durgapur,দুর্গাপুর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+214,thana,Mohanpur Thana,মোহনপুর থানা,01320122651,,,Mohanpur,মোহনপুর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+215,river_police,Charghat River Police Outpost,চারঘাট নৌ ফাঁড়ী,01320165294,,থানা: চারঘাট,Charghat,চারঘাট,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+216,thana,Charghat Model Thana,চারঘাট মডেল থানা,01320122755,,,Charghat,চারঘাট,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+217,thana,Puthia Thana,পুঠিয়া থানা,01320122677,,,Puthia,পুঠিয়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+218,thana,Bagha Thana,বাঘা থানা,01320122781,,,Bagha,বাঘা,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+219,river_police,Godagari River Police Outpost,গোদাগাড়ী নৌ ফাঁড়ি,01320165314,,থানা: গোদাগাড়ী,Godagari,গোদাগাড়ী,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+220,thana,Godagari Model Thana,গোদাগাড়ী মডেল থানা,01320122599,,,Godagari,গোদাগাড়ী,,,24.466418,88.318607,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+221,thana,Tanore Thana,তানোর থানা,01320122625,,,Tanore,তানোর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+222,thana,Bagmara Thana,বাগমারা থানা,01320122703,,,Bagmara,বাগমারা,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+223,investigation_centre,Premtoli Police Investigation Office,,,,"Premtoli, Godagari, Rajshahi.",Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.393861,88.405166,coordinates,https://www.openstreetmap.org/way/871758553
+224,police_office,Rajshahi District Police Control Room,,01320123498,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+225,police_office,Rajshahi Range Police Control Room,,01320122498,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+226,river_police,RMP River Police Outpost,আরএমপি নৌ ফাঁড়ি,01320165304,,থানা: সদর,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+227,thana,Airport Thana,,01320061788,rmp.oc.airport@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+228,thana,Belpukur Thana,,01320061686,rmp.oc.belpukul@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+229,thana,Bowalia Thana,,01320061506,ocrmp.boa@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+230,thana,Chandrima Thana,,01320061562,rmp.oc.chandrima@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+231,thana,Damkura Thana,,01320061918,rmp.oc.damkura@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+232,thana,Karnohar Thana,,01320061946,rmp.oc.kornohar@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+233,thana,Kashiadanga Thana,,01320061890,rmp.oc.kashiadanga@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+234,thana,Katakhali Thana,,01320061658,rmp.ockatakhali@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+235,thana,Motihar Thana,,01320061630,ocrmp.mot@police.gov.bd,,,,,,24.360472,88.628113,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+236,thana,Paba Thana,,01320061816,ocrmp.pob@police.gov.bd,,Paba,পবা,,,,,text,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+237,thana,Rajapara Thana,,01320061534,ocrmp.raj@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+238,thana,Shah Mokhdum Thana,,01320061760,ocrmp.sha@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx

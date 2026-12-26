@@ -1,0 +1,102 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+115,airport,Shah Amanat International Airport,শাহ আমানত আন্তর্জাতিক বিমানবন্দর,+880 2 41350100,apmctg@caab.gov.bd,,,,,,,22.253645,91.813706,coordinates,
+116,bus_terminal,A Block,,,,,Halishahar Housing estate,,,,,22.345105,91.779303,coordinates,https://www.openstreetmap.org/node/3805069184
+117,bus_terminal,"ARK Cargo Service, Chittagong Office",,,,,,,,,,22.329020,91.788648,coordinates,https://www.openstreetmap.org/node/11254421161
+118,bus_terminal,"Ashok Leyland Service Centre, Salimpur, Salimpur Union, Chattogram",,,,,,Sitakunda,সীতাকুন্ড,Salimpur,সালিমপুর,22.398948,91.755954,coordinates,https://www.openstreetmap.org/node/11135942153
+119,bus_terminal,Baraiyarhat Bus Terminal,,,,,,Mirsarai,মীরসরাই,Hinguli,হিংগুলি,22.893747,91.534439,coordinates,https://www.openstreetmap.org/way/527489896
+120,bus_terminal,"Baratakia Bazar Bus Stand, Dhaka - Chittagong Hwy, Mirsharai, Chittagong",,,,,,Mirsarai,মীরসরাই,Khaiyachhara,খৈয়াছরা,22.757393,91.585022,coordinates,https://www.openstreetmap.org/way/553507630
+121,bus_terminal,BRTC Chittagong Bus Depot বিআরটিসি চট্টগ্রাম বাস ডিপো,BRTC Chittagong Bus Depot বিআরটিসি চট্টগ্রাম বাস ডিপো,,,,,Hathazari,হাটহাজারী,Chikondandi,চিকনদন্ডী,22.416377,91.820053,coordinates,https://www.openstreetmap.org/way/530777321
+122,bus_terminal,Bus Station,,,,,,Lohagara,লোহাগাড়া,Lohagara,লোহাগাড়া,22.019191,92.098911,coordinates,https://www.openstreetmap.org/node/5087842022
+123,bus_terminal,"CDA Avenue Bus Station, Bus ticket agency, Chattogram",,,,,,,,,,22.353673,91.821863,coordinates,https://www.openstreetmap.org/node/11782125502
+124,bus_terminal,"Chiment Clinker Jetty, Chittagong Bangladesh, Potenga Rd, Chattogram",,,,,,,,,,22.280242,91.796800,coordinates,https://www.openstreetmap.org/node/11734300568
+125,bus_terminal,"Choumuhuni Bus Stand, Sheikh Mujib Rd, Chattogra",,,,,,,,,,22.332516,91.812752,coordinates,https://www.openstreetmap.org/node/11380836772
+126,bus_terminal,City Gate Inter District Bus Parking,,,,,,Sitakunda,সীতাকুন্ড,Salimpur,সালিমপুর,22.377909,91.769425,coordinates,https://www.openstreetmap.org/way/528103777
+127,bus_terminal,Ena Transport,,,,,,,,,,22.355892,91.821545,coordinates,https://www.openstreetmap.org/node/9854845600
+128,bus_terminal,"ENA Transport (Pvt)LTD, Baraiyarhat, Chittagong",,,,,,Mirsarai,মীরসরাই,Hinguli,হিংগুলি,22.892727,91.535498,coordinates,https://www.openstreetmap.org/node/10961038209
+129,bus_terminal,Ghoramara Parking Lot,,,,,,Sitakunda,সীতাকুন্ড,Kumira,কুমিরা,22.493086,91.718311,coordinates,https://www.openstreetmap.org/way/517845104
+130,bus_terminal,"Hathazari Bus Stand, Chittagong - Rangamati Hwy, Hathazari, Chattogram",,,,,,Hathazari,হাটহাজারী,Hathazari,হাটহাজারী,22.498221,91.807392,coordinates,https://www.openstreetmap.org/node/2569223201
+131,bus_terminal,"Hazrat Kalu Shah (R:) Mazar Truck Terminal, Kalushah Nagar, South, Chattogram",,,,,,Sitakunda,সীতাকুন্ড,Salimpur,সালিমপুর,22.390674,91.760245,coordinates,https://www.openstreetmap.org/node/11171618649
+132,bus_terminal,"IFAD AUTO SERVICES LTD, CTG UNIT-1",,,,,,Sitakunda,সীতাকুন্ড,Salimpur,সালিমপুর,22.399139,91.755961,coordinates,https://www.openstreetmap.org/node/11135875575
+133,bus_terminal,"Jalil Nagar Bus Stand, Bus charter, Jolil Nogor, Chittagong - Rangamati Hwy, Raozan, Chattogram",,,,,,Raozan,রাউজান,,,22.535030,91.919377,coordinates,https://www.openstreetmap.org/node/11590962856
+134,bus_terminal,"Jamuna Logistics & Shipping Limited, Chattogram",,,,,,,,,,22.356898,91.760652,coordinates,https://www.openstreetmap.org/node/11215096984
+135,bus_terminal,Jhonkar,ঝংকার,,,,"নাজিরহাট, Chittagong Khagrachhari Highway",Fatikchhari,ফটিকছড়ি,Daulatpur,দৌলতপুর,22.631521,91.800275,coordinates,https://www.openstreetmap.org/node/6101763982
+136,bus_terminal,Kalurghat Bus Station,কালুরঘাট বাস স্টেশন,,,,,,,,,22.396997,91.885853,coordinates,https://www.openstreetmap.org/node/6127940601
+137,bus_terminal,"Khaiyachara Bus Stand, Mirsharai, Chittagong",,,,,,Mirsarai,মীরসরাই,Khaiyachhara,খৈয়াছরা,22.760951,91.582195,coordinates,https://www.openstreetmap.org/node/10978413826
+138,bus_terminal,Kodom Toli Bus Station,,,,,,,,,,22.335549,91.821165,coordinates,https://www.openstreetmap.org/node/1213696488
+139,bus_terminal,Naw Duyari bajar,নদুয়ারী বাজার,,,,Dhaka–Chittagong Highway,Mirsarai,মীরসরাই,Khaiyachhara,খৈয়াছরা,22.738868,91.596733,coordinates,https://www.openstreetmap.org/node/4496249589
+140,bus_terminal,nazirhat bus stand,,,,,,Hathazari,হাটহাজারী,Farhadabad,ফরহাদাবাদ,22.631798,91.792548,coordinates,https://www.openstreetmap.org/way/473490957
+141,bus_terminal,Nazirhat Bus Station,,,,,,Hathazari,হাটহাজারী,Farhadabad,ফরহাদাবাদ,22.629180,91.793376,coordinates,https://www.openstreetmap.org/node/6101763981
+142,bus_terminal,New Bridge Bus Stand,নতুন সেতু বাস স্ট্যান্ড,,,,,,,,,22.331093,91.848659,coordinates,https://www.openstreetmap.org/node/6133950190
+143,bus_terminal,Notunpara,নতুনপাড়া,,,,,Hathazari,হাটহাজারী,Chikondandi,চিকনদন্ডী,22.416326,91.819121,coordinates,https://www.openstreetmap.org/node/5821627253
+144,bus_terminal,"Old bus station rangamati, Old bus station, Chattogram",,,,,,,,,,22.393660,91.821418,coordinates,https://www.openstreetmap.org/node/11786141409
+145,bus_terminal,"Purabi Bus Terminal, A G Road, Chattogram",,,,,,,,,,22.362984,91.851844,coordinates,https://www.openstreetmap.org/node/11779835773
+146,bus_terminal,Ramgarh/Khagrachari Bus Line,,,,,"001, Hathazari Road, 4214",,,,,22.393698,91.821389,coordinates,https://www.openstreetmap.org/node/14073360301
+147,bus_terminal,Rangamati Hathazari Bus Station,,,,,,,,,,22.393782,91.821272,coordinates,https://www.openstreetmap.org/node/2826639983
+148,bus_terminal,"Raozan Bus Stand, Chittagong - Rangamati Hwy, Raozan, Chattogram",,,,,,Raozan,রাউজান,,,22.535210,91.922130,coordinates,https://www.openstreetmap.org/node/11590961090
+149,bus_terminal,Sitakunda Bus Terminal,,,,,,Sitakunda,সীতাকুন্ড,,,22.622248,91.655727,coordinates,https://www.openstreetmap.org/node/10139367506
+150,bus_terminal,"Sitakunda DHK-CTG Bus Stand, Sitakunda Bus Stand, Sitakund, Chittagong",,,,,,Sitakunda,সীতাকুন্ড,,,22.616896,91.658400,coordinates,https://www.openstreetmap.org/node/10208588542
+151,bus_terminal,"Six Star Truck Terminal, Sonaichhari, Chattogram",,,,,,Sitakunda,সীতাকুন্ড,Sonaichhari,সোনাইছড়ি,22.470557,91.723854,coordinates,https://www.openstreetmap.org/way/528024783
+152,bus_terminal,"Unique Transport & Truck Terminal, Dhaka - Chittagong Hwy, Sonaichhari, Chattogram",,,,,,Sitakunda,সীতাকুন্ড,Sonaichhari,সোনাইছড়ি,22.471932,91.722342,coordinates,https://www.openstreetmap.org/node/11100947290
+153,bus_terminal,চট্টলা চাকা এক্সপ্রেস A/C Coach,চট্টলা চাকা এক্সপ্রেস A/C Coach,,,,বায়েজীদ বোস্তামী সড়ক,,,,,22.393491,91.821102,coordinates,https://www.openstreetmap.org/node/14073366502
+154,bus_terminal,নতুন ব্রীজ বাস স্ট্যান্ড,নতুন ব্রীজ বাস স্ট্যান্ড,,,,,,,,,22.331867,91.851851,coordinates,https://www.openstreetmap.org/node/9811530550
+155,ferry_ghat,15 No. Ghat,,,,,,,,,,22.241819,91.821149,coordinates,https://www.openstreetmap.org/node/5019393302
+156,ferry_ghat,CUFL Ferry Ghat,,,,,,Anwara,আনোয়ারা,Boirag,বৈরাগ,22.238865,91.828970,coordinates,https://www.openstreetmap.org/node/9878291030
+157,ferry_ghat,Lichubagan Ferry,,,,,,Rangunia,রাঙ্গুনিয়া,Chandraghona,চন্দ্রঘোনা,22.465688,92.130065,coordinates,https://www.openstreetmap.org/node/4707867301
+158,ferry_ghat,Sadarghat,সদরঘাট,,,,"সদরঘাট সড়ক, Chittagong, 4000",,,,,22.324794,91.830918,coordinates,https://www.openstreetmap.org/way/512233057
+159,other,"Bartakia Bus Stop, Dhaka - Chittagong Hwy, Mirsharai, Chittagong",,,,,,Mirsarai,মীরসরাই,Khaiyachhara,খৈয়াছরা,22.757077,91.585210,coordinates,https://www.openstreetmap.org/way/553507636
+160,other,"Boro Takia Bazar Bus Stop, Mirsharai, Chittagong",,,,,,Mirsarai,মীরসরাই,Khaiyachhara,খৈয়াছরা,22.755041,91.586009,coordinates,https://www.openstreetmap.org/node/10983853280
+161,other,BRTC Chattogram Bus Depot,বিআরটিসি চট্টগ্রাম বাস ডিপো,02-031683423,,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+162,other,BRTC Chattogram Truck Depot,বিআরটিসি চট্টগ্রাম ট্রাক ডিপো,02-031684058,,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+163,other,Ishan Mistrir Hat Bus Stop,ইশান মিস্ত্রি হাট বাস স্টপ,,,,,,,,,22.304592,91.791531,coordinates,https://www.openstreetmap.org/node/6134110205
+164,other,"Kadamtoli Bus Stop, Station Rd, Chattogram",,,,,,,,,,22.336980,91.822483,coordinates,https://www.openstreetmap.org/node/11760026780
+165,other,Kotwali Bus Stop,,,,,,,,,,22.333277,91.836672,coordinates,https://www.openstreetmap.org/node/6134065463
+166,other,Rajghata Bus Stop,,,,,,Lohagara,লোহাগাড়া,Amirabad,আমিরাবাদ,22.030682,92.104376,coordinates,https://www.openstreetmap.org/node/5146580529
+167,other,"Thakur Dighi Bazar Bus stop, Dhaka - Chittagong Hwy, Chittagong",,,,,,Mirsarai,মীরসরাই,Durgapur,দূর্গাপুর,22.817895,91.554551,coordinates,https://www.openstreetmap.org/node/10970818446
+168,railway_station,Barabkunda Railway Station,বাড়বকুণ্ড রেলওয়ে স্টেশন,,,,,Sitakunda,সীতাকুন্ড,Barabkunda,বারবকুন্ড,22.578732,91.681873,coordinates,https://www.openstreetmap.org/node/10225268201
+169,railway_station,Baraiyadhala Railway Station,বারৈয়াঢালা রেলওয়ে স্টেশন,,,,,Sitakunda,সীতাকুন্ড,Bariadyala,বাড়িয়াডিয়ালা,22.677230,91.634303,coordinates,https://www.openstreetmap.org/node/10168063117
+170,railway_station,"BaroTakia Railway Station Bazar, Mirsharai, Chittagong",,,,,,Mirsarai,মীরসরাই,Khaiyachhara,খৈয়াছরা,22.753035,91.598421,coordinates,https://www.openstreetmap.org/node/10989402187
+171,railway_station,Battali Railway Station,বটতলি রেলওয়ে স্টেশন,,,,"Station Road, Chattogram, 4000",,,,,22.335012,91.826467,coordinates,https://www.openstreetmap.org/node/4634173176
+172,railway_station,Bhatiary Railway Station,ভাটিয়ারী রেলওয়ে স্টেশন,,,,,Sitakunda,সীতাকুন্ড,Bhatiari,ভাটিয়ারী,22.429973,91.748846,coordinates,https://www.openstreetmap.org/node/11147895677
+173,railway_station,Bhengura,বেঙ্গুরা,,,,,Boalkhali,বোয়ালখালী,Saroatali,সারোয়াতলী,22.352681,91.943481,coordinates,https://www.openstreetmap.org/node/7501325291
+174,railway_station,Chakrashala,চক্রশালা,,,,,Patiya,পটিয়া,Kachuai,কাচুয়াই,22.279598,92.003159,coordinates,https://www.openstreetmap.org/node/7501325294
+175,railway_station,Chattogram Railway Station,চট্টগ্রাম রেলওয়ে স্টেশন,"0241360037, 0241360038, 0241360039",,,,,,,,22.334021,91.829558,coordinates,
+176,railway_station,Chinky Astana,চিনকি আস্তানা,,,,"Chinki Astana Station Road, Zorargonj",Mirsarai,মীরসরাই,,,22.884856,91.538704,coordinates,https://www.openstreetmap.org/way/527493247
+177,railway_station,Chittagong University Railway Station,চট্টগ্রাম বিশ্ববিদ্যালয় রেলওয়ে স্টেশন,,,,,Hathazari,হাটহাজারী,Fathepur,ফতেপুর,22.470807,91.794923,coordinates,https://www.openstreetmap.org/node/9883942694
+178,railway_station,Cricket Stadium Railway Station,ক্রিকেট স্টেডিয়াম রেলওয়ে স্টেশন,,,,,,,,,22.351942,91.766200,coordinates,https://www.openstreetmap.org/node/7501088366
+179,railway_station,Dewanhat Halt,,,,,,,,,,22.341205,91.813832,coordinates,https://www.openstreetmap.org/node/9560140772
+180,railway_station,Dhalghat,ধলঘাট,,,,,Patiya,পটিয়া,Dhalghat,ধলঘাট,22.336678,91.957081,coordinates,https://www.openstreetmap.org/node/7501325292
+181,railway_station,Dohazari,দোহাজারী,,,,,Chandanaish,চন্দনাইশ,Dohazari,দোহাজারী,22.163351,92.069168,coordinates,https://www.openstreetmap.org/node/2568281958
+182,railway_station,Dohazari New Railway Station,দোহাজারী নতুন রেলওয়ে স্টেশন,,,,"Dohazari, Chandanish, Chittagong",Chandanaish,চন্দনাইশ,Dohazari,দোহাজারী,22.170182,92.066183,coordinates,https://www.openstreetmap.org/node/9488748330
+183,railway_station,Fatehabad railway junction,ফতেহাবাদ রেলওয়ে জংশন,,,,,,,,,22.458718,91.811766,coordinates,https://www.openstreetmap.org/node/6127549667
+184,railway_station,Faujdarhat,ফৌজদারহাট,,,,,Sitakunda,সীতাকুন্ড,Bhatiari,ভাটিয়ারী,22.410665,91.755750,coordinates,https://www.openstreetmap.org/node/9851837844
+185,railway_station,Gomdandi,গোমদণ্ডী,,,,,Boalkhali,বোয়ালখালী,Purba Gomdandi,পুর্ব গোমদন্ডী,22.378175,91.917169,coordinates,https://www.openstreetmap.org/node/7501325290
+186,railway_station,HaliShahar Station,হালিশহর রেলওয়ে স্টেশন,,,,,,,,,22.323404,91.781103,coordinates,https://www.openstreetmap.org/node/6132064561
+187,railway_station,Hashimpur,হাশিমপুর,,,,,Chandanaish,চন্দনাইশ,Hashimpur,হাশিমপুর,22.195570,92.052209,coordinates,https://www.openstreetmap.org/node/7501325298
+188,railway_station,Jan ali Hat,জান আলী হাট,,,,,,,,,22.395867,91.871950,coordinates,https://www.openstreetmap.org/node/2568274941
+189,railway_station,Kaibalyadham,কৈবল্যধাম রেলওয়ে স্টেশন,,,,,,,,,22.367660,91.781492,coordinates,https://www.openstreetmap.org/node/3708384898
+190,railway_station,Kanchannagar,কাঞ্চননগর,,,,,Chandanaish,চন্দনাইশ,Kanchanabad,কাঞ্চনাবাদ,22.235492,92.028409,coordinates,https://www.openstreetmap.org/node/7501325296
+191,railway_station,Khanhat,খানহাট,,,,,Chandanaish,চন্দনাইশ,Hashimpur,হাশিমপুর,22.215971,92.039748,coordinates,https://www.openstreetmap.org/node/7501325297
+192,railway_station,Kharna,খরনা,,,,,Patiya,পটিয়া,Kharana,খরনা,22.261188,92.014983,coordinates,https://www.openstreetmap.org/node/7501325295
+193,railway_station,Kumira Railway Staion,কুমিরা রেলওয়ে স্টেশন,,,,,Sitakunda,সীতাকুন্ড,Kumira,কুমিরা,22.505170,91.715814,coordinates,https://www.openstreetmap.org/way/517512359
+194,railway_station,Lohagara,লোহাগাড়া,,,,,Lohagara,লোহাগাড়া,Adhunagar,আধুনগর,21.986360,92.071620,coordinates,https://www.openstreetmap.org/node/14480680298
+195,railway_station,Mirersharai,,,,,,Mirsarai,মীরসরাই,Khaiyachhara,খৈয়াছরা,22.753730,91.598110,coordinates,https://www.openstreetmap.org/node/10040504046
+196,railway_station,Mohila Polytechnic,মহিলা পলিটেকনিক,+88031635162,,,,,,,,22.327244,91.776107,coordinates,https://www.openstreetmap.org/node/6273931341
+197,railway_station,Nazir Hat,নাজির হাট,,,,,Hathazari,হাটহাজারী,Farhadabad,ফরহাদাবাদ,22.629361,91.787682,coordinates,https://www.openstreetmap.org/node/2568270463
+198,railway_station,Pahartoli,পাহাড়তলী,,,,,,,,,22.354241,91.795296,coordinates,https://www.openstreetmap.org/node/540027670
+199,railway_station,Polytechnic Halt,পলিটেকনিক হল্ট,,,,,,,,,22.365937,91.811724,coordinates,https://www.openstreetmap.org/node/2571841077
+200,railway_station,Potiya Railway Station,পটিয়া,,,,,Patiya,পটিয়া,,,22.297891,91.982002,coordinates,https://www.openstreetmap.org/node/2412035423
+201,railway_station,Satkania Railway Station,,,,,,Satkania,সাতকানিয়া,,,22.092123,92.061975,coordinates,https://www.openstreetmap.org/way/1225154762
+202,railway_station,Sholashohor Junction,ষোলশহর জংশন,,,,,,,,,22.368514,91.826526,coordinates,https://www.openstreetmap.org/node/2568262632
+203,railway_station,Sitakund Railway Station,,,,,,Sitakunda,সীতাকুন্ড,,,22.622985,91.660387,coordinates,https://www.openstreetmap.org/node/11038627874
+204,railway_station,Sitakunda Railway Station,সীতাকুন্ড,,,,,Sitakunda,সীতাকুন্ড,,,22.623580,91.660199,coordinates,https://www.openstreetmap.org/node/6215456871
+205,railway_station,কাটিরহাট,কাটিরহাট,,,,,Hathazari,হাটহাজারী,Dhalai,ধলই,22.600499,91.792509,coordinates,https://www.openstreetmap.org/node/7501223190
+206,railway_station,খান মোহনা,খান মোহনা,,,,,Patiya,পটিয়া,Dakkhin Bhurshi,দক্ষিণ ভূর্ষি,22.315736,91.972802,coordinates,https://www.openstreetmap.org/node/7501325293
+207,railway_station,চট্টগ্রাম ক্যান্টনমেন্ট,চট্টগ্রাম ক্যান্টনমেন্ট,,,,,,,,,22.417105,91.813816,coordinates,https://www.openstreetmap.org/node/7501223185
+208,railway_station,চারিয়া মাদ্রাসা,চারিয়া মাদ্রাসা,,,,,Hathazari,হাটহাজারী,Mirjapur,মির্জাপুর,22.534750,91.793141,coordinates,https://www.openstreetmap.org/node/7501223188
+209,railway_station,চৌধুরীরহাট,চৌধুরীরহাট,,,,,,,,,22.444679,91.818355,coordinates,https://www.openstreetmap.org/node/7501246016
+210,railway_station,জোবরা,জোবরা,,,,,Hathazari,হাটহাজারী,Fathepur,ফতেপুর,22.476280,91.806300,coordinates,https://www.openstreetmap.org/node/7501223186
+211,railway_station,সরকার হাট,সরকার হাট,,,,,Hathazari,হাটহাজারী,Mirjapur,মির্জাপুর,22.553822,91.790556,coordinates,https://www.openstreetmap.org/node/7501223189
+212,railway_station,হাটহাজারী,হাটহাজারী,,,,,Hathazari,হাটহাজারী,Hathazari,হাটহাজারী,22.505695,91.803994,coordinates,https://www.openstreetmap.org/node/7501223187
+213,river_port,Mirsharai-Rasmoni River Port,মিরসরাই-রাসমনি নদী বন্দর,,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+214,river_port,Sandwip Coastal River Port,সন্দ্বীপ উপকূলীয় নদী বন্দর,,,,,Sandwip,সন্দ্বীপ,,,,,text,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+215,sea_port,Chattogram Port,চট্টগ্রাম বন্দর,+88-02-333322200,info@cpa.gov.bd,http://www.cpa.gov.bd,"বন্দর ভবন, পোষ্ট বক্স-২০১৩, চট্টগ্রাম-৪১০০",,,,,22.310923,91.803546,coordinates,

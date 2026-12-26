@@ -1,0 +1,23 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1342,land_port,Dhanua Kamalpur Land Port,ধানুয়া কামালপুর স্থলবন্দর,,"ধানুয়া-কামালপুর স্থলবন্দর, বকশীগঞ্জ, জামালপুর",Bakshiganj,বকশীগঞ্জ,,,,,source,https://blpa.gov.bd/pages/office-contents/6922d89b933eb65569df916d
+1343,bus_terminal,pouro Bus Station,,,,Jamalpur Sadar,জামালপুর সদর,,,24.921332,89.965947,coordinates,https://www.openstreetmap.org/way/251605232
+1344,bus_terminal,"Sherpur Bus Stand, Bus company",,,,Jamalpur Sadar,জামালপুর সদর,,,24.907255,89.950267,coordinates,https://www.openstreetmap.org/node/12690294703
+1345,ferry_ghat,Muradabad Ghat,,,,Islampur,ইসলামপুর,Partharshi,পাথশী,25.129771,89.734235,coordinates,https://www.openstreetmap.org/node/12107756776
+1346,other,Sharishabari Bus Stop,,,,Sarishabari,সরিষাবাড়ী,,,24.769126,89.843068,coordinates,https://www.openstreetmap.org/way/466131069
+1347,other,"Shimultali Bus Stop, Transportation service",,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.833228,89.939190,coordinates,https://www.openstreetmap.org/node/12655231158
+1348,railway_station,Bahadurabad Ghat,বাহাদুরাবাদ ঘাট,,,Dewanganj,দেওয়ানগঞ্জ,Chukaibari,চুকাইবাড়ী,25.166174,89.735701,coordinates,https://www.openstreetmap.org/node/2544343844
+1349,railway_station,Boira,বয়ড়া,,,Sarishabari,সরিষাবাড়ী,Pogaldigha,পোগলদিঘা,24.706723,89.826660,coordinates,https://www.openstreetmap.org/node/4610022807
+1350,railway_station,Dewangonj Railway Station,দেওয়ানগঞ্জ,,,Dewanganj,দেওয়ানগঞ্জ,Chukaibari,চুকাইবাড়ী,25.156955,89.756621,coordinates,https://www.openstreetmap.org/node/2311123761
+1351,railway_station,Islampur Bazar,ইসলামপুর বাজার,,,Islampur,ইসলামপুর,,,25.077801,89.791623,coordinates,https://www.openstreetmap.org/node/2571427589
+1352,railway_station,Jagannathganj Bazar,জগন্নাথগঞ্জ বাজার,,,Sarishabari,সরিষাবাড়ী,Aona,আওনা,24.660258,89.817696,coordinates,https://www.openstreetmap.org/node/7472697575
+1353,railway_station,Jagannathganj Ghat,জগন্নাথগঞ্জ ঘাট,,,Sarishabari,সরিষাবাড়ী,Aona,আওনা,24.641743,89.808578,coordinates,https://www.openstreetmap.org/node/2545018723
+1354,railway_station,Jamalpur cout,জামালপুর আদালত,,"Jamalpur, 2000",Jamalpur Sadar,জামালপুর সদর,,,24.944469,89.913871,coordinates,https://www.openstreetmap.org/node/2971950905
+1355,railway_station,Jamalpur Railway Station (Junction),জামালপুর রেলওয়ে স্টেশন (জং),+88 0981-63040,,Jamalpur Sadar,জামালপুর সদর,,,24.915300,89.953953,coordinates,https://www.openstreetmap.org/node/2671771171
+1356,railway_station,Melandaha Bazar,মেলান্দহ বাজার,,,Melandaha,মেলান্দহ,Nayanagar,নয়ানগর,24.978176,89.853417,coordinates,https://www.openstreetmap.org/node/2571654830
+1357,railway_station,Nandina,নান্দিনা,,,Jamalpur Sadar,জামালপুর সদর,Ranagacha,রানাগাছা,24.867705,90.035903,coordinates,https://www.openstreetmap.org/node/2571828149
+1358,railway_station,Narundi,,,,Jamalpur Sadar,জামালপুর সদর,Narundi,নরুন্দী,24.865008,90.119934,coordinates,https://www.openstreetmap.org/node/7959231811
+1359,railway_station,Pingna,শহীদ নগর বারই পটল,,,Sarishabari,সরিষাবাড়ী,Pingna,পিংনা,24.630551,89.831167,coordinates,https://www.openstreetmap.org/node/2522139506
+1360,railway_station,Piyarpur,পিয়ারপুর,,,Jamalpur Sadar,জামালপুর সদর,Itail,ইটাইল,24.879080,90.196603,coordinates,https://www.openstreetmap.org/node/2936302655
+1361,railway_station,Railway Marshalling Yard,,,,Dewanganj,দেওয়ানগঞ্জ,Chukaibari,চুকাইবাড়ী,25.156421,89.756380,coordinates,https://www.openstreetmap.org/relation/7550881
+1362,railway_station,Sarishabari Railway Station,সরিষাবাড়ী,,"Sarishabari, Sarishabari, Jamalpur",Sarishabari,সরিষাবাড়ী,,,24.760831,89.840064,coordinates,https://www.openstreetmap.org/node/2312873589
+1363,railway_station,Tarakandi Railway Station,তারাকান্দি রেইল স্টেশন,,,Sarishabari,সরিষাবাড়ী,Pogaldigha,পোগলদিঘা,24.685719,89.824331,coordinates,https://www.openstreetmap.org/node/2277895704

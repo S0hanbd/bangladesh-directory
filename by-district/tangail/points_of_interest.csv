@@ -1,0 +1,817 @@
+﻿source_id,category,name,bn_name,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+23014,shop,Priyo Telecom,,,,"Victoria Road, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.251005,89.916237,coordinates,https://www.openstreetmap.org/node/6300483085
+23015,shop,Swapno Express,,,,"o, Old Jail Road, Akur Takur Para",Tangail Sadar,টাঙ্গাইল সদর,,,24.254330,89.915812,coordinates,https://www.openstreetmap.org/node/6513355398
+23016,marketplace,Chatihati Bazar,,,,Chatihati Bazar,Basail,বাসাইল,Fulki,ফুলকি,24.292147,89.978194,coordinates,https://www.openstreetmap.org/node/6515766080
+23017,cafe,Bashmoti Hotel and Cafe,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096812,90.143327,coordinates,https://www.openstreetmap.org/node/12382175914
+23018,cafe,Cafe Adda ক্যাফে আড্ডা,Cafe Adda ক্যাফে আড্ডা,,,kaliakoir,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.091793,90.173863,coordinates,https://www.openstreetmap.org/node/5117106874
+23019,cafe,Cafeteria,,,,,Mirzapur,মির্জাপুর,,,24.096211,90.117754,coordinates,https://www.openstreetmap.org/node/5119099606
+23020,cafe,Falur Dada ফালুর দোকান,Falur Dada ফালুর দোকান,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,24.106093,90.095246,coordinates,https://www.openstreetmap.org/node/5119273755
+23021,cafe,"Forid Tea stall, Coffee shop",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.974134,89.842357,coordinates,https://www.openstreetmap.org/node/12584917700
+23022,cafe,"Gopi Tea Stall, Cafe",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.057667,89.874332,coordinates,https://www.openstreetmap.org/node/12584928836
+23023,cafe,"Halal Food center HFC, Coffee shop",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.056457,89.873440,coordinates,https://www.openstreetmap.org/node/12592841271
+23024,cafe,MCC Dining Hall,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.082979,90.170848,coordinates,https://www.openstreetmap.org/node/2897131418
+23025,cafe,Mitu Cafe মিতু ক্যাফে,Mitu Cafe মিতু ক্যাফে,,,,Mirzapur,মির্জাপুর,,,24.096140,90.118923,coordinates,https://www.openstreetmap.org/node/5119083245
+23026,cafe,"Shahadat Special Malai Tea Stall, Coffee shop",,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.170316,89.900191,coordinates,https://www.openstreetmap.org/node/12592889918
+23027,cafe,Shahadat Store and Cafe,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.351808,89.934318,coordinates,https://www.openstreetmap.org/node/12397588100
+23028,cafe,tangail cafe,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.263677,89.930859,coordinates,https://www.openstreetmap.org/node/7764966716
+23029,cafe,"Vhai Vhai coffee and juice bar, Coffee shop",,,,,Ghatail,ঘাটাইল,Ghatail,ঘাটাইল,24.504134,89.977431,coordinates,https://www.openstreetmap.org/node/12415623545
+23030,cafe,এলেঙ্গা ক্যাফে,এলেঙ্গা ক্যাফে,,,,Kalihati,কালিহাতী,,,24.334974,89.924842,coordinates,https://www.openstreetmap.org/node/5123638321
+23031,cafe,দ্বীপ্ত কফি হাউজ এন্ড ফাস্টফুড,দ্বীপ্ত কফি হাউজ এন্ড ফাস্টফুড,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.140091,90.020058,coordinates,https://www.openstreetmap.org/node/5119329474
+23032,cafe,নিরিবিলি ক্যাফে এন্ড ফুড কার্ট,নিরিবিলি ক্যাফে এন্ড ফুড কার্ট,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.162685,90.017433,coordinates,https://www.openstreetmap.org/node/5119356837
+23033,cinema,Kakoli Cinema Hall,,,,,Gopalpur,গোপালপুর,,,24.564884,89.927307,coordinates,https://www.openstreetmap.org/way/406362309
+23034,cinema,Kasturi movie theater কস্তুরি সিনেমা হল,Kasturi movie theater কস্তুরি সিনেমা হল,,,,Kalihati,কালিহাতী,,,24.334402,89.924301,coordinates,https://www.openstreetmap.org/way/526951528
+23035,cinema,Sathi cinema hall,,,,,Madhupur,মধুপুর,,,24.611643,90.029093,coordinates,https://www.openstreetmap.org/way/1464204988
+23036,community_centre,Mukto Moncho,মুক্তমঞ্চ,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.235036,89.890313,coordinates,https://www.openstreetmap.org/way/1309055698
+23037,community_centre,Press Club Community Center,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253008,89.914993,coordinates,https://www.openstreetmap.org/node/4312265736
+23038,factory,A G Textile Mills Ltd,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.089282,90.177276,coordinates,https://www.openstreetmap.org/node/12373502255
+23039,factory,Alauddin Textile Mills,আলাউদ্দিন টেক্সটাইল মিলস,,https://www.atmbd.com/,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.231195,89.958298,coordinates,https://www.openstreetmap.org/node/7387188342
+23040,factory,"Asian AB Polymer Industries Ltd., Manufacturer",,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.167129,90.018056,coordinates,https://www.openstreetmap.org/node/12387959881
+23041,factory,"B Builders, Manufacturer",,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.380026,89.931690,coordinates,https://www.openstreetmap.org/node/12623135806
+23042,factory,"Basmati Super Agro Food, Rice mill",,,,,Kalihati,কালিহাতী,,,24.379102,89.979557,coordinates,https://www.openstreetmap.org/node/12397559837
+23043,factory,BBC Bricks,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.459960,89.848355,coordinates,https://www.openstreetmap.org/node/12635288937
+23044,factory,Brick Field,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.103045,89.887921,coordinates,https://www.openstreetmap.org/way/1047544236
+23045,factory,Brick Field,,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.023100,89.853207,coordinates,https://www.openstreetmap.org/way/1047544247
+23046,factory,Brick Field,,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.024362,89.853683,coordinates,https://www.openstreetmap.org/way/1047544248
+23047,factory,"Brick Field, Concrete contractor",,,,,Bhuanpur,ভুয়াপুর,,,24.442352,89.882781,coordinates,https://www.openstreetmap.org/node/12620376100
+23048,factory,Bricks Factory,ইট ভাটা,,,Ghatail,Ghatail,ঘাটাইল,Deopara,দেওপাড়া,24.470427,90.072956,coordinates,https://www.openstreetmap.org/way/1521095211
+23049,factory,"Bud Textiles, Manufacturer",,,,,Kalihati,কালিহাতী,,,24.355232,89.924812,coordinates,https://www.openstreetmap.org/node/12618002741
+23050,factory,"Dewhata Saw Mill, Saw mill",,,,,Mirzapur,মির্জাপুর,,,24.097606,90.119405,coordinates,https://www.openstreetmap.org/node/12382174821
+23051,factory,"Dhan Shiri multi agro food, Rice mill",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.406489,89.991878,coordinates,https://www.openstreetmap.org/node/12409280734
+23052,factory,"Dr.karim Auto Rice Mill, Rice mill",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.401365,89.992731,coordinates,https://www.openstreetmap.org/node/12409264436
+23053,factory,"EPEC Steel Buildings, Factory",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.214011,89.973230,coordinates,https://www.openstreetmap.org/node/12378585001
+23054,factory,"Explore Garments Ltd., Garment exporter",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095255,90.168330,coordinates,https://www.openstreetmap.org/node/12373502256
+23055,factory,Famous Auto Rice Mill,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.398755,89.992350,coordinates,https://www.openstreetmap.org/node/12409318663
+23056,factory,Greentex Composite Mills Limited - Factory,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.136070,90.029768,coordinates,https://www.openstreetmap.org/node/12387952968
+23057,factory,"Ha Meem Group, Mirzapur Zone, Garment exporter",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095857,90.167894,coordinates,https://www.openstreetmap.org/node/12373509380
+23058,factory,Hazi Aoto Rice Mill,,,,,Madhupur,মধুপুর,,,24.594122,90.021749,coordinates,https://www.openstreetmap.org/node/12409305649
+23059,factory,"Kakoli Agro Food Industries, Rice mill",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.423386,89.990392,coordinates,https://www.openstreetmap.org/node/12412292739
+23060,factory,"M.H Jute Mills Ltd., Jute mill",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095203,90.168780,coordinates,https://www.openstreetmap.org/node/12373503942
+23061,factory,"M/S MODINA AUTO MATIC AGRO FOOD, Rice mill",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.425279,89.989814,coordinates,https://www.openstreetmap.org/node/12412335950
+23062,factory,"M/S Saurabh Automatic Rice Mill, Rice mill",,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,24.459063,89.978854,coordinates,https://www.openstreetmap.org/node/12412033798
+23063,factory,"M/S.SONALI FLOUR MILLS, Flour mill",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.239598,89.945487,coordinates,https://www.openstreetmap.org/node/12378627895
+23064,factory,"Ma Babar dua plastic kating, Manufacturer",,,,,Kalihati,কালিহাতী,,,24.356159,89.925546,coordinates,https://www.openstreetmap.org/node/12623082260
+23065,factory,"Maam Ceramics, Ceramic manufacturer",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096761,90.157469,coordinates,https://www.openstreetmap.org/node/12373534561
+23066,factory,Mamun Ato Rice Mill,,,,,Madhupur,মধুপুর,,,24.594193,90.021222,coordinates,https://www.openstreetmap.org/node/12409305279
+23067,factory,Masafi Bread And Biscuit Industries Limited,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.097144,90.166837,coordinates,https://www.openstreetmap.org/node/12382154294
+23068,factory,"Match Star atoraisa, Rice mill",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.434803,89.987611,coordinates,https://www.openstreetmap.org/node/12412320970
+23069,factory,"Mondol Spinning Mills Ltd., Clothes and fabric manufacturer",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096092,90.155682,coordinates,https://www.openstreetmap.org/node/12373526143
+23070,factory,NASIR GLASS FACTORY,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.163212,90.016509,coordinates,https://www.openstreetmap.org/node/12376109343
+23071,factory,NASIR GLASS FACTORY,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.163446,90.014087,coordinates,https://www.openstreetmap.org/way/929181980
+23072,factory,"Nasir Glassware Compressor(sabuz), Manufacturer",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.098166,90.138364,coordinates,https://www.openstreetmap.org/node/12382170993
+23073,factory,Newtex Industries Limited,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.088669,90.178171,coordinates,https://www.openstreetmap.org/node/12373502215
+23074,factory,"NS Bricks, Manufacturer",,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.625850,89.981259,coordinates,https://www.openstreetmap.org/node/12638157729
+23075,factory,"Rabeya Bricks, Brick manufacturer",,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.109535,89.883779,coordinates,https://www.openstreetmap.org/node/12598089027
+23076,factory,"REFAT BRICKS, Brick manufacturer",,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.545442,89.983471,coordinates,https://www.openstreetmap.org/node/12407004628
+23077,factory,"Sapna Super Agro Food, Manufacturer",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.417240,89.994268,coordinates,https://www.openstreetmap.org/node/12412170163
+23078,factory,"Sarkar Agro Business Ltd., Manufacturer",,,,,Ghatail,ঘাটাইল,Ghatail,ঘাটাইল,24.511316,89.978811,coordinates,https://www.openstreetmap.org/node/12415623546
+23079,factory,Satata Auto Rice Mill,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.398068,89.992494,coordinates,https://www.openstreetmap.org/node/12409285292
+23080,factory,Satata Rice Processing Mill,,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,24.457048,89.978836,coordinates,https://www.openstreetmap.org/node/12412176713
+23081,factory,"Shialkole Rice Mill, Mill",,,,,Bhuanpur,ভুয়াপুর,,,24.450484,89.879944,coordinates,https://www.openstreetmap.org/node/12629848759
+23082,factory,"Shohan Auto Rice Mill, Rice mill",,,,,Kalihati,কালিহাতী,,,24.383213,89.984586,coordinates,https://www.openstreetmap.org/node/12397557458
+23083,factory,"Siam Engineering Workshop And Thai Glass House, Manufacturer",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.242087,89.908077,coordinates,https://www.openstreetmap.org/node/12595380250
+23084,factory,"Sonali Agro Food Industries, Manufacturer",,,,,Tangail Sadar,টাঙ্গাইল সদর,Silimpur,ছিলিমপুর,24.210866,89.899178,coordinates,https://www.openstreetmap.org/node/12612720415
+23085,factory,Sonar Madina Rice Processing Mill,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.403448,89.991976,coordinates,https://www.openstreetmap.org/node/12409305278
+23086,factory,"Surjomukhi Agro Food, Rice mill",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.404638,89.992256,coordinates,https://www.openstreetmap.org/node/12409285744
+23087,factory,"Swadhin Bangla Automatic Rice Mill, Rice mill",,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.371393,89.961553,coordinates,https://www.openstreetmap.org/node/12395726660
+23088,factory,Uttara Spinning Mills,,ugi@uttara-group.com,,"ঢাকা - টাঙ্গাইল মহাসড়ক, Gorai, Mirzapur, Tangail",Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.094290,90.170286,coordinates,https://www.openstreetmap.org/node/8198283199
+23089,factory,"Warda Textile Mills Ltd, Textiles",,,,,Bhuanpur,ভুয়াপুর,,,24.447222,89.881471,coordinates,https://www.openstreetmap.org/node/12620385618
+23090,factory,অটো চালের মেল,অটো চালের মেল,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.103717,89.886399,coordinates,https://www.openstreetmap.org/way/1055575086
+23091,fast_food,Harbar Fastfood & Juice Point জুস পয়েন্ট,Harbar Fastfood & Juice Point জুস পয়েন্ট,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.390038,89.811797,coordinates,https://www.openstreetmap.org/node/5123692157
+23092,fast_food,Prottasha Fast Food,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.252798,89.918749,coordinates,https://www.openstreetmap.org/node/4312237283
+23093,fast_food,Shakil's kitchen,,,,,Madhupur,মধুপুর,,,24.607343,90.027597,coordinates,https://www.openstreetmap.org/node/13431082006
+23094,fitness_centre,Ghatail Smart Gym,,,,,Ghatail,ঘাটাইল,,,24.480214,89.973526,coordinates,https://www.openstreetmap.org/node/12415545445
+23095,fuel_station,"Akij CNG filing Station, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.241323,89.944480,coordinates,https://www.openstreetmap.org/node/12390073567
+23096,fuel_station,Anowara Filling Station,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.221630,89.966685,coordinates,https://www.openstreetmap.org/node/5119430820
+23097,fuel_station,"Arif And Hakim Store, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.242846,89.909768,coordinates,https://www.openstreetmap.org/node/12595519564
+23098,fuel_station,Asian Highway Filling Station,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.247248,89.939578,coordinates,https://www.openstreetmap.org/node/5123545447
+23099,fuel_station,Asian Highway Filling Station এশিয়ান হাইওয়ে ফিলিং স্টেশনে,Asian Highway Filling Station এশিয়ান হাইওয়ে ফিলিং স্টেশনে,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.241755,89.943293,coordinates,https://www.openstreetmap.org/way/526457127
+23100,fuel_station,Aziz Filling Station,,,,,Mirzapur,মির্জাপুর,Fatepur,ফতেপুর,24.116469,90.067219,coordinates,https://www.openstreetmap.org/node/5119287856
+23101,fuel_station,"CNG Filling Shop, Gas station",,,,,Madhupur,মধুপুর,,,24.596628,90.025516,coordinates,https://www.openstreetmap.org/node/12409280738
+23102,fuel_station,CNG Filling Station সিএনজি ফিলিং স্টেশন,CNG Filling Station সিএনজি ফিলিং স্টেশন,,,,Kalihati,কালিহাতী,,,24.312459,89.922156,coordinates,https://www.openstreetmap.org/node/5123582846
+23103,fuel_station,"Elenga Manifold Station, GTCL, Gas company",,,,,Kalihati,কালিহাতী,,,24.338629,89.926067,coordinates,https://www.openstreetmap.org/node/12393555565
+23104,fuel_station,Filling station,,,,,Mirzapur,মির্জাপুর,,,24.103286,90.103691,coordinates,https://www.openstreetmap.org/node/5119125776
+23105,fuel_station,Four Brothers Filling Station,,,,,Basail,বাসাইল,Habla,হাবলা,24.198027,89.988029,coordinates,https://www.openstreetmap.org/way/526451893
+23106,fuel_station,"Haji Auto LPG Filling Station, Gas station",,,,,Bhuanpur,ভুয়াপুর,,,24.460752,89.863818,coordinates,https://www.openstreetmap.org/node/12635283828
+23107,fuel_station,Hamid and Company-2,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.301583,89.919898,coordinates,https://www.openstreetmap.org/node/10026625523
+23108,fuel_station,Hamidpur Filling Station,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.399222,89.992396,coordinates,https://www.openstreetmap.org/node/12409300982
+23109,fuel_station,Hazi Filling Station,,,,Dhaka-Tangail Hwy,Basail,বাসাইল,Habla,হাবলা,24.190891,89.993262,coordinates,https://www.openstreetmap.org/node/5119401075
+23110,fuel_station,High Pressure CNG Station,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.238405,89.951358,coordinates,https://www.openstreetmap.org/way/526455859
+23111,fuel_station,"High Pressure CNG Station, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.238359,89.951300,coordinates,https://www.openstreetmap.org/node/12378567363
+23112,fuel_station,High Pressure Gas Station উচ্চ চাপ গ্যাস স্টেশন,High Pressure Gas Station উচ্চ চাপ গ্যাস স্টেশন,,,,Basail,বাসাইল,Habla,হাবলা,24.186056,89.998870,coordinates,https://www.openstreetmap.org/way/526451426
+23113,fuel_station,Intraco CNG Filling Station,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.282729,89.917933,coordinates,https://www.openstreetmap.org/node/5123559558
+23114,fuel_station,"INTRACO TANGAIL CNG, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.281523,89.917954,coordinates,https://www.openstreetmap.org/node/12393468981
+23115,fuel_station,Jui Juthi Filling Station,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096175,90.143518,coordinates,https://www.openstreetmap.org/node/2551996881
+23116,fuel_station,"Kadamtali LPG Filling Station, Gas station",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.417529,89.991774,coordinates,https://www.openstreetmap.org/node/12412172231
+23117,fuel_station,Kazi Electrical and Fittings,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096111,90.153728,coordinates,https://www.openstreetmap.org/node/12373547335
+23118,fuel_station,Korean CNG Station,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.282842,89.917962,coordinates,https://www.openstreetmap.org/node/5123559129
+23119,fuel_station,Louhojong Filling Station,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.133754,90.032456,coordinates,https://www.openstreetmap.org/node/5119316388
+23120,fuel_station,M/s Jenil Filling Station,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096472,90.129891,coordinates,https://www.openstreetmap.org/node/5118911611
+23121,fuel_station,M/S Sabur & Co. CNG Station এম / এস সবুর এন্ড কোং সিএনজি স্টেশন,M/S Sabur & Co. CNG Station এম / এস সবুর এন্ড কোং সিএনজি স্টেশন,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.302883,89.919285,coordinates,https://www.openstreetmap.org/way/526945274
+23122,fuel_station,"M/S Sattar Filling Station, Gas station",,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,24.471001,89.974130,coordinates,https://www.openstreetmap.org/node/12412309375
+23123,fuel_station,"M/S. Shofi Filing Station, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.282418,89.918243,coordinates,https://www.openstreetmap.org/node/12393486487
+23124,fuel_station,"M/S. TAHER And CO. LPG AUTOGAS FILLING STATION, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.294788,89.918874,coordinates,https://www.openstreetmap.org/node/12393549408
+23125,fuel_station,Maa Filling Station মা ফিলিং স্টেশন,Maa Filling Station মা ফিলিং স্টেশন,,,,Mirzapur,মির্জাপুর,,,24.096498,90.115794,coordinates,https://www.openstreetmap.org/node/5119109119
+23126,fuel_station,Machranga Diesel Pump,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095574,90.137629,coordinates,https://www.openstreetmap.org/node/2305974381
+23127,fuel_station,Machranga Filling Station,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095848,90.138124,coordinates,https://www.openstreetmap.org/node/5118921546
+23128,fuel_station,Madhumati CNG Filling Station,,,,,Kalihati,কালিহাতী,,,24.333290,89.925298,coordinates,https://www.openstreetmap.org/way/526949509
+23129,fuel_station,"Maliha Maria LPG Autogas Filling Station, Gas station",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.441178,89.984151,coordinates,https://www.openstreetmap.org/node/12412346462
+23130,fuel_station,Mirzapur Trade International Filling Station,,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,24.105718,90.093496,coordinates,https://www.openstreetmap.org/node/12376027932
+23131,fuel_station,mobile,,,,,Kalihati,কালিহাতী,,,24.385501,89.987223,coordinates,https://www.openstreetmap.org/node/2305822120
+23132,fuel_station,MS Imran Enterprise এমএস ইমরান এন্টারপ্রাইজ,MS Imran Enterprise এমএস ইমরান এন্টারপ্রাইজ,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.388835,89.819570,coordinates,https://www.openstreetmap.org/node/5123675281
+23133,fuel_station,Nahian CNG Filling Station,,,,,Basail,বাসাইল,Habla,হাবলা,24.177969,90.012013,coordinates,https://www.openstreetmap.org/node/12387958467
+23134,fuel_station,Nahid Filling Station,,,,,Basail,বাসাইল,Habla,হাবলা,24.196988,89.988614,coordinates,https://www.openstreetmap.org/way/526451873
+23135,fuel_station,"Nahid Filling Station, Gas station",,,,,Basail,বাসাইল,Habla,হাবলা,24.196962,89.988391,coordinates,https://www.openstreetmap.org/node/12387915688
+23136,fuel_station,Navana CNG Filling Station,,,,,Kalihati,কালিহাতী,,,24.332677,89.925322,coordinates,https://www.openstreetmap.org/way/526949248
+23137,fuel_station,"Nitol CNG Filling Station, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.241734,89.943018,coordinates,https://www.openstreetmap.org/node/12390040575
+23138,fuel_station,"Nitol CNG Filling Station, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.283144,89.918277,coordinates,https://www.openstreetmap.org/node/12393520605
+23139,fuel_station,Nitrogen And Hydrogen Plant,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.162208,90.014081,coordinates,https://www.openstreetmap.org/node/12376110643
+23140,fuel_station,Pakulla Filling Station,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.136724,90.026579,coordinates,https://www.openstreetmap.org/node/5119325630
+23141,fuel_station,Patners Filling Station,,,,,Kalihati,কালিহাতী,,,24.332730,89.925132,coordinates,https://www.openstreetmap.org/node/5356669028
+23142,fuel_station,Patrol pump,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251523,89.920012,coordinates,https://www.openstreetmap.org/node/3416035120
+23143,fuel_station,"Rupali Filling Station, Gas station",,,,,Madhupur,মধুপুর,,,24.609910,90.017200,coordinates,https://www.openstreetmap.org/node/12638158609
+23144,fuel_station,"SAndS Filling Station, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.210230,89.979283,coordinates,https://www.openstreetmap.org/node/12390060074
+23145,fuel_station,"Sarkar Petrol Pump, Gas station",,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.073180,89.883597,coordinates,https://www.openstreetmap.org/node/12598141428
+23146,fuel_station,Semco Cng Filling Station,,,,,Kalihati,কালিহাতী,,,24.331438,89.924599,coordinates,https://www.openstreetmap.org/node/5123606523
+23147,fuel_station,"Semco Energy Ltd, Gas station",,,,,Kalihati,কালিহাতী,,,24.331417,89.924455,coordinates,https://www.openstreetmap.org/node/12397507457
+23148,fuel_station,Shabana Filling Station,,,,,Mirzapur,মির্জাপুর,Fatepur,ফতেপুর,24.116280,90.067148,coordinates,https://www.openstreetmap.org/node/12376049184
+23149,fuel_station,Sukonna Filling,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.226335,89.963251,coordinates,https://www.openstreetmap.org/way/526454847
+23150,fuel_station,"Tangail CNG Refueling Station Limited, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.282809,89.917709,coordinates,https://www.openstreetmap.org/node/12393466387
+23151,fuel_station,Tangail Filling Station,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.268810,89.924500,coordinates,https://www.openstreetmap.org/node/2799240826
+23152,fuel_station,"The Tangail Model Filling Station Ltd, Gas station",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.254805,89.938921,coordinates,https://www.openstreetmap.org/node/12393482858
+23153,fuel_station,"Titas Gas Transmission and Distribution Company, Gas company",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.243061,89.936644,coordinates,https://www.openstreetmap.org/node/12378606526
+23154,fuel_station,"Titus Filling Station, Gas station",,,,,Dhanbari,ধনবাড়ী,,,24.671739,89.954968,coordinates,https://www.openstreetmap.org/node/12649241732
+23155,fuel_station,"Toma Autogas Filling Station, Gas station",,,,,Kalihati,কালিহাতী,,,24.384282,89.998959,coordinates,https://www.openstreetmap.org/node/12395784866
+23156,fuel_station,"Touhid Filling Station, Gas station",,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.351799,89.934865,coordinates,https://www.openstreetmap.org/node/5356637318
+23157,fuel_station,Trimatrik CNG Filling Station,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.228638,89.960696,coordinates,https://www.openstreetmap.org/way/526454955
+23158,fuel_station,Unicom CNG Filling Station,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.295271,89.918200,coordinates,https://www.openstreetmap.org/node/2305842556
+23159,fuel_station,Utsab Filling Station,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.308044,89.920568,coordinates,https://www.openstreetmap.org/node/2799249975
+23160,fuel_station,"Zaheer And Abdur Rahman LPG Auto Gas, Gas station",,,,,Mirzapur,মির্জাপুর,Fatepur,ফতেপুর,24.114074,90.071020,coordinates,https://www.openstreetmap.org/node/12387931380
+23161,graveyard,Kadim Dhalla Graveyard,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.131399,90.044797,coordinates,https://www.openstreetmap.org/node/5696430122
+23162,graveyard,Kumarpara Central Cemetery,,,,,Ghatail,ঘাটাইল,Deopara,দেওপাড়া,24.471326,90.064304,coordinates,https://www.openstreetmap.org/way/1521096033
+23163,guest_house,Buro Rest House Tangail,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253728,89.920200,coordinates,https://www.openstreetmap.org/node/5148838294
+23164,guest_house,District Council Rest House,,,,,Dhanbari,ধনবাড়ী,,,24.673597,89.955972,coordinates,https://www.openstreetmap.org/node/6355883909
+23165,guest_house,Principal's Residence,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.274270,89.921705,coordinates,https://www.openstreetmap.org/node/5782353453
+23166,guest_house,WAPDA Rest House,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.257426,89.921691,coordinates,https://www.openstreetmap.org/node/2799231606
+23167,hostel,"Boys Hostel, Sheikh Hasina Medical College, Tangail",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.265661,89.928569,coordinates,https://www.openstreetmap.org/node/10017487926
+23168,hostel,Boys School Hostel,বালক বিদ্যালয় ছাত্রাবাস,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.236670,89.891873,coordinates,https://www.openstreetmap.org/way/624202515
+23169,hostel,Fazlul Huq House,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.083495,90.170625,coordinates,https://www.openstreetmap.org/node/2897130809
+23170,hostel,"Female Hostel, Tangail Polytechnic Institute",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.274631,89.922305,coordinates,https://www.openstreetmap.org/node/5641857722
+23171,hostel,"Girls Hostel, Sheikh Hasina Medical College, Tangail",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.265530,89.927779,coordinates,https://www.openstreetmap.org/node/10017487925
+23172,hostel,"Hotel Saikat Residentsial, Hotel",,,,,Madhupur,মধুপুর,,,24.610845,90.031216,coordinates,https://www.openstreetmap.org/node/12430519776
+23173,hostel,"Male Hostel, Tangail Polytechnic Institute",,,https://www.tpi.gov.bd/,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.275371,89.921848,coordinates,https://www.openstreetmap.org/node/5641857821
+23174,hostel,Milejani Community Health Center,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.092437,89.877365,coordinates,https://www.openstreetmap.org/node/9647438560
+23175,hostel,"Nagarpur Govt College Teachers Dormitory, Hostel",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.059714,89.876099,coordinates,https://www.openstreetmap.org/node/12598074806
+23176,hostel,Nahar Satri Nibash,নাহার ছাত্রী নিবাস,,https://naharsatrinibash.business.site/,"Suruj Road, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.258158,89.923050,coordinates,https://www.openstreetmap.org/way/839835147
+23177,hostel,Rohima hostel,রহিমা ছাত্রাবাস,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.233344,89.896565,coordinates,https://www.openstreetmap.org/node/4623316789
+23178,hostel,Sahabatpur Community Health Center,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.085847,89.877612,coordinates,https://www.openstreetmap.org/node/9647438550
+23179,hostel,"Shahadat Vila, Homestay",,,,,Kalihati,কালিহাতী,,,24.362088,89.927133,coordinates,https://www.openstreetmap.org/node/12617966079
+23180,hotel,"Appayn Abasik Hotel, Hotel",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251914,89.917692,coordinates,https://www.openstreetmap.org/node/12615611727
+23181,hotel,"Bonbithi rest house, Hotel",,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.686450,90.136174,coordinates,https://www.openstreetmap.org/node/12448309745
+23182,hotel,"Forest Rest House, Resort hoteln",,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.674550,90.121606,coordinates,https://www.openstreetmap.org/node/12433165064
+23183,hotel,Hotel Kucul,,,,,Kalihati,কালিহাতী,,,24.338638,89.925100,coordinates,https://www.openstreetmap.org/node/3191363719
+23184,hotel,HOTEL VIP INN,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.277743,89.929127,coordinates,https://www.openstreetmap.org/node/5123553588
+23185,hotel,Jamuna Resort,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.390352,89.812831,coordinates,https://www.openstreetmap.org/node/1969794368
+23186,hotel,Maya Hotel মায়া হোটেল,Maya Hotel মায়া হোটেল,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.282008,89.920604,coordinates,https://www.openstreetmap.org/node/5123555376
+23187,hotel,"Noorjahan Restaurant And Party Venue, Prince Hotel",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251385,89.916622,coordinates,https://www.openstreetmap.org/node/12615578576
+23188,hotel,"PRB HOUSE, Resort hotel",,,,,Bhuanpur,ভুয়াপুর,,,24.446082,89.885508,coordinates,https://www.openstreetmap.org/node/12629798029
+23189,hotel,"Sheila Hotel And Restaurant, Hotel",,,,,Kalihati,কালিহাতী,,,24.385071,89.989127,coordinates,https://www.openstreetmap.org/node/12404576117
+23190,industrial_area,Boil Mill,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.275193,89.913725,coordinates,https://www.openstreetmap.org/way/441124721
+23191,industrial_area,BSSIC,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.239078,89.946061,coordinates,https://www.openstreetmap.org/way/248410354
+23192,industrial_area,Eit Vata,,,,,Madhupur,মধুপুর,Aushnara,আউশনারা,24.585860,90.065318,coordinates,https://www.openstreetmap.org/way/837378191
+23193,industrial_area,Madhupur food storage,,,,,Madhupur,মধুপুর,,,24.613618,90.032420,coordinates,https://www.openstreetmap.org/way/540606257
+23194,industrial_area,Nasir Glassware & Tube Industries Limited,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.098766,90.139229,coordinates,https://www.openstreetmap.org/way/248409929
+23195,industrial_area,Redowan Auto Flour Mills,,,,,Dhanbari,ধনবাড়ী,,,24.678093,89.942595,coordinates,https://www.openstreetmap.org/way/678813333
+23196,marketplace,"Amin Bazar, Bazar",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249108,89.927104,coordinates,https://www.openstreetmap.org/node/12378612693
+23197,marketplace,"Anwar Ahmed Siddiquee Market, Market",,,,,Dhanbari,ধনবাড়ী,,,24.673883,89.953556,coordinates,https://www.openstreetmap.org/node/12640221717
+23198,marketplace,"Babystand bazar, Fresh food market",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.242792,89.909270,coordinates,https://www.openstreetmap.org/node/12595458865
+23199,marketplace,"Bahatan Market, Market",,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.141764,89.902091,coordinates,https://www.openstreetmap.org/node/12598178632
+23200,marketplace,Bajitpur Hat,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.235113,89.920608,coordinates,https://www.openstreetmap.org/node/13137363076
+23201,marketplace,"Bakultala Bazaar, Market",,,,,Delduar,দেলদুয়ার,Patharail,পাথরাইল,24.205800,89.899305,coordinates,https://www.openstreetmap.org/node/12612718264
+23202,marketplace,"Barapusha Bazar, Market",,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.035385,89.863711,coordinates,https://www.openstreetmap.org/node/12584936267
+23203,marketplace,Beltali Bazar,,,,,Dhanbari,ধনবাড়ী,Paiska,পাইস্কা,24.688334,89.914384,coordinates,https://www.openstreetmap.org/node/6355859891
+23204,marketplace,Bepari Market বেপারী মার্কেট,Bepari Market বেপারী মার্কেট,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096271,90.167298,coordinates,https://www.openstreetmap.org/node/5117125038
+23205,marketplace,"Bhadra Bazar, Bazar",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.996835,89.846175,coordinates,https://www.openstreetmap.org/node/12581950222
+23206,marketplace,Bhuapur Bazaar,,,,,Bhuanpur,ভুয়াপুর,,,24.463369,89.872360,coordinates,https://www.openstreetmap.org/node/12623077604
+23207,marketplace,"Bhuiyan super market, Market",,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.514333,89.978736,coordinates,https://www.openstreetmap.org/node/12415612278
+23208,marketplace,"Bhurvuria Bazar, Bazar",,,,,Delduar,দেলদুয়ার,Patharail,পাথরাইল,24.199014,89.899546,coordinates,https://www.openstreetmap.org/node/12612679316
+23209,marketplace,"BiNOD ALi Market, Market",,,,,Bhuanpur,ভুয়াপুর,,,24.447431,89.881633,coordinates,https://www.openstreetmap.org/node/12629760046
+23210,marketplace,"Bipro Bari More, Market",,,,,Madhupur,মধুপুর,Aushnara,আউশনারা,24.623232,90.047209,coordinates,https://www.openstreetmap.org/node/12430489149
+23211,marketplace,"Bou Bazaar, Market",,,,,Kalihati,কালিহাতী,,,24.339629,89.924857,coordinates,https://www.openstreetmap.org/node/12397575245
+23212,marketplace,"Chattarkandi Bazaar, Market",,,,,Dhanbari,ধনবাড়ী,Baniajan,বানিয়াজান,24.745407,89.937113,coordinates,https://www.openstreetmap.org/node/12651845703
+23213,marketplace,"Chou-Rasta Market, Market",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.051424,89.870082,coordinates,https://www.openstreetmap.org/node/12584916064
+23214,marketplace,Chowrata Bazar,,,,"ধনবাড়ী-উখারিয়াবাড়ী রোড, Dhanbari",Dhanbari,ধনবাড়ী,,,24.679967,89.987792,coordinates,https://www.openstreetmap.org/way/758934750
+23215,marketplace,Delduar Bazar দেলদুয়ার বাজার,Delduar Bazar দেলদুয়ার বাজার,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.173752,90.016595,coordinates,https://www.openstreetmap.org/node/5119394186
+23216,marketplace,Dewhata Bazar,,,,,Mirzapur,মির্জাপুর,,,24.096644,90.118618,coordinates,https://www.openstreetmap.org/node/5119087640
+23217,marketplace,Dhalapara Bazar,ধলাপাড়া হাট,,,"ধলাপারা, ধলাপারা",Ghatail,ঘাটাইল,Dhalapara,ধলাপাড়া,24.459813,90.091950,coordinates,https://www.openstreetmap.org/way/1524505359
+23218,marketplace,Dholla Bus Stand Bazar,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.130130,90.044164,coordinates,https://www.openstreetmap.org/node/12387991532
+23219,marketplace,"Dhunail New Bazar, Market",,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.373867,89.966620,coordinates,https://www.openstreetmap.org/node/12395743478
+23220,marketplace,"Elashin High School Mor-Market, Market",,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.133325,89.896278,coordinates,https://www.openstreetmap.org/node/12598181840
+23221,marketplace,"Elashin Platform Ground, Bazar",,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.138764,89.898743,coordinates,https://www.openstreetmap.org/node/12598192156
+23222,marketplace,Feroz Haider Khan Market,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.097561,90.164054,coordinates,https://www.openstreetmap.org/node/12373542376
+23223,marketplace,"Fultala Market, Market",,,,,Kalihati,কালিহাতী,,,24.362213,89.927130,coordinates,https://www.openstreetmap.org/node/12618008611
+23224,marketplace,GAS GEN EQUIPMENTS LTD,,,,kaliakoir,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.089869,90.176873,coordinates,https://www.openstreetmap.org/node/5117108137
+23225,marketplace,Ghonar Chala Bazar,,,,"Ghoanr Chala Bazar, Sakhipur, Tangail",Sakhipur,সখিপুর,Kalia,কালিয়া,24.368811,90.197969,coordinates,https://www.openstreetmap.org/way/796922616
+23226,marketplace,"Gobindashi Bazar, Bazar",,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.451607,89.829395,coordinates,https://www.openstreetmap.org/node/12635301576
+23227,marketplace,Gobindashi Cattle Market,,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.452648,89.828991,coordinates,https://www.openstreetmap.org/node/12632622017
+23228,marketplace,Godown Bazar,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249301,89.925366,coordinates,https://www.openstreetmap.org/node/12378584697
+23229,marketplace,Gohaliabari Hat,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.383581,89.846352,coordinates,https://www.openstreetmap.org/node/5123657537
+23230,marketplace,"Gohaliabari Hat, Bazar",,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.383482,89.846085,coordinates,https://www.openstreetmap.org/node/12617986153
+23231,marketplace,"Golabari Bazaar, Grocery delivery service",,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.615661,89.999382,coordinates,https://www.openstreetmap.org/node/12647094986
+23232,marketplace,Gopalpur Bazar,গোপালপুর বাজার,,,"Gopalpur Bazar Road, গোপালপুর",Gopalpur,গোপালপুর,,,24.564874,89.927093,coordinates,https://www.openstreetmap.org/node/8254810702
+23233,marketplace,"Haji Supermarket/Dream Nest, Lihimpur Bazar",,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.169984,89.899564,coordinates,https://www.openstreetmap.org/node/12598180655
+23234,marketplace,"Hamidpur Bazar, Market",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.395996,89.993159,coordinates,https://www.openstreetmap.org/node/12404523489
+23235,marketplace,Hazi market,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.384418,89.846682,coordinates,https://www.openstreetmap.org/node/5123657321
+23236,marketplace,Inspector of Police (Retd.) Abdul Latif Market,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.514679,89.977877,coordinates,https://www.openstreetmap.org/node/12406967075
+23237,marketplace,Jamuna rest house Market,,,,,Bhuanpur,ভুয়াপুর,,,24.460538,89.874274,coordinates,https://www.openstreetmap.org/node/12629760045
+23238,marketplace,Jamurki Bazar,জামুরকী বাজার,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.147229,90.019769,coordinates,https://www.openstreetmap.org/node/5119347562
+23239,marketplace,jokarchor bazar,,,,,Kalihati,কালিহাতী,Durgapur,দুর্গাপুর,24.381829,89.846835,coordinates,https://www.openstreetmap.org/node/5123669359
+23240,marketplace,"Kalihati Bazar, Market",,,,,Kalihati,কালিহাতী,,,24.390281,89.994909,coordinates,https://www.openstreetmap.org/node/12404521893
+23241,marketplace,Karatia Haat,করটিয়া হাট,,,Karatia,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.220820,89.971616,coordinates,https://www.openstreetmap.org/node/2551998440
+23242,marketplace,Kayra Bazar,,,,,Dhanbari,ধনবাড়ী,Paiska,পাইস্কা,24.667029,89.930537,coordinates,https://www.openstreetmap.org/node/6356211755
+23243,marketplace,Kendua Bazar,,,,,Dhanbari,ধনবাড়ী,Birtara,বীরতারা,24.701981,89.890666,coordinates,https://www.openstreetmap.org/node/6355830288
+23244,marketplace,Keramjani Bazar,,,,,Dhanbari,ধনবাড়ী,Bolibodrow,বলিভদ্র,24.647649,89.869390,coordinates,https://www.openstreetmap.org/node/6356194404
+23245,marketplace,"Khorshed Market, Market",,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.107707,89.884790,coordinates,https://www.openstreetmap.org/node/12598214362
+23246,marketplace,Kolabagan Market,,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.157583,89.905715,coordinates,https://www.openstreetmap.org/node/12598186231
+23247,marketplace,"Kuchati Bazar, Bazar",,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.368853,89.929739,coordinates,https://www.openstreetmap.org/node/12617960391
+23248,marketplace,"Maa Doa Poultry Feed And Medicine Corner, Market",,,,,Kalihati,কালিহাতী,,,24.362269,89.927254,coordinates,https://www.openstreetmap.org/node/12617996778
+23249,marketplace,Madhupur Hat khola,,,,Madhupur,Madhupur,মধুপুর,,,24.610670,90.031592,coordinates,https://www.openstreetmap.org/way/537602276
+23250,marketplace,"Maijhati Bangla Bazar, Market",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.243089,89.911896,coordinates,https://www.openstreetmap.org/node/12595550434
+23251,marketplace,Makrai Bazar,,,,"Bazar Road, Ghatail",Ghatail,ঘাটাইল,Deopara,দেওপাড়া,24.475323,90.059069,coordinates,https://www.openstreetmap.org/way/1521162424
+23252,marketplace,"Matikata Bazaar, Market",,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.429262,89.823133,coordinates,https://www.openstreetmap.org/node/12635286885
+23253,marketplace,"Mojid Market, Market",,,,,Ghatail,ঘাটাইল,,,24.472902,89.974055,coordinates,https://www.openstreetmap.org/node/12412322586
+23254,marketplace,"MP Road Market, Market",,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.085251,89.884911,coordinates,https://www.openstreetmap.org/node/12598136860
+23255,marketplace,Musuddi Bazar,,,,,Dhanbari,ধনবাড়ী,Mushuddi,মুশুদ্দি,24.673760,89.899442,coordinates,https://www.openstreetmap.org/node/3666826587
+23256,marketplace,Natiyapara Bazar নাটিয়াপাড়া বাজার,Natiyapara Bazar নাটিয়াপাড়া বাজার,,,,Basail,বাসাইল,Habla,হাবলা,24.174309,90.017026,coordinates,https://www.openstreetmap.org/node/5119392797
+23257,marketplace,"Noor Market, Market",,,,,Bhuanpur,ভুয়াপুর,,,24.447892,89.880960,coordinates,https://www.openstreetmap.org/node/12620388959
+23258,marketplace,"Nur Mahi Store, Market",,,,,Ghatail,ঘাটাইল,Ghatail,ঘাটাইল,24.500525,89.974211,coordinates,https://www.openstreetmap.org/node/12406967055
+23259,marketplace,"Padma Digital Diagnostic Center, Market",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.058533,89.874826,coordinates,https://www.openstreetmap.org/node/12584928564
+23260,marketplace,"Pakutiya Hut, Market",,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.541197,89.985051,coordinates,https://www.openstreetmap.org/node/12406967435
+23261,marketplace,Pankata Bazar,,,,,Dhanbari,ধনবাড়ী,Bolibodrow,বলিভদ্র,24.632897,89.898105,coordinates,https://www.openstreetmap.org/node/6356205337
+23262,marketplace,"Pochish mile Bazar, Bazar",,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.645397,90.078112,coordinates,https://www.openstreetmap.org/node/12430500268
+23263,marketplace,Puraton bus stand market,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251726,89.919708,coordinates,https://www.openstreetmap.org/node/3416035779
+23264,marketplace,"Sahabatpur Daspara Cross, Market",,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.092148,89.884967,coordinates,https://www.openstreetmap.org/node/12598149629
+23265,marketplace,"Sardar Safe Shop And Agro, Market",,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.021692,89.851590,coordinates,https://www.openstreetmap.org/node/12581922540
+23266,marketplace,Shamsul Haque College Market,,,,,Kalihati,কালিহাতী,,,24.335980,89.920163,coordinates,https://www.openstreetmap.org/node/12397560693
+23267,marketplace,Shanti Complex,,,,,Basail,বাসাইল,Basail,বাসাইল,24.229534,90.052256,coordinates,https://www.openstreetmap.org/node/7457587417
+23268,marketplace,Sholakura Bazar,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.360340,89.947876,coordinates,https://www.openstreetmap.org/node/12395775693
+23269,marketplace,Shorif Store,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096765,90.166455,coordinates,https://www.openstreetmap.org/node/5117136946
+23270,marketplace,Siyalakola Fish Market,,,,,Bhuanpur,ভুয়াপুর,,,24.451953,89.882837,coordinates,https://www.openstreetmap.org/node/12629858335
+23271,marketplace,SK Plaza এস কে প্লাজা,SK Plaza এস কে প্লাজা,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.097847,90.166890,coordinates,https://www.openstreetmap.org/way/526374493
+23272,marketplace,"SMR Market, Ichapur Busstand, Market",,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.354714,89.938341,coordinates,https://www.openstreetmap.org/node/12397575241
+23273,marketplace,Sohagpur Bazar,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095834,90.151707,coordinates,https://www.openstreetmap.org/node/2551997434
+23274,marketplace,Soya Bazar,,,,,Dhanbari,ধনবাড়ী,Mushuddi,মুশুদ্দি,24.669161,89.871432,coordinates,https://www.openstreetmap.org/way/217381182
+23275,marketplace,Sunamui Bazar,,,,,Gopalpur,গোপালপুর,Jhawail,ঝাওয়াইল,24.584805,89.824614,coordinates,https://www.openstreetmap.org/node/2501244876
+23276,marketplace,"Talukder Enterprise, Market",,,,,Ghatail,ঘাটাইল,,,24.476883,89.973389,coordinates,https://www.openstreetmap.org/node/12406923041
+23277,marketplace,"Talukder Market Narandia, Market",,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.406138,89.910562,coordinates,https://www.openstreetmap.org/node/12620261971
+23278,marketplace,"Tangail Bazaar, Market",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.242244,89.908726,coordinates,https://www.openstreetmap.org/node/12595513476
+23279,marketplace,Tila Bazar,,,,,Ghatail,ঘাটাইল,Sandhanpur,সন্ধানপুর,24.498445,89.995229,coordinates,https://www.openstreetmap.org/way/1283840520
+23280,marketplace,Vengula Cattle Market,ভেঙ্গুলা গরুর হাট,,,,Gopalpur,গোপালপুর,Jhawail,ঝাওয়াইল,24.625510,89.856352,coordinates,https://www.openstreetmap.org/node/8254786276
+23281,marketplace,Zhorka Bazar,,,,,Ghatail,ঘাটাইল,Sandhanpur,সন্ধানপুর,24.480989,89.996494,coordinates,https://www.openstreetmap.org/node/8234593551
+23282,marketplace,চারুবাগ সুপার মার্কেট-charubagh super market,চারুবাগ সুপার মার্কেট-charubagh super market,,,"Bus stand road, Basail, Tangail.",Basail,বাসাইল,Basail,বাসাইল,24.229359,90.052089,coordinates,https://www.openstreetmap.org/node/7443180233
+23283,marketplace,নাগরপুর সবজি বাজার,নাগরপুর সবজি বাজার,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.056847,89.877482,coordinates,https://www.openstreetmap.org/way/1054967884
+23284,marketplace,নাট মন্দির,নাট মন্দির,,,,Basail,বাসাইল,Basail,বাসাইল,24.231155,90.052968,coordinates,https://www.openstreetmap.org/node/7457176333
+23285,marketplace,বাসাইল কাঁচা বাজার-Basail kacha Bazar,বাসাইল কাঁচা বাজার-Basail kacha Bazar,,,,Basail,বাসাইল,Basail,বাসাইল,24.230943,90.053652,coordinates,https://www.openstreetmap.org/node/7457176326
+23286,marketplace,বাসাইল মাছ বাজার,বাসাইল মাছ বাজার,,,,Basail,বাসাইল,Basail,বাসাইল,24.231187,90.052864,coordinates,https://www.openstreetmap.org/node/7457176332
+23287,marketplace,ভাই ভাই সুপার মার্কেট,ভাই ভাই সুপার মার্কেট,,,,Basail,বাসাইল,Basail,বাসাইল,24.231066,90.053502,coordinates,https://www.openstreetmap.org/node/7457176331
+23288,marketplace,"যমুনা পাইকারী কাপড়ের মার্কেট, গোহালিয়াবাড়ী","যমুনা পাইকারী কাপড়ের মার্কেট, গোহালিয়াবাড়ী",,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.382458,89.846336,coordinates,https://www.openstreetmap.org/way/526957083
+23289,marketplace,"হাতিয়া বাজার, টাঙ্গাইল","হাতিয়া বাজার, টাঙ্গাইল",,,,Kalihati,কালিহাতী,Dashokia,দশকিয়া,24.370648,89.879537,coordinates,https://www.openstreetmap.org/node/5123649841
+23290,office,"A R Karim Oil Mills Ltd, Corporate office",,,,,Bhuanpur,ভুয়াপুর,,,24.437055,89.885233,coordinates,https://www.openstreetmap.org/node/12629790757
+23291,office,"Abdur Rahman Electric, Electronics store",,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.379235,89.934396,coordinates,https://www.openstreetmap.org/node/12623112555
+23292,office,Adi Tangail High School,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.235699,89.920636,coordinates,https://www.openstreetmap.org/node/13137383903
+23293,office,Adi Tangail Talimul Quran Madrasa Etimkhana,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.239715,89.919627,coordinates,https://www.openstreetmap.org/node/13137397722
+23294,office,"Al-Aqsa Construction and Engineering, Construction company",,,,,Ghatail,ঘাটাইল,,,24.474153,89.973833,coordinates,https://www.openstreetmap.org/node/12412375350
+23295,office,"Al-Iqra Cadet Madrasa, Education Center",,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.398233,89.820071,coordinates,https://www.openstreetmap.org/node/12635289373
+23296,office,"Al-Islah Balika Madrasah, Education center",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.094843,90.152745,coordinates,https://www.openstreetmap.org/node/12373535549
+23297,office,Bangladesh Open University,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.234754,89.927569,coordinates,https://www.openstreetmap.org/node/13137383360
+23298,office,Barapusha Dakshin Para Forkaniya Madrasa,,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.032695,89.862929,coordinates,https://www.openstreetmap.org/node/12584928563
+23299,office,"BBA Teaching Home, Private tutor",,,,,Bhuanpur,ভুয়াপুর,,,24.458762,89.872091,coordinates,https://www.openstreetmap.org/node/12638025870
+23300,office,"BGPHS ICT LAB, Education center",,,,,Bhuanpur,ভুয়াপুর,,,24.461938,89.872698,coordinates,https://www.openstreetmap.org/node/12620487361
+23301,office,"Bizli Mart - Mirzapur, Cable company",,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,24.104183,90.099057,coordinates,https://www.openstreetmap.org/node/12373522420
+23302,office,"BNCC Platoon (Govt. M. M. Ali College), Education Centre",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.233679,89.901396,coordinates,https://www.openstreetmap.org/node/12617926557
+23303,office,"BRAC Office, Non-governmental organization",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.996874,89.847466,coordinates,https://www.openstreetmap.org/node/12584876183
+23304,office,"BRAC Office, Non-governmental organization",,,,,Bhuanpur,ভুয়াপুর,,,24.448138,89.880468,coordinates,https://www.openstreetmap.org/node/12620368355
+23305,office,"BSMRB Gas Pipeline GTCL Office, Construction company",,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.416847,89.819231,coordinates,https://www.openstreetmap.org/node/12635310802
+23306,office,Dakshin Pauli Baitun-Noor Noorani Madrasah,,,,,Kalihati,কালিহাতী,,,24.313882,89.922441,coordinates,https://www.openstreetmap.org/node/12395781823
+23307,office,Darul Quran Madrasah,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.388047,89.920995,coordinates,https://www.openstreetmap.org/node/12623131635
+23308,office,"Darul Quran Rupshanti Hafizia Madrasa, Education center",,,,,Dhanbari,ধনবাড়ী,,,24.695217,89.950012,coordinates,https://www.openstreetmap.org/node/12640364913
+23309,office,"Darul Uloom Elenga, Education center",,,,,Kalihati,কালিহাতী,,,24.336523,89.926430,coordinates,https://www.openstreetmap.org/node/12393535829
+23310,office,"Darul Ulum Dhanbari Madrasa, Education center",,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.661026,89.958987,coordinates,https://www.openstreetmap.org/node/12638201010
+23311,office,Dewhata A.J. High School দেওহাটা এ.জে উচ্চ বিদ্যালয়,Dewhata A.J. High School দেওহাটা এ.জে উচ্চ বিদ্যালয়,,,,Mirzapur,মির্জাপুর,,,24.096668,90.117556,coordinates,https://www.openstreetmap.org/node/5119103376
+23312,office,"Fasalandi Adorsha Coaching Center, Educational institution",,,,,Bhuanpur,ভুয়াপুর,,,24.458792,89.872979,coordinates,https://www.openstreetmap.org/node/12638130541
+23313,office,"Gohaliabari Fazil Madrasah, Academic department",,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.388402,89.845997,coordinates,https://www.openstreetmap.org/node/12615618878
+23314,office,"Gohaliabari Union Parishad, Serviced accommodation",,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.384484,89.846493,coordinates,https://www.openstreetmap.org/node/12615626909
+23315,office,Haji Abul Hossain Institute of Technology,হাজী আবুল হোসেন ইন্সটিটিউট অব টেকনোলজি,,https://www.habhit.edu.bd/,"Moszid Rd, Tangail, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.248927,89.915597,coordinates,https://www.openstreetmap.org/node/7387222863
+23316,office,"Higher Math Education Care, Education center",,,,,Bhuanpur,ভুয়াপুর,,,24.462048,89.874936,coordinates,https://www.openstreetmap.org/node/12629851275
+23317,office,"HMN RESORT, Non-profit organization",,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.069516,89.880672,coordinates,https://www.openstreetmap.org/node/12598119874
+23318,office,Jamurki area office,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.146678,90.021241,coordinates,https://www.openstreetmap.org/node/12387951261
+23319,office,"Jamurki Union Parishad, Corporate office",,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.141400,90.020973,coordinates,https://www.openstreetmap.org/node/12387952969
+23320,office,"JTI Tangail Office, Corporate office",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.276122,89.930787,coordinates,https://www.openstreetmap.org/node/12390052303
+23321,office,"Kalihati Nursing Institute, Education center",,,,,Kalihati,কালিহাতী,,,24.385154,89.991058,coordinates,https://www.openstreetmap.org/node/12395808125
+23322,office,Kuragacha Union Council,কুড়াগাছা ইউনিয়ন পরিষদ,,,Pirojpur,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.642987,90.044646,coordinates,https://www.openstreetmap.org/node/5210334681
+23323,office,"Lipu Telecom, Mobile phone repair shop",,,,,Bhuanpur,ভুয়াপুর,,,24.438472,89.884921,coordinates,https://www.openstreetmap.org/node/12620405867
+23324,office,"M/s.Tushar Enterprise, Corporate office",,,,,Mirzapur,মির্জাপুর,,,24.104307,90.100853,coordinates,https://www.openstreetmap.org/node/12373522351
+23325,office,"Madrasay Darul Uloom Ghatail (Noorani Kindergarten Branch), Education Center",,,,,Ghatail,ঘাটাইল,Ghatail,ঘাটাইল,24.508235,89.975255,coordinates,https://www.openstreetmap.org/node/12407013292
+23326,office,"Mamudnagar union land office, Land registry office",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.055823,89.874083,coordinates,https://www.openstreetmap.org/node/12592810294
+23327,office,Matikata Graveyard Hafizia Madrasa,,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.427832,89.823646,coordinates,https://www.openstreetmap.org/node/12635313605
+23328,office,"Mawlana Bhashani Hall, Student Dormitory",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.234354,89.899437,coordinates,https://www.openstreetmap.org/node/12617861768
+23330,office,Meghna Life Insurance Company Limited,,,,,Kalihati,কালিহাতী,,,24.334712,89.924722,coordinates,https://www.openstreetmap.org/node/12397599884
+23331,office,Model Computer Technology,,,,,Kalihati,কালিহাতী,,,24.388699,89.995577,coordinates,https://www.openstreetmap.org/node/12404555570
+23332,office,Model Government Primary School,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251404,89.913117,coordinates,https://www.openstreetmap.org/node/13633445192
+23333,office,"MS Imran Enterprise, Diesel fuel supplier",,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.387985,89.820882,coordinates,https://www.openstreetmap.org/node/12617975844
+23334,office,"Noor e Madina Girls Madrasah, Educational institution",,,,,Ghatail,ঘাটাইল,Lokerpara,লোকেরপাড়া,24.441064,89.891582,coordinates,https://www.openstreetmap.org/node/12629744083
+23335,office,Noore Madina Darul Uloom Islamia Madrasah,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.374053,89.967287,coordinates,https://www.openstreetmap.org/node/12395763054
+23336,office,"Panna Rural Development Foundation, Corporate office",,,,,Kalihati,কালিহাতী,,,24.336779,89.919672,coordinates,https://www.openstreetmap.org/node/12397587625
+23337,office,Porabari Public Fazil (Degree) Madrasah,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.518500,89.978702,coordinates,https://www.openstreetmap.org/node/12406956512
+23338,office,Rony Computer Training Institute,,,,,Bhuanpur,ভুয়াপুর,,,24.460954,89.873543,coordinates,https://www.openstreetmap.org/node/12620475076
+23339,office,"Shah Cement Ghatail Tangail, Cement supplier",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.420114,89.991275,coordinates,https://www.openstreetmap.org/node/12412376514
+23340,office,Shaheen School,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.252886,89.918471,coordinates,https://www.openstreetmap.org/node/13633536233
+23341,office,"Shahid Cadet Academy, Sakhipur",,,,,Sakhipur,সখিপুর,Gajaria,গজারিয়া,24.319805,90.172089,coordinates,https://www.openstreetmap.org/way/1267649481
+23342,office,"Shahid Cadet Academy, Silimpur, Education center",,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.171656,89.900385,coordinates,https://www.openstreetmap.org/node/12592907952
+23343,office,"Shikder Agro Fram, Corporate office",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.273798,89.932376,coordinates,https://www.openstreetmap.org/node/12390017465
+23344,office,"Singapore Skill Training Centre, Education center",,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.530096,89.990795,coordinates,https://www.openstreetmap.org/node/12415554983
+23345,office,"Society for Social Service (SSS), Non-governmental organization",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.997316,89.847769,coordinates,https://www.openstreetmap.org/node/12584956035
+23346,office,"Sonali Life Insurance, Insurance agency",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.057509,89.874648,coordinates,https://www.openstreetmap.org/node/12592847610
+23347,office,SSS Polytechnic,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.299637,89.918890,coordinates,https://www.openstreetmap.org/node/10026627877
+23348,office,"Sub Register Office Bhuyanpur, Corporate office",,,,,Bhuanpur,ভুয়াপুর,,,24.457261,89.875091,coordinates,https://www.openstreetmap.org/node/12620487360
+23349,office,"Tahmid Bostraloy And Telecom, Cell phone store",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.396605,89.993327,coordinates,https://www.openstreetmap.org/node/12409334196
+23350,office,"Talimul Quran Noorani Madrasa, Education center",,,,,Dhanbari,ধনবাড়ী,,,24.683477,89.953222,coordinates,https://www.openstreetmap.org/node/12649419070
+23351,office,"Tangail District Truck, Drum Truck, Cover Van, Lorry",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.242349,89.938481,coordinates,https://www.openstreetmap.org/node/12378612694
+23352,office,Tangail Government Technical School and College,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.240858,89.920654,coordinates,https://www.openstreetmap.org/node/13137384818
+23353,office,"Tangail Palli Bidyut Samity, Corporate office",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.246612,89.934349,coordinates,https://www.openstreetmap.org/node/12390068253
+23354,office,Tangail Polytechnic Institute,,,,"Dhaka-Rajshahi Highway, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.272893,89.921743,coordinates,https://www.openstreetmap.org/node/4055874069
+23355,office,Tangail Pre Cadet School,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253388,89.914918,coordinates,https://www.openstreetmap.org/node/13633491917
+23356,office,Tangail Tachincal Instute,,,,Deohata,Mirzapur,মির্জাপুর,,,24.096212,90.117564,coordinates,https://www.openstreetmap.org/node/5119082109
+23357,office,Tangail Technical Institute,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.245315,89.935354,coordinates,https://www.openstreetmap.org/way/248410452
+23358,office,"Tangail TTC, Training centre",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.245911,89.935703,coordinates,https://www.openstreetmap.org/node/12390069226
+23359,office,"Tangail Zilla Truck Sromik Union, Corporate office",,,,,Kalihati,কালিহাতী,,,24.328784,89.925257,coordinates,https://www.openstreetmap.org/node/12393532334
+23360,office,"TexCare Admisson Coaching Home, Education center",,,,,Kalihati,কালিহাতী,,,24.373975,89.973255,coordinates,https://www.openstreetmap.org/node/12395761076
+23361,office,"TMSS Bhuapur Branch, Non-governmental organization",,,,,Bhuanpur,ভুয়াপুর,,,24.456108,89.876323,coordinates,https://www.openstreetmap.org/node/12620398982
+23362,office,"UDDIPAN Bhuyapur Branch Office, Non-governmental organization",,,,,Bhuanpur,ভুয়াপুর,,,24.460301,89.870076,coordinates,https://www.openstreetmap.org/node/12635282520
+23363,office,Union Health And Family Welfare Centre,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.370797,89.960474,coordinates,https://www.openstreetmap.org/node/12397588649
+23364,office,মেঘনা লাইফ ইন্সুরেন্স,মেঘনা লাইফ ইন্সুরেন্স,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.254891,89.918914,coordinates,https://www.openstreetmap.org/node/9696541106
+23365,pharmacy,"Abdullah Esteel And Walksp, Homeopathic pharmacy",,,,,Bhuanpur,ভুয়াপুর,,,24.467709,89.874460,coordinates,https://www.openstreetmap.org/node/12632588048
+23366,pharmacy,Adib Medical Hall,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.267073,89.926254,coordinates,https://www.openstreetmap.org/node/9603841737
+23367,pharmacy,Akash Pharmacy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.254463,89.915601,coordinates,https://www.openstreetmap.org/node/9603093056
+23368,pharmacy,Akter Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262687,89.923807,coordinates,https://www.openstreetmap.org/node/9603808917
+23369,pharmacy,Akter Pharmacy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.254935,89.921563,coordinates,https://www.openstreetmap.org/node/9603841744
+23370,pharmacy,Al-Shifa Homeo Pharmacy,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.097766,90.158007,coordinates,https://www.openstreetmap.org/node/12382161119
+23371,pharmacy,Alfa Pharmacy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253956,89.915411,coordinates,https://www.openstreetmap.org/node/9603093046
+23372,pharmacy,Alhaz Pharmacy আলহাজ্ব ফার্মেসী,Alhaz Pharmacy আলহাজ্ব ফার্মেসী,,,,Mirzapur,মির্জাপুর,,,24.095556,90.117875,coordinates,https://www.openstreetmap.org/node/5119106660
+23373,pharmacy,Anwar Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253859,89.915503,coordinates,https://www.openstreetmap.org/node/9603093048
+23374,pharmacy,Badsha Medicine,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253249,89.917897,coordinates,https://www.openstreetmap.org/node/9603093066
+23375,pharmacy,"Bakul Medical Hall, Pharmacy",,,,,Kalihati,কালিহাতী,,,24.387173,89.994588,coordinates,https://www.openstreetmap.org/node/12404557888
+23376,pharmacy,"Bandhu Medical Hall, Khorshed Market, Pharmacy",,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.107401,89.885265,coordinates,https://www.openstreetmap.org/node/12592880706
+23377,pharmacy,Belayet Pharmacy,,,,,Mirzapur,মির্জাপুর,,,24.096901,90.119587,coordinates,https://www.openstreetmap.org/node/5119069328
+23378,pharmacy,"Bellal Pharmacy, Pharmacy",,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.364745,89.887414,coordinates,https://www.openstreetmap.org/node/12615629811
+23379,pharmacy,"Bhi Bhi Pharmacy, Pharmacy",,,,,Bhuanpur,ভুয়াপুর,,,24.464248,89.872783,coordinates,https://www.openstreetmap.org/node/12623078769
+23380,pharmacy,Bhuyan Medical Hall,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262645,89.924162,coordinates,https://www.openstreetmap.org/node/9603808919
+23381,pharmacy,"Biplab Model Medicine Shop, Pharmacy",,,,,Ghatail,ঘাটাইল,,,24.485080,89.973634,coordinates,https://www.openstreetmap.org/node/12415609797
+23382,pharmacy,"Bondhon Model Pharma, Pharmacy",,,,,Ghatail,ঘাটাইল,,,24.478599,89.973743,coordinates,https://www.openstreetmap.org/node/12415514013
+23383,pharmacy,Cadet Academy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253656,89.916122,coordinates,https://www.openstreetmap.org/node/9603093075
+23384,pharmacy,"Chowdhury medical Hall, Pharmacy",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249667,89.913680,coordinates,https://www.openstreetmap.org/node/12615583588
+23385,pharmacy,Dhorleshori Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.254057,89.915568,coordinates,https://www.openstreetmap.org/node/9603093052
+23386,pharmacy,Ekota Pharmacy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253670,89.915487,coordinates,https://www.openstreetmap.org/node/9603093078
+23387,pharmacy,"Haque Daoa khana, Pharmacy",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.243306,89.911066,coordinates,https://www.openstreetmap.org/node/12595485841
+23388,pharmacy,"Harun Medical Hall, Pharmacy",,,,,Basail,বাসাইল,Habla,হাবলা,24.173490,90.017809,coordinates,https://www.openstreetmap.org/node/12387953235
+23389,pharmacy,"Hasan Medicine Shop, Pharmacy",,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.198775,89.900109,coordinates,https://www.openstreetmap.org/node/12595376858
+23390,pharmacy,"Islamia Medicine Corner, Pharmacy",,,,,Dhanbari,ধনবাড়ী,,,24.676770,89.948608,coordinates,https://www.openstreetmap.org/node/12640348701
+23391,pharmacy,"Jalchhatra Diagnostic Center and Pharmacy, Pharmacy",,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.644471,90.077765,coordinates,https://www.openstreetmap.org/node/12430478541
+23392,pharmacy,Janonto Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253030,89.918322,coordinates,https://www.openstreetmap.org/node/9603093064
+23393,pharmacy,Joyonti Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253944,89.915520,coordinates,https://www.openstreetmap.org/node/9603093050
+23394,pharmacy,"Jugantar Pharmacy, Pharmacy",,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.139723,89.900997,coordinates,https://www.openstreetmap.org/node/12592881262
+23395,pharmacy,"Junayet Medicine Kanar, Pharmacy",,,,,Bhuanpur,ভুয়াপুর,,,24.438695,89.884769,coordinates,https://www.openstreetmap.org/node/12620408045
+23396,pharmacy,"Kakoli Pharmacy, Pharmacy",,,,,Kalihati,কালিহাতী,,,24.387525,89.995114,coordinates,https://www.openstreetmap.org/node/12395784562
+23397,pharmacy,"Khan Homeo Hall, Homeopathic pharmacy",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.252043,89.918096,coordinates,https://www.openstreetmap.org/node/12615629549
+23398,pharmacy,Khan Optics and Medicine Hall,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.267852,89.926601,coordinates,https://www.openstreetmap.org/node/9603841739
+23399,pharmacy,Koushik Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253269,89.917315,coordinates,https://www.openstreetmap.org/node/9603093069
+23400,pharmacy,"Lalon Medical Hall, Pharmacy",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.057996,89.874988,coordinates,https://www.openstreetmap.org/node/12584876182
+23401,pharmacy,Lata Medicine,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253740,89.915717,coordinates,https://www.openstreetmap.org/node/9603093076
+23402,pharmacy,Lavely Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253989,89.915531,coordinates,https://www.openstreetmap.org/node/9603093051
+23403,pharmacy,Ma Medical Hall,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.267233,89.926261,coordinates,https://www.openstreetmap.org/node/9603841735
+23404,pharmacy,"Ma Medicine and Telecom, Pharmacy",,,,,Dhanbari,ধনবাড়ী,,,24.727168,89.940690,coordinates,https://www.openstreetmap.org/node/12640360838
+23405,pharmacy,"Ma Medicine And Veterinary Corner, Pharmacy",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.243487,89.912209,coordinates,https://www.openstreetmap.org/node/12595575531
+23406,pharmacy,Ma Nersing Home,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253828,89.915349,coordinates,https://www.openstreetmap.org/node/9603093044
+23407,pharmacy,Ma Owshod Ghor,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.254279,89.915540,coordinates,https://www.openstreetmap.org/node/9603093054
+23408,pharmacy,"Maa Medical Hall, Pharmacy",,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.636137,89.973571,coordinates,https://www.openstreetmap.org/node/12647127136
+23409,pharmacy,Mahbub Medical Hall,,,,,Basail,বাসাইল,Basail,বাসাইল,24.229419,90.052333,coordinates,https://www.openstreetmap.org/node/7457587458
+23410,pharmacy,Maksuda Pharmacy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.254116,89.915582,coordinates,https://www.openstreetmap.org/node/9603093053
+23411,pharmacy,"Maliha Poultry Feed - medicine corner, Veterinary pharmacy",,,,,Bhuanpur,ভুয়াপুর,,,24.457291,89.876383,coordinates,https://www.openstreetmap.org/node/12629844453
+23412,pharmacy,Maruf Medicine,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253752,89.915633,coordinates,https://www.openstreetmap.org/node/9603093077
+23413,pharmacy,"Master medical hal, Pharmacy",,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.403871,89.912458,coordinates,https://www.openstreetmap.org/node/12623090659
+23414,pharmacy,"Master Pharmacy, Pharmacy",,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.180690,89.900769,coordinates,https://www.openstreetmap.org/node/12592909702
+23415,pharmacy,Medico Pharmacy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.252803,89.919325,coordinates,https://www.openstreetmap.org/node/9603093057
+23416,pharmacy,Meghla Medical hall,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253801,89.915491,coordinates,https://www.openstreetmap.org/node/9603093047
+23417,pharmacy,"Mitali Medical Hall, Pharmacy",,,,,Madhupur,মধুপুর,,,24.607794,90.026053,coordinates,https://www.openstreetmap.org/node/12638128289
+23418,pharmacy,"Mithila Model Medicine Sop, Pharmacy",,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.129697,90.043707,coordinates,https://www.openstreetmap.org/node/12376072014
+23419,pharmacy,Mohajon Pharmacy,,,,,Madhupur,মধুপুর,,,24.607218,90.028466,coordinates,https://www.openstreetmap.org/node/12409319734
+23420,pharmacy,"Momtaj Homoeo Hall, Homeopathic pharmacy",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251741,89.919125,coordinates,https://www.openstreetmap.org/node/12615589998
+23421,pharmacy,"Monir Drugs, Pharmacy",,,,,Ghatail,ঘাটাইল,,,24.483996,89.973371,coordinates,https://www.openstreetmap.org/node/12415609796
+23422,pharmacy,Monir Medical hall,,,,,Basail,বাসাইল,Basail,বাসাইল,24.229586,90.051983,coordinates,https://www.openstreetmap.org/node/7457587457
+23423,pharmacy,"Monwara model farmacy, Pharmacy",,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.076821,89.885350,coordinates,https://www.openstreetmap.org/node/12592863800
+23424,pharmacy,"MS Sumona Medical Hall, Pharmacy",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.059665,89.877318,coordinates,https://www.openstreetmap.org/node/12598106126
+23425,pharmacy,"Nahar Medical Supply, Pharmacy",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249716,89.913531,coordinates,https://www.openstreetmap.org/node/12615624039
+23426,pharmacy,"New Lolita Medical Hall, Pharmacy",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.248873,89.913815,coordinates,https://www.openstreetmap.org/node/12595573543
+23427,pharmacy,New Pubali Drugs,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253022,89.918881,coordinates,https://www.openstreetmap.org/node/9603093062
+23428,pharmacy,Owshod Ghor,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253045,89.918786,coordinates,https://www.openstreetmap.org/node/9603093063
+23429,pharmacy,"Panna medical hallAndsergical, Pharmacy",,,,,Ghatail,ঘাটাইল,,,24.486241,89.973913,coordinates,https://www.openstreetmap.org/node/12415632535
+23430,pharmacy,"Polly Medical Halll, Pharmacy",,,,,Kalihati,কালিহাতী,,,24.361660,89.927012,coordinates,https://www.openstreetmap.org/node/12618008172
+23431,pharmacy,Prachi Medical hall,প্রাচী মেডিকেল হল,,,"Karatia Road, Karatia",Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.222515,89.978158,coordinates,https://www.openstreetmap.org/node/7387222865
+23432,pharmacy,Rafi Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262358,89.924290,coordinates,https://www.openstreetmap.org/node/9603791915
+23433,pharmacy,"Rian Model Medicin Shops, Pharmacy",,,,,Dhanbari,ধনবাড়ী,,,24.677760,89.952661,coordinates,https://www.openstreetmap.org/node/12649394099
+23434,pharmacy,Saleha Pharmacy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253887,89.915369,coordinates,https://www.openstreetmap.org/node/9603093045
+23435,pharmacy,Samota Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.252832,89.919209,coordinates,https://www.openstreetmap.org/node/9603093058
+23436,pharmacy,Satota Model Pharmacy,,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.379343,89.866418,coordinates,https://www.openstreetmap.org/node/12615578593
+23437,pharmacy,"Seva Medical Hall Phultala Bazar, Medical Center",,,,,Kalihati,কালিহাতী,,,24.360977,89.923323,coordinates,https://www.openstreetmap.org/node/12617994951
+23438,pharmacy,"Shad Model Medicine Shop (Veterinary), Pharmacy",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.243659,89.912505,coordinates,https://www.openstreetmap.org/node/12617919030
+23439,pharmacy,Shaha Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.252931,89.918803,coordinates,https://www.openstreetmap.org/node/9603093061
+23440,pharmacy,"Shahnaz Homeo Hall, Pharmacy",,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.637086,89.973063,coordinates,https://www.openstreetmap.org/node/12647123098
+23441,pharmacy,Shapown Pharmacy স্বপন ফার্মেসি,Shapown Pharmacy স্বপন ফার্মেসি,,,,Kalihati,কালিহাতী,,,24.334577,89.924814,coordinates,https://www.openstreetmap.org/node/5123613770
+23442,pharmacy,Sheba Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262528,89.923329,coordinates,https://www.openstreetmap.org/node/9603791913
+23443,pharmacy,Shefa Pharmacy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.252418,89.920402,coordinates,https://www.openstreetmap.org/node/9603841742
+23444,pharmacy,Shefu Pharmcay,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.254371,89.915568,coordinates,https://www.openstreetmap.org/node/9603093055
+23445,pharmacy,Shoikot Medical Hall,,,,,Basail,বাসাইল,Basail,বাসাইল,24.228591,90.053697,coordinates,https://www.openstreetmap.org/node/7457587406
+23446,pharmacy,Shopno Medical Hall,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.267267,89.926538,coordinates,https://www.openstreetmap.org/node/9603841736
+23447,pharmacy,Sibnath Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262552,89.923172,coordinates,https://www.openstreetmap.org/node/9603791912
+23448,pharmacy,"SM Homoeopathy Medical Center-2, Medical Center",,,,,Kalihati,কালিহাতী,,,24.334971,89.924432,coordinates,https://www.openstreetmap.org/node/12397604116
+23449,pharmacy,Sotorupa Pharmacy,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.395420,89.993508,coordinates,https://www.openstreetmap.org/node/12404523488
+23450,pharmacy,Srabon Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262621,89.922949,coordinates,https://www.openstreetmap.org/node/9603791910
+23451,pharmacy,Sujon Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262593,89.923039,coordinates,https://www.openstreetmap.org/node/9603791911
+23452,pharmacy,Sujon Pharmacy,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253423,89.920937,coordinates,https://www.openstreetmap.org/node/9603841743
+23453,pharmacy,Sujoy Medical Hall,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.267130,89.926559,coordinates,https://www.openstreetmap.org/node/9603841738
+23454,pharmacy,Suro Medicine Hall,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262791,89.923343,coordinates,https://www.openstreetmap.org/node/9603791909
+23455,pharmacy,Taher Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253275,89.917216,coordinates,https://www.openstreetmap.org/node/9603093070
+23456,pharmacy,Talukder Pharmacy,,,,,Madhupur,মধুপুর,,,24.607919,90.025713,coordinates,https://www.openstreetmap.org/node/12638144420
+23457,pharmacy,Tanisha Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253904,89.915509,coordinates,https://www.openstreetmap.org/node/9603093049
+23458,pharmacy,Tanvir Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253142,89.918406,coordinates,https://www.openstreetmap.org/node/9603093065
+23459,pharmacy,Tanvir Medicine,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253271,89.917793,coordinates,https://www.openstreetmap.org/node/9603093067
+23460,pharmacy,"Tariq Medical Hall, Pharmacy",,,,,Bhuanpur,ভুয়াপুর,,,24.458910,89.875128,coordinates,https://www.openstreetmap.org/node/12629822584
+23461,pharmacy,Taslima Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262234,89.923932,coordinates,https://www.openstreetmap.org/node/9603808920
+23462,pharmacy,Tawhid Medical,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.262652,89.923997,coordinates,https://www.openstreetmap.org/node/9603808918
+23463,pharmacy,"Usha Medical Hall, Pharmacy",,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.010218,89.849549,coordinates,https://www.openstreetmap.org/node/12584876185
+23464,pitch,Elenga Resort Tennis Court,,,,,Kalihati,কালিহাতী,,,24.338262,89.924286,coordinates,https://www.openstreetmap.org/way/293907785
+23465,pitch,"Firing Range Rasulpur, Shooting range",,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.677909,90.127290,coordinates,https://www.openstreetmap.org/node/12448294291
+23466,pitch,Sahabatpur Union Council,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.086644,89.877780,coordinates,https://www.openstreetmap.org/node/9647438549
+23467,playground,Al-Haz Ramjan Ali Memo. High School playground,,,,,Nagarpur,নাগরপুর,Mokna,মোকনা,24.040500,89.930348,coordinates,https://www.openstreetmap.org/way/1231040840
+23468,playground,Basail Central Play Ground-কেন্দ্রীয় খেলার মাঠ,Basail Central Play Ground-কেন্দ্রীয় খেলার মাঠ,,,,Basail,বাসাইল,Basail,বাসাইল,24.229124,90.053445,coordinates,https://www.openstreetmap.org/node/7443180222
+23469,playground,Basail college play ground,,,,,Basail,বাসাইল,Basail,বাসাইল,24.231281,90.044065,coordinates,https://www.openstreetmap.org/way/797381280
+23470,playground,Betuajani high school playground,,,,,Nagarpur,নাগরপুর,Mokna,মোকনা,24.039751,89.936276,coordinates,https://www.openstreetmap.org/way/1231041200
+23471,playground,Central Idgah playground,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251600,89.911082,coordinates,https://www.openstreetmap.org/way/1231038772
+23472,playground,College Playground,কলেজ মাঠ,,,,Mirzapur,মির্জাপুর,,,24.100272,90.098263,coordinates,https://www.openstreetmap.org/way/723707674
+23473,playground,College Playground,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.219766,89.976295,coordinates,https://www.openstreetmap.org/way/727076602
+23474,playground,"Daulatpur Playground, Playground",,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.406907,89.912020,coordinates,https://www.openstreetmap.org/node/12623142605
+23475,playground,Etim khana Playground (এতিমখানা মাঠ),Etim khana Playground (এতিমখানা মাঠ),,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.240465,89.911666,coordinates,https://www.openstreetmap.org/way/1427238086
+23476,playground,Ghatail Govt Pilot High School Field,,,,,Ghatail,ঘাটাইল,,,24.483937,89.971727,coordinates,https://www.openstreetmap.org/node/12407023904
+23477,playground,Ghonar Chala Govt. Primary School Field,,,,,Sakhipur,সখিপুর,,,24.365235,90.199080,coordinates,https://www.openstreetmap.org/way/796922617
+23478,playground,Ghonar Chala High School Playground,,,,,Sakhipur,সখিপুর,Kalia,কালিয়া,24.367941,90.198978,coordinates,https://www.openstreetmap.org/way/856113674
+23479,playground,Gopalpur College Playground,,,,,Gopalpur,গোপালপুর,,,24.554717,89.930171,coordinates,https://www.openstreetmap.org/way/406363785
+23480,playground,Govir Chala Field,,,,,Sakhipur,সখিপুর,,,24.364351,90.180971,coordinates,https://www.openstreetmap.org/way/967090214
+23481,playground,Ichapur Sher -E-Bangla High School Playground,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.353153,89.937708,coordinates,https://www.openstreetmap.org/way/1231037042
+23482,playground,Jamuna Resort Playground,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.389608,89.815065,coordinates,https://www.openstreetmap.org/way/1231111506
+23483,playground,"Jamuna Setu Sports Stadium, Playground",,,,,Bhuanpur,ভুয়াপুর,Nikrail,নিকরাইল,24.391333,89.815179,coordinates,https://www.openstreetmap.org/node/12618008526
+23484,playground,"Kadamtali Playground, Playground",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.417802,89.991128,coordinates,https://www.openstreetmap.org/node/12404534770
+23485,playground,Kudalia playground,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.266902,89.928007,coordinates,https://www.openstreetmap.org/way/1230843162
+23486,playground,Kumarpara Stadium,,,,,Ghatail,ঘাটাইল,Sandhanpur,সন্ধানপুর,24.477765,90.057737,coordinates,https://www.openstreetmap.org/way/1520824954
+23487,playground,Madhupur College,,,,,Madhupur,মধুপুর,,,24.612959,90.033827,coordinates,https://www.openstreetmap.org/way/540614441
+23488,playground,Madhupur Rani Bhabani High School Playground,,,,,Madhupur,মধুপুর,,,24.614345,90.033291,coordinates,https://www.openstreetmap.org/way/537602279
+23489,playground,Madhya Ghonar Chala Azgaria Dakhil Madrasa Field,,,,,Sakhipur,সখিপুর,,,24.359479,90.201321,coordinates,https://www.openstreetmap.org/way/856110442
+23490,playground,Mirzapur Cadet College Playground,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.082283,90.168985,coordinates,https://www.openstreetmap.org/way/593248683
+23491,playground,Nabagram Primary & High School Playground,,,,,Gopalpur,গোপালপুর,Alamnagor,আলমনগর,24.571657,89.885747,coordinates,https://www.openstreetmap.org/way/391033179
+23492,playground,Nagarpur muktijiddha junior high school playground,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.077062,89.889214,coordinates,https://www.openstreetmap.org/way/1231040671
+23493,playground,Pirojpur Playground,,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.652858,90.054327,coordinates,https://www.openstreetmap.org/way/537585248
+23494,playground,"Play Ground, Seikh Hasina Medical College, Tangail",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.265711,89.928108,coordinates,https://www.openstreetmap.org/way/1230844071
+23495,playground,polashtoli college playground,,,,,Sakhipur,সখিপুর,Kakrajan,কাকড়াজান,24.387307,90.100155,coordinates,https://www.openstreetmap.org/way/1231037789
+23496,playground,Police Lines Playground,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.265145,89.916365,coordinates,https://www.openstreetmap.org/way/1230845296
+23497,playground,Polsia Rani Dinmoni High School Grounds,,,,,Bhuanpur,ভুয়াপুর,,,24.401205,89.843655,coordinates,https://www.openstreetmap.org/way/818043587
+23498,playground,"Rasulpur High school Field, High school",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.305255,89.919646,coordinates,https://www.openstreetmap.org/node/12395777074
+23499,playground,Sahabatpur High School Playground,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.089006,89.879227,coordinates,https://www.openstreetmap.org/way/1231040444
+23500,playground,School Field,,,,,Dhanbari,ধনবাড়ী,,,24.675499,89.954484,coordinates,https://www.openstreetmap.org/way/1284434496
+23501,playground,School Playground,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.130466,90.041825,coordinates,https://www.openstreetmap.org/way/594058810
+23502,playground,School Playground Dhalapa,,,,,Ghatail,ঘাটাইল,Dhalapara,ধলাপাড়া,24.460504,90.092529,coordinates,https://www.openstreetmap.org/way/1524504793
+23503,playground,Shaheed Maruf Stadium,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.253038,89.912386,coordinates,https://www.openstreetmap.org/way/1230848968
+23504,playground,SP Park Playground,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.265006,89.914341,coordinates,https://www.openstreetmap.org/way/1442589671
+23505,playground,Suti V.M. Pilot Model High School Playground,,,,,Gopalpur,গোপালপুর,,,24.559407,89.928222,coordinates,https://www.openstreetmap.org/way/406362470
+23506,playground,Tangail collectorate girls high school and college playground,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.267186,89.918348,coordinates,https://www.openstreetmap.org/way/1230847562
+23507,playground,Tangail collectorate primary school playground,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.267493,89.919155,coordinates,https://www.openstreetmap.org/way/1230847794
+23508,playground,Tangail Markaz Masjid playground,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251769,89.910299,coordinates,https://www.openstreetmap.org/node/9694380890
+23509,playground,Tangail Medical College Playground,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.265757,89.928153,coordinates,https://www.openstreetmap.org/node/10017487923
+23510,playground,"UHC Playground, Playground",,,,,Madhupur,মধুপুর,,,24.608599,90.026448,coordinates,https://www.openstreetmap.org/node/12647099847
+23511,playground,বাজিতপুর মাঠ (Bajitpur Math),বাজিতপুর মাঠ (Bajitpur Math),,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.235743,89.919385,coordinates,https://www.openstreetmap.org/node/13137380885
+23512,playground,বাসাইল হাসপাতাল মাঠ,বাসাইল হাসপাতাল মাঠ,,,,Basail,বাসাইল,Basail,বাসাইল,24.228846,90.055541,coordinates,https://www.openstreetmap.org/node/7442750965
+23513,power_plant,"Doreen Power Plant 1, Tangail ডোরিন পাওয়ার প্ল্যান্ট","Doreen Power Plant 1, Tangail ডোরিন পাওয়ার প্ল্যান্ট",,,,Kalihati,কালিহাতী,,,24.322650,89.923262,coordinates,https://www.openstreetmap.org/way/1046871402
+23514,power_plant,Sarkar oil pump,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.074215,89.884013,coordinates,https://www.openstreetmap.org/way/1047780200
+23515,power_plant,Tangail Palli Power Generation Limited,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.256798,89.947117,coordinates,https://www.openstreetmap.org/way/1046871403
+23516,power_substation,Ghatail,,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.541829,89.986995,coordinates,https://www.openstreetmap.org/way/1382288591
+23517,power_substation,Mirzapur,,,,,Mirzapur,মির্জাপুর,Bhatram,ভাতগ্রাম,24.110337,90.082019,coordinates,https://www.openstreetmap.org/way/1382285763
+23518,power_substation,Tangail,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.277723,89.921382,coordinates,https://www.openstreetmap.org/way/369543985
+23519,restaurant,"Al-Jumah Hotel And Restaurant, Restaurant",,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.163281,90.017971,coordinates,https://www.openstreetmap.org/node/12387958466
+23520,restaurant,Asia Highway Hotel And Restaurant,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095639,90.148372,coordinates,https://www.openstreetmap.org/node/12373522371
+23521,restaurant,Banoful Mistanno Vandar,,,,,Kalihati,কালিহাতী,,,24.335312,89.924885,coordinates,https://www.openstreetmap.org/node/5123644011
+23522,restaurant,Biroti,,,,,Kalihati,কালিহাতী,,,24.338416,89.923827,coordinates,https://www.openstreetmap.org/way/293907782
+23523,restaurant,"Bithi Hotel And Sweets, Restaurant",,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.374750,89.970635,coordinates,https://www.openstreetmap.org/node/12395788544
+23524,restaurant,"Bonoful Hotel And Restaurant, Asian restaurant",,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.160873,90.018264,coordinates,https://www.openstreetmap.org/node/12387986027
+23525,restaurant,Canteen,,,,,Kalihati,কালিহাতী,,,24.338217,89.923655,coordinates,https://www.openstreetmap.org/way/293907794
+23526,restaurant,"Chiklee Resort And Convention Center, Family restaurant",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.266098,89.937851,coordinates,https://www.openstreetmap.org/node/12393496457
+23527,restaurant,FONINDRO HOTEL,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.216918,89.972031,coordinates,https://www.openstreetmap.org/node/5119427957
+23528,restaurant,Goriber Bondhu Food Hotail,,,,Dhaka - Tangail Highway,Basail,বাসাইল,Habla,হাবলা,24.177796,90.012148,coordinates,https://www.openstreetmap.org/node/13898120701
+23529,restaurant,"Green House Restaurant, Restaurant",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095700,90.131263,coordinates,https://www.openstreetmap.org/node/12373535013
+23530,restaurant,Hotel,,,,,Mirzapur,মির্জাপুর,,,24.096526,90.117781,coordinates,https://www.openstreetmap.org/node/5119102524
+23531,restaurant,Hotel Al Arif,,,,,Kalihati,কালিহাতী,,,24.333186,89.924617,coordinates,https://www.openstreetmap.org/node/5123609314
+23532,restaurant,Hotel Jamuna Highway Restaurent,,,,,Kalihati,কালিহাতী,,,24.331830,89.924562,coordinates,https://www.openstreetmap.org/way/526949228
+23533,restaurant,"Jamuna Hotel And Restaurant, Restaurant",,,,,Bhuanpur,ভুয়াপুর,Gobindashi,গোবিন্দাসী,24.450984,89.826381,coordinates,https://www.openstreetmap.org/node/12632613937
+23534,restaurant,kalachan restora,,,,"স্টেডিয়াম রোড, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.251993,89.912655,coordinates,https://www.openstreetmap.org/node/12951328391
+23535,restaurant,Khaja baba hotel And Restaurant,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.240834,89.946156,coordinates,https://www.openstreetmap.org/node/12390072014
+23536,restaurant,"Matka Live Kitchen Restaurant, Tangail",,,,"C & B Road, Bottola Road, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.259945,89.918975,coordinates,https://www.openstreetmap.org/node/12963726153
+23537,restaurant,"Mokter Hotel, Restaurant",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.438241,89.986158,coordinates,https://www.openstreetmap.org/node/12412352220
+23538,restaurant,"Momins Kitchen, Fast food restaurant",,,,,Ghatail,ঘাটাইল,,,24.480674,89.973772,coordinates,https://www.openstreetmap.org/node/12415487903
+23539,restaurant,Neel Akash Hotel & Restaurent,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.307985,89.920552,coordinates,https://www.openstreetmap.org/node/5123576910
+23540,restaurant,Nur Alam Hotel নূর আলম হোটেল,Nur Alam Hotel নূর আলম হোটেল,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096360,90.143190,coordinates,https://www.openstreetmap.org/node/5118916175
+23541,restaurant,Park Village Restaurant পার্ক গ্রাম রেঁস্তোরা,Park Village Restaurant পার্ক গ্রাম রেঁস্তোরা,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.387371,89.824593,coordinates,https://www.openstreetmap.org/way/526958194
+23542,restaurant,Park Village Resturent,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.389288,89.819322,coordinates,https://www.openstreetmap.org/node/5123682332
+23543,restaurant,Rafiq Ice Cream Factory রফিক আইসক্রিম ফ্যাক্টরি,Rafiq Ice Cream Factory রফিক আইসক্রিম ফ্যাক্টরি,,,,Mirzapur,মির্জাপুর,,,24.096587,90.119705,coordinates,https://www.openstreetmap.org/node/5119048507
+23544,restaurant,Rahmatullah Hotel And Restaurant,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.162744,90.018028,coordinates,https://www.openstreetmap.org/node/12387968851
+23545,restaurant,"Rajbari Hotel And Restaurant, Restaurant",,,,,Dhanbari,ধনবাড়ী,,,24.672775,89.954401,coordinates,https://www.openstreetmap.org/node/12649366454
+23546,restaurant,reztauranteh guai,,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,24.111768,90.094919,coordinates,https://www.openstreetmap.org/way/568495406
+23547,restaurant,"Sajib halim ghor, Restaurant",,,,,Ghatail,ঘাটাইল,Ghatail,ঘাটাইল,24.506152,89.976885,coordinates,https://www.openstreetmap.org/node/12415656159
+23548,restaurant,"Sajib hotel and restaurant, Restaurant",,,,,Madhupur,মধুপুর,,,24.609693,90.017673,coordinates,https://www.openstreetmap.org/node/12638145649
+23549,restaurant,Shahjalal Hotel & Restaurant,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.221522,89.967462,coordinates,https://www.openstreetmap.org/way/526454516
+23550,restaurant,Shalbon Restaurant শালবন রেস্টুরেন্ট,Shalbon Restaurant শালবন রেস্টুরেন্ট,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.285532,89.917043,coordinates,https://www.openstreetmap.org/way/526944829
+23551,restaurant,"Shamsunnahar Hotel, Restaurant",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095893,90.139852,coordinates,https://www.openstreetmap.org/node/12373513912
+23552,restaurant,Sharif Restaurant শরীফ রেঁস্তোরা,Sharif Restaurant শরীফ রেঁস্তোরা,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.140196,90.020059,coordinates,https://www.openstreetmap.org/node/5119330260
+23553,restaurant,Shopno Hotel and Restaurant,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.352647,89.935784,coordinates,https://www.openstreetmap.org/node/12393535828
+23554,restaurant,Shubo Hotel And Restaurant,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.227173,89.961960,coordinates,https://www.openstreetmap.org/node/12378623839
+23555,restaurant,"Shuktara Hotel Restaurant, Restaurant",,,,,Kalihati,কালিহাতী,,,24.323807,89.924122,coordinates,https://www.openstreetmap.org/node/12395788154
+23556,restaurant,Shuvo Hotel & Restaueant,,,,Mirzapur,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096603,90.129791,coordinates,https://www.openstreetmap.org/node/5118934805
+23557,restaurant,"SNEHA RASEL RESTORENT HOTEL ROKTIPARA, Restaurant",,,,,Madhupur,মধুপুর,Alokdia,আলোকদিয়া,24.576071,90.013327,coordinates,https://www.openstreetmap.org/node/12409251650
+23558,restaurant,Sriee Krishana Mistanna Vander,,,,,Basail,বাসাইল,Habla,হাবলা,24.174164,90.016993,coordinates,https://www.openstreetmap.org/node/5119395365
+23559,restaurant,"Street Cafe, Restaurant",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.050121,89.869482,coordinates,https://www.openstreetmap.org/node/12584935060
+23560,restaurant,Sweets King মিষ্টি রাজা,Sweets King মিষ্টি রাজা,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.173835,90.016852,coordinates,https://www.openstreetmap.org/node/5119393872
+23561,restaurant,Tasty Treat Restaurant,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.252547,89.920422,coordinates,https://www.openstreetmap.org/node/9696541105
+23562,restaurant,"Tip Top Hotel And Resturent, Restaurant",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.281873,89.920737,coordinates,https://www.openstreetmap.org/node/12393501589
+23563,restaurant,"Tofazzal Restaurant, Restaurant",,,,,Bhuanpur,ভুয়াপুর,,,24.456654,89.876122,coordinates,https://www.openstreetmap.org/node/12620413754
+23564,restaurant,"Top Ten Food Zone And Party Center, Restaurant",,,,,Ghatail,ঘাটাইল,Ghatail,ঘাটাইল,24.508595,89.977443,coordinates,https://www.openstreetmap.org/node/12415612272
+23565,restaurant,"Tripty Cotpoti House, Fast food restaurant",,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.009607,89.849477,coordinates,https://www.openstreetmap.org/node/12584965959
+23566,restaurant,Victoria Food Zone & Party Centre,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250600,89.915427,coordinates,https://www.openstreetmap.org/node/4312232136
+23567,restaurant,"Vola Miar Vater Hotel, Restaurant",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.243409,89.910667,coordinates,https://www.openstreetmap.org/node/12617912671
+23568,restaurant,পাতালপুরী রেস্টুরেন্ট এন্ড সুইটস,পাতালপুরী রেস্টুরেন্ট এন্ড সুইটস,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095880,90.150889,coordinates,https://www.openstreetmap.org/node/5118880544
+23569,restaurant,পান্থশালা হোটেল এন্ড রেস্টুরেন্ট,পান্থশালা হোটেল এন্ড রেস্টুরেন্ট,,,,Basail,বাসাইল,Basail,বাসাইল,24.230131,90.051647,coordinates,https://www.openstreetmap.org/node/7457522964
+23570,restaurant,মায়ের দোয়া হোটেল,মায়ের দোয়া হোটেল,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096179,90.148473,coordinates,https://www.openstreetmap.org/node/5118900598
+23571,restaurant,সুগন্ধা রেস্টুরেন্ট,সুগন্ধা রেস্টুরেন্ট,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251881,89.920036,coordinates,https://www.openstreetmap.org/node/9696541104
+23572,restaurant,হোটেল শ্যামলী এন্ড রেস্টুরেন্ট,হোটেল শ্যামলী এন্ড রেস্টুরেন্ট,,,,Kalihati,কালিহাতী,,,24.333658,89.924856,coordinates,https://www.openstreetmap.org/node/5123610127
+23573,shop,"A RAHAMAN GENERAL STOR, Grocery store",,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.141670,89.900790,coordinates,https://www.openstreetmap.org/node/12598139988
+23574,shop,AB Paper House,,,,,Basail,বাসাইল,Basail,বাসাইল,24.228392,90.053589,coordinates,https://www.openstreetmap.org/node/7457587405
+23575,shop,"Abid telecom, Cell phone store",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.056793,89.873346,coordinates,https://www.openstreetmap.org/node/12584944925
+23576,shop,"Aditya Motors, Bike wash",,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.379452,89.931392,coordinates,https://www.openstreetmap.org/node/12617975839
+23577,shop,"Akter Workshop, Auto repair shop",,,,,Dhanbari,ধনবাড়ী,,,24.673029,89.954321,coordinates,https://www.openstreetmap.org/node/12649365862
+23578,shop,"Al madina, Auto repair shop",,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,24.469994,89.974382,coordinates,https://www.openstreetmap.org/node/12412322929
+23579,shop,Al-amin Refrigeration Service Centre,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.439487,89.984949,coordinates,https://www.openstreetmap.org/node/12404633856
+23580,shop,"Al-Amin Senetary Center, Shopping mall",,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.632604,89.975608,coordinates,https://www.openstreetmap.org/node/12647122490
+23581,shop,"AliExpress Tangail, Shopping mall",,,,,Ghatail,ঘাটাইল,Jamuria,জামুরিয়া,24.454121,89.978947,coordinates,https://www.openstreetmap.org/node/12404634510
+23582,shop,"Allahar Dan Steel And Furniture, Furniture store",,,,,Madhupur,মধুপুর,,,24.614570,90.034254,coordinates,https://www.openstreetmap.org/node/12430611687
+23583,shop,"Alom Motors, Motorcycle Parts Store",,,,,Madhupur,মধুপুর,,,24.604399,90.027056,coordinates,https://www.openstreetmap.org/node/12409305929
+23584,shop,"Amin Super Shop LTD, Grocery store",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.093760,90.172296,coordinates,https://www.openstreetmap.org/node/12382100151
+23585,shop,Anwar Coffee Shop,,,,,Basail,বাসাইল,Habla,হাবলা,24.175432,90.016118,coordinates,https://www.openstreetmap.org/node/12387981749
+23586,shop,"Arafat Shoes Stor, Clothing store, Bus Stand",,,,,Madhupur,মধুপুর,Alokdia,আলোকদিয়া,24.564696,90.005920,coordinates,https://www.openstreetmap.org/node/12409220446
+23587,shop,"ASHKOR PLLAZA, Hardware store",,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.371092,89.878350,coordinates,https://www.openstreetmap.org/node/12617966077
+23588,shop,"Atik mobail bazar, Mobile phone repair shop",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095044,90.134016,coordinates,https://www.openstreetmap.org/node/12373522352
+23589,shop,Auna Computer,,,,,Kalihati,কালিহাতী,,,24.390084,89.996968,coordinates,https://www.openstreetmap.org/node/6362821889
+23590,shop,"Aziz Store, Tea store",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.988691,89.843661,coordinates,https://www.openstreetmap.org/node/12581993928
+23591,shop,"Aziz Trading And Godi Ghor, Home goods store",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.246510,89.913105,coordinates,https://www.openstreetmap.org/node/12617911134
+23592,shop,"B K M Motors, Auto parts store",,,,,Ghatail,ঘাটাইল,,,24.474962,89.974327,coordinates,https://www.openstreetmap.org/node/12412033797
+23593,shop,"B.B Mobile, Electronics store",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.418747,89.992105,coordinates,https://www.openstreetmap.org/node/12412322979
+23594,shop,Baghutia Bazar,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.374553,89.970715,coordinates,https://www.openstreetmap.org/node/5356596919
+23595,shop,"Bai Bai Enterprise, Warehouse",,,,,Kalihati,কালিহাতী,,,24.321103,89.924731,coordinates,https://www.openstreetmap.org/node/12393552422
+23596,shop,Baimail Bazar,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095625,90.131317,coordinates,https://www.openstreetmap.org/node/5118926889
+23597,shop,Barachaona Bazar,,,,,Sakhipur,সখিপুর,Kalia,কালিয়া,24.396253,90.191250,coordinates,https://www.openstreetmap.org/node/5562775383
+23598,shop,Barek Mollahs Gift Shop,,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.369498,89.929992,coordinates,https://www.openstreetmap.org/node/12617963203
+23599,shop,Bata,,,,,Kalihati,কালিহাতী,,,24.335451,89.925189,coordinates,https://www.openstreetmap.org/node/5123645247
+23600,shop,Bay Point Fashion,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.097770,90.166087,coordinates,https://www.openstreetmap.org/node/8483954908
+23601,shop,Bhadra Union Health Complex,,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.997849,89.845115,coordinates,https://www.openstreetmap.org/node/12581968202
+23602,shop,"Bhai Bhai Enterprise And Hardware, Hardware store",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.995620,89.845881,coordinates,https://www.openstreetmap.org/node/12584928197
+23603,shop,"Bhai Bhai Telecom and Varieties Store, Cell phone store",,,,,Madhupur,মধুপুর,,,24.620030,90.038410,coordinates,https://www.openstreetmap.org/node/12430609779
+23604,shop,"Bhangabari Elenga Kalihati Tangail, Warehouse",,,,,Kalihati,কালিহাতী,,,24.359408,89.926584,coordinates,https://www.openstreetmap.org/node/12623095054
+23605,shop,"Bhuapur Central Mosque Market, Shopping mall",,,,,Bhuanpur,ভুয়াপুর,,,24.461436,89.873462,coordinates,https://www.openstreetmap.org/node/12620488513
+23606,shop,Bhuapur Wapda Electricity Office,,,,,Bhuanpur,ভুয়াপুর,,,24.452888,89.878704,coordinates,https://www.openstreetmap.org/node/12629851307
+23607,shop,Bhuyain hardware,,,,,Basail,বাসাইল,Habla,হাবলা,24.174067,90.017278,coordinates,https://www.openstreetmap.org/node/12387931378
+23608,shop,"Binimoy Ticket Counter, Bus ticket agency",,,,,Dhanbari,ধনবাড়ী,,,24.676369,89.952746,coordinates,https://www.openstreetmap.org/node/12649396895
+23609,shop,"Bishmillah Store, Home goods store",,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.369086,89.930375,coordinates,https://www.openstreetmap.org/node/12623114162
+23610,shop,Borkot Departmental Store,,,,,Dhanbari,ধনবাড়ী,Mushuddi,মুশুদ্দি,24.673005,89.899559,coordinates,https://www.openstreetmap.org/node/6356213594
+23611,shop,"Bot Chaya Confectionery, Confectionery store",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.058104,89.875381,coordinates,https://www.openstreetmap.org/node/12592807657
+23612,shop,CDC Shopping Complex,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.248693,89.913666,coordinates,https://www.openstreetmap.org/node/2799215439
+23613,shop,CDC Shopping Complex,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250326,89.914466,coordinates,https://www.openstreetmap.org/node/9694461124
+23614,shop,Choto Bazar,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.244001,89.913167,coordinates,https://www.openstreetmap.org/node/9694380905
+23615,shop,Computer & Mobile Servicing Center কম্পিউটার ও মোবাইল মেরামতি সেন্টার,Computer & Mobile Servicing Center কম্পিউটার ও মোবাইল মেরামতি সেন্টার,,,,Basail,বাসাইল,Habla,হাবলা,24.175167,90.016989,coordinates,https://www.openstreetmap.org/node/5119398296
+23616,shop,"Computersource, Computer service, Bus Station",,,,,Bhuanpur,ভুয়াপুর,,,24.457902,89.875432,coordinates,https://www.openstreetmap.org/node/12620472622
+23617,shop,"DANGA BLOCK FACTORY 2022, Home goods store",,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.077127,89.885095,coordinates,https://www.openstreetmap.org/node/12598117741
+23618,shop,"Dhaka Furniture, Furniture accessories",,,,,Kalihati,কালিহাতী,,,24.335810,89.920604,coordinates,https://www.openstreetmap.org/node/12397588651
+23619,shop,Dhanbari,,,,,Dhanbari,ধনবাড়ী,,,24.677125,89.952251,coordinates,https://www.openstreetmap.org/node/11916159230
+23620,shop,"Dhanbari Upazila Central Shaheed Minar, Historical landmark",,,,,Dhanbari,ধনবাড়ী,,,24.672870,89.953834,coordinates,https://www.openstreetmap.org/node/12640192647
+23621,shop,"Dhuburia Chow Rasta Moor, General store",,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.004773,89.848514,coordinates,https://www.openstreetmap.org/node/12581941085
+23622,shop,"Dj Sohel Telicom Service, Electronics store",,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,24.419634,89.893555,coordinates,https://www.openstreetmap.org/node/12623160038
+23623,shop,Doptiyer Bazar,,,,,Nagarpur,নাগরপুর,Doptior,দপ্তিয়র,23.999858,89.801984,coordinates,https://www.openstreetmap.org/node/6317294487
+23624,shop,"Duburiya bot chaok, Bakery",,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.003358,89.848731,coordinates,https://www.openstreetmap.org/node/12584956036
+23625,shop,"EJ stor, General store",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.974354,89.842473,coordinates,https://www.openstreetmap.org/node/12581951847
+23626,shop,"Elahi Motors, Auto parts store",,,,,Ghatail,ঘাটাইল,,,24.474767,89.974329,coordinates,https://www.openstreetmap.org/node/12412184214
+23627,shop,"Elasin Hazi Sattar Shopping Complex, Shopping mall",,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.139254,89.899626,coordinates,https://www.openstreetmap.org/node/12598177155
+23628,shop,"Elenga Tvs Motors, Motorcycle dealer",,,,,Kalihati,কালিহাতী,,,24.341763,89.920892,coordinates,https://www.openstreetmap.org/node/12397572472
+23629,shop,"Evan Computers and Wifi Gadgets, Computer store",,,,,Bhuanpur,ভুয়াপুর,,,24.465491,89.873206,coordinates,https://www.openstreetmap.org/node/12623131634
+23630,shop,Family Care Smart Shop ফ্যামিলি কেয়ার স্মার্ট শপ,Family Care Smart Shop ফ্যামিলি কেয়ার স্মার্ট শপ,,,,Kalihati,কালিহাতী,,,24.334714,89.924801,coordinates,https://www.openstreetmap.org/node/5123617828
+23631,shop,"Farid Engineering Walkshop, Auto repair shop",,,,,Bhuanpur,ভুয়াপুর,,,24.454472,89.878374,coordinates,https://www.openstreetmap.org/node/12629842602
+23632,shop,"Farooq Hardware Palima, Hardware store",,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.378304,89.934886,coordinates,https://www.openstreetmap.org/node/12623114153
+23633,shop,Faruk Store,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.283269,89.918127,coordinates,https://www.openstreetmap.org/node/10026614378
+23634,shop,Friend hair cut,,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.087256,89.877856,coordinates,https://www.openstreetmap.org/node/9642280984
+23635,shop,"Ghatail Bus Station, Bus ticket agency",,,,,Ghatail,ঘাটাইল,,,24.478077,89.973455,coordinates,https://www.openstreetmap.org/node/12415503766
+23636,shop,"Golabari busstand, Motorcycle repair shop",,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.615451,89.999156,coordinates,https://www.openstreetmap.org/node/12638208394
+23637,shop,GRAMEENPHONE EXPRESS,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.173985,90.016828,coordinates,https://www.openstreetmap.org/node/5119394613
+23638,shop,"Habib Cycle Store, Auto parts store",,,,,Kalihati,কালিহাতী,Dashokia,দশকিয়া,24.370778,89.879786,coordinates,https://www.openstreetmap.org/node/12617974870
+23639,shop,"HALIM PAINT, Paint store",,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.242882,89.938880,coordinates,https://www.openstreetmap.org/node/12390004297
+23640,shop,"Haque Motors, Motorcycle shop",,,,,Madhupur,মধুপুর,,,24.608034,90.024714,coordinates,https://www.openstreetmap.org/node/12638214520
+23641,shop,Hasib Auto WorkShop হাসিব অটো কর্মশালার,Hasib Auto WorkShop হাসিব অটো কর্মশালার,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096280,90.136236,coordinates,https://www.openstreetmap.org/node/5118925259
+23642,shop,"Hassan fuelpump service, Auto repair shop",,,,,Kalihati,কালিহাতী,,,24.330958,89.925294,coordinates,https://www.openstreetmap.org/node/12393533224
+23643,shop,"Hazi Auto Rice Mill Head Office, Store",,,,,Madhupur,মধুপুর,,,24.593930,90.022623,coordinates,https://www.openstreetmap.org/node/12409305648
+23644,shop,"Helal Furnitures, Furniture accessories",,,,,Bhuanpur,ভুয়াপুর,,,24.466018,89.873536,coordinates,https://www.openstreetmap.org/node/12623113918
+23645,shop,"Hridoy Furniture Ghore, Furniture store",,,,,Ghatail,ঘাটাইল,,,24.481257,89.973456,coordinates,https://www.openstreetmap.org/node/12415557743
+23646,shop,Humayon Telecom,,,,,Mirzapur,মির্জাপুর,,,24.095644,90.117847,coordinates,https://www.openstreetmap.org/node/5119104207
+23647,shop,Irani Store ইরানি স্টোর,Irani Store ইরানি স্টোর,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.096151,90.119803,coordinates,https://www.openstreetmap.org/node/5119066239
+23648,shop,"IronTech Fitness, Fitness equipment wholesaler",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.248728,89.938929,coordinates,https://www.openstreetmap.org/node/12390083508
+23649,shop,Jamuna Electronics যমুনা ইলেক্ট্রনিক্স,Jamuna Electronics যমুনা ইলেক্ট্রনিক্স,,,,Kalihati,কালিহাতী,,,24.334295,89.925162,coordinates,https://www.openstreetmap.org/node/5123609977
+23650,shop,"Jamuna LP Gas, Tangail Warehouse",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.256999,89.939010,coordinates,https://www.openstreetmap.org/node/12393475661
+23651,shop,"Jamuna Mart, Supermarket",,,,,Bhuanpur,ভুয়াপুর,,,24.452948,89.879783,coordinates,https://www.openstreetmap.org/node/12629858412
+23652,shop,Jamurki bus stop,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.144345,90.020742,coordinates,https://www.openstreetmap.org/node/12387925783
+23653,shop,"Japan Motors Engineering Workshop, Auto repair shop",,,,,Madhupur,মধুপুর,,,24.608620,90.022911,coordinates,https://www.openstreetmap.org/node/12647108954
+23654,shop,Jessor Fuel pump testing service Aman mechanic,,,,,Kalihati,কালিহাতী,,,24.330533,89.924621,coordinates,https://www.openstreetmap.org/node/12397522533
+23655,shop,"Jihad Enterprises, Hardware store",,,,,Bhuanpur,ভুয়াপুর,,,24.438907,89.884691,coordinates,https://www.openstreetmap.org/node/12620368349
+23656,shop,"Jihan poultry farm, Farm",,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.361843,89.887726,coordinates,https://www.openstreetmap.org/node/12615625135
+23657,shop,"JONONI COMPUTER, Mobile phone repair shop",,,,,Bhuanpur,ভুয়াপুর,,,24.456766,89.876362,coordinates,https://www.openstreetmap.org/node/12629870600
+23658,shop,Joy Kali Doi Ghor,,,,,Bhuanpur,ভুয়াপুর,Arjuna,অর্জুনা,24.513544,89.842298,coordinates,https://www.openstreetmap.org/node/7109256293
+23659,shop,Jui Juthi Market জুই যুথী মার্কেট,Jui Juthi Market জুই যুথী মার্কেট,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095818,90.151418,coordinates,https://www.openstreetmap.org/node/5118885541
+23660,shop,"Kagmari Road, College Para",,n.haque3435@gmail.com,http://www.nhaque.weebly.com,"523, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.248857,89.905716,coordinates,https://www.openstreetmap.org/node/4867298721
+23661,shop,Kalidas Mistanna Bhander,জামুরকী বাজার,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.147542,90.020046,coordinates,https://www.openstreetmap.org/node/5119349208
+23662,shop,"Kalidas Salon, Barber shop",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.991573,89.846760,coordinates,https://www.openstreetmap.org/node/12581948443
+23663,shop,"Kamalapara jama mosjid, Warehouse",,,,,Ghatail,ঘাটাইল,Ghatail,ঘাটাইল,24.501956,89.977824,coordinates,https://www.openstreetmap.org/node/12415625394
+23664,shop,Kandila Bazar কান্দিলা বাজার,Kandila Bazar কান্দিলা বাজার,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.275512,89.931896,coordinates,https://www.openstreetmap.org/node/2305844162
+23665,shop,"Khaled Medical Hall, Medical supply store",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249848,89.913735,coordinates,https://www.openstreetmap.org/node/12615589935
+23666,shop,"Khan Engineering Workshop, Auto repair shop",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gharinda,ঘারিন্দা,24.261281,89.937445,coordinates,https://www.openstreetmap.org/node/12390074957
+23667,shop,Khan Market,,,,"Main Road, Ghatail",Ghatail,ঘাটাইল,Deopara,দেওপাড়া,24.476066,90.059792,coordinates,https://www.openstreetmap.org/way/1521179919
+23668,shop,Khan Poultry And Diary Feeds,,,,,Bhuanpur,ভুয়াপুর,,,24.459990,89.871016,coordinates,https://www.openstreetmap.org/node/12635282521
+23669,shop,khandokar Enterprise খন্দকার এন্টারপ্রাইজ,khandokar Enterprise খন্দকার এন্টারপ্রাইজ,,,,Kalihati,কালিহাতী,,,24.329505,89.925159,coordinates,https://www.openstreetmap.org/node/5123602050
+23670,shop,KHASEM FUZLOL ENGINEERING WORKSHOP. TANGAIL,,khasemfuzlol@gmail.com,https://khasemfuzloltangaiengineeringworkshop.weebly.com/,"3, tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.267572,89.926242,coordinates,https://www.openstreetmap.org/node/4664406390
+23671,shop,"Lam Yea Moscho And Dairy Fram, Dairy farm",,,,,Kalihati,কালিহাতী,,,24.348364,89.909629,coordinates,https://www.openstreetmap.org/node/12615609978
+23672,shop,"Lamia Trade International, Shopping mall",,,,,Ghatail,ঘাটাইল,,,24.477016,89.973683,coordinates,https://www.openstreetmap.org/node/12412381930
+23673,shop,"Lokanatha Motors, Auto body shop",,,,,Kalihati,কালিহাতী,,,24.394707,89.994445,coordinates,https://www.openstreetmap.org/node/12409300863
+23674,shop,"Look Fashion, Clothing store",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251528,89.919674,coordinates,https://www.openstreetmap.org/node/12615625172
+23675,shop,M Talukder Super Market,,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.406424,89.909919,coordinates,https://www.openstreetmap.org/node/12620319094
+23676,shop,"M/S Elenga Motors, Motorsports store",,,,,Kalihati,কালিহাতী,,,24.332908,89.924745,coordinates,https://www.openstreetmap.org/node/12397509930
+23677,shop,"M/S Mastar Auto Rice Mill, Warehouse",,,,,Kalihati,কালিহাতী,,,24.376727,89.976255,coordinates,https://www.openstreetmap.org/node/12397575240
+23678,shop,M/S NEW ANWARA H/W And PAINTS,,,,,Kalihati,কালিহাতী,,,24.334154,89.924054,coordinates,https://www.openstreetmap.org/node/12397506237
+23679,shop,M/S Shajahan Traders,,,,,Kalihati,কালিহাতী,,,24.334957,89.922650,coordinates,https://www.openstreetmap.org/node/5123631830
+23680,shop,"M/s Shayan Enterprise, Hardware store",,,,,Bhuanpur,ভুয়াপুর,,,24.460100,89.874301,coordinates,https://www.openstreetmap.org/node/12620492432
+23681,shop,"M/S Shohel Poultry Feed., Animal feed store",,,,,Bhuanpur,ভুয়াপুর,,,24.456113,89.876790,coordinates,https://www.openstreetmap.org/node/12629803397
+23682,shop,"M/S Sinha Enterprise, Store",,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.627013,90.057110,coordinates,https://www.openstreetmap.org/node/12430609778
+23683,shop,"M/S. Afaz Traders, Hardware store",,,,,Bhuanpur,ভুয়াপুর,,,24.465090,89.873117,coordinates,https://www.openstreetmap.org/node/12623111643
+23684,shop,"Ma Doyamoy Mishtanno Bhandar, Candy store",,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.378280,89.934114,coordinates,https://www.openstreetmap.org/node/12617963216
+23685,shop,"Ma Motorcycle Parts Shop, Motorcycle parts store",,,,,Bhuanpur,ভুয়াপুর,,,24.459350,89.874822,coordinates,https://www.openstreetmap.org/node/12629845947
+23686,shop,"Maa babar dua Engineering workshop, Auto repair shop",,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.098380,90.161267,coordinates,https://www.openstreetmap.org/node/12382148398
+23687,shop,Maa Doa Auto Service,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.400556,89.991840,coordinates,https://www.openstreetmap.org/node/12404584615
+23688,shop,"Maas Allah Super Market, General Store",,,,,Bhuanpur,ভুয়াপুর,,,24.454758,89.876083,coordinates,https://www.openstreetmap.org/node/12620399828
+23689,shop,Madhina Electronics and Telecom,,,,"Shamsul Huq Market, Victoria Road, Tangail",Tangail Sadar,টাঙ্গাইল সদর,,,24.250581,89.915349,coordinates,https://www.openstreetmap.org/node/6300475559
+23690,shop,"Mamun shopping mall, Shopping mall",,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.024415,89.851279,coordinates,https://www.openstreetmap.org/node/12584956825
+23691,shop,"Mamun store, Grocery store",,,,,Ghatail,ঘাটাইল,,,24.482209,89.974500,coordinates,https://www.openstreetmap.org/node/12415655497
+23692,shop,"Mariya stol, Furniture store",,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.177836,89.901145,coordinates,https://www.openstreetmap.org/node/12592905189
+23693,shop,"Masood Store, Store",,,,,Kalihati,কালিহাতী,,,24.357823,89.925829,coordinates,https://www.openstreetmap.org/node/12617986154
+23694,shop,"Masud stor Valkutia, Grocery store",,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.025744,89.853825,coordinates,https://www.openstreetmap.org/node/12581920074
+23695,shop,"Matador Distributor Tangail, Warehouse",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249459,89.923785,coordinates,https://www.openstreetmap.org/node/12378635643
+23696,shop,Mayer Ashirbad Store,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.636432,89.973412,coordinates,https://www.openstreetmap.org/node/12647121512
+23697,shop,"Mayer Dowa Food And Drinks, Bakery",,,,,Basail,বাসাইল,Habla,হাবলা,24.190533,89.993388,coordinates,https://www.openstreetmap.org/node/12387950436
+23698,shop,"Mirage Peas and Potters, Supermarket",,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,24.420950,89.892679,coordinates,https://www.openstreetmap.org/node/12623071499
+23699,shop,"Mirza traders, Hardware store",,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.140239,89.900643,coordinates,https://www.openstreetmap.org/node/12598181521
+23700,shop,Mirzapur 4 11/33 Kva Sub Station,,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.154987,90.018848,coordinates,https://www.openstreetmap.org/node/12387976247
+23701,shop,Mirzapur Masjid Market,,,,,Mirzapur,মির্জাপুর,,,24.102934,90.094453,coordinates,https://www.openstreetmap.org/node/6780651282
+23702,shop,Mosharraf Motors,,,,,Mirzapur,মির্জাপুর,Latifpur,লতিফপুর,24.105581,90.095291,coordinates,https://www.openstreetmap.org/node/12376027631
+23703,shop,"Ms Sajid motors, Motorcycle parts store",,,,,Madhupur,মধুপুর,,,24.602746,90.026672,coordinates,https://www.openstreetmap.org/node/12409319437
+23704,shop,"Ms. Soyaib Traders, Building materials store",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.996808,89.845442,coordinates,https://www.openstreetmap.org/node/12581938818
+23705,shop,"Murad Computers, Computer service",,,,,Ghatail,ঘাটাইল,,,24.476860,89.973681,coordinates,https://www.openstreetmap.org/node/12412376904
+23706,shop,"Nabeel Engineering Worksop, Auto repair shop",,,,,Kalihati,কালিহাতী,,,24.332218,89.924613,coordinates,https://www.openstreetmap.org/node/12397507237
+23707,shop,"Nahar Enterprise, General store",,,,,Kalihati,কালিহাতী,Bangra,বাংড়া,24.349367,89.923421,coordinates,https://www.openstreetmap.org/node/12623099535
+23708,shop,"Nahid Autobi Furniture, Antique furniture store",,,,,Bhuanpur,ভুয়াপুর,,,24.464822,89.873226,coordinates,https://www.openstreetmap.org/node/12632632698
+23709,shop,Neiji National Electronics Ltd,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.098195,90.163523,coordinates,https://www.openstreetmap.org/node/5118845373
+23710,shop,"Noor-e-Madina Cadet Madrasa, Education center",,,,,Dhanbari,ধনবাড়ী,,,24.669894,89.946329,coordinates,https://www.openstreetmap.org/node/12640252596
+23711,shop,"Noyon Motors And Service Center, Motorcycle dealer",,,,,Madhupur,মধুপুর,,,24.607867,90.026794,coordinates,https://www.openstreetmap.org/node/12647104127
+23712,shop,"NSW Tangail, Nitol Motors Ltd., Rabna Bypass More, Tangail, Bangladesh.",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.284378,89.917923,coordinates,https://www.openstreetmap.org/way/526944126
+23713,shop,"Nur Muhammad Store, Store",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.991314,89.847034,coordinates,https://www.openstreetmap.org/node/12584957196
+23714,shop,Omar Faruqe Electronics,,,,,Kalihati,কালিহাতী,,,24.334745,89.924033,coordinates,https://www.openstreetmap.org/node/5123626901
+23715,shop,Padda Engeneering Workshop,,,,,Bhuanpur,ভুয়াপুর,,,24.459488,89.874446,coordinates,https://www.openstreetmap.org/node/12620481739
+23716,shop,"Palak Poultry Feed, Poultry store",,,,,Bhuanpur,ভুয়াপুর,,,24.438930,89.885593,coordinates,https://www.openstreetmap.org/node/12629756037
+23717,shop,"Pathfinder Computer Systems, Computer store",,,,,Ghatail,ঘাটাইল,,,24.479586,89.973586,coordinates,https://www.openstreetmap.org/node/12415547301
+23718,shop,"Pim Bazar, Shopping mall",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.238788,89.902472,coordinates,https://www.openstreetmap.org/node/12617935321
+23719,shop,"Pramanik Agro Dairy And Fish Farm, Farm",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.416333,89.992081,coordinates,https://www.openstreetmap.org/node/12412167312
+23720,shop,Priota Copy Shop,,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.000865,89.846755,coordinates,https://www.openstreetmap.org/node/12581976440
+23721,shop,"Raju Enterprise, Auto parts store",,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.514977,89.978751,coordinates,https://www.openstreetmap.org/node/12415561570
+23722,shop,"Rakib motors, Auto parts store",,,,,Bhuanpur,ভুয়াপুর,,,24.458397,89.874682,coordinates,https://www.openstreetmap.org/node/12620415770
+23723,shop,"Rana Enterprise, Hardware store",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.439401,89.985310,coordinates,https://www.openstreetmap.org/node/12412335910
+23724,shop,"Regal Emporium - Thana Road, Furniture store",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.247948,89.913510,coordinates,https://www.openstreetmap.org/node/12595541691
+23725,shop,"Rejaul Event Management, Store",,,,,Nagarpur,নাগরপুর,Goyhata,গয়হাটা,24.064479,89.879458,coordinates,https://www.openstreetmap.org/node/12598119127
+23726,shop,"Rezaul Market, Shopping mall",,,,,Madhupur,মধুপুর,,,24.612659,90.013375,coordinates,https://www.openstreetmap.org/node/12647087330
+23727,shop,RFL Exclusive Showroom M/s Shikder Electric,,,,,Mirzapur,মির্জাপুর,,,24.095852,90.117409,coordinates,https://www.openstreetmap.org/node/12373522354
+23728,shop,RFL Exlusive,,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.094870,90.118241,coordinates,https://www.openstreetmap.org/node/5119108449
+23729,shop,"Rong Berong Womens Gallery, Clothing store",,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.438707,89.985827,coordinates,https://www.openstreetmap.org/node/12412361653
+23730,shop,Rosulpur Shopping Mall,,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.304375,89.919062,coordinates,https://www.openstreetmap.org/node/5356691995
+23731,shop,"Rouhani Store, Confectionery store",,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.141389,89.902073,coordinates,https://www.openstreetmap.org/node/12592905188
+23732,shop,"Roy Electric Farm And Electrical Service, Electrical engineer",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.058471,89.874557,coordinates,https://www.openstreetmap.org/node/12584798483
+23733,shop,"Rudro Store, Supermarket",,,,,Delduar,দেলদুয়ার,Elasin,এলাসিন,24.121548,89.893771,coordinates,https://www.openstreetmap.org/node/12592905190
+23734,shop,"Rup Dadhi And Mistano Bhandar, Candy store",,,,,Kalihati,কালিহাতী,Salla,সল্লা,24.378830,89.866059,coordinates,https://www.openstreetmap.org/node/12617983454
+23735,shop,"Rupam Motors, Auto parts store",,,,,Ghatail,ঘাটাইল,,,24.473670,89.973525,coordinates,https://www.openstreetmap.org/node/12404619021
+23736,shop,"Rural Electricity Office, Electrical substation",,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.173602,89.900346,coordinates,https://www.openstreetmap.org/node/12592907953
+23737,shop,"Rural Electricity Sub Station, Electrical substation",,,,,Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.632334,90.067559,coordinates,https://www.openstreetmap.org/node/12430611390
+23738,shop,"S.S MOTO, Motor scooter repair shop",,,,,Madhupur,মধুপুর,,,24.603360,90.026852,coordinates,https://www.openstreetmap.org/node/12409301009
+23739,shop,SA Telecom And Electronics,,,,"1970, Tangail, Ghatail",Ghatail,ঘাটাইল,Digar,দিগড়,24.426099,90.019271,coordinates,https://www.openstreetmap.org/node/13296845803
+23740,shop,"SABUJ FISH PONDS, Farm",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.280080,89.919987,coordinates,https://www.openstreetmap.org/node/12393466494
+23741,shop,Sabuz Store সবুজ স্টোর,Sabuz Store সবুজ স্টোর,,,,Kalihati,কালিহাতী,,,24.335041,89.924793,coordinates,https://www.openstreetmap.org/node/5123641207
+23742,shop,"Sadia Furniture Mart, Grocery store",,,,,Bhuanpur,ভুয়াপুর,,,24.438705,89.885531,coordinates,https://www.openstreetmap.org/node/12632588180
+23743,shop,"Sagor Enterprise, Home goods store",,,,,Dhanbari,ধনবাড়ী,,,24.666579,89.959646,coordinates,https://www.openstreetmap.org/node/12649273091
+23744,shop,Sagordeghee Bazar,সাগরদিঘী বাজার,,,,Ghatail,ঘাটাইল,Dhalapara,ধলাপাড়া,24.470942,90.195787,coordinates,https://www.openstreetmap.org/node/5562699065
+23745,shop,"Salim Motors, Motorcycle repair shop",,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,24.419414,89.893808,coordinates,https://www.openstreetmap.org/node/12623162011
+23746,shop,"Samim Engineering Workshop, Auto repair shop",,,,,Mirzapur,মির্জাপুর,,,24.099020,90.112309,coordinates,https://www.openstreetmap.org/node/12373511051
+23747,shop,"Samrat Motors, Motor vehicle dealer",,,,,Ghatail,ঘাটাইল,,,24.474590,89.973480,coordinates,https://www.openstreetmap.org/node/12404597890
+23748,shop,"Santimukhor Electronics, Electronics store",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.057324,89.874304,coordinates,https://www.openstreetmap.org/node/12592854683
+23749,shop,"Sarkar Electric, Electrical supply store",,,,,Bhuanpur,ভুয়াপুর,,,24.459164,89.875009,coordinates,https://www.openstreetmap.org/node/12629796242
+23750,shop,"Satil Cycle, Bicycle store",,,,,Madhupur,মধুপুর,,,24.605124,90.027506,coordinates,https://www.openstreetmap.org/node/12409318661
+23751,shop,"Selim Car Electric Works, Auto repair shop",,,,,Basail,বাসাইল,Habla,হাবলা,24.174977,90.015955,coordinates,https://www.openstreetmap.org/node/12376009811
+23752,shop,Shah Cement Nagorpur Tangail,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.060404,89.878503,coordinates,https://www.openstreetmap.org/node/12598097739
+23753,shop,Shaheen Electronics শাহীন ইলেক্ট্রনিক্স,Shaheen Electronics শাহীন ইলেক্ট্রনিক্স,,,,Delduar,দেলদুয়ার,Dubail,ডুবাইল,24.173528,90.016012,coordinates,https://www.openstreetmap.org/node/5119392313
+23754,shop,"Shahid Engineering Workshop And Genaretor Service Centre, Electronics store",,,,,Madhupur,মধুপুর,,,24.607580,90.027928,coordinates,https://www.openstreetmap.org/node/12647060267
+23755,shop,"Shamim Telecom, Cell phone store",,,,,Dhanbari,ধনবাড়ী,Baniajan,বানিয়াজান,24.736254,89.936038,coordinates,https://www.openstreetmap.org/node/12651855196
+23756,shop,"Shamsur Rahman Khan Poura Super Market, Shopping mall",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250974,89.916391,coordinates,https://www.openstreetmap.org/node/12595541690
+23757,shop,"Shan and Yeash Traders, Wholesaler",,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.615489,89.999946,coordinates,https://www.openstreetmap.org/node/12647122491
+23758,shop,"Shanu Iron House And Electric, Hardware store",,,,,Ghatail,ঘাটাইল,,,24.472674,89.974028,coordinates,https://www.openstreetmap.org/node/12412322930
+23759,shop,Shawon Store,,,,Road,Tangail Sadar,টাঙ্গাইল সদর,,,24.246569,89.913471,coordinates,https://www.openstreetmap.org/node/5107031325
+23760,shop,"Sheela Textiles, Clothing store",,,,,Delduar,দেলদুয়ার,Patharail,পাথরাইল,24.203595,89.899602,coordinates,https://www.openstreetmap.org/node/12595380336
+23761,shop,"Shobuj Electronic, Electronics store",,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.008651,89.849157,coordinates,https://www.openstreetmap.org/node/12581922146
+23762,shop,"Shokal/lafi confectionery, Grocery store",,,,,Bhuanpur,ভুয়াপুর,,,24.458468,89.875341,coordinates,https://www.openstreetmap.org/node/12629822583
+23763,shop,"Siam Sharmin Engnearing Wotkshop, Auto repair shop",,,,,Basail,বাসাইল,Habla,হাবলা,24.176024,90.014231,coordinates,https://www.openstreetmap.org/node/12376007415
+23764,shop,"Sirajul islam super market Dhubaria, Electronics store",,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.009134,89.849520,coordinates,https://www.openstreetmap.org/node/12584956841
+23765,shop,"Sohag Box House, Wholesaler",,,,,Bhuanpur,ভুয়াপুর,,,24.466952,89.874644,coordinates,https://www.openstreetmap.org/node/12632656403
+23766,shop,"Sonte Market, Grocery store",,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.008158,89.850980,coordinates,https://www.openstreetmap.org/node/12584928195
+23767,shop,"Sonya Enterprise Garage, Car repair and maintenance service",,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.289113,89.917868,coordinates,https://www.openstreetmap.org/node/12395764054
+23768,shop,"Sopnil Mamun fashion house, Shopping mall",,,,,Nagarpur,নাগরপুর,Bekrah Atgram,বেকরা আটগ্রাম,24.024228,89.851269,coordinates,https://www.openstreetmap.org/node/12581921407
+23769,shop,"Sorkar Hardware and Electronic(Roshid Hardware), Store",,,,,Madhupur,মধুপুর,Golabari,গোলাবাড়ী,24.615922,89.998692,coordinates,https://www.openstreetmap.org/node/12647093494
+23770,shop,"Soya Computers, Deulabari, Computer service",,,,,Ghatail,ঘাটাইল,Deulabari,দেউলাবাড়ী,24.555383,89.995933,coordinates,https://www.openstreetmap.org/node/12407026197
+23771,shop,SS Computer,,,,,Basail,বাসাইল,Basail,বাসাইল,24.228426,90.053538,coordinates,https://www.openstreetmap.org/node/7457587404
+23772,shop,Stationery Shop,,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.056834,89.873858,coordinates,https://www.openstreetmap.org/node/12592847609
+23773,shop,"Sultan Agro, Agricultural product wholesaler",,,,,Delduar,দেলদুয়ার,Atia,আটিয়া,24.144754,89.904284,coordinates,https://www.openstreetmap.org/node/12598177617
+23774,shop,"Super Bike Digital Servicing Centre, Motorcycle repair shop",,,,,Bhuanpur,ভুয়াপুর,,,24.454849,89.877589,coordinates,https://www.openstreetmap.org/node/12629858796
+23775,shop,"Sushanto store, Store",,,,,Kalihati,কালিহাতী,Narandia,নারান্দিয়া,24.374216,89.933511,coordinates,https://www.openstreetmap.org/node/12617938776
+23776,shop,"Tafsir Super Shop, Store",,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,24.419768,89.893018,coordinates,https://www.openstreetmap.org/node/12620412704
+23777,shop,"TAJMIN FASHION, Clothing store",,,,,Nagarpur,নাগরপুর,Dhuburia,ধুবড়িয়া,24.005475,89.849496,coordinates,https://www.openstreetmap.org/node/12584957206
+23778,shop,"Takuriya Shoping Complex, Shopping mall",,,,,Dhanbari,ধনবাড়ী,,,24.674865,89.952905,coordinates,https://www.openstreetmap.org/node/12640176286
+23779,shop,"Talukdar Bastralaya, Clothing store",,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,24.420050,89.893234,coordinates,https://www.openstreetmap.org/node/12623180626
+23780,shop,"Tanbir Motorcycle Servicing Center, Motorcycle repair shop",,,,,Madhupur,মধুপুর,,,24.608357,90.024176,coordinates,https://www.openstreetmap.org/node/12647111634
+23781,shop,"Tangail Calling Ltd., Computer support and services",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251946,89.918488,coordinates,https://www.openstreetmap.org/node/12615641764
+23782,shop,Tangail New Market,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250135,89.913882,coordinates,https://www.openstreetmap.org/node/2419812910
+23783,shop,"Taniya And Nasir Store (Motaleb), Store",,,,,Ghatail,ঘাটাইল,Anehola,আনেহলা,24.419910,89.893402,coordinates,https://www.openstreetmap.org/node/12623099943
+23784,shop,"Tata Service Center Modhupur, Auto repair shop",,,,,Madhupur,মধুপুর,,,24.587615,90.021145,coordinates,https://www.openstreetmap.org/node/12409296069
+23785,shop,"Tea Stall (Cow milk tea), Tea store",,,,,Kalihati,কালিহাতী,,,24.331495,89.924727,coordinates,https://www.openstreetmap.org/node/12397521140
+23786,shop,"TIN BHAI BON STORE, Bakery",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.973790,89.840820,coordinates,https://www.openstreetmap.org/node/12584860444
+23787,shop,"TK Sound System and Decorator, Electronics store",,,,,Kalihati,কালিহাতী,,,24.361802,89.927369,coordinates,https://www.openstreetmap.org/node/12623112051
+23788,shop,Toha Furniture Mart,,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.636350,89.973050,coordinates,https://www.openstreetmap.org/node/12638229339
+23789,shop,"Touch Computer And Online, Cell phone store",,,,,Nagarpur,নাগরপুর,Bhadra,ভাদ্রা,23.997085,89.846289,coordinates,https://www.openstreetmap.org/node/12581894195
+23790,shop,"Unique moto service center tangail, Motorcycle repair shop",,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.249570,89.923231,coordinates,https://www.openstreetmap.org/node/12378627581
+23791,shop,Vugolhat Bazar,,,,,Nagarpur,নাগরপুর,Doptior,দপ্তিয়র,23.998365,89.821888,coordinates,https://www.openstreetmap.org/node/6317294390
+23792,shop,"Walton Plaza Madhupur, Electronics store",,,,,Madhupur,মধুপুর,,,24.607326,90.027619,coordinates,https://www.openstreetmap.org/node/12409300977
+23793,shop,"Walton Plaza Nagorpur, Electronics store",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.060706,89.879212,coordinates,https://www.openstreetmap.org/node/12592860909
+23794,shop,Walton Showroom ওয়ালটন শোরুম,Walton Showroom ওয়ালটন শোরুম,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095072,90.117887,coordinates,https://www.openstreetmap.org/way/526411346
+23795,shop,"Wasim House Chachakra, Coffee shop",,,,,Bhuanpur,ভুয়াপুর,,,24.458216,89.875483,coordinates,https://www.openstreetmap.org/node/12629791743
+23796,shop,Yashoda Hospitals Information Center Bangladesh,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.250242,89.921290,coordinates,https://www.openstreetmap.org/node/12378622374
+23797,shop,Zainal Abedin Shah,,,,"Bitibari - Pirojpur Road, Madhupur",Madhupur,মধুপুর,Aronkhola,অরণখোলা,24.642712,90.044360,coordinates,https://www.openstreetmap.org/way/537570109
+23798,shop,"Zakir Motors, Auto parts store",,,,,Ghatail,ঘাটাইল,,,24.472329,89.973573,coordinates,https://www.openstreetmap.org/node/12404624137
+23799,shop,Zemeco Motors,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.240742,89.944865,coordinates,https://www.openstreetmap.org/node/5119449502
+23800,shop,এস আর শপিং মল- S. R Shopping Mall,এস আর শপিং মল- S. R Shopping Mall,,,,Basail,বাসাইল,Basail,বাসাইল,24.230737,90.052626,coordinates,https://www.openstreetmap.org/node/7457176323
+23801,shop,কাশেম ফজলুল টাঙ্গাইল ইঞ্জিনিয়ারিং ওয়ার্কসপ,,,,"3, Tangail New Bus Terminal",Tangail Sadar,টাঙ্গাইল সদর,,,24.267780,89.926153,coordinates,https://www.openstreetmap.org/node/4664260501
+23802,shop,খামখেয়ালি বাজার,খামখেয়ালি বাজার,,,,Ghatail,ঘাটাইল,Dhalapara,ধলাপাড়া,24.450209,90.200486,coordinates,https://www.openstreetmap.org/node/5562679112
+23803,shop,জিহাদ টেলিকম,জিহাদ টেলিকম,,,,Basail,বাসাইল,Habla,হাবলা,24.187093,89.996856,coordinates,https://www.openstreetmap.org/node/5119408021
+23804,shop,জোড়দিঘী বাজার,জোড়দিঘী বাজার,,,,Ghatail,ঘাটাইল,Dhalapara,ধলাপাড়া,24.438613,90.199589,coordinates,https://www.openstreetmap.org/way/581361323
+23805,shop,দোকান,দোকান,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.056987,89.873812,coordinates,https://www.openstreetmap.org/way/1049205375
+23806,shop,নাগরপুর কাচাঁ বাজার,নাগরপুর কাচাঁ বাজার,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.056873,89.877262,coordinates,https://www.openstreetmap.org/way/1049206141
+23807,shop,পৌলি বাজার,পৌলি বাজার,,,,Kalihati,কালিহাতী,,,24.316663,89.924617,coordinates,https://www.openstreetmap.org/node/5356672962
+23808,shop,মনির স্টোর,মনির স্টোর,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.087188,89.878018,coordinates,https://www.openstreetmap.org/node/9642280983
+23809,shop,মামা ভাগ্নে মিষ্টান্ন ভান্ডার,মামা ভাগ্নে মিষ্টান্ন ভান্ডার,,,,Basail,বাসাইল,Basail,বাসাইল,24.229845,90.051926,coordinates,https://www.openstreetmap.org/node/7457522959
+23810,shop,মিষ্টি পট্টি,মিষ্টি পট্টি,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.058837,89.877415,coordinates,https://www.openstreetmap.org/way/1054967831
+23811,shop,রসুল পুর shopping mall,রসুল পুর shopping mall,,,,Tangail Sadar,টাঙ্গাইল সদর,Gala,গালা,24.304147,89.919176,coordinates,https://www.openstreetmap.org/way/526945370
+23812,shop,রুবেল স্টোর,রুবেল স্টোর,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095810,90.150604,coordinates,https://www.openstreetmap.org/node/5118892080
+23813,shop,লিটন শপিং কমপ্লেক্স,লিটন শপিং কমপ্লেক্স,,,,Mirzapur,মির্জাপুর,Gorai,গোড়াই,24.095688,90.151543,coordinates,https://www.openstreetmap.org/node/5118885540
+23814,shop,সজিব ফার্নিচার দোকান,সজিব ফার্নিচার দোকান,,,,Nagarpur,নাগরপুর,Sahabathpur,সহবতপুর,24.086093,89.879642,coordinates,https://www.openstreetmap.org/way/1055330107
+23815,sports_centre,Tangail District Sports Organization,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.252082,89.911880,coordinates,https://www.openstreetmap.org/node/9694380881
+23816,swimming_pool,Jamuna Resort pool,,,,,Kalihati,কালিহাতী,Gohaliabari,গোহালিয়াবাড়ী,24.388875,89.814931,coordinates,https://www.openstreetmap.org/way/526960017
+23817,townhall,AJ Flour mills Ltd.,,,,,Kalihati,কালিহাতী,,,24.313595,89.922342,coordinates,https://www.openstreetmap.org/node/5356681115
+23818,townhall,ভাসানী হল টাঙ্গাইল,ভাসানী হল টাঙ্গাইল,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251572,89.912800,coordinates,https://www.openstreetmap.org/node/9694380880
+23819,workshop,Anwar Vulcanizing Workshop,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.221017,89.967798,coordinates,https://www.openstreetmap.org/node/12390044431
+23820,workshop,Auto Engineering Workshop Dhaka,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.134432,90.031994,coordinates,https://www.openstreetmap.org/node/12387987671
+23821,workshop,"Balaka Digital Studio and Video, Photographer",,,,,Nagarpur,নাগরপুর,Nagorpur,নাগরপুর,24.058557,89.876232,coordinates,https://www.openstreetmap.org/node/12592851452
+23822,workshop,Basail sawmill- স'মিল,Basail sawmill- স'মিল,,,"Basail, Tangail.",Basail,বাসাইল,Basail,বাসাইল,24.227744,90.055242,coordinates,https://www.openstreetmap.org/node/7443180192
+23823,workshop,Fresh Mart Sourcing Hub- Ghatail,,,,,Ghatail,ঘাটাইল,Digar,দিগড়,24.421133,89.990707,coordinates,https://www.openstreetmap.org/node/12404570542
+23824,workshop,M/s Zahid Auto Mobile And Engineering Workshop,,,,,Madhupur,মধুপুর,,,24.599505,90.026265,coordinates,https://www.openstreetmap.org/node/12409323345
+23825,workshop,Motorcycle Engineering Workshops,,,,,Tangail Sadar,টাঙ্গাইল সদর,Karatia,করটিয়া,24.239497,89.948900,coordinates,https://www.openstreetmap.org/node/12378624602
+23826,workshop,"Noor Engineering Workshop, Metal working shop",,,,,Dhanbari,ধনবাড়ী,Dhopakhali,ধোপাখালী,24.627490,89.980732,coordinates,https://www.openstreetmap.org/node/12647096000
+23827,workshop,Scientist Engineering Workshop,,,,,Mirzapur,মির্জাপুর,Jamurki,জামুর্কী,24.143729,90.020245,coordinates,https://www.openstreetmap.org/node/12376140339
+23828,workshop,Shawkat Ali Engineering Workshop,,,,,Tangail Sadar,টাঙ্গাইল সদর,,,24.251635,89.918196,coordinates,https://www.openstreetmap.org/node/12598248710
+23829,workshop,Sohan Auto Engineering Worksop,,,,,Kalihati,কালিহাতী,,,24.340943,89.920832,coordinates,https://www.openstreetmap.org/node/12397591826
+23830,workshop,"Walton Service Management System, Repair service",,,,,Madhupur,মধুপুর,,,24.601469,90.026466,coordinates,https://www.openstreetmap.org/node/12409264077

@@ -1,0 +1,389 @@
+﻿source_id,category,name,bn_name,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+43889,atm,Aibl Atm,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602761,89.834637,coordinates,https://www.openstreetmap.org/node/9809226640
+43890,cafe,Cafe Cottage ক্যাফে কুটির,Cafe Cottage ক্যাফে কুটির,,,Faridpur,Faridpur Sadar,ফরিদপুর সদর,,,23.607757,89.858928,coordinates,https://www.openstreetmap.org/node/5179704835
+43891,cafe,Harun Tea Stall হারুন টি স্টল,Harun Tea Stall হারুন টি স্টল,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542846,89.629886,coordinates,https://www.openstreetmap.org/way/533514861
+43892,cafe,Pepsi Ice Cream Factory পেপসি আইসক্রিম ফ্যাক্টরি,Pepsi Ice Cream Factory পেপসি আইসক্রিম ফ্যাক্টরি,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600622,89.828096,coordinates,https://www.openstreetmap.org/way/533930321
+43893,cafe,Royal Highway Cafe and Restaurant,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.559542,89.786346,coordinates,https://www.openstreetmap.org/way/1525801599
+43894,cafe,Video Video ভিডিও,Video Video ভিডিও,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.544097,89.626033,coordinates,https://www.openstreetmap.org/way/533513769
+43895,cafe,"X-telicom, Faridpur",,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602646,89.834284,coordinates,https://www.openstreetmap.org/way/533936730
+43896,cinema,Banalata Cinema Hall - বনলতা সিনেমা হল,Banalata Cinema Hall - বনলতা সিনেমা হল,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.611944,89.851707,coordinates,https://www.openstreetmap.org/node/5179685482
+43897,cinema,Bonolata Cinema Hall Dhaka - Faridpur Hwy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.612141,89.851040,coordinates,https://www.openstreetmap.org/way/533978224
+43898,cinema,Kanaipur Chinema Hall,,,,,Faridpur Sadar,ফরিদপুর সদর,Kanaipur,কানাইপুর,23.541080,89.771723,coordinates,https://www.openstreetmap.org/way/533519699
+43899,cinema,Town Theater টাউন থিয়েটার,Town Theater টাউন থিয়েটার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604928,89.837268,coordinates,https://www.openstreetmap.org/way/533971703
+43900,community_centre,Multipurpose Hall,,,,Mawa - Bhanga Hwy,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542473,89.633514,coordinates,https://www.openstreetmap.org/node/5483840723
+43901,community_centre,Municipal Auditorium and Community Center,পৌর অডিটোরিয়াম কাম কমিউনিটি সেন্টার,,,"Goalchamot, Faridpur - Bhanga Hwy, Faridpur",Faridpur Sadar,ফরিদপুর সদর,,,23.598046,89.827558,coordinates,https://www.openstreetmap.org/way/533929595
+43902,community_centre,Shaheed Minar,,,,,Faridpur Sadar,ফরিদপুর সদর,Aliabad,আলিয়াবাদ,23.597199,89.855054,coordinates,https://www.openstreetmap.org/node/14415879017
+43903,drinking_water,"Rodela Nir, Raghunandanpur, Faridpur. (রোদেলা নীড়, রঘুনন্দনপুর, ফরিদপুর)",,,,,Faridpur Sadar,ফরিদপুর সদর,Ambikapur,অম্বিকাপুর,23.603801,89.814353,coordinates,https://www.openstreetmap.org/node/6247477885
+43904,drinking_water,"রোদেলা নীড়, রঘুনন্দনপুর, ফরিদপুর","রোদেলা নীড়, রঘুনন্দনপুর, ফরিদপুর",,,,Faridpur Sadar,ফরিদপুর সদর,Ambikapur,অম্বিকাপুর,23.603787,89.814371,coordinates,https://www.openstreetmap.org/node/6247368985
+43905,factory,Altu Khan Jute Mills Ltd.,আলতু খান জুট মিলস লিঃ,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.537171,89.651053,coordinates,https://www.openstreetmap.org/way/1525801595
+43906,fast_food,Islamaia becary,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602342,89.834258,coordinates,https://www.openstreetmap.org/node/9809185509
+43907,fast_food,New Food Park,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602575,89.835481,coordinates,https://www.openstreetmap.org/node/9809227435
+43908,fast_food,Oasis Food Corner,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.599550,89.834276,coordinates,https://www.openstreetmap.org/node/5179322702
+43909,fast_food,Tasty Treat,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600580,89.828437,coordinates,https://www.openstreetmap.org/node/13773299712
+43910,fuel_station,Amin Driver Petrol Pump আমিন ড্রাইভার পেট্রোল পাম্প,Amin Driver Petrol Pump আমিন ড্রাইভার পেট্রোল পাম্প,,,Faridpur,Faridpur Sadar,ফরিদপুর সদর,,,23.596386,89.828731,coordinates,https://www.openstreetmap.org/way/533930279
+43911,fuel_station,BM Autogas Filling Station Vanga Faridpur,,,,,Bhanga,ভাঙ্গা,Chumurdi,চুমুরদী,23.337700,89.999034,coordinates,https://www.openstreetmap.org/node/11917671793
+43912,fuel_station,Brothers Filling Station ব্রাদার্স ফিলিং স্টেশনের,Brothers Filling Station ব্রাদার্স ফিলিং স্টেশনের,,,,Bhanga,ভাঙ্গা,Manikdha,মানিকদহ,23.430022,89.958459,coordinates,https://www.openstreetmap.org/way/534186763
+43913,fuel_station,Delwar Petrol Pump,,,,,Faridpur Sadar,ফরিদপুর সদর,Kanaipur,কানাইপুর,23.548290,89.775768,coordinates,https://www.openstreetmap.org/way/533519925
+43914,fuel_station,Faridpur Bypass Filling Station ফরিদপুর বাইপাস ফিলিং স্টেশনের,Faridpur Bypass Filling Station ফরিদপুর বাইপাস ফিলিং স্টেশনের,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.581980,89.814311,coordinates,https://www.openstreetmap.org/way/534182009
+43915,fuel_station,Filling Station,,,,,Nagarkanda,নগরকান্দা,Talma,তালমা,23.505018,89.882547,coordinates,https://www.openstreetmap.org/way/534185723
+43916,fuel_station,Gas Station,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.541472,89.633699,coordinates,https://www.openstreetmap.org/way/533516009
+43917,fuel_station,Hazi Erfanuddin Filling Station,,,,,Bhanga,ভাঙ্গা,Azimnagor,আজিমনগর,23.369988,90.061545,coordinates,https://www.openstreetmap.org/way/534190006
+43918,fuel_station,Jobayda Filling Station পেট্রোল পাম্প,Jobayda Filling Station পেট্রোল পাম্প,,,Dhaka - Faridpur Hwy,Faridpur Sadar,ফরিদপুর সদর,,,23.590799,89.812262,coordinates,https://www.openstreetmap.org/way/533547408
+43919,fuel_station,Kohinur Filling Station কোহিনুর ফিলিং ষ্টেশন,Kohinur Filling Station কোহিনুর ফিলিং ষ্টেশন,,,,Madhukhali,মধুখালী,Dumain,ডুমাইন,23.536291,89.542183,coordinates,https://www.openstreetmap.org/way/533509530
+43920,fuel_station,Kona Filling Station,,,,,Bhanga,ভাঙ্গা,,,23.385703,89.994546,coordinates,https://www.openstreetmap.org/way/534188067
+43921,fuel_station,M/s Bhanga LPG Autogas Filling Station,,,,,Bhanga,ভাঙ্গা,Chumurdi,চুমুরদী,23.368524,89.993382,coordinates,https://www.openstreetmap.org/node/11917691899
+43922,fuel_station,M/S Delwar Filling Station এম / এস দেলোয়ার ফিলিং স্টেশনের,M/S Delwar Filling Station এম / এস দেলোয়ার ফিলিং স্টেশনের,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.587877,89.808334,coordinates,https://www.openstreetmap.org/way/533542975
+43923,fuel_station,Meghna Petrol Pump মেঘনা পেট্রোল পাম্প,Meghna Petrol Pump মেঘনা পেট্রোল পাম্প,,,Faridpur,Faridpur Sadar,ফরিদপুর সদর,,,23.599450,89.827832,coordinates,https://www.openstreetmap.org/way/533929453
+43924,fuel_station,Minibus Filling Station মিনিবাস ফিলিং ষ্টেশন,Minibus Filling Station মিনিবাস ফিলিং ষ্টেশন,,,,Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.553313,89.854463,coordinates,https://www.openstreetmap.org/way/534184707
+43925,fuel_station,OIL!,,,,Bhanga,Bhanga,ভাঙ্গা,,,23.387237,89.991511,coordinates,https://www.openstreetmap.org/way/370394163
+43926,fuel_station,OIL!,,,,Bhanga,Bhanga,ভাঙ্গা,,,23.385813,89.994704,coordinates,https://www.openstreetmap.org/way/370394401
+43927,fuel_station,Parisha Filling Station,,hasemsons@gmail.com,,,Madhukhali,মধুখালী,Raipur,রায়পুর,23.533524,89.725998,coordinates,https://www.openstreetmap.org/node/4726643590
+43928,fuel_station,Petrol Pump পেট্রোল পাম্প,Petrol Pump পেট্রোল পাম্প,,,,Madhukhali,মধুখালী,Raipur,রায়পুর,23.533567,89.724968,coordinates,https://www.openstreetmap.org/way/533518046
+43929,fuel_station,Progoti Filling Station প্রগতি ফিলিং স্টেশনে,Progoti Filling Station প্রগতি ফিলিং স্টেশনে,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.593079,89.816452,coordinates,https://www.openstreetmap.org/way/533550350
+43930,fuel_station,Royal Filling Station - Faridpur,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.559574,89.786184,coordinates,https://www.openstreetmap.org/way/1525801596
+43931,fuel_station,Sarbick Filling Station,,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.373956,90.025351,coordinates,https://www.openstreetmap.org/way/534188324
+43932,fuel_station,Sunny Filling Station সানি ফিলিং স্টেশনে,Sunny Filling Station সানি ফিলিং স্টেশনে,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.581842,89.795330,coordinates,https://www.openstreetmap.org/way/533541932
+43933,fuel_station,Zobayer filling statoin,,,,"Mawa - Bhanga Hwy, Chandra",Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.371979,90.087473,coordinates,https://www.openstreetmap.org/way/534190405
+43934,guest_house,Circuit House সার্কিট হাউজ,Circuit House সার্কিট হাউজ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607893,89.844830,coordinates,https://www.openstreetmap.org/way/533977080
+43936,hostel,"Boys' Hostel, ATI Faridpur",,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.578253,89.792656,coordinates,https://www.openstreetmap.org/way/936429528
+43937,hostel,Haji Sariyatulla Hal,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601622,89.841735,coordinates,https://www.openstreetmap.org/way/936441389
+43938,hostel,"Ladies Hostel, ATI Faridpur","মহিলা হোস্টেল, এটিআই ফরিদপুর",,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.576889,89.793711,coordinates,https://www.openstreetmap.org/way/533523919
+43939,hostel,Mats Boys Hostel,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.608112,89.841289,coordinates,https://www.openstreetmap.org/way/533974036
+43940,hotel,Hotel Al-Beg হোটেল আল-বেগ,Hotel Al-Beg হোটেল আল-বেগ,,,"Goalchamot, Dhaka - Faridpur Hwy, Faridpur",Faridpur Sadar,ফরিদপুর সদর,,,23.599250,89.826220,coordinates,https://www.openstreetmap.org/way/533929089
+43941,hotel,Hotel Himaloy হোটেল হিমালয়,Hotel Himaloy হোটেল হিমালয়,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.591901,89.814454,coordinates,https://www.openstreetmap.org/way/533549563
+43942,hotel,Hotel J K International,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604399,89.835944,coordinates,https://www.openstreetmap.org/way/533970687
+43943,hotel,Hotel Park Plaza,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601654,89.831121,coordinates,https://www.openstreetmap.org/node/2426583047
+43944,hotel,Hotel Rajstan,,,,Dhaka - Khulna Hwy,Faridpur Sadar,ফরিদপুর সদর,,,23.598977,89.827758,coordinates,https://www.openstreetmap.org/node/4756639234
+43945,hotel,Hotel Rajstan,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601910,89.829487,coordinates,https://www.openstreetmap.org/node/4756644128
+43946,hotel,Hotel Reverse Inn,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601698,89.832889,coordinates,https://www.openstreetmap.org/way/533931024
+43947,hotel,Hotel Royal Palace,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601287,89.830945,coordinates,https://www.openstreetmap.org/node/6976978485
+43948,hotel,Hotel Sundarban হোটেল সুন্দরবন,Hotel Sundarban হোটেল সুন্দরবন,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.591419,89.814837,coordinates,https://www.openstreetmap.org/way/533549031
+43949,hotel,Hotel Super হোটেল সুপার,Hotel Super হোটেল সুপার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.599182,89.826086,coordinates,https://www.openstreetmap.org/way/533929088
+43950,hotel,Luxury Hotel,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.599286,89.826312,coordinates,https://www.openstreetmap.org/way/533929098
+43951,hotel,Meghna Hotel মেঘনা আবাসিক হোটেল,Meghna Hotel মেঘনা আবাসিক হোটেল,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603867,89.835841,coordinates,https://www.openstreetmap.org/way/533970343
+43952,hotel,Padma Hotel পদ্মা আবাসিক হোটেল,Padma Hotel পদ্মা আবাসিক হোটেল,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603961,89.835940,coordinates,https://www.openstreetmap.org/way/533970455
+43953,hotel,Shyamoly Hotel,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601881,89.833100,coordinates,https://www.openstreetmap.org/way/533931187
+43954,industrial_area,Brickfield,,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.369252,90.080235,coordinates,https://www.openstreetmap.org/way/688014110
+43955,industrial_area,Brickfield,,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.368836,90.076789,coordinates,https://www.openstreetmap.org/way/688014548
+43956,marketplace,2 No Collectoret Market,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607544,89.843076,coordinates,https://www.openstreetmap.org/node/5179651729
+43957,marketplace,Al-Amin Super Market আলামীন সুপার মার্কেট,Al-Amin Super Market আলামীন সুপার মার্কেট,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588781,89.834730,coordinates,https://www.openstreetmap.org/way/534183887
+43958,marketplace,Bagat Bazar,,,,,Madhukhali,মধুখালী,Bagat,বাগাট,23.528235,89.590114,coordinates,https://www.openstreetmap.org/node/5175785702
+43959,marketplace,Bagat Bazar Bus Stop,,,,,Madhukhali,মধুখালী,Bagat,বাগাট,23.527855,89.589856,coordinates,https://www.openstreetmap.org/node/5175785564
+43960,marketplace,Bakhunda Bazar,,,,,Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.546708,89.857012,coordinates,https://www.openstreetmap.org/way/534185171
+43961,marketplace,Bamankanda Bazar,,,,,Bhanga,ভাঙ্গা,Gharua,ঘারুয়া,23.376666,90.019961,coordinates,https://www.openstreetmap.org/node/11919653585
+43962,marketplace,Brammon Kanda Bazar ব্রাম্মনকান্দা বাজার,Brammon Kanda Bazar ব্রাম্মনকান্দা বাজার,,,,Madhukhali,মধুখালী,Raipur,রায়পুর,23.533616,89.674155,coordinates,https://www.openstreetmap.org/way/533516331
+43963,marketplace,"Choudhury Haat Bazar, Shibchar",,,,,Sadarpur,সদরপুর,Char Nasirpur,চর নাসিরপুর,23.458242,90.103186,coordinates,https://www.openstreetmap.org/node/11837364950
+43964,marketplace,Dilu Plaza,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.591166,89.813164,coordinates,https://www.openstreetmap.org/node/5176093659
+43965,marketplace,Faridpur High School Market ফরিদপুর উচ্চ বিদ্যালয় বাজার,Faridpur High School Market ফরিদপুর উচ্চ বিদ্যালয় বাজার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607877,89.842737,coordinates,https://www.openstreetmap.org/node/5179641605
+43966,marketplace,Faridpur Super Market,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.605127,89.837458,coordinates,https://www.openstreetmap.org/way/533971975
+43967,marketplace,Gariadaha Bazar,,,,,Madhukhali,মধুখালী,Dumain,ডুমাইন,23.544648,89.533543,coordinates,https://www.openstreetmap.org/node/12205856701
+43968,marketplace,Gour Gopal Biponi Bitan,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.611489,89.850997,coordinates,https://www.openstreetmap.org/way/533978214
+43969,marketplace,Heliport Bazar হেলিপোর্ট বাজার,Heliport Bazar হেলিপোর্ট বাজার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.590725,89.813030,coordinates,https://www.openstreetmap.org/node/5176093640
+43970,marketplace,Jamtala Market জামতলা বাজার,Jamtala Market জামতলা বাজার,,,,Nagarkanda,নগরকান্দা,Ramnagar,রামনগর,23.527930,89.865894,coordinates,https://www.openstreetmap.org/way/534185567
+43971,marketplace,Madhukhali Bazar,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543596,89.626488,coordinates,https://www.openstreetmap.org/node/5175812228
+43972,marketplace,Maligram Khalasi Market মালীগ্রাম খালাসী মার্কেট,Maligram Khalasi Market মালীগ্রাম খালাসী মার্কেট,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.371668,90.033537,coordinates,https://www.openstreetmap.org/way/534188552
+43973,marketplace,Manik Nagar Market মানিক নগর বাজার,Manik Nagar Market মানিক নগর বাজার,,,"নগর কান্দা, Krisnapur Rd",Nagarkanda,নগরকান্দা,Talma,তালমা,23.510894,89.879124,coordinates,https://www.openstreetmap.org/way/534185695
+43974,marketplace,Medical Market কাঁচা বাজার,Medical Market কাঁচা বাজার,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588563,89.834243,coordinates,https://www.openstreetmap.org/way/534183883
+43975,marketplace,Mohila Road Bazar মহিলা রোড বাজার,Mohila Road Bazar মহিলা রোড বাজার,,,,Nagarkanda,নগরকান্দা,Talma,তালমা,23.517108,89.868000,coordinates,https://www.openstreetmap.org/way/534185650
+43976,marketplace,Momin Mansion মোমিন ম্যানশন,Momin Mansion মোমিন ম্যানশন,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.598474,89.828170,coordinates,https://www.openstreetmap.org/way/533929559
+43977,marketplace,Munshi Bazar,,,,,Madhukhali,মধুখালী,Dumain,ডুমাইন,23.531992,89.558360,coordinates,https://www.openstreetmap.org/node/5175783651
+43978,marketplace,Munshi Bazar মুন্সী বাজার,Munshi Bazar মুন্সী বাজার,,,,Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.567036,89.852309,coordinates,https://www.openstreetmap.org/way/534184658
+43979,marketplace,Peayerpur Bazar,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.568205,89.837534,coordinates,https://www.openstreetmap.org/way/534182268
+43980,marketplace,Pukhuria Main Bazar,,,,,Bhanga,ভাঙ্গা,Manikdha,মানিকদহ,23.439467,89.958024,coordinates,https://www.openstreetmap.org/way/534186429
+43981,marketplace,Pukuriya Bazar পুকুরিয়া বাজার,Pukuriya Bazar পুকুরিয়া বাজার,,,,Bhanga,ভাঙ্গা,Manikdha,মানিকদহ,23.434335,89.956863,coordinates,https://www.openstreetmap.org/way/534186632
+43982,marketplace,Pulia Bazar,,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.369020,90.069963,coordinates,https://www.openstreetmap.org/way/534190136
+43983,marketplace,Rakibauddin municipal shopping center রাকিবউদ্দিন পৌর বিপনী বিতান,Rakibauddin municipal shopping center রাকিবউদ্দিন পৌর বিপনী বিতান,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602468,89.828691,coordinates,https://www.openstreetmap.org/way/533930713
+43984,marketplace,Red Crescent Plaza রেড ক্রিসেন্ট প্লাজা,Red Crescent Plaza রেড ক্রিসেন্ট প্লাজা,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602897,89.832879,coordinates,https://www.openstreetmap.org/way/533930789
+43985,marketplace,Runi Market রুনি বাজার,Runi Market রুনি বাজার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.596681,89.828253,coordinates,https://www.openstreetmap.org/way/533930230
+43986,marketplace,"Shimultoli Bazar Shimultoli, Bazar, Sadarpur, Faridpur, Shibchar",,,,,Sadarpur,সদরপুর,Char Nasirpur,চর নাসিরপুর,23.437818,90.095471,coordinates,https://www.openstreetmap.org/node/11837346543
+43987,marketplace,Tepakhola Lake Par Bazar,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.613328,89.856270,coordinates,https://www.openstreetmap.org/node/5179702293
+43988,marketplace,Udayan Complex উদয়ন কমপ্লেক্স,Udayan Complex উদয়ন কমপ্লেক্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.590054,89.812883,coordinates,https://www.openstreetmap.org/way/533547531
+43989,marketplace,Zila Parishad Market,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.589980,89.810807,coordinates,https://www.openstreetmap.org/node/5176068560
+43990,marketplace,কাউলীবেড়া বাজার,কাউলীবেড়া বাজার,,,,Bhanga,ভাঙ্গা,Kawlibera,কাউলিবেড়া,23.407503,90.040705,coordinates,https://www.openstreetmap.org/way/689261342
+43991,marketplace,গংজ্ঞাবর্দী বাজার (MJ),গংজ্ঞাবর্দী বাজার (MJ),,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.570896,89.791869,coordinates,https://www.openstreetmap.org/way/533523044
+43992,marketplace,ডাঙ্গী বাজার Danggi bazar,ডাঙ্গী বাজার Danggi bazar,,,,Nagarkanda,নগরকান্দা,Dangi,ডাঙ্গী,23.446679,89.948155,coordinates,https://www.openstreetmap.org/way/534186364
+43993,marketplace,ভবুকদিয়া বাজার,ভবুকদিয়া বাজার,,,,Nagarkanda,নগরকান্দা,Dangi,ডাঙ্গী,23.459761,89.930465,coordinates,https://www.openstreetmap.org/way/534186209
+43994,marketplace,সংকরপাসা বাজার,সংকরপাসা বাজার,,,Mawa - Bhanga Hwy,Nagarkanda,নগরকান্দা,Dangi,ডাঙ্গী,23.486559,89.901001,coordinates,https://www.openstreetmap.org/node/5181151935
+43995,office,Atadi Munshi Bari Eidgah Hameus Sunnah Madrasa,,,,,Bhanga,ভাঙ্গা,,,23.382539,89.997143,coordinates,https://www.openstreetmap.org/node/11919653476
+43996,office,"Babar Ali Mollahs Kandi Madinatul Uloom Madrasa, Shibchar",,,,,Sadarpur,সদরপুর,Char Nasirpur,চর নাসিরপুর,23.442867,90.100900,coordinates,https://www.openstreetmap.org/node/11837360952
+43997,office,Bangladesh Rice Research Institute বাংলাদেশ ধান গবেষণা ইনস্টিটিউট,Bangladesh Rice Research Institute বাংলাদেশ ধান গবেষণা ইনস্টিটিউট,,,,Bhanga,ভাঙ্গা,,,23.388503,89.989632,coordinates,https://www.openstreetmap.org/way/534187857
+43998,office,"Char Bandarkhola Fazil Madrasa, Shibchar",,,,,Sadarpur,সদরপুর,Char Manair,চর মানাইর,23.406984,90.094751,coordinates,https://www.openstreetmap.org/node/11837385902
+43999,office,Homeland Life Insurance Company Ltd. হোমল্যান্ড লাইফ ইন্স্যুরেন্স কোম্পানি,Homeland Life Insurance Company Ltd. হোমল্যান্ড লাইফ ইন্স্যুরেন্স কোম্পানি,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604573,89.836123,coordinates,https://www.openstreetmap.org/way/533970980
+44000,office,Islamic Foundation ইসলামিক ফাউন্ডেশন,Islamic Foundation ইসলামিক ফাউন্ডেশন,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607785,89.843290,coordinates,https://www.openstreetmap.org/way/533974568
+44001,office,Ispahani Divisional Office ইস্পাহানি বিভাগীয় অফিস,Ispahani Divisional Office ইস্পাহানি বিভাগীয় অফিস,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.611393,89.857510,coordinates,https://www.openstreetmap.org/node/5179704613
+44002,office,Lanka Bangla Finance লংকা বাংলা ফাইনান্স,Lanka Bangla Finance লংকা বাংলা ফাইনান্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601053,89.828971,coordinates,https://www.openstreetmap.org/way/533930408
+44003,office,"MEC Consultant, Faridpur.",,mecconsultant@yahoo.com,,Rajendra College Road,Faridpur Sadar,ফরিদপুর সদর,,,23.601965,89.834249,coordinates,https://www.openstreetmap.org/node/6247303886
+44004,office,Paranpur High School,,,,,Faridpur Sadar,ফরিদপুর সদর,Majchar,মাচ্চর,23.600243,89.755419,coordinates,https://www.openstreetmap.org/node/9702385193
+44005,office,Progressive Life Insurance Co.Ltd প্রগেসিভ লাইফ ইনসিওরেন্স কোং লিঃ,Progressive Life Insurance Co.Ltd প্রগেসিভ লাইফ ইনসিওরেন্স কোং লিঃ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602167,89.833330,coordinates,https://www.openstreetmap.org/way/533931546
+44006,office,S A Paribahan এস এ পরিবহনের,S A Paribahan এস এ পরিবহনের,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602603,89.834237,coordinates,https://www.openstreetmap.org/node/5179349435
+44007,office,Sattar Brothers সাত্তার ব্রাদার্স,Sattar Brothers সাত্তার ব্রাদার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.594462,89.818943,coordinates,https://www.openstreetmap.org/node/5176125152
+44008,office,Soil Resource Development Institute,সইল রিসোর্স ডেভেলপমেন্ট ইনস্টিটিউট,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.572994,89.792074,coordinates,https://www.openstreetmap.org/node/13907337287
+44009,office,"SRDI, Regional Laboratory, Faridpur","এসআরডি, রিজিওনাল ল্যাবরেটরি, ফরিদপুর",,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.572961,89.792304,coordinates,https://www.openstreetmap.org/way/936433566
+44010,office,The Daily Fatehabad দৈনিক ফতেহাবাদ,The Daily Fatehabad দৈনিক ফতেহাবাদ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.608098,89.843354,coordinates,https://www.openstreetmap.org/node/5179665051
+44011,office,Vorer Prottasa,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602672,89.834566,coordinates,https://www.openstreetmap.org/node/9809234614
+44012,office,জননী কুরিয়ার সার্ভিস,জননী কুরিয়ার সার্ভিস,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603044,89.831307,coordinates,https://www.openstreetmap.org/way/533931386
+44013,pharmacy,Achinto Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603269,89.836987,coordinates,https://www.openstreetmap.org/node/9809243065
+44014,pharmacy,Adarsha Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588707,89.833622,coordinates,https://www.openstreetmap.org/node/9603063250
+44015,pharmacy,ADC Sergical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604724,89.836357,coordinates,https://www.openstreetmap.org/node/9603054368
+44016,pharmacy,Adhunik Dental Care,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588265,89.834123,coordinates,https://www.openstreetmap.org/node/9603063242
+44017,pharmacy,Afrin Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603457,89.837512,coordinates,https://www.openstreetmap.org/node/9809251686
+44018,pharmacy,Aloja Drugs,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602656,89.835642,coordinates,https://www.openstreetmap.org/node/9809237859
+44019,pharmacy,Anando Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603792,89.838970,coordinates,https://www.openstreetmap.org/node/9809257096
+44020,pharmacy,Anik Diagonestics Center,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.589332,89.832975,coordinates,https://www.openstreetmap.org/node/9603063268
+44021,pharmacy,Argho Dru House,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603091,89.836416,coordinates,https://www.openstreetmap.org/node/9809251685
+44022,pharmacy,Arifa Sergical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604933,89.836618,coordinates,https://www.openstreetmap.org/node/9603054377
+44023,pharmacy,Aroggo Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604153,89.835969,coordinates,https://www.openstreetmap.org/node/9603054362
+44024,pharmacy,Ayesha Sergical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604890,89.836561,coordinates,https://www.openstreetmap.org/node/9603054376
+44025,pharmacy,Bhuya drug house,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603136,89.836577,coordinates,https://www.openstreetmap.org/node/9809227959
+44026,pharmacy,Binoy Drugs House,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588899,89.833358,coordinates,https://www.openstreetmap.org/node/9603063257
+44027,pharmacy,Bodhan Drug House,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603110,89.836483,coordinates,https://www.openstreetmap.org/node/9809243439
+44028,pharmacy,Borna pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603626,89.838432,coordinates,https://www.openstreetmap.org/node/9809248380
+44029,pharmacy,Chief Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604567,89.836243,coordinates,https://www.openstreetmap.org/node/9603054365
+44030,pharmacy,Desh Pharma,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602595,89.835512,coordinates,https://www.openstreetmap.org/node/9809223056
+44031,pharmacy,Drug House,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604254,89.836068,coordinates,https://www.openstreetmap.org/node/9603054363
+44032,pharmacy,Drug House,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602404,89.834060,coordinates,https://www.openstreetmap.org/node/9809237858
+44033,pharmacy,Drug house ড্রাগ হাউস,Drug house ড্রাগ হাউস,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602376,89.833980,coordinates,https://www.openstreetmap.org/way/533934520
+44034,pharmacy,Family Health Planning Centre,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604917,89.830231,coordinates,https://www.openstreetmap.org/way/533931326
+44035,pharmacy,Farhana Medical hall,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588790,89.833484,coordinates,https://www.openstreetmap.org/node/9603063253
+44036,pharmacy,Farida Medical hall,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588763,89.833531,coordinates,https://www.openstreetmap.org/node/9603063252
+44037,pharmacy,Faridpur Drugs House,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588877,89.833386,coordinates,https://www.openstreetmap.org/node/9603063256
+44038,pharmacy,Gerda Drugs,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588533,89.833807,coordinates,https://www.openstreetmap.org/node/9603063247
+44039,pharmacy,Gurupado Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603680,89.838702,coordinates,https://www.openstreetmap.org/node/9809224781
+44040,pharmacy,Hasina Drugs House,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588922,89.833336,coordinates,https://www.openstreetmap.org/node/9603063258
+44041,pharmacy,Islamia Drugs House,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588737,89.833567,coordinates,https://www.openstreetmap.org/node/9603063251
+44042,pharmacy,Jahan Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603393,89.837315,coordinates,https://www.openstreetmap.org/node/9809258721
+44043,pharmacy,Jahid Drugs House,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.589239,89.833040,coordinates,https://www.openstreetmap.org/node/9603063266
+44044,pharmacy,Jamal Drugs House,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588946,89.833320,coordinates,https://www.openstreetmap.org/node/9603063259
+44045,pharmacy,Jannat Drugs,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588442,89.833917,coordinates,https://www.openstreetmap.org/node/9603063245
+44046,pharmacy,Jibon Dru House,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602610,89.835547,coordinates,https://www.openstreetmap.org/node/9809215465
+44047,pharmacy,Khan Pharmacy খান ফার্মাসী,Khan Pharmacy খান ফার্মাসী,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542556,89.628978,coordinates,https://www.openstreetmap.org/way/533514763
+44048,pharmacy,Khandakar Drugs,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588490,89.833866,coordinates,https://www.openstreetmap.org/node/9603063246
+44049,pharmacy,Leager Dental,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604855,89.836526,coordinates,https://www.openstreetmap.org/node/9603054375
+44050,pharmacy,M/S Day-Night Pharmecy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.592863,89.819533,coordinates,https://www.openstreetmap.org/way/533553604
+44051,pharmacy,M/S Maa Medical Hall মেসার্স মা মেডিকেল হল,M/S Maa Medical Hall মেসার্স মা মেডিকেল হল,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.587581,89.834829,coordinates,https://www.openstreetmap.org/way/534183742
+44052,pharmacy,Ma Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604820,89.836468,coordinates,https://www.openstreetmap.org/node/9603054369
+44053,pharmacy,Ma Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603960,89.839440,coordinates,https://www.openstreetmap.org/node/9809250954
+44054,pharmacy,Ma Pharmacy,,,,Chapaldanga Road,Boalmari,বোয়ালমারী,Gunbaha,গুনবহা,23.367498,89.662493,coordinates,https://www.openstreetmap.org/node/7832246784
+44055,pharmacy,Majumdar Drug Hosue,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588974,89.833299,coordinates,https://www.openstreetmap.org/node/9603063260
+44056,pharmacy,Majumdar Medicine Corner,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602838,89.836068,coordinates,https://www.openstreetmap.org/node/9809227690
+44057,pharmacy,MAJUMDER PHARMACY মজুমদার ফার্মেসী,MAJUMDER PHARMACY মজুমদার ফার্মেসী,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.587716,89.834667,coordinates,https://www.openstreetmap.org/way/534183804
+44058,pharmacy,Maruf Medical Hall মারুফ মেডিকেল হল,Maruf Medical Hall মারুফ মেডিকেল হল,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.587496,89.835376,coordinates,https://www.openstreetmap.org/way/534183713
+44059,pharmacy,Masud Pharma,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588816,89.833455,coordinates,https://www.openstreetmap.org/node/9603063254
+44060,pharmacy,Matribhumi Medical Hall,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604237,89.835856,coordinates,https://www.openstreetmap.org/node/9603054360
+44061,pharmacy,Medical Hall,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602807,89.835959,coordinates,https://www.openstreetmap.org/node/9809211469
+44062,pharmacy,Medicine Center,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.589197,89.833068,coordinates,https://www.openstreetmap.org/node/9603063265
+44063,pharmacy,Medicine Corner,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588201,89.834199,coordinates,https://www.openstreetmap.org/node/9603063241
+44064,pharmacy,Mim Drugs House,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588852,89.833417,coordinates,https://www.openstreetmap.org/node/9603063255
+44065,pharmacy,Moyenuddin Drug House,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588150,89.834258,coordinates,https://www.openstreetmap.org/node/9603063240
+44066,pharmacy,Muksudpur Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588651,89.833677,coordinates,https://www.openstreetmap.org/node/9603063249
+44067,pharmacy,Muksudpur Medical Hall,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604454,89.836139,coordinates,https://www.openstreetmap.org/node/9603054364
+44068,pharmacy,Musa Pharmcy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604515,89.836326,coordinates,https://www.openstreetmap.org/node/9603054370
+44069,pharmacy,Nahar Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.589056,89.833197,coordinates,https://www.openstreetmap.org/node/9603063263
+44070,pharmacy,narayon Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604629,89.836296,coordinates,https://www.openstreetmap.org/node/9603054367
+44071,pharmacy,New Palli Pharmacy,,,,Chapaldanga Road,Boalmari,বোয়ালমারী,Gunbaha,গুনবহা,23.366862,89.661849,coordinates,https://www.openstreetmap.org/node/7832233662
+44072,pharmacy,New Sheba Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.589271,89.833013,coordinates,https://www.openstreetmap.org/node/9603063267
+44073,pharmacy,Palash Surgical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603154,89.836637,coordinates,https://www.openstreetmap.org/node/9809249881
+44074,pharmacy,Prety Drug house,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602950,89.836039,coordinates,https://www.openstreetmap.org/node/9809237860
+44075,pharmacy,Progoti Mesical Hall,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602981,89.836129,coordinates,https://www.openstreetmap.org/node/9809220499
+44076,pharmacy,Rajbari Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588331,89.834034,coordinates,https://www.openstreetmap.org/node/9603063243
+44077,pharmacy,Rajendra Pharmacy রাজেন্দ্র ফার্মেসি,Rajendra Pharmacy রাজেন্দ্র ফার্মেসি,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603066,89.835063,coordinates,https://www.openstreetmap.org/way/533947652
+44078,pharmacy,Rani Drug House,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602872,89.836180,coordinates,https://www.openstreetmap.org/node/9809238927
+44079,pharmacy,Rehean Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588390,89.833977,coordinates,https://www.openstreetmap.org/node/9603063244
+44080,pharmacy,Ridi Pharmacies রিদি ফার্মেসী,Ridi Pharmacies রিদি ফার্মেসী,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.605734,89.838819,coordinates,https://www.openstreetmap.org/way/533972618
+44081,pharmacy,Roy Pharmacy রায় ফার্মেসি,Roy Pharmacy রায় ফার্মেসি,,,,Bhanga,ভাঙ্গা,Manikdha,মানিকদহ,23.439663,89.958808,coordinates,https://www.openstreetmap.org/way/534186425
+44082,pharmacy,Saha Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604984,89.836871,coordinates,https://www.openstreetmap.org/node/9603054381
+44083,pharmacy,Sara Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604610,89.836443,coordinates,https://www.openstreetmap.org/node/9603054372
+44084,pharmacy,Satabdi Medicine corner,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602759,89.835856,coordinates,https://www.openstreetmap.org/node/9809200505
+44085,pharmacy,Sayed Drug House,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603185,89.836746,coordinates,https://www.openstreetmap.org/node/9809243440
+44086,pharmacy,Shaon Mesical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603350,89.837170,coordinates,https://www.openstreetmap.org/node/9809248379
+44087,pharmacy,Shibchar Drugs,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588607,89.833730,coordinates,https://www.openstreetmap.org/node/9603063248
+44088,pharmacy,Shukhi Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604290,89.835982,coordinates,https://www.openstreetmap.org/node/9603054361
+44089,pharmacy,Spondon Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604649,89.836482,coordinates,https://www.openstreetmap.org/node/9603054373
+44090,pharmacy,Tanvi Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602910,89.835927,coordinates,https://www.openstreetmap.org/node/9809201710
+44091,pharmacy,Town Medical,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604564,89.836374,coordinates,https://www.openstreetmap.org/node/9603054371
+44092,pharmacy,Venas Pharmacy,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602467,89.834116,coordinates,https://www.openstreetmap.org/node/9809227434
+44093,pharmacy,Zubaida Pharmacy জোবাইদা ফামের্সী,Zubaida Pharmacy জোবাইদা ফামের্সী,,,"Boalmari Bazar, বোয়ালমারী",Boalmari,বোয়ালমারী,,,23.387105,89.680351,coordinates,https://www.openstreetmap.org/node/14080901750
+44094,pharmacy,দত্ত ফার্মেসী,দত্ত ফার্মেসী,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542543,89.628688,coordinates,https://www.openstreetmap.org/way/533514571
+44095,pitch,Bagat Bazar Football Field,,,,,Madhukhali,মধুখালী,Bagat,বাগাট,23.526466,89.594382,coordinates,https://www.openstreetmap.org/way/533511303
+44096,playground,Asraful Ulum Madrasa Playgound,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.597283,89.820673,coordinates,https://www.openstreetmap.org/way/1056382967
+44097,playground,Bhanga Upazila Health Complex Math,,,,,Bhanga,ভাঙ্গা,,,23.382127,89.979943,coordinates,https://www.openstreetmap.org/way/1056358004
+44098,playground,Faridpur Zilla School,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.608962,89.844257,coordinates,https://www.openstreetmap.org/way/1056382957
+44099,playground,Government Rajendra College Field,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602613,89.842320,coordinates,https://www.openstreetmap.org/way/1056382961
+44100,playground,Mohim Institute Playground,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.598941,89.823464,coordinates,https://www.openstreetmap.org/way/1056382969
+44101,playground,Primary Teacher Training Institute Field,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600425,89.825813,coordinates,https://www.openstreetmap.org/way/1056382970
+44102,playground,Sarda Sundory Mohila College,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600536,89.827254,coordinates,https://www.openstreetmap.org/way/1056382968
+44103,playground,School Math,,,,,Bhanga,ভাঙ্গা,,,23.379428,89.983301,coordinates,https://www.openstreetmap.org/way/1056357998
+44104,playground,School Math,,,,,Bhanga,ভাঙ্গা,,,23.389599,89.980201,coordinates,https://www.openstreetmap.org/way/1056358003
+44105,playground,Yasin College Math,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.612312,89.853390,coordinates,https://www.openstreetmap.org/way/1056382955
+44106,power_plant,Faridpur Peaking Power plant,,,,,Faridpur Sadar,ফরিদপুর সদর,Majchar,মাচ্চর,23.618656,89.772980,coordinates,https://www.openstreetmap.org/way/354528956
+44107,power_substation,Faridpur,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.591025,89.800032,coordinates,https://www.openstreetmap.org/way/274418294
+44108,restaurant,Abloom Cafeteria,,,https://www.abloomcafeteria.com,"Masjid Bari Sarak, Faridpur",Faridpur Sadar,ফরিদপুর সদর,,,23.602486,89.835358,coordinates,https://www.openstreetmap.org/node/8456392495
+44109,restaurant,Abloom Cafeteria প্রস্ফুটিত ক্যাফেটেরিয়া,Abloom Cafeteria প্রস্ফুটিত ক্যাফেটেরিয়া,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.608140,89.843410,coordinates,https://www.openstreetmap.org/way/533974313
+44110,restaurant,Al Madina Biriany House,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602608,89.835410,coordinates,https://www.openstreetmap.org/node/9809238926
+44111,restaurant,Apon Sweets,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602955,89.834476,coordinates,https://www.openstreetmap.org/way/533947481
+44112,restaurant,Asha Hotel,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588604,89.833549,coordinates,https://www.openstreetmap.org/way/534183897
+44113,restaurant,Bagat Rajkumar Mistanno Vandar বাগাট রাজকুমার মিষ্টান্ন ভান্ডার,Bagat Rajkumar Mistanno Vandar বাগাট রাজকুমার মিষ্টান্ন ভান্ডার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600783,89.828287,coordinates,https://www.openstreetmap.org/way/533930342
+44114,restaurant,Bagat Rajkumar বাগাট রাজকুমার মিষ্টান্ন ভান্ডার,Bagat Rajkumar বাগাট রাজকুমার মিষ্টান্ন ভান্ডার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604758,89.836321,coordinates,https://www.openstreetmap.org/way/533971333
+44115,restaurant,Bagat Sree Krishna Dodhi Ghar,,,,,Madhukhali,মধুখালী,Bagat,বাগাট,23.527557,89.589897,coordinates,https://www.openstreetmap.org/way/533510879
+44116,restaurant,Day Night Restaurant ডে নাইট রেঁস্তোরা,Day Night Restaurant ডে নাইট রেঁস্তোরা,,,,Bhanga,ভাঙ্গা,,,23.387259,89.991267,coordinates,https://www.openstreetmap.org/way/370393788
+44117,restaurant,Faruk Faruk Faruk Resturent,,,,,Madhukhali,মধুখালী,Bagat,বাগাট,23.525828,89.599648,coordinates,https://www.openstreetmap.org/way/533511490
+44118,restaurant,Food Hunter Faridpur,,,,"Thana Road, Faridpur",Faridpur Sadar,ফরিদপুর সদর,Aliabad,আলিয়াবাদ,23.599997,89.835188,coordinates,https://www.openstreetmap.org/node/8412983117
+44119,restaurant,Food Park,,,,Magura Faridpur - Magura - Jhenaidah - Jessore - Khulna - Mongla Rd,Madhukhali,মধুখালী,Bagat,বাগাট,23.526802,89.599865,coordinates,https://www.openstreetmap.org/way/533511518
+44120,restaurant,Food Village খাদ্য গ্রাম,Food Village খাদ্য গ্রাম,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.560751,89.787510,coordinates,https://www.openstreetmap.org/way/533522737
+44121,restaurant,Haji Biriyani হাজী বিরিয়ানী,Haji Biriyani হাজী বিরিয়ানী,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601518,89.832995,coordinates,https://www.openstreetmap.org/node/5179286617
+44122,restaurant,HFC,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.599616,89.834272,coordinates,https://www.openstreetmap.org/way/533933631
+44123,restaurant,Islamia Hotel and Restaurant ইসলামিয়া হোটেল এন্ড রেষ্টুরেন্ট,Islamia Hotel and Restaurant ইসলামিয়া হোটেল এন্ড রেষ্টুরেন্ট,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602259,89.834267,coordinates,https://www.openstreetmap.org/way/533933999
+44124,restaurant,Islamia Restaurant,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602475,89.834384,coordinates,https://www.openstreetmap.org/node/9809238925
+44125,restaurant,Islamiya Fast Food & Bakery ইসলামিয়া ফাস্ট খাবার ও বেকারি,Islamiya Fast Food & Bakery ইসলামিয়া ফাস্ট খাবার ও বেকারি,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.613863,89.855594,coordinates,https://www.openstreetmap.org/way/533980165
+44126,restaurant,Janani Hotel And Resturent,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.544014,89.626203,coordinates,https://www.openstreetmap.org/way/533513672
+44127,restaurant,Janani Hotel জননী হোটেল,Janani Hotel জননী হোটেল,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542320,89.630161,coordinates,https://www.openstreetmap.org/way/533515051
+44128,restaurant,Kalipodo Ghosh & Sons,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543705,89.624313,coordinates,https://www.openstreetmap.org/way/533511737
+44130,restaurant,Khondokar Hotel & Restaurant খন্দকার হোটেল এন্ড রেস্টুরেন্ট,Khondokar Hotel & Restaurant খন্দকার হোটেল এন্ড রেস্টুরেন্ট,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.605379,89.837163,coordinates,https://www.openstreetmap.org/way/533971939
+44131,restaurant,Love Bite Restaurant,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.583243,89.800984,coordinates,https://www.openstreetmap.org/way/533542016
+44132,restaurant,Munna Hotel মুন্না হোটেল,Munna Hotel মুন্না হোটেল,,,Faridpur,Faridpur Sadar,ফরিদপুর সদর,,,23.598766,89.824144,coordinates,https://www.openstreetmap.org/way/533561070
+44133,restaurant,New Dhan Shiri Hotel & Restaurant,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604763,89.836743,coordinates,https://www.openstreetmap.org/way/533971519
+44134,restaurant,Nizam Tea Stall নিজাম টি স্টল,Nizam Tea Stall নিজাম টি স্টল,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542588,89.630639,coordinates,https://www.openstreetmap.org/way/533515060
+44135,restaurant,O2 Pastry & Bakery,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.608201,89.843548,coordinates,https://www.openstreetmap.org/way/533974678
+44136,restaurant,Pach Tara Hotel And Restaurant পাঁচ তারা হোটেল এন্ড রেস্টুরেন্ট,Pach Tara Hotel And Restaurant পাঁচ তারা হোটেল এন্ড রেস্টুরেন্ট,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602030,89.832972,coordinates,https://www.openstreetmap.org/way/533931238
+44137,restaurant,Pulia Restora,,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.369120,90.070565,coordinates,https://www.openstreetmap.org/node/5181189153
+44138,restaurant,Raw Canvas,,,,"South Kalibari Road, Jhiltuly, রাজেন্দ্র কলেজ সড়ক, ফরিদপুর",Faridpur Sadar,ফরিদপুর সদর,,,23.603829,89.842481,coordinates,https://www.openstreetmap.org/node/9136041112
+44139,restaurant,Shahin Hotel & Resturent,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.588050,89.807777,coordinates,https://www.openstreetmap.org/way/533542990
+44140,restaurant,Sukria Bakery and Pastry,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601495,89.834154,coordinates,https://www.openstreetmap.org/way/533932038
+44141,restaurant,Terracotta,,,,,Faridpur Sadar,ফরিদপুর সদর,Aliabad,আলিয়াবাদ,23.599163,89.836736,coordinates,https://www.openstreetmap.org/node/6578252585
+44142,restaurant,গণবাংলা রেস্টুরেন্ট,গণবাংলা রেস্টুরেন্ট,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.585164,89.837004,coordinates,https://www.openstreetmap.org/way/534183483
+44143,restaurant,দিয়া রেসটুরেনট,দিয়া রেসটুরেনট,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.371586,90.033427,coordinates,https://www.openstreetmap.org/node/5181176521
+44144,shop,7 Eleven Mobile Shop,,,,,Madhukhali,মধুখালী,Raipur,রায়পুর,23.535904,89.715199,coordinates,https://www.openstreetmap.org/node/5175834381
+44145,shop,7 Eleven Mobile Shop,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.594672,89.819601,coordinates,https://www.openstreetmap.org/way/533553655
+44146,shop,Abong এবং,Abong এবং,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600252,89.833782,coordinates,https://www.openstreetmap.org/node/5179317809
+44147,shop,Afroza Buildres,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.613705,89.854377,coordinates,https://www.openstreetmap.org/way/533979959
+44148,shop,Akash Dairy Feed and Medicine,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.592116,89.815680,coordinates,https://www.openstreetmap.org/way/533550007
+44149,shop,Akbar Store আকবর স্টোর,Akbar Store আকবর স্টোর,,,,Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.547381,89.854107,coordinates,https://www.openstreetmap.org/way/534184924
+44150,shop,Amina Tower আমিনা টাওয়ার,Amina Tower আমিনা টাওয়ার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601652,89.833361,coordinates,https://www.openstreetmap.org/way/533931184
+44151,shop,Aparupa Beauty Parlor,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603048,89.836287,coordinates,https://www.openstreetmap.org/node/9809232379
+44152,shop,Apex,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602954,89.834857,coordinates,https://www.openstreetmap.org/node/9809235022
+44153,shop,Apu Store অপু স্টোর,Apu Store অপু স্টোর,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542016,89.622499,coordinates,https://www.openstreetmap.org/node/5175788390
+44154,shop,Avinaba Bastraloy,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543720,89.625573,coordinates,https://www.openstreetmap.org/way/533512963
+44155,shop,Ayub Tea Stall আইয়ুব টি স্টল,Ayub Tea Stall আইয়ুব টি স্টল,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.594318,89.819025,coordinates,https://www.openstreetmap.org/way/533552697
+44156,shop,Azad Furniture,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.606190,89.839291,coordinates,https://www.openstreetmap.org/node/5179636661
+44157,shop,BabyShop,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601737,89.833463,coordinates,https://www.openstreetmap.org/node/5179284391
+44158,shop,BADC Fertilizer Godown বিএডিসি সার গুদামঘর,BADC Fertilizer Godown বিএডিসি সার গুদামঘর,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.612701,89.852046,coordinates,https://www.openstreetmap.org/way/533978966
+44159,shop,Bari Plaza Shopping Complex বারী প্লাজা শপিং কমপ্লেক্স,Bari Plaza Shopping Complex বারী প্লাজা শপিং কমপ্লেক্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600299,89.833786,coordinates,https://www.openstreetmap.org/node/5179322721
+44160,shop,Bata,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601916,89.834074,coordinates,https://www.openstreetmap.org/way/533932028
+44161,shop,Bata Bazar বাটা বাজার,Bata Bazar বাটা বাজার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602676,89.834759,coordinates,https://www.openstreetmap.org/node/5179422923
+44162,shop,Bhanga Bazar Thana Road,,,,,Bhanga,ভাঙ্গা,,,23.381718,89.982310,coordinates,https://www.openstreetmap.org/node/11919628190
+44163,shop,Bipasha Jewelers বিপাশা জুয়েলার্স,Bipasha Jewelers বিপাশা জুয়েলার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604193,89.835739,coordinates,https://www.openstreetmap.org/way/533970292
+44164,shop,Brammon Kanda ব্রাম্মনকান্দা,Brammon Kanda ব্রাম্মনকান্দা,,,,Madhukhali,মধুখালী,Raipur,রায়পুর,23.533929,89.674545,coordinates,https://www.openstreetmap.org/node/5175837869
+44165,shop,Chader Bari Collection চাঁদের বাড়ী কালেকশন,Chader Bari Collection চাঁদের বাড়ী কালেকশন,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600309,89.834096,coordinates,https://www.openstreetmap.org/way/533933419
+44166,shop,Chan mia Shop,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.570997,89.791695,coordinates,https://www.openstreetmap.org/way/533523161
+44167,shop,Chandan Jewelers চন্দন জুয়েলার্স,Chandan Jewelers চন্দন জুয়েলার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603461,89.835077,coordinates,https://www.openstreetmap.org/way/533951014
+44168,shop,Choa-Diya Store,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.597507,89.822754,coordinates,https://www.openstreetmap.org/way/533555717
+44169,shop,CNS Computer,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.599806,89.826641,coordinates,https://www.openstreetmap.org/way/533929448
+44170,shop,Computer Source Ltd কম্পিউটার সোর্স লিমিটেড,Computer Source Ltd কম্পিউটার সোর্স লিমিটেড,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602747,89.832939,coordinates,https://www.openstreetmap.org/way/533931497
+44171,shop,Dipti Jewelers দিপ্তী জুয়েলার্স Jewelry Store,Dipti Jewelers দিপ্তী জুয়েলার্স Jewelry Store,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603671,89.835189,coordinates,https://www.openstreetmap.org/way/533963460
+44172,shop,Eakub store,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602728,89.835785,coordinates,https://www.openstreetmap.org/node/9809237078
+44173,shop,Faridpur New Market,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601403,89.833579,coordinates,https://www.openstreetmap.org/node/2426540471
+44174,shop,Gini Bhabon গিণি ভবন,Gini Bhabon গিণি ভবন,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603533,89.835082,coordinates,https://www.openstreetmap.org/way/533962360
+44175,shop,Hello Faridpur,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600502,89.828391,coordinates,https://www.openstreetmap.org/way/533930353
+44176,shop,Himaloy Trade Centre,,,,"Dhaka - Faridpur Hwy, Faridpur",Faridpur Sadar,ফরিদপুর সদর,,,23.600901,89.828420,coordinates,https://www.openstreetmap.org/way/533930307
+44177,shop,HUAWEI,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602024,89.833473,coordinates,https://www.openstreetmap.org/node/5179293400
+44178,shop,Indrojit Store,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.593557,89.819222,coordinates,https://www.openstreetmap.org/way/533553049
+44180,shop,Ishita Electronics,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.544041,89.626113,coordinates,https://www.openstreetmap.org/way/533513701
+44181,shop,Islam snacks,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602635,89.835589,coordinates,https://www.openstreetmap.org/node/9809227689
+44182,shop,Islamia Book Depo ইসলামিয়া বুক ডিপো,Islamia Book Depo ইসলামিয়া বুক ডিপো,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600709,89.834024,coordinates,https://www.openstreetmap.org/way/533933048
+44183,shop,Janany Telecom জননী টেলিকম,Janany Telecom জননী টেলিকম,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543327,89.626615,coordinates,https://www.openstreetmap.org/node/5175817466
+44184,shop,Joba Store,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602494,89.834200,coordinates,https://www.openstreetmap.org/node/9809227688
+44185,shop,Josserr Auto,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.612945,89.853724,coordinates,https://www.openstreetmap.org/way/533979559
+44186,shop,Joy Store জয় স্টোর,Joy Store জয় স্টোর,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543563,89.625697,coordinates,https://www.openstreetmap.org/way/533513034
+44187,shop,Kanaipur Telecom,,,,,Faridpur Sadar,ফরিদপুর সদর,Kanaipur,কানাইপুর,23.539994,89.769258,coordinates,https://www.openstreetmap.org/node/5175860418
+44188,shop,Karugreha কারুগৃহ,Karugreha কারুগৃহ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602926,89.832740,coordinates,https://www.openstreetmap.org/node/5179291731
+44189,shop,Kazi Furniture কাজি ফার্নিচার,Kazi Furniture কাজি ফার্নিচার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.592202,89.831529,coordinates,https://www.openstreetmap.org/way/534184185
+44190,shop,Kmi Online Shop Office,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.611548,89.857571,coordinates,https://www.openstreetmap.org/way/533980339
+44191,shop,Kolikata Herbal Medi Care কলিকাতা হারবাল মেডিকেয়ার,Kolikata Herbal Medi Care কলিকাতা হারবাল মেডিকেয়ার,,,"কবি জসীমউদ্দীন সড়ক, Faridpur",Faridpur Sadar,ফরিদপুর সদর,,,23.603790,89.832006,coordinates,https://www.openstreetmap.org/way/533930770
+44192,shop,Lee Plaza,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600101,89.834115,coordinates,https://www.openstreetmap.org/way/533933630
+44193,shop,LG Show Room এলজি শো-রুম,LG Show Room এলজি শো-রুম,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601036,89.828994,coordinates,https://www.openstreetmap.org/node/5179277640
+44194,shop,LIHAN TELECOM & ELECTRIC,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542295,89.630517,coordinates,https://www.openstreetmap.org/node/5175826362
+44195,shop,Limon Auto Works,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.606122,89.839140,coordinates,https://www.openstreetmap.org/node/5179637828
+44196,shop,Lotto,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602240,89.833859,coordinates,https://www.openstreetmap.org/way/533933717
+44197,shop,M/S Jafor Enterprise এম / এস জাফর এন্টারপ্রাইজ,M/S Jafor Enterprise এম / এস জাফর এন্টারপ্রাইজ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.594535,89.818404,coordinates,https://www.openstreetmap.org/node/5176119765
+44198,shop,Ma Jahanara Shoe,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603043,89.834695,coordinates,https://www.openstreetmap.org/node/9809219495
+44199,shop,Madars Electronic,,,,Chapaldanga Road,Boalmari,বোয়ালমারী,Gunbaha,গুনবহা,23.366960,89.662267,coordinates,https://www.openstreetmap.org/node/7832252647
+44200,shop,Madhukhali Bazar kali Bari,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.544055,89.622626,coordinates,https://www.openstreetmap.org/node/5175794223
+44201,shop,Majkandi Bazar,,,,,Madhukhali,মধুখালী,Raipur,রায়পুর,23.532805,89.724152,coordinates,https://www.openstreetmap.org/way/533517789
+44202,shop,Masud Store মাসুদ স্টোর,Masud Store মাসুদ স্টোর,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.593947,89.819204,coordinates,https://www.openstreetmap.org/way/533552714
+44203,shop,Mayer Doya Store,,,,Chapaldanga Road,Boalmari,বোয়ালমারী,Gunbaha,গুনবহা,23.367705,89.661689,coordinates,https://www.openstreetmap.org/node/7832243756
+44204,shop,Maznu Tea Stall মজনু টি স্টল,Maznu Tea Stall মজনু টি স্টল,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.593705,89.819264,coordinates,https://www.openstreetmap.org/way/533552787
+44205,shop,Mehedi Crocaries,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602445,89.834362,coordinates,https://www.openstreetmap.org/node/9809227927
+44206,shop,Messars Hasem & Son's মেসার্স হাশেম এন্ড সন্স,Messars Hasem & Son's মেসার্স হাশেম এন্ড সন্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602778,89.832827,coordinates,https://www.openstreetmap.org/node/5179291763
+44207,shop,Mintu Tea Stall মিন্টু টি স্টল,Mintu Tea Stall মিন্টু টি স্টল,,,,Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.545931,89.856280,coordinates,https://www.openstreetmap.org/way/534185168
+44208,shop,Mobile Care মোবাইল কেয়ার,Mobile Care মোবাইল কেয়ার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601111,89.834303,coordinates,https://www.openstreetmap.org/way/533932165
+44209,shop,Molla Electronics মোল্লা ইলেক্ট্রনিক্স,Molla Electronics মোল্লা ইলেক্ট্রনিক্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601409,89.832538,coordinates,https://www.openstreetmap.org/way/533930931
+44210,shop,Molla poultry Feed,,,,Chapaldanga Road,Boalmari,বোয়ালমারী,Gunbaha,গুনবহা,23.366487,89.662090,coordinates,https://www.openstreetmap.org/node/7832264664
+44211,shop,Molla Store,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.606538,89.862927,coordinates,https://www.openstreetmap.org/way/534181772
+44212,shop,Momotaz Shorno Mohall মমতাজ স্বর্ণ মহল,Momotaz Shorno Mohall মমতাজ স্বর্ণ মহল,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603783,89.835317,coordinates,https://www.openstreetmap.org/way/533963764
+44213,shop,Monowara Store মোনয়ার স্টোর,Monowara Store মোনয়ার স্টোর,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.606753,89.841221,coordinates,https://www.openstreetmap.org/way/533973548
+44214,shop,Munia electronics,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602420,89.834324,coordinates,https://www.openstreetmap.org/node/9809232378
+44215,shop,Murad Tea Stall মুরাদ টি স্টল,Murad Tea Stall মুরাদ টি স্টল,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600594,89.834052,coordinates,https://www.openstreetmap.org/node/5179316522
+44216,shop,Nayon Store,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543733,89.625676,coordinates,https://www.openstreetmap.org/way/533513113
+44217,shop,New Aporupa Jewelers নিউ অপরুপা জুয়েলার্স,New Aporupa Jewelers নিউ অপরুপা জুয়েলার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603372,89.834878,coordinates,https://www.openstreetmap.org/way/533947714
+44218,shop,New Dipika Jewelers নিউ দিপিকা জুয়েলার্স,New Dipika Jewelers নিউ দিপিকা জুয়েলার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603592,89.835104,coordinates,https://www.openstreetmap.org/way/533963211
+44219,shop,New Rada madov Jewelers এম. এম. জুয়েলার্স,New Rada madov Jewelers এম. এম. জুয়েলার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603159,89.834643,coordinates,https://www.openstreetmap.org/way/533947507
+44220,shop,New Sujon Bedding Stor,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543794,89.625870,coordinates,https://www.openstreetmap.org/way/533513176
+44221,shop,Nilu Telecom নিলু টেলিকম,Nilu Telecom নিলু টেলিকম,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601642,89.833311,coordinates,https://www.openstreetmap.org/node/5179285872
+44222,shop,Nitol Motors Limited নিটল মটরস লিমিটেড,Nitol Motors Limited নিটল মটরস লিমিটেড,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.594701,89.818544,coordinates,https://www.openstreetmap.org/way/533551971
+44223,shop,Nokshi Katha নকশী কাথা,Nokshi Katha নকশী কাথা,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601585,89.833141,coordinates,https://www.openstreetmap.org/node/5179283681
+44224,shop,Now & Wow,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600190,89.834096,coordinates,https://www.openstreetmap.org/way/533933629
+44225,shop,Nurani Jewellers নূরানি গহনা,Nurani Jewellers নূরানি গহনা,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603394,89.835304,coordinates,https://www.openstreetmap.org/way/533951005
+44226,shop,Oasis Bakery,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.599448,89.834294,coordinates,https://www.openstreetmap.org/node/5179322710
+44227,shop,Octopus Super Shop অক্টোপাস সুপার শপ,Octopus Super Shop অক্টোপাস সুপার শপ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601628,89.832770,coordinates,https://www.openstreetmap.org/way/533930935
+44228,shop,Oisi Telecom & Stationary,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602086,89.834244,coordinates,https://www.openstreetmap.org/node/5179294398
+44229,shop,OPPO,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602131,89.832887,coordinates,https://www.openstreetmap.org/way/533931250
+44230,shop,Otobi,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.608061,89.843251,coordinates,https://www.openstreetmap.org/way/533974236
+44231,shop,Pijush Kumar Saha Store,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543681,89.624523,coordinates,https://www.openstreetmap.org/way/533512108
+44232,shop,Polash Electric পলাশ ইলেকট্রিক,Polash Electric পলাশ ইলেকট্রিক,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602217,89.832820,coordinates,https://www.openstreetmap.org/way/533931253
+44233,shop,Pragoti Jewelers প্রগতী জুয়েলার্স,Pragoti Jewelers প্রগতী জুয়েলার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604011,89.835637,coordinates,https://www.openstreetmap.org/node/5179608559
+44234,shop,Raihan Mall রায়হান মল,Raihan Mall রায়হান মল,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601238,89.830296,coordinates,https://www.openstreetmap.org/way/533930497
+44235,shop,"Rangs, RangsTel And Toshiba",,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604682,89.829721,coordinates,https://www.openstreetmap.org/way/533931301
+44236,shop,Ratna Jewelers রত্না জুয়েলার্স,Ratna Jewelers রত্না জুয়েলার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603985,89.835554,coordinates,https://www.openstreetmap.org/way/533966310
+44237,shop,Raymond Shop রেমন্ড শপ,Raymond Shop রেমন্ড শপ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601399,89.832922,coordinates,https://www.openstreetmap.org/way/533931050
+44238,shop,Ripon Tea Stall রিপন টি স্টল,Ripon Tea Stall রিপন টি স্টল,,,,Bhanga,ভাঙ্গা,Manikdha,মানিকদহ,23.434268,89.956565,coordinates,https://www.openstreetmap.org/way/534186619
+44239,shop,Rony Tea Stall,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603897,89.835479,coordinates,https://www.openstreetmap.org/way/533965981
+44240,shop,Roton Cycle Mart,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603041,89.834900,coordinates,https://www.openstreetmap.org/node/5179424191
+44241,shop,Ruhul store রুহুলের দোকান,Ruhul store রুহুলের দোকান,,,,Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.547411,89.854219,coordinates,https://www.openstreetmap.org/way/534185148
+44242,shop,Rupali Traders রূপালী ব্যবসায়ীরা,Rupali Traders রূপালী ব্যবসায়ীরা,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607689,89.842971,coordinates,https://www.openstreetmap.org/node/5179651731
+44243,shop,Sadia Mobile Point সাদিয়া মোবাইল পয়েন্ট,Sadia Mobile Point সাদিয়া মোবাইল পয়েন্ট,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601362,89.832915,coordinates,https://www.openstreetmap.org/node/5179284373
+44244,shop,Sadika Krishi Vander,,,,Chapaldanga Road,Boalmari,বোয়ালমারী,Gunbaha,গুনবহা,23.367679,89.662107,coordinates,https://www.openstreetmap.org/node/7832235952
+44245,shop,Samsung,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602904,89.834787,coordinates,https://www.openstreetmap.org/node/9809202796
+44246,shop,Samsung Smartphone Cafe স্যামসাং স্মার্টফোন ক্যাফে,Samsung Smartphone Cafe স্যামসাং স্মার্টফোন ক্যাফে,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.601959,89.833067,coordinates,https://www.openstreetmap.org/node/5179288649
+44247,shop,Sarna Kutir Biponi Bitan,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.599298,89.826821,coordinates,https://www.openstreetmap.org/way/234399798
+44248,shop,Sawmi ohone,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602822,89.834718,coordinates,https://www.openstreetmap.org/node/9809215464
+44249,shop,Selim Tea Stall সেলিম টি স্টল,Selim Tea Stall সেলিম টি স্টল,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602951,89.832672,coordinates,https://www.openstreetmap.org/way/533931457
+44250,shop,Sha Amanot transport,,,,,Bhanga,ভাঙ্গা,,,23.379980,89.983825,coordinates,https://www.openstreetmap.org/way/1284847479
+44251,shop,Shamsuddin Tower সামসুদ্দিন টাওয়ার,Shamsuddin Tower সামসুদ্দিন টাওয়ার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602096,89.833377,coordinates,https://www.openstreetmap.org/way/533931689
+44252,shop,Sharee Kutir শাড়ি কুটির,Sharee Kutir শাড়ি কুটির,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.600625,89.833552,coordinates,https://www.openstreetmap.org/way/533933063
+44253,shop,Shari Museum,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602875,89.832376,coordinates,https://www.openstreetmap.org/way/533931439
+44254,shop,Sharma store শর্মা দোকান,Sharma store শর্মা দোকান,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607847,89.860697,coordinates,https://www.openstreetmap.org/way/534181534
+44256,shop,Shormi Jewelers শর্মি জুয়েলার্স,Shormi Jewelers শর্মি জুয়েলার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603248,89.834785,coordinates,https://www.openstreetmap.org/way/533947522
+44257,shop,Singer Plus সিঙ্গার প্লাস,Singer Plus সিঙ্গার প্লাস,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603654,89.831176,coordinates,https://www.openstreetmap.org/way/533931383
+44258,shop,Smart Phone Plaza,,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543364,89.627612,coordinates,https://www.openstreetmap.org/node/8839944890
+44259,shop,Sohag Store,,,,Chitar Bazar Road,Boalmari,বোয়ালমারী,Dadpur,দাদপুর,23.431641,89.712535,coordinates,https://www.openstreetmap.org/node/7834730011
+44260,shop,Sohel Telecom,,,,,Nagarkanda,নগরকান্দা,Talma,তালমা,23.511202,89.879306,coordinates,https://www.openstreetmap.org/way/534185712
+44261,shop,Sony Showroom সনি শোরুম,Sony Showroom সনি শোরুম,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604420,89.831096,coordinates,https://www.openstreetmap.org/way/533930768
+44262,shop,Stamp Shop,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.606994,89.841965,coordinates,https://www.openstreetmap.org/node/5179643307
+44263,shop,Subarna Jewelers সুবর্ণা জুয়েলার্স,Subarna Jewelers সুবর্ণা জুয়েলার্স,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604088,89.835648,coordinates,https://www.openstreetmap.org/way/533966411
+44264,shop,Tahertraders,,,,Faridpur,Faridpur Sadar,ফরিদপুর সদর,,,23.601073,89.831585,coordinates,https://www.openstreetmap.org/way/533930674
+44265,shop,Tat bazar,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602985,89.834613,coordinates,https://www.openstreetmap.org/node/9809239452
+44266,shop,Tazel Tailor Shop,,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.368160,90.071108,coordinates,https://www.openstreetmap.org/node/5181187700
+44267,shop,Tetas Auto Service তিতাস অটো সাভিস,Tetas Auto Service তিতাস অটো সাভিস,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607399,89.860262,coordinates,https://www.openstreetmap.org/node/5181109503
+44268,shop,Tofayel Book,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602561,89.835456,coordinates,https://www.openstreetmap.org/node/9809220498
+44269,shop,Usha Hardware উষা হার্ডওয়্যারের,Usha Hardware উষা হার্ডওয়্যারের,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543446,89.625769,coordinates,https://www.openstreetmap.org/way/533513223
+44270,shop,Uzzal Store উজ্জ্বল ষ্টোর,Uzzal Store উজ্জ্বল ষ্টোর,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542795,89.630052,coordinates,https://www.openstreetmap.org/node/5175820203
+44271,shop,Walton Showroom ওয়ালটন,Walton Showroom ওয়ালটন,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.605297,89.836869,coordinates,https://www.openstreetmap.org/way/533971854
+44272,shop,Walton ওয়ালটন,Walton ওয়ালটন,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.602843,89.832787,coordinates,https://www.openstreetmap.org/node/5179291032
+44273,shop,Wisdom Mokaddem Trust Market বাইতুল মোকাদ্দেম ট্রাস্ট মার্কেট,Wisdom Mokaddem Trust Market বাইতুল মোকাদ্দেম ট্রাস্ট মার্কেট,,,Faridpur,Faridpur Sadar,ফরিদপুর সদর,,,23.601067,89.830518,coordinates,https://www.openstreetmap.org/way/533930557
+44274,shop,Zahin Electronics,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604300,89.831309,coordinates,https://www.openstreetmap.org/way/533931381
+44275,shop,গড়িয়াদহ বাজার,গড়িয়াদহ বাজার,,,,Madhukhali,মধুখালী,Dumain,ডুমাইন,23.544683,89.533634,coordinates,https://www.openstreetmap.org/node/5175772061
+44276,shop,তিতাস,তিতাস,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607598,89.860188,coordinates,https://www.openstreetmap.org/way/533980616
+44277,shop,পলাশ বুক ডিপো,পলাশ বুক ডিপো,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543734,89.626125,coordinates,https://www.openstreetmap.org/way/533513398
+44278,shop,মল্লিকপুর বাজার,মল্লিকপুর বাজার,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.595406,89.820456,coordinates,https://www.openstreetmap.org/node/5176142814
+44279,shop,সিরাজ প্রিন্টার্স,সিরাজ প্রিন্টার্স,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543323,89.626072,coordinates,https://www.openstreetmap.org/way/533513527
+44280,townhall,Bhanga Pourashava Office,,,,,Bhanga,ভাঙ্গা,,,23.392230,89.976182,coordinates,https://www.openstreetmap.org/node/3301940007

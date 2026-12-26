@@ -1,0 +1,22 @@
+﻿source_id,category,name,bn_name,phone,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1098,bus_terminal,Sripur Bus Station,,,Rajbari Sadar,রাজবাড়ী সদর,Dadshee,দাদশী,23.736928,89.655597,coordinates,https://www.openstreetmap.org/node/410141133
+1099,ferry_ghat,Daulatdia Ferry Terminal,দৌলতদিয়া ফেরি টার্মিনাল,,Goalanda,গোয়ালন্দ,Doulatdia,দৌলতদিয়া,23.769825,89.787329,coordinates,https://www.openstreetmap.org/node/317600188
+1100,ferry_ghat,Dawlodia Feri Ghat-7,,,Goalanda,গোয়ালন্দ,Doulatdia,দৌলতদিয়া,23.767290,89.790766,coordinates,https://www.openstreetmap.org/node/10233136963
+1101,ferry_ghat,Langalbadh Ghat,,,Pangsha,পাংশা,Kasbamajhail,কসবামাজাইল,23.666337,89.366377,coordinates,https://www.openstreetmap.org/node/6038793967
+1102,ferry_ghat,Naduria Ghat,,,Pangsha,পাংশা,Kasbamajhail,কসবামাজাইল,23.668637,89.366871,coordinates,https://www.openstreetmap.org/node/6038793968
+1103,railway_station,Baharpur,বহরপুর,,Baliakandi,বালিয়াকান্দি,Islampur,ইসলামপুর,23.686380,89.561516,coordinates,https://www.openstreetmap.org/node/2577329862
+1104,railway_station,Goalanda Bazar Railway Station,গোয়ালন্দ বাজার,,Goalanda,গোয়ালন্দ,Uzancar,উজানচর,23.723903,89.764130,coordinates,https://www.openstreetmap.org/node/2429171728
+1105,railway_station,Goalundo Ghat,গোয়ালন্দ ঘাট,,Goalanda,গোয়ালন্দ,Doulatdia,দৌলতদিয়া,23.761875,89.780452,coordinates,https://www.openstreetmap.org/node/1472130093
+1106,railway_station,Kalukhali Junction,কালুখালী জংশন,,Kalukhali,কালুখালী,Ratandia,রতনদিয়া,23.768146,89.480410,coordinates,https://www.openstreetmap.org/node/2577322733
+1107,railway_station,Machhpara,মাছপাড়া,,Pangsha,পাংশা,Machhpara,মাছপাড়া,23.804422,89.357451,coordinates,https://www.openstreetmap.org/node/6197579948
+1108,railway_station,Pachuria,পাঁচুরিয়া জংশন,,Rajbari Sadar,রাজবাড়ী সদর,Borat,বরাট,23.747539,89.711715,coordinates,https://www.openstreetmap.org/node/2425716838
+1109,railway_station,Pangsha Railway Station,পাংশা,,Pangsha,পাংশা,,,23.786153,89.417152,coordinates,https://www.openstreetmap.org/node/2429206696
+1110,railway_station,Surjonogor,,,Rajbari Sadar,রাজবাড়ী সদর,Mijanpur,মিজানপুর,23.773444,89.596940,coordinates,https://www.openstreetmap.org/node/7472897115
+1111,railway_station,আড়কান্দি,আড়কান্দি,,Baliakandi,বালিয়াকান্দি,Baharpur,বহরপুর,23.638816,89.579932,coordinates,https://www.openstreetmap.org/node/7472900664
+1112,railway_station,খানখানাপুর,খানখানাপুর,,Rajbari Sadar,রাজবাড়ী সদর,Khankhanapur,খানখানাপুর,23.701275,89.713381,coordinates,https://www.openstreetmap.org/node/7517284170
+1113,railway_station,নলিয়াগ্রাম,নলিয়াগ্রাম,,Baliakandi,বালিয়াকান্দি,Jamalpur,জামালপুর,23.602524,89.605635,coordinates,https://www.openstreetmap.org/node/7472900665
+1114,railway_station,বসন্তপুর,বসন্তপুর,,Rajbari Sadar,রাজবাড়ী সদর,Basantapur,বসন্তপুর,23.661807,89.719027,coordinates,https://www.openstreetmap.org/node/7517284169
+1115,railway_station,বেলগাছি,বেলগাছি,,Rajbari Sadar,রাজবাড়ী সদর,Khangonj,খানগঞ্জ,23.780986,89.541090,coordinates,https://www.openstreetmap.org/node/7472897116
+1116,railway_station,রাজবাড়ী,রাজবাড়ী,65223,Rajbari Sadar,রাজবাড়ী সদর,,,23.762848,89.645345,coordinates,
+1117,railway_station,রামদিয়া,রামদিয়া,,Baliakandi,বালিয়াকান্দি,Islampur,ইসলামপুর,23.707275,89.524492,coordinates,https://www.openstreetmap.org/node/9846597898
+1118,river_port,Dhawapara (Joukura) River Port,ধাওয়াপাড়া (জৌকুড়া) নদী বন্দর,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

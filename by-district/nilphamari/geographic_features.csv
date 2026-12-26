@@ -1,0 +1,20 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+4249,dam,Dimla - Rangpur Road,ডিমলা - জলঢাকা সড়ক,,Dimla,ডিমলা,Dimla Sadar,ডিমলা সদর,26.102895,88.941365,coordinates,https://www.openstreetmap.org/way/686436261
+4250,forest,আমবাগান,আমবাগান,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.218478,88.883933,coordinates,https://www.openstreetmap.org/way/687997883
+4251,protected_area,দক্ষিণ বালাপাড়া ঈদগাহ,দক্ষিণ বালাপাড়া ঈদগাহ,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.213581,88.888075,coordinates,https://www.openstreetmap.org/way/680017462
+4252,river,Cheka Dara River,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.142205,88.820927,coordinates,https://www.openstreetmap.org/way/542069319
+4253,river,Shalki River,,,Domar,ডোমার,Boragari,বোড়াগাড়ী,26.112087,88.826712,coordinates,https://www.openstreetmap.org/way/543357698
+4254,river,কুমলাই নদী,কুমলাই নদী,,Dimla,ডিমলা,Khogakharibari,খগা খড়িবাড়ী,26.206132,88.944845,coordinates,https://www.openstreetmap.org/way/682651437
+4255,river,নাউতারা নদী,নাউতারা নদী,,Dimla,ডিমলা,Noutara,নাউতারা,26.129670,88.993045,coordinates,https://www.openstreetmap.org/way/682649405
+4256,river,বুড়ি তিস্তা নদী,বুড়ি তিস্তা নদী,,Dimla,ডিমলা,Noutara,নাউতারা,26.151332,88.978896,coordinates,https://www.openstreetmap.org/relation/9566106
+4257,river,বুড়ী তিস্তা,বুড়ী তিস্তা,,Jaldhaka,জলঢাকা,,,26.023566,89.057681,coordinates,https://www.openstreetmap.org/way/598504773
+4258,river,বুড়ী তিস্তা নদী,বুড়ী তিস্তা নদী,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.223316,88.873410,coordinates,https://www.openstreetmap.org/way/679432261
+4259,river,সিংহারা নদী,সিংহারা নদী,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.156353,88.911790,coordinates,https://www.openstreetmap.org/way/707977301
+4260,water_body,CO dighi,,,Nilphamari Sadar,নীলফামারী সদর,,,25.927720,88.852390,coordinates,https://www.openstreetmap.org/way/552273390
+4261,water_body,Jail Pond,,,Nilphamari Sadar,নীলফামারী সদর,Itakhola,ইটাখোলা,25.923253,88.867937,coordinates,https://www.openstreetmap.org/way/626980338
+4262,water_body,Kharkhori river,,,Saidpur,সৈয়দপুর,Botlagari,বোতলাগাড়ী,25.775012,88.877077,coordinates,https://www.openstreetmap.org/way/300785105
+4263,water_body,Khora nodi,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.209897,88.906965,coordinates,https://www.openstreetmap.org/way/622694504
+4264,water_body,Montokura,মন্তকুড়া,"Thakurganj, Dimla, Nilphamari",Dimla,ডিমলা,Paschim Chhatnay,পশ্চিম ছাতনাই,26.260396,88.876798,coordinates,https://www.openstreetmap.org/way/331175313
+4265,water_body,Siphon,,,Dimla,ডিমলা,Noutara,নাউতারা,26.081620,88.989376,coordinates,https://www.openstreetmap.org/way/598502129
+4266,water_body,Thakur nodi,ঠাকুর নদী,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.218946,88.895609,coordinates,https://www.openstreetmap.org/way/622692047
+4267,water_body,UP pond,,,Dimla,ডিমলা,Balapara,বালাপাড়া,26.208794,88.908574,coordinates,https://www.openstreetmap.org/way/623074374

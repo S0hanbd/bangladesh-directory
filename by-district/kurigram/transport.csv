@@ -1,0 +1,13 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1301,land_port,Sonahat Land Port,সোনাহাট স্থলবন্দর,,https://sonahat.blpa.gov.bd,,Bhurungamari,ভুরুঙ্গামারী,,,,,source,https://sonahat.blpa.gov.bd/pages/static-pages/695e3b07c4774958d7b720c0
+1302,bus_terminal,Kurigram Bus Stand কুড়িগ্রাম বাস স্ট্যান্ড,Kurigram Bus Stand কুড়িগ্রাম বাস স্ট্যান্ড,,,,Kurigram Sadar,কুড়িগ্রাম সদর,,,25.810335,89.634586,coordinates,https://www.openstreetmap.org/way/541654796
+1303,bus_terminal,Micro Bus Stand,,,,,Kurigram Sadar,কুড়িগ্রাম সদর,,,25.811937,89.642772,coordinates,https://www.openstreetmap.org/way/541656810
+1304,bus_terminal,Mini Truck Stand মিনি ট্রাক স্ট্যান্ড,Mini Truck Stand মিনি ট্রাক স্ট্যান্ড,,,,Kurigram Sadar,কুড়িগ্রাম সদর,,,25.812416,89.640836,coordinates,https://www.openstreetmap.org/way/541656290
+1305,other,Bhurungamari Bus Stop,,,,,Bhurungamari,ভুরুঙ্গামারী,Bhurungamari,ভূরুঙ্গামারী,26.108800,89.674061,coordinates,https://www.openstreetmap.org/way/541820171
+1306,railway_station,Balabarihat Railway Station,বালাবাড়ী হাট,,,"চিলমারী, কুড়িগ্রাম",Chilmari,চিলমারী,Thanahat,থানাহাট,25.584174,89.668087,coordinates,https://www.openstreetmap.org/node/1478704271
+1307,railway_station,Kurigram,কুড়িগ্রাম,61366,,Kurigram Hwy,Kurigram Sadar,কুড়িগ্রাম সদর,Belgacha,বেলগাছা,25.807557,89.621296,coordinates,
+1308,railway_station,Rajarhat,রাজারহাট,,,,Rajarhat,রাজারহাট,Rajarhat,রাজারহাট,25.797877,89.546139,coordinates,https://www.openstreetmap.org/way/541189933
+1309,railway_station,Romna Railway Station,রমনা,,,"Chilmari, Kurigram, 5630",Chilmari,চিলমারী,Ramna,রমনা,25.576460,89.674933,coordinates,https://www.openstreetmap.org/way/438485879
+1310,railway_station,Ulipur Railway Station,উলিপুর,,,Ulipur,Ulipur,উলিপুর,Dhamsreni,ধামশ্রেণী,25.652119,89.623877,coordinates,https://www.openstreetmap.org/node/4014790026
+1311,river_port,Chilmari River port,চিলমারী নদী বন্দর,,,,Chilmari,চিলমারী,Ramna,রমনা,25.572300,89.679343,coordinates,
+1312,river_port,Rowmari-Rajibpur River Port,রৌমারী-রাজিবপুর নদী বন্দর,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

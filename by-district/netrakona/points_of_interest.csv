@@ -1,0 +1,458 @@
+﻿source_id,category,name,bn_name,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+49653,guest_house,Zilla Parisad Dak Banglo,জেলা পরিষদ ডাক বাংলো,,মদন,Madan,মদন,,,24.716590,90.957998,coordinates,https://www.openstreetmap.org/node/3559113606
+49654,restaurant,Tasin Food Park,তাসিন ফুড পার্ক,,"বালই ব্রীজ, গোবিন্দশ্রী",Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.719139,91.004085,coordinates,https://www.openstreetmap.org/node/6643323888
+49655,atm,Dutch Bangla Bank ATM,ডাচ বাংলা ব্যাংক এটিএম,,,Kendua,কেন্দুয়া,,,24.662041,90.843446,coordinates,https://www.openstreetmap.org/node/5685303003
+49656,atm,Dutch Bangla Bank Limited Atm,ডাচ-বাংলা ব্যাংক লিমিটেড এটিএম,,,Madan,মদন,,,24.716776,90.950587,coordinates,https://www.openstreetmap.org/node/5870185825
+49657,atm,Pubali Bank Limited ATM,,,"জাহাঙ্গীরপুর সেন্টার মেইন রোড, madan",Madan,মদন,,,24.716847,90.949678,coordinates,https://www.openstreetmap.org/node/6872643959
+49658,cafe,Ecche ghuri,,,kalmakanda,Kalmakanda,কলমাকান্দা,Kolmakanda,কলমাকান্দা,25.077544,90.885073,coordinates,https://www.openstreetmap.org/node/5266135010
+49659,cafe,Quickly,,,,Mohanganj,মোহনগঞ্জ,Gaglajur,গাগলাজুর,24.812192,91.113887,coordinates,https://www.openstreetmap.org/way/1072380324
+49660,cafe,শুভ এন্ড সৌরভ কফি হাউজ,শুভ এন্ড সৌরভ কফি হাউজ,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.870270,90.728908,coordinates,https://www.openstreetmap.org/node/5224158698
+49661,cinema,Sathi Cinema Hall,সাথি সিনেমা হল,,,Kendua,কেন্দুয়া,,,24.661648,90.848596,coordinates,https://www.openstreetmap.org/node/5869934257
+49662,community_centre,4th Class Service Club,,,,Durgapur,দুর্গাপুর,,,25.128138,90.680875,coordinates,https://www.openstreetmap.org/node/3701721803
+49663,community_centre,Community center,,,সেন্টার পুরাতন বাস স্ট্যান্ড,Madan,মদন,,,24.718339,90.944955,coordinates,https://www.openstreetmap.org/node/6895582327
+49664,community_centre,Netrokona Rifle Club,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.876432,90.730348,coordinates,https://www.openstreetmap.org/node/3561589001
+49665,community_centre,Officers Club,,,,Durgapur,দুর্গাপুর,,,25.127348,90.680251,coordinates,https://www.openstreetmap.org/node/3701721798
+49666,community_centre,Public Hall,পাবলিক হল,,Kendua,Kendua,কেন্দুয়া,,,24.661550,90.846157,coordinates,https://www.openstreetmap.org/way/352290225
+49667,community_centre,অায়েশা কমিউনিটি সেন্টার,অায়েশা কমিউনিটি সেন্টার,,,Netrakona Sadar,নেত্রকোণা সদর,Chollisha,চল্লিশা,24.868990,90.707315,coordinates,https://www.openstreetmap.org/way/539942165
+49668,factory,Bismillah s'mil,বিসমিল্লাহ স'মিল,,"কেন্দুয়া রোড, madan",Madan,মদন,,,24.714431,90.946704,coordinates,https://www.openstreetmap.org/node/6874543764
+49669,factory,chatal,,,,Netrakona Sadar,নেত্রকোণা সদর,Chollisha,চল্লিশা,24.858952,90.667844,coordinates,https://www.openstreetmap.org/relation/8482282
+49670,factory,Raj Laxmi Offset press,রাজলক্ষ্মী অফসেট প্রেস,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716107,90.948256,coordinates,https://www.openstreetmap.org/node/6897377311
+49671,factory,Siam Printing Press,সিয়াম প্রিন্টিং প্রেস,,চৌরাস্তা মোড় রোড,Madan,মদন,,,24.716600,90.947080,coordinates,https://www.openstreetmap.org/node/6897391412
+49672,factory,solar home system,,,,Durgapur,দুর্গাপুর,,,25.119127,90.678656,coordinates,https://www.openstreetmap.org/node/3701864729
+49673,fast_food,Khan Chainice & Fast Food,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.871999,90.729021,coordinates,https://www.openstreetmap.org/node/5224154552
+49674,fitness_centre,"Yoga and Sports Complex, Netrokona University",,,,Netrakona Sadar,নেত্রকোণা সদর,Medni,মেদনী,24.899794,90.756479,coordinates,https://www.openstreetmap.org/way/1573326295
+49675,fuel_station,A.R. Khan Pathan CNG and Filling Station,,,,Netrakona Sadar,নেত্রকোণা সদর,Kailati,কাইলাটি,24.872061,90.717465,coordinates,https://www.openstreetmap.org/way/539942460
+49676,fuel_station,Durjoy Filling Station,,,,Atpara,আটপাড়া,Duoj,দুওজ,24.756943,90.864960,coordinates,https://www.openstreetmap.org/node/5889816015
+49677,fuel_station,Himaloy Fuel Staion,,,,Kendua,কেন্দুয়া,,,24.665305,90.837922,coordinates,https://www.openstreetmap.org/relation/8617147
+49678,fuel_station,Jom Jom Filing Station জম জম ফিলিং স্টেশন,Jom Jom Filing Station জম জম ফিলিং স্টেশন,,,Purbadhala,পূর্বধলা,Gohalakanda,গোহালাকান্দা,24.844923,90.571060,coordinates,https://www.openstreetmap.org/way/539808275
+49679,fuel_station,Monaco Filling Station মোনাকো ফিলিং স্টেশনে,Monaco Filling Station মোনাকো ফিলিং স্টেশনে,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.872893,90.718366,coordinates,https://www.openstreetmap.org/way/539942475
+49680,fuel_station,Shanti Filling Station শান্তি ফিলিং স্টেশন,Shanti Filling Station শান্তি ফিলিং স্টেশন,,,Netrakona Sadar,নেত্রকোণা সদর,Singher Bangla,সিংহের বাংলা,24.910608,90.787050,coordinates,https://www.openstreetmap.org/way/539948490
+49681,graveyard,Mohanganj Graveyard,,,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.878062,90.980698,coordinates,https://www.openstreetmap.org/way/437027606
+49682,graveyard,Shosan Khali Mondir,,,,Durgapur,দুর্গাপুর,,,25.131223,90.675058,coordinates,https://www.openstreetmap.org/way/366194512
+49683,graveyard,Shoshan Ghat,শ্মশান ঘাট,,,Madan,মদন,,,24.718913,90.952064,coordinates,https://www.openstreetmap.org/node/5892438704
+49684,graveyard,পুরান বাড়ি কবরস্থান,পুরান বাড়ি কবরস্থান,,,Purbadhala,পূর্বধলা,Khalishaur,খলিশাউড়,24.916855,90.594504,coordinates,https://www.openstreetmap.org/way/1459298872
+49685,guest_house,Madanpur Dak Bungalow,,,Netrokona,Netrakona Sadar,নেত্রকোণা সদর,Lokkhiganj,লক্ষীগঞ্জ,24.804922,90.751965,coordinates,https://www.openstreetmap.org/node/5765647534
+49686,guest_house,Reguae Worker Rest House,,,,Durgapur,দুর্গাপুর,,,25.127627,90.679511,coordinates,https://www.openstreetmap.org/node/3701721799
+49688,hostel,Animals Hospital,পশু হাসপাতাল,,"মদন মেইন রোড, Madan",Madan,মদন,,,24.716920,90.956445,coordinates,https://www.openstreetmap.org/node/6877355024
+49689,hostel,Lady's College Hostel,,,"ছাত্রী হোস্টেল 1, purbodola Road",Netrakona Sadar,নেত্রকোণা সদর,,,24.888119,90.720133,coordinates,https://www.openstreetmap.org/way/337545534
+49690,hotel,Abdullah Khabar Hotel,আব্দুল্লাহ খাবার হোটেল,,সেন্টার পুরাতন বাস স্ট্যান্ড,Madan,মদন,,,24.717776,90.943901,coordinates,https://www.openstreetmap.org/node/6895527237
+49691,hotel,Hazrat Shah Ali Hotel,হযরত শাহ্ আলী হোটেল,,উচিতপুর রোড,Madan,মদন,Madan,মদন,24.714820,90.987030,coordinates,https://www.openstreetmap.org/node/6899487613
+49692,hotel,Hazrat Shah Jalal (R:) Hotel,হযরত শাহ্ জালাল (রঃ) হোটেল,,জাহাঙ্গীরপুর সেন্টার কেদ্রীয় বাজার,Madan,মদন,,,24.716886,90.948297,coordinates,https://www.openstreetmap.org/node/6872898171
+49693,hotel,Hotel,টেম্পু হোটেল,,"জাহাঙ্গীরপুর সেন্টার মেইন রোড, madan",Madan,মদন,,,24.716739,90.946461,coordinates,https://www.openstreetmap.org/node/6873700358
+49694,hotel,"Hotel Haor Inn, Mohanganj হোটেল হাওড় ইন, মোহনগঞ্জের","Hotel Haor Inn, Mohanganj হোটেল হাওড় ইন, মোহনগঞ্জের",,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.875742,90.977630,coordinates,https://www.openstreetmap.org/way/539951131
+49695,hotel,Hotel Kobir International,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.892218,90.739101,coordinates,https://www.openstreetmap.org/relation/8440247
+49696,hotel,Hotel Kobir International and Kutumbari Restaurant,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.892219,90.739047,coordinates,https://www.openstreetmap.org/node/5752360056
+49697,hotel,Hotel Nirala,হোটেল নিরালা,,ইব্রাহিম মার্কেট রোড,Madan,মদন,,,24.717013,90.948017,coordinates,https://www.openstreetmap.org/node/6894308943
+49698,hotel,Joy Ma Confectionery,জয় মা মিষ্টান্ন ভান্ডার,,"জাহাঙ্গীরপুর সেন্টার মেইন রোড, madan",Madan,মদন,,,24.716675,90.947586,coordinates,https://www.openstreetmap.org/node/6873392726
+49699,hotel,Kashbon Sweets Fast-food & Cerf,,,"জাহাঙ্গীরপুর সেন্টার রাজ্জাক মার্কেট, Madan",Madan,মদন,,,24.717053,90.948012,coordinates,https://www.openstreetmap.org/node/6893202309
+49700,hotel,Naba Ratna Hotel,নবরত্ন হোটেল,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716610,90.956059,coordinates,https://www.openstreetmap.org/node/6875201463
+49701,hotel,Sagar Hotel,সাগর হোটেল,,"মদন বাজার মেইন রোড, Madan",Madan,মদন,,,24.716609,90.954403,coordinates,https://www.openstreetmap.org/node/6869891767
+49702,hotel,Shapla Guest House,,,,Mohanganj,মোহনগঞ্জ,,,24.873756,90.976695,coordinates,https://www.openstreetmap.org/way/539950192
+49703,hotel,Shourov Hotel সৌরভ হোটেল,Shourov Hotel সৌরভ হোটেল,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.874136,90.727973,coordinates,https://www.openstreetmap.org/way/539943224
+49704,hotel,Vai Vai Hotel,ভাই ভাই হোটেল,,জাহাঙ্গীরপুর কেন্দ্রীয় বাজার মেইন রোড,Madan,মদন,,,24.716885,90.948767,coordinates,https://www.openstreetmap.org/node/6877506985
+49705,hotel,ছয় তারা হোটেল,ছয় তারা হোটেল,,উচিতপুর রোড,Madan,মদন,Madan,মদন,24.714833,90.986948,coordinates,https://www.openstreetmap.org/node/6899486918
+49706,industrial_area,BSCIC Estate,,,,Netrakona Sadar,নেত্রকোণা সদর,Chollisha,চল্লিশা,24.869559,90.693415,coordinates,https://www.openstreetmap.org/way/604357757
+49707,industrial_area,Trutex Apparel Ltd.,,,,Kendua,কেন্দুয়া,Maska,মাসকা,24.659031,90.789900,coordinates,https://www.openstreetmap.org/way/627353441
+49708,industrial_area,ইটভাটা,ইটভাটা,,,Kendua,কেন্দুয়া,Kandiura,কান্দিউড়া,24.682014,90.853555,coordinates,https://www.openstreetmap.org/way/596674270
+49709,marketplace,Abdul Oyahed Market,আব্দুল ওয়াহেদ মার্কেট,,"জাহাঙ্গীরপুর কেন্দ্রীয় বাজার, Madan",Madan,মদন,,,24.716870,90.948923,coordinates,https://www.openstreetmap.org/node/6877384584
+49710,marketplace,Alam Bajar,,,আলম বাজার,Madan,মদন,Chandgaw,চানগাঁও,24.719736,90.926709,coordinates,https://www.openstreetmap.org/node/6884135677
+49711,marketplace,Bangla Bazar বাংলা বাজার,Bangla Bazar বাংলা বাজার,,,Netrakona Sadar,নেত্রকোণা সদর,Singher Bangla,সিংহের বাংলা,24.908398,90.775866,coordinates,https://www.openstreetmap.org/way/337531560
+49712,marketplace,bausa Bazar,,,,Atpara,আটপাড়া,Sukhari,সুখারী,24.764511,90.962999,coordinates,https://www.openstreetmap.org/node/6583354249
+49713,marketplace,Chan Market চাঁন মার্কেট,Chan Market চাঁন মার্কেট,,,Purbadhala,পূর্বধলা,Gohalakanda,গোহালাকান্দা,24.843439,90.577612,coordinates,https://www.openstreetmap.org/node/5224107490
+49714,marketplace,"Dakbanglo Market, Netrokona Sadar",,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.878327,90.731007,coordinates,https://www.openstreetmap.org/node/3561656514
+49715,marketplace,Datta Market দত্ত বাজার,Datta Market দত্ত বাজার,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.875342,90.729528,coordinates,https://www.openstreetmap.org/node/5224160484
+49716,marketplace,Dewan Bazar,দেওয়ানগঞ্জ বাজার,,,Madan,মদন,,,24.714571,90.952652,coordinates,https://www.openstreetmap.org/node/3559114398
+49717,marketplace,Dewyan Afroj Banijo Nogor,দেওয়ান আফরোজ বানিজ্য নগর,,"জাহাঙ্গীরপুর কেন্দ্রীয় বাজার মেইন রোড, Madan",Madan,মদন,,,24.716606,90.950358,coordinates,https://www.openstreetmap.org/node/6877544505
+49718,marketplace,Fish Market,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.881201,90.732346,coordinates,https://www.openstreetmap.org/node/5791929254
+49719,marketplace,Fish Market,,,গোবিন্দশ্রী বাজার রোড,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.718380,91.028828,coordinates,https://www.openstreetmap.org/node/6883053149
+49720,marketplace,Gobindasree Bajar,গোবিন্দশ্রী বাজার,,গোবিন্দশ্রী বাজার রোড,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.718653,91.028993,coordinates,https://www.openstreetmap.org/node/6883096185
+49721,marketplace,Gobindasree Sujon Bajar,,,গোবিন্দশ্রী সুজন বাজার রোড,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.716543,91.019666,coordinates,https://www.openstreetmap.org/node/6883050430
+49722,marketplace,Gug bazar,গোগবাজার,,,Kendua,কেন্দুয়া,Kandiura,কান্দিউড়া,24.688150,90.863917,coordinates,https://www.openstreetmap.org/node/5880385096
+49723,marketplace,Harulia Bazar,হারুলিয়া বাজার,,,Kendua,কেন্দুয়া,Muzafarpur,মোজাফরপুর,24.649797,90.885425,coordinates,https://www.openstreetmap.org/node/6643536104
+49724,marketplace,Hazi Market,হাজী মার্কেট,,"মদন বাজার মেইন রোড, Madan",Madan,মদন,,,24.716411,90.954625,coordinates,https://www.openstreetmap.org/node/6870126723
+49725,marketplace,Ibrahim Talukdar Market,ইব্রাহীম তালুকদার মার্কেট,,"জাহাঙ্গীরপুর কেন্দ্রীয় বাজার মেইন রোড, madan",Madan,মদন,,,24.716896,90.947906,coordinates,https://www.openstreetmap.org/node/6873346707
+49726,marketplace,Jahangirpur Center,জাহাঙ্গীরপুর কেন্দ্রীয় বাজার,,,Madan,মদন,,,24.716314,90.948729,coordinates,https://www.openstreetmap.org/node/6583691999
+49727,marketplace,Joyer Bazar (Ghusher Bazar) ঘোষ বাজার,Joyer Bazar (Ghusher Bazar) ঘোষ বাজার,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.873648,90.728737,coordinates,https://www.openstreetmap.org/way/539943265
+49728,marketplace,Katail Bazar,কাটাইল বাজার,,,Madan,মদন,Nayekpur,নায়েকপুর,24.691774,90.917719,coordinates,https://www.openstreetmap.org/node/6643469920
+49729,marketplace,kendua bazar,,,,Kendua,কেন্দুয়া,Chirang,চিরাং,24.620316,90.859848,coordinates,https://www.openstreetmap.org/node/5872892040
+49730,marketplace,Kendua Bazar,কেন্দুয়া বাজার,,,Kendua,কেন্দুয়া,,,24.663845,90.841313,coordinates,https://www.openstreetmap.org/node/11020534528
+49731,marketplace,Konapara Bazar,,,,Atpara,আটপাড়া,Shormushia,স্বরমুশিয়া,24.824203,90.813935,coordinates,https://www.openstreetmap.org/node/5903528978
+49732,marketplace,Lokman Market,লোকমান মার্কেট,,"জাহাঙ্গীরপুর সেন্টার মেইন রোড, Madan",Madan,মদন,,,24.716701,90.947084,coordinates,https://www.openstreetmap.org/node/6872559609
+49733,marketplace,Madan Vegetable Market,মদন সবজি বাজার,,"মদন বাজার রোড, Madan",Madan,মদন,,,24.716746,90.954597,coordinates,https://www.openstreetmap.org/node/6870099515
+49734,marketplace,Madanpur Bazar,,,,Netrakona Sadar,নেত্রকোণা সদর,Lokkhiganj,লক্ষীগঞ্জ,24.804432,90.750162,coordinates,https://www.openstreetmap.org/node/5765647532
+49735,marketplace,Market Square,,,,Durgapur,দুর্গাপুর,,,25.122081,90.666237,coordinates,https://www.openstreetmap.org/way/366224142
+49736,marketplace,Markhaj Bazar মারখাজ বাজার,Markhaj Bazar মারখাজ বাজার,,,Mohanganj,মোহনগঞ্জ,,,24.872801,90.985135,coordinates,https://www.openstreetmap.org/node/5224237914
+49737,marketplace,Mashka Bazar,,,,Kendua,কেন্দুয়া,Maska,মাসকা,24.657095,90.794814,coordinates,https://www.openstreetmap.org/node/5867759887
+49738,marketplace,Mesars Hamid Traders,মেসার্স হামিদ ট্রেডার্স,,"জাহাঙ্গীরপুর সেন্টার মেইন রোড, madan",Madan,মদন,,,24.716867,90.947657,coordinates,https://www.openstreetmap.org/node/6873375350
+49739,marketplace,Modon Bazar,মদন বাজার,,,Madan,মদন,,,24.716549,90.955292,coordinates,https://www.openstreetmap.org/node/3559129193
+49740,marketplace,Modon Bazar,মদন বাজার,,,Madan,মদন,,,24.716163,90.946787,coordinates,https://www.openstreetmap.org/node/6643408034
+49741,marketplace,Mohangonj Fish Market,,,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.871838,90.974688,coordinates,https://www.openstreetmap.org/way/539949938
+49742,marketplace,Mondol Market,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.888239,90.717057,coordinates,https://www.openstreetmap.org/node/3859012457
+49743,marketplace,Nasir Uddin Super Market,নাসির উদ্দিন সুপার মার্কেট,,কেন্দুয়া মেইন রোড,Madan,মদন,,,24.716252,90.946959,coordinates,https://www.openstreetmap.org/node/6880320000
+49744,marketplace,Nazirganj Bazar,,,,Atpara,আটপাড়া,Sukhari,সুখারী,24.767411,90.923774,coordinates,https://www.openstreetmap.org/node/6583182895
+49745,marketplace,Notun Bazar,,,,Atpara,আটপাড়া,Shormushia,স্বরমুশিয়া,24.817776,90.813753,coordinates,https://www.openstreetmap.org/node/5903445720
+49746,marketplace,Rajjak Market,রাজ্জাক মার্কেট,,"জাহাঙ্গীরপুর কেন্দ্রীয় বাজার মেইন রোড, madan",Madan,মদন,,,24.716906,90.948037,coordinates,https://www.openstreetmap.org/node/6873373439
+49747,marketplace,Rajur Bazar রাজুর বাজার,Rajur Bazar রাজুর বাজার,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.893886,90.740295,coordinates,https://www.openstreetmap.org/node/5224198435
+49748,marketplace,Raypur Shimultola Bazar,,,,Kendua,কেন্দুয়া,Maska,মাসকা,24.654167,90.814780,coordinates,https://www.openstreetmap.org/node/5868850585
+49749,marketplace,Roailbari Bazar,রোয়াইলবাড়ী বাজার,,,Kendua,কেন্দুয়া,Roailbari Amtala,রোয়াইলবাড়ী আমতলা,24.622102,90.787582,coordinates,https://www.openstreetmap.org/node/5801143002
+49750,marketplace,Sahitpur Bazar,,,,Kendua,কেন্দুয়া,Sandikona,সান্দিকোনা,24.661207,90.772525,coordinates,https://www.openstreetmap.org/node/5922193179
+49751,marketplace,Sajiura Bazar,সাজিউড়া বাজার,,,Kendua,কেন্দুয়া,Chirang,চিরাং,24.654644,90.877091,coordinates,https://www.openstreetmap.org/node/5707262365
+49752,marketplace,Satur Bazar,,,,Atpara,আটপাড়া,Shunoi,শুনই,24.813778,90.863536,coordinates,https://www.openstreetmap.org/node/5889960524
+49753,marketplace,Shamsunnahar Market,শামসুন্নাহার মার্কেট,,"জাহাঙ্গীরপুর কেন্দ্রীয় বাজার মেইন রোড, Madan",Madan,মদন,,,24.716578,90.950497,coordinates,https://www.openstreetmap.org/node/6877520861
+49754,marketplace,Singher Bazar,,,,Madan,মদন,Nayekpur,নায়েকপুর,24.652551,90.920545,coordinates,https://www.openstreetmap.org/node/5878262760
+49755,marketplace,Sunoi Bazar,,,,Atpara,আটপাড়া,Shunoi,শুনই,24.837706,90.854831,coordinates,https://www.openstreetmap.org/node/6588036587
+49756,marketplace,Telegati Bazar,,,,Atpara,আটপাড়া,Teligati,তেলিগাতী,24.762001,90.861305,coordinates,https://www.openstreetmap.org/node/3559114103
+49757,marketplace,Teri Bazar তেরি বাজার,Teri Bazar তেরি বাজার,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.884977,90.732694,coordinates,https://www.openstreetmap.org/way/539947351
+49758,marketplace,Torik Market,তরিক মার্কেট,,"জাহাঙ্গীরপুর সেন্টার মেইন রোড, madan",Madan,মদন,,,24.716678,90.947669,coordinates,https://www.openstreetmap.org/node/6873304577
+49759,marketplace,Uchitpur Bazar,উচিতপুর বাজার,,,Madan,মদন,Madan,মদন,24.715163,90.986220,coordinates,https://www.openstreetmap.org/node/6643355277
+49760,marketplace,ইটাখোলা বাজার,ইটাখোলা বাজার,,Bruzer Bazar Road,Atpara,আটপাড়া,Baniyajan,বানিয়াজান,24.807773,90.868478,coordinates,https://www.openstreetmap.org/node/6590347608
+49761,marketplace,খালিয়াজুরী বাজার,খালিয়াজুরী বাজার,,,Khaliajuri,খালিয়াজুরী,Khaliajuri,খালিয়াজুরী,24.687110,91.134079,coordinates,https://www.openstreetmap.org/node/6577005052
+49762,marketplace,গোবিন্দশ্রী সবজি বাজার,গোবিন্দশ্রী সবজি বাজার,,গোবিন্দশ্রী বাজার,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.718393,91.028987,coordinates,https://www.openstreetmap.org/node/6883030834
+49763,marketplace,জ'য়ের বাজার,জ'য়ের বাজার,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.873530,90.728612,coordinates,https://www.openstreetmap.org/node/5224146832
+49764,marketplace,পাঠান মার্কেট,পাঠান মার্কেট,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.872652,90.718034,coordinates,https://www.openstreetmap.org/way/337542323
+49765,marketplace,লোনেশ্বর বাজার,লোনেশ্বর বাজার,,,Atpara,আটপাড়া,Lunesshor,লুনেশ্বর,24.777335,90.918109,coordinates,https://www.openstreetmap.org/node/6592842227
+49766,motel,জেলা পরিষদ ডাকবাংলা,জেলা পরিষদ ডাকবাংলা,,"থানা রোড, Atpara",Atpara,আটপাড়া,Shunoi,শুনই,24.813871,90.858295,coordinates,https://www.openstreetmap.org/node/6581785855
+49767,office,Ahasan Society,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.874000,90.739202,coordinates,https://www.openstreetmap.org/node/3558487502
+49768,office,Barivadera Poraton Jamae Mosjeed,,,"Mldan, Taligaty Road",Madan,মদন,,,24.728151,90.943622,coordinates,https://www.openstreetmap.org/node/6917945775
+49769,office,BRAC Zonal Office ব্র্যাক আঞ্চলিক কার্যালয়,BRAC Zonal Office ব্র্যাক আঞ্চলিক কার্যালয়,,,Netrakona Sadar,নেত্রকোণা সদর,Chollisha,চল্লিশা,24.868250,90.696142,coordinates,https://www.openstreetmap.org/way/337531116
+49770,office,"BRTA, NETRAKONA CIRCLE",,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.870947,90.728082,coordinates,https://www.openstreetmap.org/way/350538644
+49771,office,Gender and Development Resource Center,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.879715,90.731213,coordinates,https://www.openstreetmap.org/node/3561656516
+49772,office,Kalmakanda Government Pilot High School,,,"কলমাকান্দা দুর্গাপুর সড়ক, Kalmakanda",Kalmakanda,কলমাকান্দা,Kolmakanda,কলমাকান্দা,25.077545,90.888170,coordinates,https://www.openstreetmap.org/node/7416782643
+49773,office,Kazi Office,কাজী অফিস,,"মদন বাজার মসজিদ রোড, Madan",Madan,মদন,,,24.717545,90.956139,coordinates,https://www.openstreetmap.org/node/6870879801
+49774,office,Khatun Jannat Balika Madrasa,খাতুন জান্নাত বালিকা মাদ্রাসা,,বাড়ীভাদেরা রোড,Madan,মদন,,,24.719181,90.947064,coordinates,https://www.openstreetmap.org/node/6896127706
+49775,office,Madan purbo para jame mosjid,মদন খালিয়াজুড়ি রোড,,Madan khaliyajuri Road,Madan,মদন,Madan,মদন,24.711989,90.968662,coordinates,https://www.openstreetmap.org/node/6954166584
+49776,office,Markajul Kuran Hifj Madrasa,মার্কাজুল কুরআন হিফজ মাদ্রাসা,,শ্যামলী রোড,Madan,মদন,,,24.715160,90.948139,coordinates,https://www.openstreetmap.org/node/6899466118
+49777,office,Master bari mosjid,খালিয়াজুড়ি রোড,,khaliyajuri road,Madan,মদন,,,24.712640,90.971199,coordinates,https://www.openstreetmap.org/node/6954208317
+49778,office,Mini mosque,মদন খালিয়াজুড়ি রোড,,Madan khaliyajuri road,Madan,মদন,,,24.712764,90.971216,coordinates,https://www.openstreetmap.org/node/6954295699
+49779,office,National Life Insurance Company LTD,,,,Madan,মদন,,,24.718780,90.947091,coordinates,https://www.openstreetmap.org/node/6896127970
+49780,office,Netrokona Press Club,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.877965,90.731608,coordinates,https://www.openstreetmap.org/node/5791906129
+49782,office,Rural Services Foundation,,,,Madan,মদন,,,24.719056,90.946922,coordinates,https://www.openstreetmap.org/node/3559114199
+49783,office,SA Paribahan এস এ পরিবহন,SA Paribahan এস এ পরিবহন,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.877466,90.730329,coordinates,https://www.openstreetmap.org/way/539944893
+49784,office,Shahapur Noyapara Madrasa,শাহাপুর নয়াপাড়া মসজিদ,,আলম বাজার রোড,Madan,মদন,Chandgaw,চানগাঁও,24.718024,90.926346,coordinates,https://www.openstreetmap.org/node/6899461115
+49785,office,Solar Energy Project,সৌর বিদ্যুৎ প্রকল্প,,,Madan,মদন,,,24.716901,90.953202,coordinates,https://www.openstreetmap.org/node/3559114101
+49786,office,Sundarban Courier,সুন্দরবন কুরিয়ার সার্ভিস,,,Kendua,কেন্দুয়া,,,24.661997,90.844495,coordinates,https://www.openstreetmap.org/node/11029031745
+49787,office,Zha Union Parishad Office,,,,Durgapur,দুর্গাপুর,,,25.124376,90.678097,coordinates,https://www.openstreetmap.org/way/356078007
+49788,office,"Zonal Office, Netonkona Rural Elec. Logt",,,,Durgapur,দুর্গাপুর,,,25.125166,90.683092,coordinates,https://www.openstreetmap.org/way/355768106
+49789,office,উপজেলা পরিষদ,উপজেলা পরিষদ,,,Atpara,আটপাড়া,Shunoi,শুনই,24.811712,90.859864,coordinates,https://www.openstreetmap.org/node/6585792859
+49790,pharmacy,Badruddoza Pharmacy,বদরুদ্দোজা ফার্মেসি,,,Kendua,কেন্দুয়া,,,24.662201,90.842191,coordinates,https://www.openstreetmap.org/node/5707283510
+49791,pharmacy,Datta Pharmacy,দত্ত ফার্মেসী,,,Kendua,কেন্দুয়া,,,24.662073,90.842138,coordinates,https://www.openstreetmap.org/node/11030520711
+49792,pharmacy,Dharani Medical Hall,ধরণী মেডিকেল হল,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716466,90.955816,coordinates,https://www.openstreetmap.org/node/6875162040
+49793,pharmacy,Dhiman Homeo Hall,ধীমান হোমিও হল,,,Kendua,কেন্দুয়া,,,24.663499,90.842215,coordinates,https://www.openstreetmap.org/node/11093561269
+49794,pharmacy,Fatema Medical Hol,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716735,90.947286,coordinates,https://www.openstreetmap.org/node/6892911774
+49795,pharmacy,Himel Medical Hol,হিমেল মেডিকেল হল,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716850,90.947464,coordinates,https://www.openstreetmap.org/node/6893111783
+49796,pharmacy,Jahanara Medical Hall জাহানারা মেডিকেল হল,Jahanara Medical Hall জাহানারা মেডিকেল হল,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.873445,90.729140,coordinates,https://www.openstreetmap.org/way/539943668
+49797,pharmacy,Jorna Pharmacy,ঝর্ণা ফামের্সী,,মদন-নেএকোনা মেইন রোড,Madan,মদন,,,24.717018,90.946006,coordinates,https://www.openstreetmap.org/node/6880329710
+49798,pharmacy,Joy Durga Medicine Corner জয় দুর্গা মেডিসিন কর্নার,Joy Durga Medicine Corner জয় দুর্গা মেডিসিন কর্নার,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.881150,90.733512,coordinates,https://www.openstreetmap.org/way/539945807
+49799,pharmacy,Ma Pharmacy,মা ফার্মেসি,,,Durgapur,দুর্গাপুর,Birisiri,বিরিশিরি,25.105693,90.670799,coordinates,https://www.openstreetmap.org/node/10760439808
+49800,pharmacy,Madan Medical Center,,,,Atpara,আটপাড়া,Teligati,তেলিগাতী,24.762685,90.861437,coordinates,https://www.openstreetmap.org/node/5889784246
+49801,pharmacy,Mahi Homeo,মাহি হোমিও,,,Kendua,কেন্দুয়া,Muzafarpur,মোজাফরপুর,24.642186,90.888167,coordinates,https://www.openstreetmap.org/node/11020874875
+49802,pharmacy,Manik Pharmacy,মানিক ফার্মেসী,,"মদন বাজার মেইন রোড, Madan",Madan,মদন,,,24.716565,90.955362,coordinates,https://www.openstreetmap.org/node/6870842039
+49803,pharmacy,Nadim Medical Hol,নাদিম মেডিকেল হল,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716728,90.947351,coordinates,https://www.openstreetmap.org/node/6892914327
+49804,pharmacy,Raju medical,রাজু মেডিকেল,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716728,90.947393,coordinates,https://www.openstreetmap.org/node/6892925258
+49805,pharmacy,Shovo Madical Hall,শুভ মেডিকেল হল,,"কোর্ট বিল্ডিং রোড, Madan",Madan,মদন,,,24.718642,90.942966,coordinates,https://www.openstreetmap.org/node/6895595955
+49806,pharmacy,Takiya Pharmacy,তাকিয়া ফামের্সী,,সুজন বাজার রোড,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.717676,91.019653,coordinates,https://www.openstreetmap.org/node/6883095799
+49807,pharmacy,ফয়সাল ড্রাগ সেন্টার,ফয়সাল ড্রাগ সেন্টার,,,Kendua,কেন্দুয়া,,,24.661874,90.844643,coordinates,https://www.openstreetmap.org/node/5707269613
+49808,pitch,Tennis Ground,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.878667,90.731808,coordinates,https://www.openstreetmap.org/way/611783527
+49809,playground,Anjuman Adorsho Govt High School Play field,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.877343,90.730696,coordinates,https://www.openstreetmap.org/way/350428778
+49810,playground,Atpara Platyround,,,,Atpara,আটপাড়া,Shunoi,শুনই,24.812457,90.859957,coordinates,https://www.openstreetmap.org/way/623722504
+49811,playground,Barhatta Upazila Playground,,,,Barhatta,বারহাট্টা,Asma,আসমা,24.897208,90.885935,coordinates,https://www.openstreetmap.org/way/624464094
+49812,playground,College Playground,,,,Madan,মদন,,,24.722977,90.947218,coordinates,https://www.openstreetmap.org/way/624028017
+49813,playground,Hironpur Play Ground হিরনপুর খেলার মাঠ,Hironpur Play Ground হিরনপুর খেলার মাঠ,,,Purbadhala,পূর্বধলা,Narandia,নারান্দিয়া,24.850532,90.645468,coordinates,https://www.openstreetmap.org/way/539941388
+49814,playground,Hospital Playground,,,,Khaliajuri,খালিয়াজুরী,Khaliajuri,খালিয়াজুরী,24.688817,91.141548,coordinates,https://www.openstreetmap.org/way/700357946
+49815,playground,Kendua Joyhori High School Playground,কেন্দুয়া জয়হরি হাই স্কুল খেলার মাঠ,,,Kendua,কেন্দুয়া,,,24.661038,90.840635,coordinates,https://www.openstreetmap.org/way/597189007
+49816,playground,Netrokona Govt. College Playground,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.887216,90.720277,coordinates,https://www.openstreetmap.org/way/605035891
+49817,playground,Primary Teacher's Training Institute Playground,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.887197,90.719366,coordinates,https://www.openstreetmap.org/way/610506663
+49818,playground,Re-Genious School Playground,,,পাবলিক হল রোড,Madan,মদন,,,24.717983,90.945878,coordinates,https://www.openstreetmap.org/node/6896113793
+49819,playground,Sandikona School and College Playground,,,,Kendua,কেন্দুয়া,Sandikona,সান্দিকোনা,24.663534,90.767138,coordinates,https://www.openstreetmap.org/way/627368964
+49820,playground,School Playground,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.881566,90.738115,coordinates,https://www.openstreetmap.org/way/611149915
+49821,playground,School Playground,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.880293,90.732113,coordinates,https://www.openstreetmap.org/way/612239347
+49822,playground,School Playground,,,,Kendua,কেন্দুয়া,,,24.662329,90.841811,coordinates,https://www.openstreetmap.org/way/621359468
+49823,playground,School Playground,,,,Atpara,আটপাড়া,Shunoi,শুনই,24.813081,90.858793,coordinates,https://www.openstreetmap.org/way/623722509
+49824,playground,School Playground,,,,Madan,মদন,,,24.724051,90.946698,coordinates,https://www.openstreetmap.org/way/623990711
+49825,playground,Shah Sultan High School Field,,,,Netrakona Sadar,নেত্রকোণা সদর,Lokkhiganj,লক্ষীগঞ্জ,24.804556,90.751244,coordinates,https://www.openstreetmap.org/way/608605309
+49826,playground,Shah Sultan Rh Degree College Field,,,,Netrakona Sadar,নেত্রকোণা সদর,Modonpur,মদনপুর,24.799270,90.749413,coordinates,https://www.openstreetmap.org/way/608605253
+49827,playground,Shilpa kola academy madh,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.875853,90.730328,coordinates,https://www.openstreetmap.org/way/350378830
+49828,playground,Telegati Degree College Playground,,,,Atpara,আটপাড়া,Teligati,তেলিগাতী,24.761890,90.863363,coordinates,https://www.openstreetmap.org/way/622966836
+49829,playground,Thana Field,থানা মাঠ,,,Madan,মদন,,,24.717797,90.960769,coordinates,https://www.openstreetmap.org/way/625193187
+49830,power_substation,Netrokona,,,,Netrakona Sadar,নেত্রকোণা সদর,Chollisha,চল্লিশা,24.866933,90.698809,coordinates,https://www.openstreetmap.org/way/210993434
+49831,restaurant,Anondo Hotel & Resturent,,,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.875962,90.977830,coordinates,https://www.openstreetmap.org/way/539951142
+49832,restaurant,Hotel Kobir In:,,,,Netrakona Sadar,নেত্রকোণা সদর,Medni,মেদনী,24.901614,90.756278,coordinates,https://www.openstreetmap.org/node/5224199746
+49833,restaurant,Keya Hotel কেয়া হোটেল,Keya Hotel কেয়া হোটেল,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.881392,90.733971,coordinates,https://www.openstreetmap.org/way/539946264
+49834,restaurant,Khan Restaurant খান রেঁস্তোরা,Khan Restaurant খান রেঁস্তোরা,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.872016,90.729138,coordinates,https://www.openstreetmap.org/node/5224154410
+49835,restaurant,Pachtara Hotel & Restaurant পাঁচতারা হোটেল এন্ড রেস্টুরেন্ট,Pachtara Hotel & Restaurant পাঁচতারা হোটেল এন্ড রেস্টুরেন্ট,,Netrokona - Madan Road,Netrakona Sadar,নেত্রকোণা সদর,,,24.871255,90.729041,coordinates,https://www.openstreetmap.org/way/539944045
+49836,restaurant,"Radhuni Restaurant, Mohanganj",,,,Mohanganj,মোহনগঞ্জ,,,24.873681,90.976622,coordinates,https://www.openstreetmap.org/way/539950190
+49837,restaurant,Salti Cafe & Resturant,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.883156,90.733962,coordinates,https://www.openstreetmap.org/way/337538311
+49838,restaurant,Shareng Fast-food,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.878074,90.730644,coordinates,https://www.openstreetmap.org/way/539944921
+49839,restaurant,sororito restarant,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.878279,90.730978,coordinates,https://www.openstreetmap.org/node/5791906132
+49840,restaurant,আয়োজন রেস্তরাঁ,আয়োজন রেস্তরাঁ,,,Barhatta,বারহাট্টা,Asma,আসমা,24.900058,90.878467,coordinates,https://www.openstreetmap.org/node/5224202309
+49841,restaurant,দিবা রাত্রি হোটেল এন্ড রেষ্টুরেন্ট,দিবা রাত্রি হোটেল এন্ড রেষ্টুরেন্ট,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.895442,90.741753,coordinates,https://www.openstreetmap.org/way/610383641
+49842,restaurant,ধানসিড়ি হোটেল এন্ড রেস্টুরেন্ট,ধানসিড়ি হোটেল এন্ড রেস্টুরেন্ট,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.873808,90.719267,coordinates,https://www.openstreetmap.org/node/5224140547
+49843,restaurant,বিসমিল্লাহ্ হোটেল অ্যান্ড রেস্টুরেন্ট,বিসমিল্লাহ্ হোটেল অ্যান্ড রেস্টুরেন্ট,,,Kendua,কেন্দুয়া,,,24.661694,90.841389,coordinates,https://www.openstreetmap.org/node/5707263156
+49844,restaurant,বেলিফুল,বেলিফুল,,,Kendua,কেন্দুয়া,,,24.662098,90.842276,coordinates,https://www.openstreetmap.org/node/5707294468
+49845,restaurant,মোল্লা হোটেল এন্ড রেস্টুরেন্ট,মোল্লা হোটেল এন্ড রেস্টুরেন্ট,,,Kendua,কেন্দুয়া,,,24.661709,90.840691,coordinates,https://www.openstreetmap.org/node/5707266954
+49846,shop,A-Nur Anted Price,এ-নুর এন্টার প্রাইজ,,কেন্দুয়া মেইন রোড,Madan,মদন,,,24.714111,90.946907,coordinates,https://www.openstreetmap.org/node/6878818106
+49847,shop,Abdul Hamid Store,আব্দুল হামিদ ষ্টোর,,উচিতপুর রোড,Madan,মদন,Madan,মদন,24.714927,90.987082,coordinates,https://www.openstreetmap.org/node/6899466506
+49848,shop,Abdul Khalek Super Market,আব্দুল খালেক সুপার মার্কেট,,,Madan,মদন,,,24.716109,90.947006,coordinates,https://www.openstreetmap.org/node/6643425853
+49849,shop,Ahmed Plaza আহমেদ প্লাজা,Ahmed Plaza আহমেদ প্লাজা,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.875110,90.720477,coordinates,https://www.openstreetmap.org/way/539943020
+49850,shop,Aitul stor,অায়েতুল স্টোর,,মদন-তেলিগাতি,Madan,মদন,,,24.726758,90.946935,coordinates,https://www.openstreetmap.org/node/6917946712
+49851,shop,Al-Hera Punjabi Fashion,,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.715915,90.948020,coordinates,https://www.openstreetmap.org/node/6892769823
+49852,shop,Al-Rafi Telecom,আল-রাফি টেলিকম,,জাহাঙ্গীরপুর সেন্টার রাজ্জাক মার্কেট,Madan,মদন,,,24.716821,90.947986,coordinates,https://www.openstreetmap.org/node/6893200502
+49853,shop,Amirul Store,আমিরুল ষ্টোর,,উচিতপুর রোড,Madan,মদন,Madan,মদন,24.714907,90.987239,coordinates,https://www.openstreetmap.org/node/6899463864
+49854,shop,Anannya Bastraloy,অনন্যা বস্ত্রালয়,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716253,90.948080,coordinates,https://www.openstreetmap.org/node/6896147001
+49855,shop,Anima Computer & Photostate,অনিমা কম্পিউটার & ফটোস্টেট,,,Kendua,কেন্দুয়া,,,24.661600,90.841176,coordinates,https://www.openstreetmap.org/node/11046256228
+49856,shop,Ankhi Beauty Parlor,আঁখি বিউটি পার্লার,,"আলহাজ্ব মহিউদ্দিন মার্কেট, Madan",Madan,মদন,,,24.715945,90.948015,coordinates,https://www.openstreetmap.org/node/6893214215
+49857,shop,Annondo Bazaar আনন্দ বাজার,Annondo Bazaar আনন্দ বাজার,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.875143,90.720225,coordinates,https://www.openstreetmap.org/node/5224144725
+49858,shop,Anulipi Digital Studio,অনুলিপি ডিজিটাল স্টুডিও,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716815,90.947162,coordinates,https://www.openstreetmap.org/node/6893057667
+49859,shop,Apu & Nipu Fashion,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716831,90.947783,coordinates,https://www.openstreetmap.org/node/6893099722
+49860,shop,Argho Mobile Servicing,,,রাজ্জাক মার্কেট রোড,Madan,মদন,,,24.716959,90.947986,coordinates,https://www.openstreetmap.org/node/6895768541
+49861,shop,Arif Store,আরিফ ষ্টোর,,বাড়ীবাদেরা রোড,Madan,মদন,,,24.721605,90.946949,coordinates,https://www.openstreetmap.org/node/6895415487
+49862,shop,Arif Store,আরিফ ষ্টোর,,উচিতপুর রোড,Madan,মদন,Madan,মদন,24.714907,90.987219,coordinates,https://www.openstreetmap.org/node/6899491706
+49863,shop,Asif Shoes,,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716656,90.948256,coordinates,https://www.openstreetmap.org/node/6897354792
+49864,shop,Asma Telecom,আসমা টেলিকম,,উচিতপুর রোড,Madan,মদন,Madan,মদন,24.714920,90.987127,coordinates,https://www.openstreetmap.org/node/6899451332
+49865,shop,Atithpur Bazar,,,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.877804,90.931797,coordinates,https://www.openstreetmap.org/node/5224210243
+49866,shop,Baby King & Man's World Fashion,,,"আলহাজ্ব মহিউদ্দিন মার্কেট রোড, Madan",Madan,মদন,,,24.716222,90.948266,coordinates,https://www.openstreetmap.org/node/6897344638
+49867,shop,Badhan Cloth Story বাধন কাপড় গল্প,Badhan Cloth Story বাধন কাপড় গল্প,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.883058,90.733381,coordinates,https://www.openstreetmap.org/node/5224180548
+49868,shop,Baishya Library,বৈশ্য লাইব্রেরি,,হাসপাতাল রোড,Madan,মদন,,,24.717020,90.945939,coordinates,https://www.openstreetmap.org/node/6875237502
+49869,shop,BAJAJ UTSOB,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.872570,90.729101,coordinates,https://www.openstreetmap.org/way/539943678
+49870,shop,Bakery,বেকারি,,"ফচিকা রোড, Madan",Madan,মদন,,,24.717776,90.954838,coordinates,https://www.openstreetmap.org/node/6870851954
+49871,shop,Bata,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.882677,90.732428,coordinates,https://www.openstreetmap.org/way/539945473
+49872,shop,Belee Studio,বেলী স্টুডিও,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716831,90.947766,coordinates,https://www.openstreetmap.org/node/6893131022
+49873,shop,Bhai Bhai Store & Enterprise,,,,Netrakona Sadar,নেত্রকোণা সদর,Chollisha,চল্লিশা,24.867803,90.694692,coordinates,https://www.openstreetmap.org/way/337526606
+49874,shop,Bhuiyan Verities Store,ভূইয়া ভ্যারাইটিস স্টোর,,কলেজ রোড,Madan,মদন,,,24.715821,90.959694,coordinates,https://www.openstreetmap.org/node/6877296758
+49875,shop,Bhuyan Plaza ভুইয়া প্লাজা,Bhuyan Plaza ভুইয়া প্লাজা,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.882784,90.733621,coordinates,https://www.openstreetmap.org/way/357839152
+49876,shop,Biddut Library,বিদ্যুৎ লাইব্রেরি,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716567,90.955288,coordinates,https://www.openstreetmap.org/node/6870738422
+49877,shop,Bimol tea stall বিমল টি স্টল,Bimol tea stall বিমল টি স্টল,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.874806,90.721462,coordinates,https://www.openstreetmap.org/way/539943178
+49878,shop,Binimoy Store,বিনিময় স্টোর,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716429,90.948163,coordinates,https://www.openstreetmap.org/node/6896149185
+49879,shop,Birampur Bazar বিরামপুরে বাজার,Birampur Bazar বিরামপুরে বাজার,,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.867183,90.950167,coordinates,https://www.openstreetmap.org/node/5224211332
+49880,shop,Bishas Bostraloy,বিশ্বাস বস্ত্রালয়,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716521,90.947994,coordinates,https://www.openstreetmap.org/node/6897032335
+49881,shop,Bismillah Electronics,বিসমিল্লাহ ইলেকট্রনিকস,,"জাহাঙ্গীরপুর সেন্টার মেইন রোড, madan",Madan,মদন,,,24.716916,90.947576,coordinates,https://www.openstreetmap.org/node/6873397087
+49882,shop,Bismillah Electronics,বিসমিল্লাহ ইলেকট্রনিকস,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716839,90.947370,coordinates,https://www.openstreetmap.org/node/6893090923
+49883,shop,Car Repairing Shop,,,কলেজ রোড,Madan,মদন,,,24.716445,90.958752,coordinates,https://www.openstreetmap.org/node/6877318205
+49884,shop,Chadni confectionary,,,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.871564,90.973808,coordinates,https://www.openstreetmap.org/way/539949866
+49885,shop,Challisa Bazar,,,,Netrakona Sadar,নেত্রকোণা সদর,Chollisha,চল্লিশা,24.867628,90.680529,coordinates,https://www.openstreetmap.org/node/5224064701
+49886,shop,Chandan Cloth Store,চন্দন ক্লথ স্টোর,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716503,90.954361,coordinates,https://www.openstreetmap.org/node/6875222343
+49887,shop,Chayna Shoes,ছায়না সুজ,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716523,90.948257,coordinates,https://www.openstreetmap.org/node/6897263001
+49888,shop,Choice Fashion,চয়েস ফ্যাশন,,মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716717,90.948056,coordinates,https://www.openstreetmap.org/node/6884272959
+49889,shop,Choudhury Bastraloy,চৌধুরী বস্ত্রালয়,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716182,90.948076,coordinates,https://www.openstreetmap.org/node/6896147612
+49890,shop,Coffee House,কফি হাউজ,,"মদন বাজার রোড, Madan",Madan,মদন,,,24.716484,90.956723,coordinates,https://www.openstreetmap.org/node/6875222428
+49891,shop,Cycle Repair Shop,,,টিএন্ডটি রোড,Madan,মদন,,,24.717133,90.954855,coordinates,https://www.openstreetmap.org/node/6875196945
+49892,shop,Cycle Repairing Store,,,মদন বাজার রোড,Madan,মদন,,,24.716576,90.958260,coordinates,https://www.openstreetmap.org/node/6875195768
+49893,shop,Daroga bari,দারোগা বাড়ী,,Madon kandia road,Madan,মদন,,,24.713906,90.946852,coordinates,https://www.openstreetmap.org/node/6917895147
+49894,shop,Dev-Nathat Bosraloy,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716825,90.947930,coordinates,https://www.openstreetmap.org/node/6893137270
+49895,shop,Dhansiri Traders,ধানসিঁড়ি ট্রেডার্স,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716611,90.947881,coordinates,https://www.openstreetmap.org/node/6897406988
+49896,shop,Dharmadas Electronics,ধর্মদাস ইলেকট্রনিকস,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716578,90.955186,coordinates,https://www.openstreetmap.org/node/6870808923
+49897,shop,Didar Khela Ghor,দিদার খেলা ঘর,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716285,90.948369,coordinates,https://www.openstreetmap.org/node/6894315808
+49898,shop,Diloyar Store,দিলোয়ার ষ্টোর,,উচিতপুর রোড,Madan,মদন,Madan,মদন,24.714800,90.987169,coordinates,https://www.openstreetmap.org/node/6899474411
+49899,shop,Disha Library,দিশা লাইব্রেরি,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716485,90.956454,coordinates,https://www.openstreetmap.org/node/6875219106
+49900,shop,Dress Park,ড্রেস পার্ক,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716323,90.948279,coordinates,https://www.openstreetmap.org/node/6897260494
+49901,shop,Dudh Mall,দুধ মল,,,Kendua,কেন্দুয়া,,,24.662601,90.839735,coordinates,https://www.openstreetmap.org/node/11021210124
+49902,shop,Durga Vander,দূর্গা ভাণ্ডার,,,Kendua,কেন্দুয়া,,,24.661994,90.842159,coordinates,https://www.openstreetmap.org/node/11030597182
+49903,shop,Famous Hair Dresser,ফেমাস হেয়ার ড্রেসার,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716309,90.948167,coordinates,https://www.openstreetmap.org/node/6896127707
+49904,shop,Fariya Garments,,,জাহাঙ্গীরপুর সেন্টার ইব্রাহিম মার্কেট,Madan,মদন,,,24.716873,90.947886,coordinates,https://www.openstreetmap.org/node/6893144821
+49905,shop,Fazlu rice shop ফজলু ধানের দোকান,Fazlu rice shop ফজলু ধানের দোকান,,,Netrakona Sadar,নেত্রকোণা সদর,Singher Bangla,সিংহের বাংলা,24.908701,90.777720,coordinates,https://www.openstreetmap.org/way/539948481
+49906,shop,Friends Mobile Servicing,,,জাহাঙ্গীরপুর সেন্টার রাজ্জাক মার্কেট,Madan,মদন,,,24.716851,90.947983,coordinates,https://www.openstreetmap.org/node/6893216679
+49907,shop,Friendship Computer Training Centre,ফ্রেন্ডশীপ কম্পিউটার ট্রেনিং সেন্টার,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716323,90.948370,coordinates,https://www.openstreetmap.org/node/6894234432
+49908,shop,Friendship Salon,ফ্রেন্ডশীপ সেলুন,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716905,90.947317,coordinates,https://www.openstreetmap.org/node/6893113141
+49909,shop,Georgian Fashion,,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716130,90.948084,coordinates,https://www.openstreetmap.org/node/6892714885
+49910,shop,Ghashful,ঘাসফুল,,জাহাঙ্গীরপুর সেন্টার ইব্রাহিম মার্কেট,Madan,মদন,,,24.716846,90.947895,coordinates,https://www.openstreetmap.org/node/6893145218
+49911,shop,Gobindasree Fishery,,,গোবিন্দশ্রী-বোয়ালী রোড,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.721438,91.038050,coordinates,https://www.openstreetmap.org/node/6886589985
+49912,shop,Goyanath Mistanno Vandar গয়ানাথ মিস্টান্ন ভান্ডার,Goyanath Mistanno Vandar গয়ানাথ মিস্টান্ন ভান্ডার,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.885332,90.734814,coordinates,https://www.openstreetmap.org/way/539947597
+49913,shop,Grouree Fashion,,,জাহাঙ্গীরপুর সেন্টার ইব্রাহিম মার্কেট,Madan,মদন,,,24.716944,90.947926,coordinates,https://www.openstreetmap.org/node/6893148553
+49914,shop,Hares store,হারেস ষ্টোর,,"নতুন বাজার রোড, madan",Madan,মদন,,,24.715184,90.947824,coordinates,https://www.openstreetmap.org/node/6873220776
+49915,shop,Hasem Market,হাসেম মার্কেট,,"মদন বাজার মেইন রোড, Madan",Madan,মদন,,,24.716659,90.955828,coordinates,https://www.openstreetmap.org/node/6869911467
+49916,shop,hashi supermarket,হাসি সুপার মার্কেট,,,Kendua,কেন্দুয়া,Kandiura,কান্দিউড়া,24.661745,90.850656,coordinates,https://www.openstreetmap.org/node/11021509247
+49917,shop,Hena Fashion,,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716099,90.948013,coordinates,https://www.openstreetmap.org/node/6892825041
+49918,shop,Hohammadiya Store,,,কেন্দুয়া মেইন রোড,Madan,মদন,,,24.714960,90.946829,coordinates,https://www.openstreetmap.org/node/6880041096
+49919,shop,Humayun Mobile Servicing,হুমায়ূন মোবাইল সার্ভিসিং,,জাহাঙ্গীরপুর সেন্টার রাজ্জাক মার্কেট,Madan,মদন,,,24.716857,90.948024,coordinates,https://www.openstreetmap.org/node/6893199100
+49920,shop,Humayun Store,হুমায়ুন স্টোর,,,Kendua,কেন্দুয়া,Kandiura,কান্দিউড়া,24.677316,90.853206,coordinates,https://www.openstreetmap.org/node/12019931072
+49921,shop,Ikra Library,ইকরা লাইব্রেরী,,কলেজ রোড,Madan,মদন,,,24.716011,90.959351,coordinates,https://www.openstreetmap.org/node/6877341867
+49922,shop,Islam Telecom,ইসলাম টেলিকম,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716617,90.948158,coordinates,https://www.openstreetmap.org/node/6896139575
+49923,shop,J.S Telecom and Studio,,,,Atpara,আটপাড়া,Teligati,তেলিগাতী,24.761969,90.861545,coordinates,https://www.openstreetmap.org/node/5889784247
+49924,shop,Jahanara Garments,ঝর্ণা গার্মেন্টস,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716509,90.948082,coordinates,https://www.openstreetmap.org/node/6896145254
+49925,shop,Jahangir Store,জাহাঙ্গীর স্টোর,,গোবিন্দশ্রী বাজার,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.718584,91.028897,coordinates,https://www.openstreetmap.org/node/6883053745
+49926,shop,Jamal Market,,,,Atpara,আটপাড়া,Teligati,তেলিগাতী,24.761397,90.861994,coordinates,https://www.openstreetmap.org/node/5889784248
+49927,shop,Jeti Cosmetics,জ্যাতি কসমেটিকস,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716662,90.947976,coordinates,https://www.openstreetmap.org/node/6892851262
+49928,shop,Joy Guru Store,জয়গুরু স্টোর,,"টিএন্ডটি রোড, Madan",Madan,মদন,,,24.716761,90.954802,coordinates,https://www.openstreetmap.org/node/6897560789
+49929,shop,Jui & Utso Store,জুঁই এবং উৎস স্টোর,,গোবিন্দশ্রী বাজার,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.718443,91.029020,coordinates,https://www.openstreetmap.org/node/6883089744
+49930,shop,Jyoti Shoe,,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716533,90.948159,coordinates,https://www.openstreetmap.org/node/6896148798
+49931,shop,Kamrul tea store,,,,Purbadhala,পূর্বধলা,Narandia,নারান্দিয়া,24.849968,90.645561,coordinates,https://www.openstreetmap.org/way/539941368
+49932,shop,Kazol Hair Salon,কাজল হেয়ার সেলুন,,,Kendua,কেন্দুয়া,,,24.661921,90.841037,coordinates,https://www.openstreetmap.org/node/11046225173
+49933,shop,Khan Library,খান লাইব্রেরী,,,Kendua,কেন্দুয়া,,,24.662547,90.841997,coordinates,https://www.openstreetmap.org/node/11219372626
+49934,shop,Kiehl's,,,,Durgapur,দুর্গাপুর,Bakaljora,বাকলজোড়া,25.051825,90.690875,coordinates,https://www.openstreetmap.org/node/11821147474
+49935,shop,Kiron Cosmetics Store,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716839,90.947311,coordinates,https://www.openstreetmap.org/node/6893097195
+49936,shop,Kor Store,,,চৌরাস্তা মোড়,Madan,মদন,,,24.716819,90.946926,coordinates,https://www.openstreetmap.org/node/6872557330
+49937,shop,Lajlaxmi BostraLoy,রাজলক্ষ্মী বস্ত্রালয়,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716475,90.948002,coordinates,https://www.openstreetmap.org/node/6897017401
+49938,shop,Lalon Salon,লালন সেলুন,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716555,90.955023,coordinates,https://www.openstreetmap.org/node/6875184973
+49939,shop,Lipika Bastraloy,,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716306,90.948079,coordinates,https://www.openstreetmap.org/node/6896140946
+49940,shop,Loknath Bastraloy,,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716430,90.948074,coordinates,https://www.openstreetmap.org/node/6896111276
+49941,shop,Lotto,,,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.875605,90.978343,coordinates,https://www.openstreetmap.org/way/539951091
+49942,shop,M/S Azad Enterprise এম / এস আজাদ এন্টারপ্রাইজ,M/S Azad Enterprise এম / এস আজাদ এন্টারপ্রাইজ,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.872369,90.729055,coordinates,https://www.openstreetmap.org/way/539943815
+49943,shop,Ma Computer,মা কম্পিউটার,,,Kendua,কেন্দুয়া,,,24.661889,90.844778,coordinates,https://www.openstreetmap.org/node/11030644568
+49944,shop,Ma Cosmetics,মা কসমেটিকস,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716424,90.948006,coordinates,https://www.openstreetmap.org/node/6896999515
+49945,shop,Ma Electronics,মা ইলেকট্রনিকস,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716602,90.956011,coordinates,https://www.openstreetmap.org/node/6875201545
+49946,shop,Ma Garments,মা গার্মেন্টস,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716251,90.948269,coordinates,https://www.openstreetmap.org/node/6897352185
+49947,shop,Ma Moni Hair Cutting,মা মনি হেয়ার কাটিং,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716101,90.948083,coordinates,https://www.openstreetmap.org/node/6892688336
+49948,shop,Ma Telecom,,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716659,90.948159,coordinates,https://www.openstreetmap.org/node/6896146663
+49949,shop,Madan dakkin para jame mosjid,মদন খালিয়াজুড়ি রোড,,Madan khaliyajuri road,Madan,মদন,Madan,মদন,24.711974,90.968665,coordinates,https://www.openstreetmap.org/node/6954160984
+49950,shop,Madan Food warehouse,মদন খাদ্যগুদাম,,"জাহাঙ্গীরপুর সেন্টার মেইন রোড, madan",Madan,মদন,,,24.716106,90.949141,coordinates,https://www.openstreetmap.org/node/6872688939
+49951,shop,Madan Unique Computer Training Centre,,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716236,90.948180,coordinates,https://www.openstreetmap.org/node/6896138347
+49952,shop,Maisha Library,মাইশা লাইব্রেরি,,"মদন বাজার মেইন রোড, Madan",Madan,মদন,,,24.716444,90.955232,coordinates,https://www.openstreetmap.org/node/6870858277
+49953,shop,Mallik Library,মল্লিক লাইব্রেরী,,,Kendua,কেন্দুয়া,,,24.662024,90.844481,coordinates,https://www.openstreetmap.org/node/5707269593
+49954,shop,Manik & Dipok Salon,মানিক এবং দীপক সেলুন,,গোবিন্দশ্রী বাজার,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.718518,91.028775,coordinates,https://www.openstreetmap.org/node/6883081219
+49955,shop,Matre Jewelers,মাতৃ জুয়েলার্সে,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716729,90.947442,coordinates,https://www.openstreetmap.org/node/6892921019
+49956,shop,Matri Library,মাতৃ লাইব্রেরী,,,Kendua,কেন্দুয়া,,,24.662044,90.842152,coordinates,https://www.openstreetmap.org/node/11030486623
+49957,shop,Messrs A. Kaiyum Enterprise,মেসার্স এ.কাইয়ূম এন্টারপ্রাইজ,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716812,90.953652,coordinates,https://www.openstreetmap.org/node/6885629904
+49958,shop,Messrs Babul Store,মেসার্স বাবুল স্টোর,,কলেজ রোড,Madan,মদন,,,24.715685,90.959929,coordinates,https://www.openstreetmap.org/node/6877280897
+49959,shop,Messrs Imran Hossen Vuiya,মেসার্স ইমরান হাসান ভূইয়া,,জাহাঙ্গীরপুর কেন্দ্রীয় বাজার মেইন রোড,Madan,মদন,,,24.716912,90.948826,coordinates,https://www.openstreetmap.org/node/6877415350
+49960,shop,Messrs Vai Vai Furniture,,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716721,90.948185,coordinates,https://www.openstreetmap.org/node/6884157405
+49961,shop,Mim cosmetics,মিম কসমেটিকস,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716395,90.948163,coordinates,https://www.openstreetmap.org/node/6896136967
+49962,shop,Mim Library,মীম লাইবী,,কলেজ রোড,Madan,মদন,,,24.716423,90.958890,coordinates,https://www.openstreetmap.org/node/6877332536
+49963,shop,Mitalee Fashion,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716832,90.947816,coordinates,https://www.openstreetmap.org/node/6893109777
+49964,shop,Mitali Cosmetics,মিতালী কসমেটিকস,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716459,90.948073,coordinates,https://www.openstreetmap.org/node/6896137224
+49965,shop,mitali electronic and sp sound system মিতালী ইলেকট্রনিক ও পুলিশ সুপার সাউন্ড সিস্টেম,mitali electronic and sp sound system মিতালী ইলেকট্রনিক ও পুলিশ সুপার সাউন্ড সিস্টেম,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.872594,90.729189,coordinates,https://www.openstreetmap.org/node/5224152002
+49966,shop,Modina Telecom,মদিনা টেলিকম,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716464,90.948256,coordinates,https://www.openstreetmap.org/node/6897338639
+49967,shop,Moduya Khali Bostraloy,,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716397,90.948006,coordinates,https://www.openstreetmap.org/node/6896983184
+49968,shop,Mohammadiya Bostra Bitan,,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716377,90.948010,coordinates,https://www.openstreetmap.org/node/6897039328
+49969,shop,Mohon Computer,মোহন কম্পিউটার,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716457,90.956591,coordinates,https://www.openstreetmap.org/node/6875222541
+49970,shop,Mojjamel Store,মোজ্জামেল ষ্টোর,,উচিতপুর রোড,Madan,মদন,Madan,মদন,24.714913,90.987172,coordinates,https://www.openstreetmap.org/node/6899491705
+49971,shop,Mone Rekho Fashion,মনে রেখো ফ্যাশন,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716594,90.947994,coordinates,https://www.openstreetmap.org/node/6895757901
+49972,shop,Monomohon Fashion,মনোমোহন ফ্যাশন,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716564,90.947990,coordinates,https://www.openstreetmap.org/node/6895766441
+49973,shop,Mujahid telecom,,,,Kendua,কেন্দুয়া,Sandikona,সান্দিকোনা,24.660259,90.773208,coordinates,https://www.openstreetmap.org/node/5968583132
+49974,shop,Mukti Mistanya Vandar,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.885380,90.734839,coordinates,https://www.openstreetmap.org/node/5795480121
+49975,shop,Munni basralaya মুন্নি বস্রালয়,Munni basralaya মুন্নি বস্রালয়,,,Barhatta,বারহাট্টা,Asma,আসমা,24.898619,90.884201,coordinates,https://www.openstreetmap.org/way/539948931
+49976,shop,Naju store,নাজু ষ্টোর,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.715893,90.948022,coordinates,https://www.openstreetmap.org/node/6892660860
+49977,shop,Narayon Bosraloy,নারায়ণ বাস্রায়,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716821,90.947885,coordinates,https://www.openstreetmap.org/node/6893127363
+49978,shop,Nayan's Store,,,,Barhatta,বারহাট্টা,Asma,আসমা,24.897002,90.884134,coordinates,https://www.openstreetmap.org/node/5224205217
+49979,shop,Netrokona Pouro Market,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.881536,90.731971,coordinates,https://www.openstreetmap.org/node/5839640181
+49980,shop,Niloy Telecom,নিলয় টেলিকম,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716557,90.948255,coordinates,https://www.openstreetmap.org/node/6897354791
+49981,shop,Nirob Coffee House নিরব কফি হাউস,Nirob Coffee House নিরব কফি হাউস,,,Barhatta,বারহাট্টা,Singdha,সিংধা,24.876437,90.979107,coordinates,https://www.openstreetmap.org/way/539951215
+49982,shop,Noyon Watch Optical,নয়ন ওয়াচ অপ্যাটিকেল,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716726,90.947137,coordinates,https://www.openstreetmap.org/node/6892882946
+49983,shop,Oli Studio,অলি স্টুডিও,,কেন্দুয়া মেইন রোড,Madan,মদন,,,24.714704,90.946803,coordinates,https://www.openstreetmap.org/node/6878814749
+49984,shop,Online Computer,অনলাইন কম্পিউটার,,,Kendua,কেন্দুয়া,,,24.662044,90.840885,coordinates,https://www.openstreetmap.org/node/11024192492
+49985,shop,Ontor Cosmetics,কসমেটিকস,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716447,90.948002,coordinates,https://www.openstreetmap.org/node/6897037324
+49986,shop,Ovirup Bosraloy,,,জাহাঙ্গীরপুর সেন্টার রাজ্জাক মার্কেট,Madan,মদন,,,24.716819,90.948018,coordinates,https://www.openstreetmap.org/node/6893163304
+49987,shop,Pachanda Bastraloy,পছন্দ বস্ত্রালয়,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716677,90.948076,coordinates,https://www.openstreetmap.org/node/6896139917
+49988,shop,Palash Bastraloy,পলাশ বস্ত্রালয়,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716395,90.948074,coordinates,https://www.openstreetmap.org/node/6896123377
+49989,shop,Paradise computer Training Centre,প্যারাডাইজ কম্পিউটার ট্রেনিং সেন্টার,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716299,90.948370,coordinates,https://www.openstreetmap.org/node/6897370901
+49990,shop,Parag Shopping Center পরাগ শপিং সেন্টার,Parag Shopping Center পরাগ শপিং সেন্টার,,,Mohanganj,মোহনগঞ্জ,,,24.874133,90.976928,coordinates,https://www.openstreetmap.org/way/539950571
+49991,shop,Payel Fashions,পায়েল ফ্যাশন,,জাহাঙ্গীরপুর সেন্টার মেইন টোড,Madan,মদন,,,24.716729,90.947805,coordinates,https://www.openstreetmap.org/node/6893170749
+49992,shop,Payel Khela Ghor,,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716351,90.948168,coordinates,https://www.openstreetmap.org/node/6896128971
+49993,shop,Payel Shoes,পায়েল সুজ,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716690,90.948259,coordinates,https://www.openstreetmap.org/node/6897345211
+49994,shop,Pochondo Bosraloy,পছন্দ বস্রালয়,,মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716702,90.948056,coordinates,https://www.openstreetmap.org/node/6884264225
+49995,shop,Polash Watch Kong,পলাশ ওয়াচ কোং,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716732,90.947756,coordinates,https://www.openstreetmap.org/node/6892952299
+49996,shop,Popi Store,পপি ষ্টোর,,কেন্দুয়া মেইন রোড,Madan,মদন,,,24.714901,90.946775,coordinates,https://www.openstreetmap.org/node/6878792320
+49997,shop,Popi Store,,,কেন্দুয়া মেইন রোড,Madan,মদন,,,24.715051,90.946943,coordinates,https://www.openstreetmap.org/node/6879997658
+49998,shop,Popular Bekari & Confectionery,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716729,90.947430,coordinates,https://www.openstreetmap.org/node/6892932923
+49999,shop,Poshakshree Garments,পোষাকশ্রী গার্মেন্টস,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716694,90.947996,coordinates,https://www.openstreetmap.org/node/6892834298
+50000,shop,Pranto Telecom,প্রান্ত টেলিকম,,জাহাঙ্গীরপুর সেন্টার রাজ্জাক মার্কেট,Madan,মদন,,,24.716842,90.948024,coordinates,https://www.openstreetmap.org/node/6893186306
+50001,shop,Priya Store,,,নেএকোনা রোড,Madan,মদন,,,24.716841,90.946038,coordinates,https://www.openstreetmap.org/node/6871129206
+50002,shop,Rabbi Tea Stole,রাব্বি টি স্টল,,গোবিন্দশ্রী বাজার,Madan,মদন,Gobindasree,গেবিন্দশ্রী,24.718345,91.029041,coordinates,https://www.openstreetmap.org/node/6883068239
+50003,shop,Rafiq Hardware রফিক হার্ডওয়্যারের,Rafiq Hardware রফিক হার্ডওয়্যারের,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.885424,90.734651,coordinates,https://www.openstreetmap.org/way/539947725
+50004,shop,Raha Cosmetics,রাহা কসমেটিকস,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716186,90.948262,coordinates,https://www.openstreetmap.org/node/6897341154
+50005,shop,Raj laxmi Traders,রাজলক্ষ্মী ট্রেডার্স,,"জাহাঙ্গীরপুর কেন্দ্রীয় বাজার মেইন রোড, madan",Madan,মদন,,,24.716868,90.948246,coordinates,https://www.openstreetmap.org/node/6873348003
+50006,shop,Rajlaxmi Cosmetics Store,রাজলক্ষ্মী কসমেটিকস,,Madan,Madan,মদন,,,24.716893,90.947318,coordinates,https://www.openstreetmap.org/node/3559112811
+50007,shop,Rajlaxmi Electronics,রাজলক্ষ্মী ইলেকট্রনিকস,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716733,90.947647,coordinates,https://www.openstreetmap.org/node/6892923616
+50008,shop,Rajosree Studio,রাজশ্রী স্টুডিও,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716848,90.947067,coordinates,https://www.openstreetmap.org/node/6892964494
+50009,shop,Ray Studio,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716817,90.947111,coordinates,https://www.openstreetmap.org/node/6892950227
+50010,shop,Rice Sellers,,,মদন সরকারি কলেজ রোড,Madan,মদন,,,24.715600,90.960446,coordinates,https://www.openstreetmap.org/node/6875213809
+50011,shop,Rice Warehouse,ধানের গুদাম,,দেওয়ান বাজার রোড,Madan,মদন,,,24.715553,90.951894,coordinates,https://www.openstreetmap.org/node/6875204208
+50012,shop,Ripon stor,রিপন স্টোর,,Madon taligati road,Madan,মদন,,,24.726561,90.947098,coordinates,https://www.openstreetmap.org/node/6917911713
+50013,shop,Rokon Uddin Store,,,উচিতপুর রোড,Madan,মদন,Madan,মদন,24.714933,90.987015,coordinates,https://www.openstreetmap.org/node/6899479433
+50014,shop,Roshanara,,,,Madan,মদন,,,24.722726,90.946647,coordinates,https://www.openstreetmap.org/node/6917901350
+50015,shop,Rubel Telicom,রুবেল টেলিকম,,,Kendua,কেন্দুয়া,,,24.662031,90.839940,coordinates,https://www.openstreetmap.org/node/12145208584
+50016,shop,Saba Garments,সাবা গার্মেন্টস,,জাহাঙ্গীরপুর সেন্টার ইব্রাহিম মার্কেট,Madan,মদন,,,24.716852,90.947930,coordinates,https://www.openstreetmap.org/node/6893086555
+50017,shop,Sadat Bastraloy,সাদাত বস্ত্রালয়,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716643,90.948076,coordinates,https://www.openstreetmap.org/node/6896144992
+50018,shop,Safayel Variety Store,সাফায়েত ভ্যারাইটিজ ষ্টোর,,"জাহাঙ্গীরপুর চৌরাস্তা মোড়, madan",Madan,মদন,,,24.716718,90.946774,coordinates,https://www.openstreetmap.org/node/6873686905
+50019,shop,Saiful Bostraloy,,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716432,90.948271,coordinates,https://www.openstreetmap.org/node/6897352901
+50020,shop,Saimon Telecom,সাইমন টেলিকম,,রাজ্জাক মার্কেট রোড,Madan,মদন,,,24.716873,90.948023,coordinates,https://www.openstreetmap.org/node/6895762501
+50021,shop,Sakua Bazar,,,,Netrakona Sadar,নেত্রকোণা সদর,Chollisha,চল্লিশা,24.866880,90.701305,coordinates,https://www.openstreetmap.org/node/5224129044
+50022,shop,Salon,,,"মদন বাজার মেইন রোড, Madan",Madan,মদন,,,24.716501,90.956299,coordinates,https://www.openstreetmap.org/node/6875222429
+50023,shop,Saloon,,,কলেজ রোড,Madan,মদন,,,24.716327,90.958717,coordinates,https://www.openstreetmap.org/node/6877329765
+50024,shop,Sanjeet Paul Bakery,সঞ্জিত পাল বেকারি,,"মদন বাজার মেইন রোড, Madan",Madan,মদন,,,24.716608,90.955088,coordinates,https://www.openstreetmap.org/node/6870720396
+50025,shop,Sanjoy Store সঞ্জয় স্টোর,Sanjoy Store সঞ্জয় স্টোর,,,Mohanganj,মোহনগঞ্জ,,,24.873537,90.976150,coordinates,https://www.openstreetmap.org/node/5224218940
+50026,shop,Sariatex International,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.874487,90.729391,coordinates,https://www.openstreetmap.org/way/539944407
+50027,shop,Satata Engineering Workshop,সততা ইঞ্জিনিয়ারিং ওয়ার্কশপ,,"মদন বাজার মেইন রোড, Madan",Madan,মদন,,,24.716655,90.955744,coordinates,https://www.openstreetmap.org/node/6870397737
+50028,shop,Sathee Shoe,সাথী সুজ,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716407,90.948275,coordinates,https://www.openstreetmap.org/node/6897340536
+50029,shop,Sayem Electronics Store,সায়েম ইলেক্ট্রনিক্স স্টোর,,,Kendua,কেন্দুয়া,,,24.661713,90.841160,coordinates,https://www.openstreetmap.org/node/11024159791
+50030,shop,Sayem Shoes,সাইম সুজ,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716352,90.948283,coordinates,https://www.openstreetmap.org/node/6897326306
+50033,shop,Shamim Bastraloy,শামীম বস্ত্রালয়,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716592,90.948078,coordinates,https://www.openstreetmap.org/node/6896141229
+50034,shop,Shamol Coffee House,,,,Atpara,আটপাড়া,Teligati,তেলিগাতী,24.762860,90.861446,coordinates,https://www.openstreetmap.org/node/5889797751
+50035,shop,Shamsunnahar Telecom & Mobile Servicing,,,"জাহাঙ্গীরপুর সেন্টার রাজ্জাক মার্কেট, Madan",Madan,মদন,,,24.716977,90.947983,coordinates,https://www.openstreetmap.org/node/6893217470
+50036,shop,Shihab Khelaghor,শিহাব খেলা ঘর,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716643,90.948350,coordinates,https://www.openstreetmap.org/node/6897395055
+50037,shop,Shoe Repair,,,Madan,Madan,মদন,,,24.716503,90.954782,coordinates,https://www.openstreetmap.org/node/6870586165
+50038,shop,Siam Departmental Store,,,চৌরাস্তা মোড়,Madan,মদন,,,24.716732,90.946971,coordinates,https://www.openstreetmap.org/node/6892891059
+50039,shop,Siddheswori Bostraloy,,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716593,90.948258,coordinates,https://www.openstreetmap.org/node/6897350911
+50040,shop,Singer Pro,,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716461,90.948365,coordinates,https://www.openstreetmap.org/node/6884454306
+50041,shop,SM Computer,এসএম কম্পিউটার,,"মদন বাজার রোড, Madan",Madan,মদন,,,24.716449,90.956666,coordinates,https://www.openstreetmap.org/node/6875221712
+50042,shop,SM Telecom,এসএম টেলিকম,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716722,90.948253,coordinates,https://www.openstreetmap.org/node/6884154275
+50043,shop,Snack Shop,,,,Kendua,কেন্দুয়া,Muzafarpur,মোজাফরপুর,24.647234,90.890275,coordinates,https://www.openstreetmap.org/node/12012844914
+50044,shop,Sohag Cosmetics Store,সোহাগ কসমেটিকস ষ্টোর,,জাহাঙ্গীরপুর সেন্টার,Madan,মদন,,,24.716717,90.947239,coordinates,https://www.openstreetmap.org/node/6880472562
+50045,shop,Sri Krishna sweet shop,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.885226,90.734651,coordinates,https://www.openstreetmap.org/way/539947584
+50046,shop,Sujon Studio,সুজন স্টুডিও,,"কলেজ রোড, Madan",Madan,মদন,,,24.715906,90.959569,coordinates,https://www.openstreetmap.org/node/6877331420
+50047,shop,Sumon Store,সুৃমন ষ্টোর,,সেন্টার পুরাতন বাস স্ট্যান্ড,Madan,মদন,,,24.717646,90.944056,coordinates,https://www.openstreetmap.org/node/6895540393
+50048,shop,Sun moon ladies Fashion,,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716046,90.948087,coordinates,https://www.openstreetmap.org/node/6892739440
+50049,shop,Sunglass Hut,,,,Kendua,কেন্দুয়া,,,24.662208,90.841301,coordinates,https://www.openstreetmap.org/node/11024127803
+50050,shop,SUZUKI MOTOR BIKE SHOWROOM সুজুকি মোটর সাইকেল শোরুম,SUZUKI MOTOR BIKE SHOWROOM সুজুকি মোটর সাইকেল শোরুম,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.874236,90.727398,coordinates,https://www.openstreetmap.org/way/539943222
+50051,shop,Swarna Bastraloy,স্বর্ণা বস্ত্রালয়,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716347,90.948076,coordinates,https://www.openstreetmap.org/node/6896129810
+50052,shop,Swikriti Barstaloy,,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716214,90.948076,coordinates,https://www.openstreetmap.org/node/6896139053
+50053,shop,Sylhet Backery সিলেট বেকারি,Sylhet Backery সিলেট বেকারি,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.882487,90.732578,coordinates,https://www.openstreetmap.org/node/5224169003
+50054,shop,"Symphony Customer Care, Netrokona সিম্ফনি কাস্টমার কেয়ার, নেত্রকোনা","Symphony Customer Care, Netrokona সিম্ফনি কাস্টমার কেয়ার, নেত্রকোনা",,,Netrakona Sadar,নেত্রকোণা সদর,,,24.885004,90.733093,coordinates,https://www.openstreetmap.org/node/5224187622
+50055,shop,Tajim Shoes,তাজিম সুজ,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716380,90.948281,coordinates,https://www.openstreetmap.org/node/6897352788
+50056,shop,Takiya Bostraloy,তাকিয়া বস্ত্রালয়,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716641,90.947986,coordinates,https://www.openstreetmap.org/node/6897025198
+50057,shop,Talukdar Bari,মদন খালিয়াজুড়ি রোড,,Madan khaliyajuri road,Madan,মদন,,,24.712387,90.969960,coordinates,https://www.openstreetmap.org/node/6956888829
+50058,shop,Talukder Fashion,তালুকদার ফ্যাশন,,মহিউদ্দিন মার্কেট ১ম গলি,Madan,মদন,,,24.716546,90.948081,coordinates,https://www.openstreetmap.org/node/6896130895
+50059,shop,Tanha Beauty Parlor,তানহা বিউটি পার্লার,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.715907,90.948095,coordinates,https://www.openstreetmap.org/node/6892657975
+50060,shop,Tania farnicer,তানিয়া ফার্নিচার,,kendua-Madan Road,Madan,মদন,,,24.714422,90.946708,coordinates,https://www.openstreetmap.org/node/6917939028
+50061,shop,Tanjina Bosraloy,তানজিনা বাস্রালয়,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.715955,90.948093,coordinates,https://www.openstreetmap.org/node/6892696714
+50062,shop,Tapos Bosraloy,তাপস বস্রালয়,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716727,90.948016,coordinates,https://www.openstreetmap.org/node/6884294465
+50063,shop,Target Computer Training Centre,টার্গেট কম্পিউটার ট্রেনিং সেন্টার,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716693,90.948353,coordinates,https://www.openstreetmap.org/node/6884432206
+50064,shop,Tea Stall,,,কলেজ রোড,Madan,মদন,,,24.715512,90.960434,coordinates,https://www.openstreetmap.org/node/6875196997
+50065,shop,Tea Stall,,,কলেজ রোড,Madan,মদন,,,24.714516,90.960566,coordinates,https://www.openstreetmap.org/node/6875218308
+50066,shop,Tori Fashion,তরী ফ্যাশন,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716294,90.948279,coordinates,https://www.openstreetmap.org/node/6897273269
+50067,shop,Tradi shoe,ট্রাদি সুজ,,আলহাজ্ব মহিউদ্দিন মার্কেট রোড,Madan,মদন,,,24.716628,90.948258,coordinates,https://www.openstreetmap.org/node/6897351704
+50068,shop,Tripta Bastraloy,,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716199,90.948179,coordinates,https://www.openstreetmap.org/node/6896131840
+50069,shop,Trisha Shoes,তৃষা সুজ,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716571,90.948162,coordinates,https://www.openstreetmap.org/node/6896148799
+50070,shop,Tumpa Store,টুম্পা স্টোর,,"কলেজ রোড, Madan",Madan,মদন,,,24.715772,90.960281,coordinates,https://www.openstreetmap.org/node/6877333178
+50071,shop,Urmi Beaut Parlor,উর্মি বিউটি পার্লার,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716050,90.948007,coordinates,https://www.openstreetmap.org/node/6892777976
+50072,shop,Vai Bon Varieties Store,ভাই বোন ভ্যারাইটিস স্টোর,,,Kendua,কেন্দুয়া,Kandiura,কান্দিউড়া,24.676487,90.851953,coordinates,https://www.openstreetmap.org/node/12019929406
+50073,shop,Vai vai Bosraloy,ভাই ভাই বাস্রালয়,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716129,90.948018,coordinates,https://www.openstreetmap.org/node/6892825426
+50074,shop,Vai Vai Furniture,,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716696,90.948161,coordinates,https://www.openstreetmap.org/node/6896137225
+50075,shop,Vai Vai khela Ghor,ভাই ভাই খেলা ঘর,,"আলহাজ্ব মহিউদ্দিন মার্কেট, Madan",Madan,মদন,,,24.716367,90.948369,coordinates,https://www.openstreetmap.org/node/6894284293
+50076,shop,Vai Vai Mobile Servicing,,,রাজ্জাক মার্কেট রোড,Madan,মদন,,,24.716884,90.947985,coordinates,https://www.openstreetmap.org/node/6895755503
+50077,shop,VISION Exclusive,,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716439,90.948369,coordinates,https://www.openstreetmap.org/node/6884461215
+50078,shop,Vision Showroom,ভিশন শোরুম,,,Kendua,কেন্দুয়া,,,24.661563,90.841103,coordinates,https://www.openstreetmap.org/node/11024159792
+50079,shop,Walton plaza,ওয়াল্টন প্লাজা,https://waltonbd.com,,Kendua,কেন্দুয়া,,,24.661824,90.847666,coordinates,https://www.openstreetmap.org/node/11085280217
+50080,shop,Walton plaza Mohangonj ওয়ালটন প্লাজা,Walton plaza Mohangonj ওয়ালটন প্লাজা,,,Mohanganj,মোহনগঞ্জ,,,24.874968,90.980378,coordinates,https://www.openstreetmap.org/way/539951249
+50081,shop,Zemi Umi Shoe Store,জেমি উমি সু স্টোর,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716460,90.948162,coordinates,https://www.openstreetmap.org/node/6896147388
+50082,shop,তুর্কি বস্ত্র বিতান,তুর্কি বস্ত্র বিতান,,,Mohanganj,মোহনগঞ্জ,,,24.873161,90.982401,coordinates,https://www.openstreetmap.org/way/539951343
+50083,shop,ধানের ব্রয়লার,ধানের ব্রয়লার,,শ্যামলী রোড,Madan,মদন,,,24.714495,90.947733,coordinates,https://www.openstreetmap.org/node/6880516353
+50084,shop,বিসমিল্লাহ্ হার্ডওয়্যার এন্ড গ্লাস হাউজ,বিসমিল্লাহ্ হার্ডওয়্যার এন্ড গ্লাস হাউজ,,"আলহাজ্ব মহিউদ্দিন মার্কেট, Madan",Madan,মদন,,,24.716728,90.948358,coordinates,https://www.openstreetmap.org/node/6894232452
+50085,shop,বেতার বিচিত্রা ইলেকট্রনিক্স,বেতার বিচিত্রা ইলেকট্রনিক্স,,,Mohanganj,মোহনগঞ্জ,,,24.873878,90.976783,coordinates,https://www.openstreetmap.org/way/539950486
+50086,sports_centre,Dewan Bazar Field,,,,Madan,মদন,,,24.712785,90.952825,coordinates,https://www.openstreetmap.org/way/736417738
+50087,sports_centre,Netrokona Shilpokola Academy Madh,,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.875817,90.730352,coordinates,https://www.openstreetmap.org/node/3561589002
+50088,theatre,"Public Hall, Netrokona Pourosova",,,,Netrakona Sadar,নেত্রকোণা সদর,,,24.878067,90.731361,coordinates,https://www.openstreetmap.org/way/337535518
+50089,theatre,শিল্পকলা একাডেমি,শিল্পকলা একাডেমি,,Upazela Road,Atpara,আটপাড়া,Shunoi,শুনই,24.811935,90.859505,coordinates,https://www.openstreetmap.org/node/6585560376
+50090,toilets,Kendua Pauro Public Toilet,কেন্দুয়া পৌর গণ শৌচাগার,,,Kendua,কেন্দুয়া,,,24.661536,90.841031,coordinates,https://www.openstreetmap.org/node/5683207498
+50091,toilets,Public Toilet,,,"জাহাঙ্গীরপুর সেন্টার মেইন রোড, madan",Madan,মদন,,,24.716637,90.949353,coordinates,https://www.openstreetmap.org/node/6872712506
+50092,workshop,ADN Tailor’s,এডিএন টেইলার্স,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716072,90.948084,coordinates,https://www.openstreetmap.org/node/6892741612
+50093,workshop,Burhapir Jewelers,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716734,90.947625,coordinates,https://www.openstreetmap.org/node/6892930565
+50094,workshop,Electronic Repairing,,,জাহাঙ্গীরপুর সেন্টার ইব্রাহিম মার্কেট,Madan,মদন,,,24.717006,90.947884,coordinates,https://www.openstreetmap.org/node/6893137457
+50095,workshop,Hena Tailor’s,হেনা টেইলার্স,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716023,90.948089,coordinates,https://www.openstreetmap.org/node/6892710939
+50096,workshop,K.M Tailor,,,মহিউদ্দিন মার্কেট মধ্য গলি,Madan,মদন,,,24.716268,90.948172,coordinates,https://www.openstreetmap.org/node/6896148389
+50097,workshop,Khisno Jewellers,কৃষ্ণ জুয়েলার্স,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716730,90.947680,coordinates,https://www.openstreetmap.org/node/6892920459
+50098,workshop,Loknath jewelers,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716728,90.947378,coordinates,https://www.openstreetmap.org/node/6892923082
+50099,workshop,Loknath Tailor’s,লোকনাথ টেইলার্স,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.715997,90.948092,coordinates,https://www.openstreetmap.org/node/6892745761
+50100,workshop,Ma-Moni Shilpaloy,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716831,90.947732,coordinates,https://www.openstreetmap.org/node/6893096463
+50101,workshop,Muslim Jewelers,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716732,90.947718,coordinates,https://www.openstreetmap.org/node/6892943695
+50102,workshop,New Sun Moon Tailor’s,,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.715964,90.948015,coordinates,https://www.openstreetmap.org/node/6893232214
+50103,workshop,Priti Jewellery,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716731,90.947411,coordinates,https://www.openstreetmap.org/node/6892931911
+50104,workshop,Rajlaxmi Jewelers,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716732,90.947657,coordinates,https://www.openstreetmap.org/node/6892937950
+50105,workshop,Repairing Workshop,,,"মদন বাজার রোড, Madan",Madan,মদন,,,24.716481,90.956774,coordinates,https://www.openstreetmap.org/node/6875214898
+50106,workshop,S.N Sorno Shilpaloy,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716841,90.947395,coordinates,https://www.openstreetmap.org/node/6893095143
+50107,workshop,Shamsundor Shorno Shilpaloy,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716830,90.947754,coordinates,https://www.openstreetmap.org/node/6893116398
+50108,workshop,Shree Guru Sornaloy,,,জাহাঙ্গীরপুর সেন্টার মেইন রোড,Madan,মদন,,,24.716828,90.947682,coordinates,https://www.openstreetmap.org/node/6893054882
+50109,workshop,SM Computer,,,মদন বাজার মেইন রোড,Madan,মদন,,,24.716602,90.955927,coordinates,https://www.openstreetmap.org/node/6875226385
+50110,workshop,Sohrab Rice Mill,সোহরাব রাইস মিল,,শ্যামলী রোড,Madan,মদন,,,24.714649,90.947842,coordinates,https://www.openstreetmap.org/node/6879227712
+50111,workshop,Sujit Tailor’s,সুজিত টেইলার্স,,আলহাজ্ব মহিউদ্দিন মার্কেট,Madan,মদন,,,24.716085,90.948013,coordinates,https://www.openstreetmap.org/node/6892821254
+50112,workshop,মজির ইন্ঞ্জিনিয়ারিং ওয়ার্কস্ চারু থাই এ্যালুমিনিয়াম এন্ড গ্লাস হাউস,মজির ইন্ঞ্জিনিয়ারিং ওয়ার্কস্ চারু থাই এ্যালুমিনিয়াম এন্ড গ্লাস হাউস,,"কেন্দুয়া রোড, Madan",Madan,মদন,,,24.715884,90.946842,coordinates,https://www.openstreetmap.org/node/6882743849
+50113,workshop,স মিল,স মিল,,,Kendua,কেন্দুয়া,,,24.662660,90.844107,coordinates,https://www.openstreetmap.org/node/5717378981

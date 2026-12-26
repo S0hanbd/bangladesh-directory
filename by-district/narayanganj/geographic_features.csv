@@ -1,0 +1,29 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+3744,bridge,Kanchpur Brige,কাঁচপুর সেতু,,Sonargaon,সোনারগাঁ,Kanchpur,কাচপুর,23.703192,90.517375,coordinates,https://www.openstreetmap.org/way/691305632
+3745,canal,DND Canals,,,,,,,23.672335,90.489387,coordinates,https://www.openstreetmap.org/way/346106950
+3746,canal,Madanpur Khal,,,Sonargaon,সোনারগাঁ,Sadipur,সাদীপুর,23.693133,90.570606,coordinates,https://www.openstreetmap.org/way/656480274
+3747,canal,Nanabo khal,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.724951,90.592886,coordinates,https://www.openstreetmap.org/way/1573894859
+3748,canal,PRC CANAL,,,Rupganj,রূপগঞ্জ,Daudpur,দাউদপুর,23.884685,90.549544,coordinates,https://www.openstreetmap.org/way/1342107873
+3749,canal,Purbachal Expressway Canal,পূর্বাচল এক্সপ্রেসওয়ে খাল,,Rupganj,রূপগঞ্জ,Rupganj,রূপগঞ্জ,23.836312,90.477147,coordinates,https://www.openstreetmap.org/way/1310818421
+3750,river,Brahmaputra River,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.689479,90.587942,coordinates,https://www.openstreetmap.org/way/657218553
+3751,river,Dhaleshwari River,ধলেশ্বরী নদী,,,,,,23.595265,90.500445,coordinates,https://www.openstreetmap.org/way/929186913
+3752,river,Ichhamoti River,ইছামতি নদী,,Narayanganj Sadar,নারায়নগঞ্জ সদর,Baktaboli,বক্তাবলী,23.566121,90.434260,coordinates,https://www.openstreetmap.org/way/1460426805
+3753,river,Meghna River,মেঘনা নদী,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.599182,90.587260,coordinates,https://www.openstreetmap.org/way/657487109
+3754,river,Meghna River,,,Sonargaon,সোনারগাঁ,Pirojpur,পিরোজপুর,23.613628,90.597624,coordinates,https://www.openstreetmap.org/way/658170746
+3755,river,হাঁড়ি ধোয়া নদী,হাঁড়ি ধোয়া নদী,,Araihazar,আড়াইহাজার,Bishnandi,বিশনন্দী,23.776299,90.714904,coordinates,https://www.openstreetmap.org/way/512561909
+3756,water_body,Baganbari Pond,,,,,,,23.689989,90.518116,coordinates,https://www.openstreetmap.org/way/643665136
+3757,water_body,Baro Bhuiyan Pukur,বার ভুঁইয়া পুকুর,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.628013,90.499861,coordinates,https://www.openstreetmap.org/way/359376052
+3758,water_body,BJMC Lake,বিজেএমসি লেক,,,,,,23.654261,90.516498,coordinates,https://www.openstreetmap.org/way/511640384
+3759,water_body,Chittaranjan Mill Pond,চিত্তরঞ্জন মিল পুকুর,Narayanganj,,,,,23.650430,90.516409,coordinates,https://www.openstreetmap.org/way/578831010
+3760,water_body,Eidgah Pukur,ঈদগাহ পুকুর,,Rupganj,রূপগঞ্জ,Bhulta,ভূলতা,23.787495,90.548969,coordinates,https://www.openstreetmap.org/way/998389282
+3761,water_body,Golakata Pukur,,,,,,,23.622455,90.498474,coordinates,https://www.openstreetmap.org/way/67913039
+3762,water_body,Jiosh,,,Sonargaon,সোনারগাঁ,Sonmandi,সনমান্দি,23.700260,90.595908,coordinates,https://www.openstreetmap.org/way/583844052
+3763,water_body,Mosque Pond,,,Sonargaon,সোনারগাঁ,Jampur,জামপুর,23.724781,90.596520,coordinates,https://www.openstreetmap.org/way/1573895799
+3764,water_body,NCC land 07,,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.627455,90.493841,coordinates,https://www.openstreetmap.org/way/1028684719
+3765,water_body,Ram Babur Pond,রাম বাবুর পুকুর,,Narayanganj Sadar,নারায়নগঞ্জ সদর,,,23.627289,90.499544,coordinates,https://www.openstreetmap.org/way/1581755627
+3766,water_body,Rupayan Town Lake,,,,,,,23.676043,90.486054,coordinates,https://www.openstreetmap.org/way/509828984
+3767,water_body,Sonargaon Upazila Pond,,,Sonargaon,সোনারগাঁ,Baidyerbazar,বৈদ্যেরবাজার,23.646530,90.614250,coordinates,https://www.openstreetmap.org/way/658128814
+3768,water_body,গোসাই দাস মাছের পুকুর,গোসাই দাস মাছের পুকুর,,Araihazar,আড়াইহাজার,Fatepur,ফতেপুর,23.765189,90.675653,coordinates,https://www.openstreetmap.org/way/1419951739
+3769,water_body,মনার মাছের পুকুর,মনার মাছের পুকুর,sultanshadi,Araihazar,আড়াইহাজার,Fatepur,ফতেপুর,23.764496,90.674848,coordinates,https://www.openstreetmap.org/way/1419116631
+3770,water_body,মেঘনা নদী,মেঘনা নদী,,Sonargaon,সোনারগাঁ,Shambhupura,শম্ভুপুরা,23.536605,90.575511,coordinates,https://www.openstreetmap.org/way/692002289
+3771,water_body,শীতলক্ষ্যা নদী,শীতলক্ষ্যা নদী,,,,,,23.682717,90.518553,coordinates,https://www.openstreetmap.org/way/30670081

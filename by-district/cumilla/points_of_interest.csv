@@ -1,0 +1,830 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1,atm,AB Bank Limited,,,,,,,,,,23.466680,91.166968,coordinates,https://www.openstreetmap.org/node/6180255711
+2,atm,DBBL ATM,ডিবিবিএল এটিএম,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479258,91.119672,coordinates,https://www.openstreetmap.org/node/2813746429
+3,atm,Dutch Bangla Bank Fast Track,,,,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.163666,91.058074,coordinates,https://www.openstreetmap.org/node/11188175620
+4,atm,Dutch-Bangla Bank Limited ATM,ডাচ-বাংলা ব্যাংক লিমিটেড এটিএম,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.376930,91.241446,coordinates,https://www.openstreetmap.org/node/5124100016
+5,atm,EXIM Bank Limited,,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.212297,91.035017,coordinates,https://www.openstreetmap.org/node/11340735625
+6,atm,IBBL ATM,আইবিবিএল এটিএম,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478701,91.118733,coordinates,https://www.openstreetmap.org/node/2813744531
+7,atm,Islami Bank Bangladesh Limited ATM,ইসলামী ব্যাংক বাংলাদেশ লিমিটেড এটিএম,,,,,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.637761,90.969110,coordinates,https://www.openstreetmap.org/node/3659141434
+8,atm,Jamuna Bank ATM,,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.162876,91.058040,coordinates,https://www.openstreetmap.org/node/11188175619
+9,atm,Jamuna Bank Limited ATM,যমুনা ব্যাংক লিমিটেডের এটিএম,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.377146,91.241178,coordinates,https://www.openstreetmap.org/node/5124099437
+10,atm,Mercantile Bank Limited ATM,মার্কেন্টাইল ব্যাংক লিমিটেড এটিএম,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.376182,91.240786,coordinates,https://www.openstreetmap.org/node/6149095823
+11,bureau_de_change,Doctor Bari,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,23.482205,91.242775,coordinates,https://www.openstreetmap.org/node/4421869990
+12,cafe,BAIUST Cafeteria,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.476376,91.113669,coordinates,https://www.openstreetmap.org/node/5123672522
+13,cafe,Bari,,,,,,,,,,23.395016,91.196605,coordinates,https://www.openstreetmap.org/node/4665029010
+14,cafe,Cafe # Tag,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.446831,91.177499,coordinates,https://www.openstreetmap.org/node/6092168606
+15,cafe,Cafe Marine,,,,,,,,,,23.461658,91.179485,coordinates,https://www.openstreetmap.org/node/6120567386
+16,cafe,Central Cafeteria,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.418097,91.135091,coordinates,https://www.openstreetmap.org/node/3955339116
+17,cafe,Coffee House,কফি হাউজ,,,,,Barura,বরুড়া,,,23.375869,91.052651,coordinates,https://www.openstreetmap.org/node/3894563752
+18,cafe,Farok stotre,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740462,91.001579,coordinates,https://www.openstreetmap.org/node/4448991465
+19,cafe,S R Office Cafe,,,,,"Gomti Beribadh Road, Muradnagar",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.637708,90.932507,coordinates,https://www.openstreetmap.org/way/692521330
+20,cafe,Shah Alam Tea Stall শাহ আলম টি স্টল Cafe,Shah Alam Tea Stall শাহ আলম টি স্টল Cafe,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.103336,91.343335,coordinates,https://www.openstreetmap.org/way/527414062
+21,cinema,Jumka Cinema Hall,,,,,Daudkandi,Daudkandi,দাউদকান্দি,,,23.531525,90.715083,coordinates,https://www.openstreetmap.org/way/526383468
+22,cinema,Palash Cinema Hall,,,,,,Laksam,লাকসাম,,,23.248519,91.121906,coordinates,https://www.openstreetmap.org/way/960722299
+23,cinema,Palki Cinema Hall,পালকি সিনেমা হল,,,,,Chandina,চান্দিনা,,,23.491086,90.993163,coordinates,https://www.openstreetmap.org/way/440952650
+24,cinema,Pulok Cinema পুলক সিনেমা,Pulok Cinema পুলক সিনেমা,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.243344,91.312404,coordinates,https://www.openstreetmap.org/way/527196273
+25,community_centre,Friends Community Center And Restaurant,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.489596,91.110809,coordinates,https://www.openstreetmap.org/node/6163004510
+26,community_centre,Haque Kabab House Chinese & Community Centrer,,,,,,Barura,বরুড়া,Jhalam,ঝলম,23.377704,90.984223,coordinates,https://www.openstreetmap.org/node/8137756493
+27,community_centre,Upazilla Community Centre,,,,,,Barura,বরুড়া,,,23.375133,91.050362,coordinates,https://www.openstreetmap.org/node/3784984762
+28,factory,Amir Shirt's Ltd আমির শার্ট এর লিমিটেডের,Amir Shirt's Ltd আমির শার্ট এর লিমিটেডের,,,,,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.301445,91.290839,coordinates,https://www.openstreetmap.org/relation/10108953
+29,factory,Asif Fashion আসিফ ফ্যাশন,Asif Fashion আসিফ ফ্যাশন,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.366064,91.249393,coordinates,https://www.openstreetmap.org/node/6149217741
+30,factory,Coca Cola Factory কোকা কোলা ফ্যাক্টরি,Coca Cola Factory কোকা কোলা ফ্যাক্টরি,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.473834,91.138242,coordinates,https://www.openstreetmap.org/way/526971640
+31,factory,Dragon Group Industrial Park,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.345015,91.264442,coordinates,https://www.openstreetmap.org/node/10284275422
+32,factory,Dragon Sweater and Spinning,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.343019,91.265278,coordinates,https://www.openstreetmap.org/node/6180073982
+33,factory,Jalil Plastic Industry,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.235420,91.311286,coordinates,https://www.openstreetmap.org/node/10268892649
+34,factory,Laugfs Gas Bangladesh RDC Comilla,,,,,,,,,,23.384586,91.233830,coordinates,https://www.openstreetmap.org/node/6177813077
+35,factory,Mizan Group of Industries,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.234635,91.311306,coordinates,https://www.openstreetmap.org/node/10268909947
+36,factory,Munshi Agro,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.383099,91.239014,coordinates,https://www.openstreetmap.org/node/10288952024
+37,factory,Oil Mill তেলকল,Oil Mill তেলকল,,,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.534916,90.829628,coordinates,https://www.openstreetmap.org/node/5119254680
+38,factory,Patwary Auto Rice Mill,,,,,,Barura,বরুড়া,,,23.372202,91.045281,coordinates,https://www.openstreetmap.org/node/3781049659
+39,factory,PEB Steel Alliance Ltd. (Factory),,,,,,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.317886,91.284122,coordinates,https://www.openstreetmap.org/relation/10116781
+40,factory,Pran RFL group,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.415064,91.177953,coordinates,https://www.openstreetmap.org/node/10296903339
+41,factory,R F L,,,,,,,,,,23.410135,91.201517,coordinates,https://www.openstreetmap.org/way/527003287
+42,factory,S S AUTO Rice Mill এস এস অটো রাইস মিল,S S AUTO Rice Mill এস এস অটো রাইস মিল,,,,"Chandsree, 3550",Chauddagram,চৌদ্দগ্রাম,,,23.348323,91.260727,coordinates,https://www.openstreetmap.org/way/527187784
+43,factory,SAS Steel Mill এসএএস স্টিল মিল,SAS Steel Mill এসএএস স্টিল মিল,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.451270,91.147135,coordinates,https://www.openstreetmap.org/way/526982556
+44,factory,Soorty Textiles (BD) Ltd.,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.444255,91.181561,coordinates,https://www.openstreetmap.org/node/6149328931
+45,factory,Zakir Food Factory,,,,,Kamolpur - -Suagazi Rd,,,,,23.384829,91.235028,coordinates,https://www.openstreetmap.org/way/527008349
+46,factory,Zeil Wears Ltd Shoe Factory,,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.175032,91.318638,coordinates,https://www.openstreetmap.org/way/527237954
+47,factory,আরিফ স্টিল,আরিফ স্টিল,,,,Green Road,,,,,23.471098,91.169910,coordinates,https://www.openstreetmap.org/node/12227940801
+48,fast_food,Boro Miya Confectionery,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.434415,91.171672,coordinates,https://www.openstreetmap.org/node/6091661945
+49,fast_food,CP Five Star সিপি ফাইভ স্টার,CP Five Star সিপি ফাইভ স্টার,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.478771,91.117361,coordinates,https://www.openstreetmap.org/node/5123679234
+50,fast_food,Hungry Engine,,,,,"EPZ Road, Cumilla",,,,,23.449752,91.183502,coordinates,https://www.openstreetmap.org/node/12964672097
+51,fast_food,Tasty Treat,,,,https://tastytreatbd.com,"EPZ Road, Cumilla",,,,,23.449596,91.183266,coordinates,https://www.openstreetmap.org/node/13021970207
+52,fast_food,Tasty Treat,,,,,"EPZ Road, Cumilla",,,,,23.450091,91.184111,coordinates,https://www.openstreetmap.org/node/13022442193
+53,fitness_centre,Comilla Gymnesiam,,,,,Comilla,,,,,23.465620,91.181359,coordinates,https://www.openstreetmap.org/way/241904998
+54,food_court,Dhakaya Birani,,,,,,Barura,বরুড়া,,,23.375816,91.052753,coordinates,https://www.openstreetmap.org/node/3894563753
+55,food_court,Malai Sweets & Bakery মালাই সুইটস এন্ড বেকারী,Malai Sweets & Bakery মালাই সুইটস এন্ড বেকারী,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.435612,91.172152,coordinates,https://www.openstreetmap.org/node/6082126559
+56,food_court,Royal Coffee House রয়েল কফি হাউজ,Royal Coffee House রয়েল কফি হাউজ,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.435307,91.172019,coordinates,https://www.openstreetmap.org/node/6070312158
+57,fuel_station,25 Srekail Gas Firld,,,,,MURAD NAGHAR .COMILLA,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.738647,90.992628,coordinates,https://www.openstreetmap.org/way/439329472
+58,fuel_station,Advance CNG Filling Station এ্যাডভান্স সি এন জি ফিলিং স্টেশন,Advance CNG Filling Station এ্যাডভান্স সি এন জি ফিলিং স্টেশন,,,,,,,,,23.411264,91.202946,coordinates,https://www.openstreetmap.org/way/527003448
+59,fuel_station,Arafat Rana Gas Station আরাফাত রানা গ্যাস স্টেশন,Arafat Rana Gas Station আরাফাত রানা গ্যাস স্টেশন,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.472070,91.138570,coordinates,https://www.openstreetmap.org/way/526973791
+60,fuel_station,B Baria Filling Station,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478759,91.091545,coordinates,https://www.openstreetmap.org/node/3889036049
+61,fuel_station,Bangla GAS বাংলা গ্যাস,Bangla GAS বাংলা গ্যাস,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.447979,91.147914,coordinates,https://www.openstreetmap.org/way/526983158
+62,fuel_station,Bhuiyan gas station,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.362983,91.250986,coordinates,https://www.openstreetmap.org/node/6149177115
+63,fuel_station,Bhuyan & Haque CNG ভূঁইয়া এন্ড হক সি এন জি,Bhuyan & Haque CNG ভূঁইয়া এন্ড হক সি এন জি,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.436771,91.152701,coordinates,https://www.openstreetmap.org/way/526992948
+64,fuel_station,Bipasha Petrol Pump,,,,,,Debidwar,দেবিদ্বার,Barkamta,বরকামতা,23.488149,91.015590,coordinates,https://www.openstreetmap.org/node/2815326045
+65,fuel_station,Bismillah Filling Station,,,,,"Kotbari, Bisshoroad, Batabaria, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.445179,91.149174,coordinates,https://www.openstreetmap.org/node/4827839828
+66,fuel_station,Bismillsh Filling Station,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.439156,91.150947,coordinates,https://www.openstreetmap.org/way/526992824
+67,fuel_station,BSZ Gas Station,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.414187,91.181934,coordinates,https://www.openstreetmap.org/way/527002065
+68,fuel_station,Cheora CNG Filling Station Ltd,,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.168624,91.321625,coordinates,https://www.openstreetmap.org/way/527238067
+69,fuel_station,Chowdhury Filling Station চৌধুরী ফিলিং স্টেশন,Chowdhury Filling Station চৌধুরী ফিলিং স্টেশন,,,,Chauddagram,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.220458,91.314483,coordinates,https://www.openstreetmap.org/way/527233262
+70,fuel_station,CNG Pump সিএনজি পাম্প,CNG Pump সিএনজি পাম্প,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.459618,91.141415,coordinates,https://www.openstreetmap.org/way/526981176
+71,fuel_station,CNG Station সিএনজি স্টেশন,CNG Station সিএনজি স্টেশন,,,,,Daudkandi,দাউদকান্দি,Sundolpur,সুন্দলপুর,23.528679,90.750687,coordinates,https://www.openstreetmap.org/way/526419123
+72,fuel_station,Comilla CNG Filling Station কুমিল্লা সিএনজি ফিলিং স্টেশন,Comilla CNG Filling Station কুমিল্লা সিএনজি ফিলিং স্টেশন,,,,,Debidwar,দেবিদ্বার,Vani,ভানী,23.506179,90.914224,coordinates,https://www.openstreetmap.org/relation/9257838
+73,fuel_station,Comilla Filling Station,,,,,,,,,,23.400183,91.222086,coordinates,https://www.openstreetmap.org/node/6180446793
+74,fuel_station,Cosmos Gas Station কসমস গ্যাস স্টেশন,Cosmos Gas Station কসমস গ্যাস স্টেশন,,,,,,,,,23.385086,91.233508,coordinates,https://www.openstreetmap.org/node/6177813084
+75,fuel_station,East Zone Gas Station,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478403,91.093198,coordinates,https://www.openstreetmap.org/node/3889036051
+76,fuel_station,Essa Garden (Pvt.) Ltd-2 ইসা গার্ডেন (প্রাঃ) লিমিটেড-২,Essa Garden (Pvt.) Ltd-2 ইসা গার্ডেন (প্রাঃ) লিমিটেড-২,,,,,,,,,23.387768,91.232753,coordinates,https://www.openstreetmap.org/node/6177821698
+77,fuel_station,Essa Kha CNG Pump,,,,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.530748,90.773876,coordinates,https://www.openstreetmap.org/way/526422426
+78,fuel_station,Filling Station,,,,,,,,,,23.412146,91.189326,coordinates,https://www.openstreetmap.org/node/5124033352
+79,fuel_station,G. Das Gas Station জি দাস গ্যাস স্টেশন,G. Das Gas Station জি দাস গ্যাস স্টেশন,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.465869,91.139703,coordinates,https://www.openstreetmap.org/node/6189342470
+80,fuel_station,Gas Station Petrol Pump,,,,,,Chandina,চান্দিনা,Madhaiya,মাধাইয়া,23.505950,90.915768,coordinates,https://www.openstreetmap.org/relation/9257837
+81,fuel_station,Goodluck Gas Station গুডলাক গ্যাস স্টেশন,Goodluck Gas Station গুডলাক গ্যাস স্টেশন,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.425514,91.159314,coordinates,https://www.openstreetmap.org/way/526994528
+82,fuel_station,Heron Auto Filling Station হিরনের অটো ফিলিং স্টেশনে,হিরন ফিলিং স্টেশন,,,,Chandul,Chauddagram,চৌদ্দগ্রাম,,,23.340196,91.266524,coordinates,https://www.openstreetmap.org/way/527189387
+83,fuel_station,Highway Gas Station হাইওয়ে গ্যাস স্টেশন,Highway Gas Station হাইওয়ে গ্যাস স্টেশন,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.423169,91.162309,coordinates,https://www.openstreetmap.org/way/526995810
+84,fuel_station,Highway Link হাইওয়ে লিংক,Highway Link হাইওয়ে লিংক,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.353951,91.256269,coordinates,https://www.openstreetmap.org/node/5307859320
+85,fuel_station,Ideal Filling Station আইডিয়াল ফিলিং স্টেশন,Ideal Filling Station আইডিয়াল ফিলিং স্টেশন,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.077251,91.356437,coordinates,https://www.openstreetmap.org/node/6274353469
+86,fuel_station,Image Gas Station ভাবমূর্তি গ্যাস স্টেশন,Image Gas Station ভাবমূর্তি গ্যাস স্টেশন,,,,,,,,,23.388549,91.232070,coordinates,https://www.openstreetmap.org/node/6177813039
+87,fuel_station,INTRACO CNG refining ইন্ট্রাকো সিএনজি বিশোধক,INTRACO CNG refining ইন্ট্রাকো সিএনজি বিশোধক,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.339783,91.266926,coordinates,https://www.openstreetmap.org/way/527189420
+88,fuel_station,Intraco Gas Station ইন্ট্রাকো গ্যাস স্টেশন,Intraco Gas Station ইন্ট্রাকো গ্যাস স্টেশন,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.433068,91.154141,coordinates,https://www.openstreetmap.org/node/6189335031
+89,fuel_station,"Jamuna Gas Plant, Comilla",,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.174048,91.321343,coordinates,https://www.openstreetmap.org/way/1132424160
+90,fuel_station,Jamuna Petrol Pump,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.422777,91.165243,coordinates,https://www.openstreetmap.org/node/2813724461
+91,fuel_station,Jannat CNG Filling Station,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.464984,91.140164,coordinates,https://www.openstreetmap.org/node/5123808224
+92,fuel_station,Khorshed Alam CNG Station,,,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.477095,91.081123,coordinates,https://www.openstreetmap.org/node/3889036055
+93,fuel_station,M A Hakim & Sons Gas Station এম এ হাকিম অ্যান্ড সন্স গ্যাস স্টেশন,M A Hakim & Sons Gas Station এম এ হাকিম অ্যান্ড সন্স গ্যাস স্টেশন,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.380381,91.238816,coordinates,https://www.openstreetmap.org/node/6149095803
+94,fuel_station,M A Khaleque Filling Station এম এ খালেক ফিলিং স্টেশনে,M A Khaleque Filling Station এম এ খালেক ফিলিং স্টেশনে,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.236996,91.313484,coordinates,https://www.openstreetmap.org/way/527217626
+95,fuel_station,M/S Bhuiyan & Sons,,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.126741,91.329995,coordinates,https://www.openstreetmap.org/relation/10167080
+96,fuel_station,M/S Chowdhury & Sons CNG Station এম / এস চৌধুরী অ্যান্ড সন্স সিএনজি স্টেশন,M/S Chowdhury & Sons CNG Station এম / এস চৌধুরী অ্যান্ড সন্স সিএনজি স্টেশন,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.130611,91.328401,coordinates,https://www.openstreetmap.org/relation/10166471
+97,fuel_station,M/S Khaza Filling Station,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.477177,91.135111,coordinates,https://www.openstreetmap.org/node/5292980439
+98,fuel_station,M/S Naymul Gas Station,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478136,91.132925,coordinates,https://www.openstreetmap.org/node/5293150406
+99,fuel_station,M/S Sujan Gas Station এম / এস সুজন গ্যাস স্টেশন,M/S Sujan Gas Station এম / এস সুজন গ্যাস স্টেশন,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478684,91.122553,coordinates,https://www.openstreetmap.org/way/526962928
+100,fuel_station,Madina Filling Station,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.477035,91.095815,coordinates,https://www.openstreetmap.org/node/3889036056
+101,fuel_station,Mallika Gas Station,,,,,,,,,,23.411823,91.197797,coordinates,https://www.openstreetmap.org/node/6180589433
+102,fuel_station,Master & Sons Gas/Oil Station মাস্টার অ্যান্ড সন্স গ্যাস / তেল স্টেশন,Master & Sons Gas/Oil Station মাস্টার অ্যান্ড সন্স গ্যাস / তেল স্টেশন,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479972,91.129914,coordinates,https://www.openstreetmap.org/way/526967467
+103,fuel_station,Messrs Medina Filling Corporation,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478140,91.106064,coordinates,https://www.openstreetmap.org/node/6180227318
+104,fuel_station,Miah Bazar CNG Filling Station মিয়া বাজার সিএনজি ফিলিং স্টেশনে,Miah Bazar CNG Filling Station মিয়া বাজার সিএনজি ফিলিং স্টেশনে,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.345391,91.262840,coordinates,https://www.openstreetmap.org/way/527189064
+105,fuel_station,Mian Bazar Filling Station মিয়া বাজার ফিলিং স্টেশনের,Mian Bazar Filling Station মিয়া বাজার ফিলিং স্টেশনের,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.334179,91.272108,coordinates,https://www.openstreetmap.org/way/527190660
+106,fuel_station,Mohona CNG Filling Station মোহনা সিএনজি ফিলিং স্টেশনের,Mohona CNG Filling Station মোহনা সিএনজি ফিলিং স্টেশনের,,,,,Daudkandi,দাউদকান্দি,,,23.533920,90.723731,coordinates,https://www.openstreetmap.org/way/526386847
+107,fuel_station,Mun Highway Filling Station,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.421811,91.167361,coordinates,https://www.openstreetmap.org/way/526996252
+108,fuel_station,National Filling Station,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Baropara,বারপাড়া,23.370813,91.153363,coordinates,https://www.openstreetmap.org/node/2813709912
+109,fuel_station,NIMSAR FILLING STATION,,,,,Dhaka–Chittagong Highway,Burichang,বুড়িচং,Mokam,মোকাম,23.481349,91.065574,coordinates,https://www.openstreetmap.org/node/3889036659
+110,fuel_station,Nur & Brothers,,,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.477491,91.086263,coordinates,https://www.openstreetmap.org/node/3889036662
+111,fuel_station,Nurul Islam Hazari CNG & Filling Station নুরুল ইসলাম হাজারী সিএনজি ও ফিলিং স্টেশনে,Nurul Islam Hazari CNG & Filling Station নুরুল ইসলাম হাজারী সিএনজি ও ফিলিং স্টেশনে,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.416976,91.176679,coordinates,https://www.openstreetmap.org/way/527001614
+112,fuel_station,Petrol Pump,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.472103,91.138610,coordinates,https://www.openstreetmap.org/node/2813734159
+113,fuel_station,Petrol Pump পেট্রোল পাম্প,Petrol Pump পেট্রোল পাম্প,,,,,Daudkandi,দাউদকান্দি,South Eliotgonj,দক্ষিন ইলিয়টগঞ্জ,23.516830,90.860280,coordinates,https://www.openstreetmap.org/way/526436494
+114,fuel_station,Premier Fuel Filling and CNG Station প্রিমিয়ার জ্বালানি ভর্তি এবং সিএনজি স্টেশন,Premier Fuel Filling and CNG Station প্রিমিয়ার জ্বালানি ভর্তি এবং সিএনজি স্টেশন,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.101629,91.343593,coordinates,https://www.openstreetmap.org/way/527414137
+115,fuel_station,Purbasha Filling Station,,,,,,Chandina,চান্দিনা,,,23.491904,90.992344,coordinates,https://www.openstreetmap.org/node/2815356544
+116,fuel_station,Rabeya CNG Complex Ltd রাবেয়া সিএনজি কমপ্লেক্স লিমিটেড Gas Station,Rabeya CNG Complex Ltd রাবেয়া সিএনজি কমপ্লেক্স লিমিটেড Gas Station,,,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.530970,90.777037,coordinates,https://www.openstreetmap.org/way/526422692
+117,fuel_station,Rahat Gas Station রাহাত গ্যাস স্টেশন,Rahat Gas Station রাহাত গ্যাস স্টেশন,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.371325,91.245232,coordinates,https://www.openstreetmap.org/node/6149217131
+118,fuel_station,Rahmaa Gas Station,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.462863,91.141641,coordinates,https://www.openstreetmap.org/way/526980335
+119,fuel_station,Rahman Filling Station,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479364,91.125428,coordinates,https://www.openstreetmap.org/way/526965259
+120,fuel_station,Reliable CNG And Petrol Pump নির্ভরযোগ্য সিএনজি আর পেট্রোল পাম্প,Reliable CNG And Petrol Pump নির্ভরযোগ্য সিএনজি আর পেট্রোল পাম্প,,,,,Daudkandi,দাউদকান্দি,South Eliotgonj,দক্ষিন ইলিয়টগঞ্জ,23.516808,90.860596,coordinates,https://www.openstreetmap.org/way/526436508
+121,fuel_station,River View CNG & Filling Station,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.424796,91.161076,coordinates,https://www.openstreetmap.org/way/526995135
+122,fuel_station,RNR CNG station,,,,,,Chandina,চান্দিনা,,,23.493353,90.987476,coordinates,https://www.openstreetmap.org/way/526451651
+123,fuel_station,Saboria Gas Station,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.480188,91.126871,coordinates,https://www.openstreetmap.org/way/526966174
+124,fuel_station,Sakura CNG Gas Station সাকুরা সিএনজি গ্যাস স্টেশন,Sakura CNG Gas Station সাকুরা সিএনজি গ্যাস স্টেশন,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478036,91.104597,coordinates,https://www.openstreetmap.org/node/6180227337
+125,fuel_station,Shaharpar CNG Station,,,,,,Debidwar,দেবিদ্বার,Vani,ভানী,23.506075,90.912622,coordinates,https://www.openstreetmap.org/relation/9257839
+126,fuel_station,South Comilla Filling & Gas Station,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.419895,91.169755,coordinates,https://www.openstreetmap.org/way/526996672
+127,fuel_station,SUPUA Petrol Pump,,,,,,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.300731,91.289993,coordinates,https://www.openstreetmap.org/way/527193156
+128,fuel_station,Swajan Gas Station,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.470583,91.139090,coordinates,https://www.openstreetmap.org/node/6180765246
+129,fuel_station,Taj CNG Filling Station,,,,,,,,,,23.404338,91.216366,coordinates,https://www.openstreetmap.org/way/527005493
+130,fuel_station,Tasfin CNG and Refueling Station সিএনজি স্টেশন,Tasfin CNG and Refueling Station সিএনজি স্টেশন,,,,,Daudkandi,দাউদকান্দি,,,23.528061,90.738620,coordinates,https://www.openstreetmap.org/way/526418815
+131,fuel_station,Tazmahal Gas Station,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.349726,91.259504,coordinates,https://www.openstreetmap.org/node/4609836195
+132,fuel_station,Three Star Filling Station,,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.096174,91.346410,coordinates,https://www.openstreetmap.org/way/527415018
+133,fuel_station,Universal CNG Filling Station ইউনিভার্সাল সিএনজি ফিলিং স্টেশন,Universal CNG Filling Station ইউনিভার্সাল সিএনজি ফিলিং স্টেশন,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.080097,91.354668,coordinates,https://www.openstreetmap.org/node/6312094538
+134,fuel_station,Xpeed CNG Station,,,,,,Daudkandi,দাউদকান্দি,,,23.530356,90.732374,coordinates,https://www.openstreetmap.org/way/526392285
+135,fuel_station,ZOOM LPG Autogas & Fuel Filling Station,,,,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.171068,91.066576,coordinates,https://www.openstreetmap.org/node/10047105751
+136,fuel_station,ZOOM LPG Autogas & Fuel Filling Station,,,,,Comilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.171010,91.066584,coordinates,https://www.openstreetmap.org/way/1097250868
+137,fuel_station,ময়নামতি ফিলিং ষ্টেশান,ময়নামতি ফিলিং ষ্টেশান,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.106493,91.340857,coordinates,https://www.openstreetmap.org/way/527413927
+138,graveyard,Athia Family Cemetery,আঠিয়া পারিবারিক কবরস্থান,,,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.109002,91.092297,coordinates,https://www.openstreetmap.org/node/14072081380
+139,graveyard,Athia Family Cemetery,আঠিয়া পারিবারিক কবরস্থান,,,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.108998,91.092297,coordinates,https://www.openstreetmap.org/way/1547135560
+140,graveyard,Birahimpur Cemetery,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.380671,91.273992,coordinates,https://www.openstreetmap.org/way/252093969
+141,graveyard,Chhotora Graveyard,ছোটরা কবরস্থান,,,,,,,,,23.473031,91.174584,coordinates,https://www.openstreetmap.org/way/1474317559
+142,graveyard,Chowdhury Bari Cemetery,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.382396,91.275311,coordinates,https://www.openstreetmap.org/way/252506972
+143,graveyard,Graveyard of Haji Abdus Chatta,,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.121235,91.315950,coordinates,https://www.openstreetmap.org/way/1132140281
+144,graveyard,Haque Bari Cemetary,,,,,,,,,,23.478131,91.174648,coordinates,https://www.openstreetmap.org/way/511321219
+145,graveyard,Lampur Cemetery,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.374370,91.260897,coordinates,https://www.openstreetmap.org/way/252093705
+146,graveyard,Mainamati War Cemetery,ময়নামতি ওয়ার সেমিট্রি,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.487109,91.112123,coordinates,https://www.openstreetmap.org/way/495144646
+147,graveyard,Mainamati War Cemetrey,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.457817,91.118782,coordinates,https://www.openstreetmap.org/way/661092976
+148,graveyard,Maynamati War Cemetery,,,,https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/107700/,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.486987,91.112011,coordinates,https://www.openstreetmap.org/node/4809123023
+149,graveyard,Moinna tufa,,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.187699,91.041211,coordinates,https://www.openstreetmap.org/way/1209834440
+150,graveyard,Our Lady of Fatima Catholic Cemetery,আওয়ার লেডী অব ফাতিমা কাথলিক কবরস্থান,,,,,,,,,23.473302,91.175256,coordinates,https://www.openstreetmap.org/way/1463395459
+151,graveyard,Phirshaheb bari,,,,,,Muradnagar,মুরাদনগর,Bangara (East),বাঙ্গরা (পূর্ব),23.726049,90.991891,coordinates,https://www.openstreetmap.org/way/452062009
+152,graveyard,SOSAN,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.742819,91.002636,coordinates,https://www.openstreetmap.org/way/438862173
+153,graveyard,Tomson Bridge Graveyard,,,,,,,,,,23.451479,91.179323,coordinates,https://www.openstreetmap.org/node/6112440873
+154,graveyard,ঐচারচর কবরস্থান,ঐচারচর কবরস্থান,,,,,Homna,হোমনা,Joypur,জয়পুর,23.628441,90.813575,coordinates,https://www.openstreetmap.org/way/666864128
+155,graveyard,কবরস্থান,কবরস্থান,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.179578,91.022522,coordinates,https://www.openstreetmap.org/way/957557670
+156,graveyard,করিমপুর দক্ষিণপাড়া কবরস্থান,করিমপুর দক্ষিণপাড়া কবরস্থান,,,,"Muradnagar-Ramchandrapur Road, Karim Pur",Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.655829,90.924741,coordinates,https://www.openstreetmap.org/node/7438890328
+157,graveyard,করিমপুর মধ্যপাড়া কবরস্থান,করিমপুর মধ্যপাড়া কবরস্থান,,,,Karimpur,Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.661438,90.918682,coordinates,https://www.openstreetmap.org/way/800153035
+158,graveyard,করিমপুর মহাশ্মশান,করিমপুর মহাশ্মশান,,,,Karimpur,Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.661955,90.918562,coordinates,https://www.openstreetmap.org/way/800153491
+159,graveyard,নেয়ামতপুর কেন্দ্রীয় কবরস্থান,নেয়ামতপুর কেন্দ্রীয় কবরস্থান,,,,Neyamatpur,Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.669230,90.916420,coordinates,https://www.openstreetmap.org/way/800154052
+160,graveyard,পারিবারিক কবরস্থান,পারিবারিক কবরস্থান,,,,,Titas,তিতাস,Jagatpur,জগতপুর,23.605049,90.758228,coordinates,https://www.openstreetmap.org/way/1034073259
+161,graveyard,বাংলাবাজার কবরস্থান,বাংলাবাজার কবরস্থান,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.457437,91.127540,coordinates,https://www.openstreetmap.org/way/1593509154
+162,graveyard,মধ্যম কাইচ্চুটি কেন্দ্রীয় কবরস্থান,মধ্যম কাইচ্চুটি কেন্দ্রীয় কবরস্থান,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.085100,91.359056,coordinates,https://www.openstreetmap.org/node/13957797933
+163,graveyard,মধ্যম কাইচ্চুটি তাকিয়া বাড়ী কবরস্থান,মধ্যম কাইচ্চুটি তাকিয়া বাড়ী কবরস্থান,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.083033,91.358786,coordinates,https://www.openstreetmap.org/node/13958286263
+164,graveyard,মুরাদনগর কেন্দ্রীয় কবরস্থান,মুরাদনগর কেন্দ্রীয় কবরস্থান,,,,Muradnagar,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.638102,90.919657,coordinates,https://www.openstreetmap.org/way/798499683
+165,graveyard,হাটিরপাড় পূর্ব পাড়া কবরস্থান,হাটিরপাড় পূর্ব পাড়া কবরস্থান,,,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.165093,91.066660,coordinates,https://www.openstreetmap.org/way/960063234
+166,guest_house,Comilla Circuit House,,,,,,,,,,23.465737,91.183211,coordinates,https://www.openstreetmap.org/way/441123531
+167,guest_house,Dream House Bhuiyan Bari Guest House,,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.129653,91.326072,coordinates,https://www.openstreetmap.org/node/5126202520
+169,guest_house,Monohorganj Upazila Dakbanglow,,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.156250,91.058848,coordinates,https://www.openstreetmap.org/node/9655483971
+170,guest_house,Rest House,,,,,,Chandina,চান্দিনা,,,23.489489,90.994432,coordinates,https://www.openstreetmap.org/node/3784880185
+171,guest_house,বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড বিশ্রামাগার,বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড বিশ্রামাগার,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.430408,91.172443,coordinates,https://www.openstreetmap.org/node/6069970045
+172,hostel,ANCC Female Dormitory,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.485691,91.113403,coordinates,https://www.openstreetmap.org/node/6162902257
+173,hostel,Bangabandhu Hall,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.416552,91.134272,coordinates,https://www.openstreetmap.org/node/3955339113
+174,hostel,Begum Fouzunnessa Chowdhurani Hall,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.417177,91.137391,coordinates,https://www.openstreetmap.org/node/3955339114
+175,hostel,College hostel,,,,,,,,,,23.450758,91.185677,coordinates,https://www.openstreetmap.org/node/5216302081
+176,hostel,Kazi Nazrul Islam Hall,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.416738,91.135392,coordinates,https://www.openstreetmap.org/node/3955339122
+177,hostel,Kazi Nazrul Islam Hall,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.455902,91.165860,coordinates,https://www.openstreetmap.org/node/6152985524
+178,hostel,নওয়াব ফয়জুন্নেছা সরকারি কলেজ হোস্টেল,নওয়াব ফয়জুন্নেছা সরকারি কলেজ হোস্টেল,,,,Cumilla,Laksam,লাকসাম,,,23.230341,91.112269,coordinates,https://www.openstreetmap.org/way/1307170571
+179,hotel,Dhaka highway hotel and resturant,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.476283,91.091023,coordinates,https://www.openstreetmap.org/node/5123631843
+180,hotel,Golden Inn Residential Hotel,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.480179,91.126565,coordinates,https://www.openstreetmap.org/node/5123724814
+181,hotel,Highway Mainamati হাইওয়ে ময়নামতি,Highway Mainamati হাইওয়ে ময়নামতি,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478769,91.133031,coordinates,https://www.openstreetmap.org/node/5123738191
+182,hotel,Hotel Diana,,,,,,,,,,23.461116,91.180114,coordinates,https://www.openstreetmap.org/node/6120564517
+183,hotel,Hotel Kanon Lakes Resort কানন হ্রদ রিসোর্ট,Hotel Kanon Lakes Resort কানন হ্রদ রিসোর্ট,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.364207,91.248122,coordinates,https://www.openstreetmap.org/node/6149177156
+184,hotel,Hotel moinamoti comilla,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.452487,91.145165,coordinates,https://www.openstreetmap.org/node/5123861511
+185,hotel,Hotel Noor Mahal,,,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.477573,91.085861,coordinates,https://www.openstreetmap.org/node/6177935856
+186,hotel,Matri Bhandar Hotel and Sweets,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478876,91.125215,coordinates,https://www.openstreetmap.org/node/5123720357
+187,hotel,Mostafa Hotel,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478604,91.109176,coordinates,https://www.openstreetmap.org/node/5123644019
+188,hotel,Soner Bangla Hotel,,,,,"Uttar Laksam, Laksam",Laksam,লাকসাম,,,23.241494,91.119773,coordinates,https://www.openstreetmap.org/way/315703316
+189,hotel,Vandari Hotel,,,,,,Daudkandi,দাউদকান্দি,,,23.531493,90.715487,coordinates,https://www.openstreetmap.org/node/5118900268
+190,hotel,ফারজানা হোটেল,ফারজানা হোটেল,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.416808,91.176973,coordinates,https://www.openstreetmap.org/node/5124024502
+191,hotel,শিতলিয়া রাস্তার মাথা,শিতলিয়া রাস্তার মাথা,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.329898,91.275254,coordinates,https://www.openstreetmap.org/node/5125772048
+192,industrial_area,Asia Brick Field,,,,,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,23.114028,91.089325,coordinates,https://www.openstreetmap.org/way/1204948454
+193,industrial_area,Bibirbazar Land Port,বিবিরবাজার স্থল বন্দর,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.461247,91.250444,coordinates,https://www.openstreetmap.org/way/484021920
+194,industrial_area,Bricks Field ইট ফিল্ড,Bricks Field ইট ফিল্ড,,,,,Debidwar,দেবিদ্বার,,,23.495694,90.973239,coordinates,https://www.openstreetmap.org/way/526451234
+195,industrial_area,Cumilla Economic Zone,,,,https://directorsdirectory.com/cumilla-economic-zone/,,Meghna,মেঘনা,Luterchar,লুটেরচর,23.581396,90.652654,coordinates,https://www.openstreetmap.org/way/1356374623
+196,industrial_area,Cumilla Export Processing Zone,কুমিল্লা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,,,,,,,,,23.443684,91.185275,coordinates,https://www.openstreetmap.org/way/241761257
+197,industrial_area,Manipur Brickfield,মণিপুর ইটের ভাটা,,,,,Manoharganj,মনোহরগঞ্জ,Hasnabad,হাসনাবাদ,23.120625,91.021721,coordinates,https://www.openstreetmap.org/way/1187810597
+198,industrial_area,MBC Bricks,,,,,,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.647067,90.893525,coordinates,https://www.openstreetmap.org/way/697931713
+199,industrial_area,Nazmul Bricks,,,,,,Barura,বরুড়া,South Khoshbas,দক্ষিন খোশবাস,23.417898,91.025518,coordinates,https://www.openstreetmap.org/way/940914625
+200,industrial_area,Tasfee Bricks,,,,,,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.649178,90.891327,coordinates,https://www.openstreetmap.org/way/802073720
+201,marketplace,Aarong,,,,,Comilla,,,,,23.459520,91.176421,coordinates,https://www.openstreetmap.org/way/538629484
+202,marketplace,Adda Bazar,আড্ডা বাজার,,,,,Barura,বরুড়া,Adda,আড্ডা,23.343256,90.982496,coordinates,https://www.openstreetmap.org/node/3805511788
+203,marketplace,Aganogor Bazar,,,,,,Barura,বরুড়া,Aganagar,আগানগর,23.427713,91.060642,coordinates,https://www.openstreetmap.org/node/3880160539
+204,marketplace,Aiub ali super market,,,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.482233,91.045250,coordinates,https://www.openstreetmap.org/way/526945770
+205,marketplace,Amin Market আমিন বাজার,Amin Market আমিন বাজার,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.112952,91.332616,coordinates,https://www.openstreetmap.org/node/6840189628
+206,marketplace,Amratoli Bazar,,,,,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,23.365322,91.110520,coordinates,https://www.openstreetmap.org/node/6163281299
+207,marketplace,Amtali Bazar,আমতলী বাজার,,,,"Bara Keshtala - Amtoli Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.188915,91.055754,coordinates,https://www.openstreetmap.org/way/1097164127
+208,marketplace,Ashirpar Bazar,আশিরপাড় বাজার,,,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.188122,91.089821,coordinates,https://www.openstreetmap.org/way/1314602932
+209,marketplace,Ator Ali Market,,,,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.138341,91.084202,coordinates,https://www.openstreetmap.org/way/1207350153
+210,marketplace,Bachair Bazar,বচইড় বাজার,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.180505,91.048132,coordinates,https://www.openstreetmap.org/relation/14620769
+211,marketplace,Badsha Miar Bazar,বাদশা মিয়ার বাজার,,,,,,,,,23.466782,91.166705,coordinates,https://www.openstreetmap.org/node/13789172462
+212,marketplace,Bagmara Bazar,,,,,,Lalmai,লালমাই,,,23.338030,91.146439,coordinates,https://www.openstreetmap.org/node/6157980696
+213,marketplace,Bakshagonj Bazar,বক্সগঞ্জ বাজার,,,,,Nangalkot,নাঙ্গলকোট,Boxgonj,বক্সগঞ্জ,23.066772,91.236721,coordinates,https://www.openstreetmap.org/node/7742838200
+214,marketplace,Bamisha Bazer,,,,,,,,,,23.397281,91.196249,coordinates,https://www.openstreetmap.org/node/10294755646
+215,marketplace,Banashua Bazar,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.487497,91.159256,coordinates,https://www.openstreetmap.org/node/6158428568
+216,marketplace,Bangla Bazar,,,,,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,23.333749,91.109887,coordinates,https://www.openstreetmap.org/node/3880351550
+217,marketplace,Bangodda Bazar,বাঙ্গড্ডা বাজার,,,,,Nangalkot,নাঙ্গলকোট,Bangadda,বাঙ্গড্ডা,23.221297,91.239235,coordinates,https://www.openstreetmap.org/node/12192583470
+218,marketplace,Bangodda Bazar,বাঙ্গড্ডা বাজার,,,,,Nangalkot,নাঙ্গলকোট,Bangadda,বাঙ্গড্ডা,23.220712,91.239166,coordinates,https://www.openstreetmap.org/way/1317364446
+219,marketplace,Bara Keshtala Bazar,বড় কেশতলা বাজার,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.194898,91.045624,coordinates,https://www.openstreetmap.org/way/1097697336
+220,marketplace,Barokait Bazar,বরকইট বাজার,,,,,Chandina,চান্দিনা,Borcoit,বরকইট,23.452076,91.034438,coordinates,https://www.openstreetmap.org/node/3746073425
+221,marketplace,Bashpur Bazar,,,,,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,23.332727,91.111479,coordinates,https://www.openstreetmap.org/node/6189188128
+222,marketplace,Bashtoli Bazar,,,,,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,23.430343,91.021508,coordinates,https://www.openstreetmap.org/node/3894563749
+223,marketplace,Bataichori Bazar,,,,,,Barura,বরুড়া,Bhabanipur,ভবানীপুর,23.400765,91.101431,coordinates,https://www.openstreetmap.org/way/370338296
+224,marketplace,Bataichori Natun Bazar,বাতাইছড়ি নতুন বাজার,,,,Bataichori Road,Barura,বরুড়া,Bhabanipur,ভবানীপুর,23.400745,91.101275,coordinates,https://www.openstreetmap.org/node/3740248047
+225,marketplace,Bataichori Puraton Bazar,,,,,,Barura,বরুড়া,Bhabanipur,ভবানীপুর,23.393638,91.102387,coordinates,https://www.openstreetmap.org/node/3880351554
+226,marketplace,Beltali Bazar,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.427327,91.156662,coordinates,https://www.openstreetmap.org/node/2813727410
+227,marketplace,Beltoli Bazar,,,,,,Barura,বরুড়া,South Khoshbas,দক্ষিন খোশবাস,23.420353,91.052843,coordinates,https://www.openstreetmap.org/node/3880160541
+228,marketplace,Bosontopur Bazar / বসন্তপুর বাজার,Bosontopur Bazar / বসন্তপুর বাজার,,,,,Chauddagram,চৌদ্দগ্রাম,Kashinagar,কাশিনগর,23.313045,91.200409,coordinates,https://www.openstreetmap.org/node/6177931477
+229,marketplace,Chairman Haji Didar Market হাজী দিদার চেয়ারম্যান মার্কেট,Chairman Haji Didar Market হাজী দিদার চেয়ারম্যান মার্কেট,,,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.533948,90.831327,coordinates,https://www.openstreetmap.org/node/6220451940
+230,marketplace,Chandina,চান্দিনা,,,,,Chandina,চান্দিনা,,,23.488481,91.003832,coordinates,https://www.openstreetmap.org/node/3779536757
+231,marketplace,Chondimura Bazar,,,,,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,23.353169,91.130103,coordinates,https://www.openstreetmap.org/node/3880355859
+232,marketplace,Chowdhury Market,,,,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.270678,91.304329,coordinates,https://www.openstreetmap.org/node/10273616594
+233,marketplace,College Super Market,,,,,,Muradnagar,মুরাদনগর,Nobipur (East),নবীপুর (পুর্ব),23.639615,90.970078,coordinates,https://www.openstreetmap.org/node/4000682330
+234,marketplace,Dhanirampur Local Market,ধনিরামপুর স্থানীয় বাজার,,,,Dhanirampur,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.647185,90.899768,coordinates,https://www.openstreetmap.org/way/800540450
+235,marketplace,Dhoneswor Bazar,,,,,,Barura,বরুড়া,Galimpur,গালিমপুর,23.348363,91.066300,coordinates,https://www.openstreetmap.org/node/3955339118
+236,marketplace,Digholgao Bazar,,,,,,Barura,বরুড়া,North Shilmuri,উত্তর শিলমুড়ি,23.370576,91.091480,coordinates,https://www.openstreetmap.org/node/3880355862
+237,marketplace,Dimdul Bazar,,,,,,Barura,বরুড়া,North Shilmuri,উত্তর শিলমুড়ি,23.359871,91.086712,coordinates,https://www.openstreetmap.org/node/3869157063
+238,marketplace,Doulkhar Bazar,দোঁলখার বাজার,,,,"Doulkhar Bazar Road, comilla",Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.079785,91.204346,coordinates,https://www.openstreetmap.org/node/7739881724
+239,marketplace,Eastern Yakub Plaza,,,,,,,,,,23.466141,91.170240,coordinates,https://www.openstreetmap.org/node/1621004495
+240,marketplace,Ekbaria Bazar,একবাড়িয়া বাজার,,,,,Barura,বরুড়া,Adra,আদ্রা,23.312979,91.016251,coordinates,https://www.openstreetmap.org/node/3779506365
+241,marketplace,Eliotgonj,ইলিয়টগঞ্জ,,,,,Daudkandi,দাউদকান্দি,South Eliotgonj,দক্ষিন ইলিয়টগঞ্জ,23.513357,90.871480,coordinates,https://www.openstreetmap.org/node/3779517258
+242,marketplace,Fokira Bazar,,,,,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,23.435511,91.040723,coordinates,https://www.openstreetmap.org/node/3894563754
+243,marketplace,Fulgao Bazar,ফুলগাঁও বাজার,,,,,Laksam,লাকসাম,,,23.226156,91.177808,coordinates,https://www.openstreetmap.org/node/12192559852
+244,marketplace,Gangra Daily Market গাংরা দৈনিক বাজার,Gangra Daily Market গাংরা দৈনিক বাজার,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.113430,91.335095,coordinates,https://www.openstreetmap.org/way/527413712
+245,marketplace,Habib Shorder Market,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.489680,91.110740,coordinates,https://www.openstreetmap.org/node/6163004509
+246,marketplace,HARI SHORDER BAZAR,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.441542,91.150128,coordinates,https://www.openstreetmap.org/node/10302751767
+247,marketplace,Haripur,হরিপুর,,,,,Barura,বরুড়া,South Khoshbas,দক্ষিন খোশবাস,23.424133,91.052107,coordinates,https://www.openstreetmap.org/node/3746073525
+248,marketplace,Hasnabad Bazar,হাসনাবাদ বাজার,,,,Comill,Manoharganj,মনোহরগঞ্জ,Hasnabad,হাসনাবাদ,23.129840,91.010106,coordinates,https://www.openstreetmap.org/way/1097171720
+249,marketplace,Jatrapur Bazar,,,,,,Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.686474,90.941846,coordinates,https://www.openstreetmap.org/node/2887259132
+250,marketplace,jatree chawne,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.742619,90.992753,coordinates,https://www.openstreetmap.org/node/6253214072
+251,marketplace,Jhalam Bazar,ঝলম বাজার,,,,,Barura,বরুড়া,Jhalam,ঝলম,23.381037,90.986001,coordinates,https://www.openstreetmap.org/node/3779756357
+252,marketplace,Jodda Bazar,জোড্ডা বাজার,,,,"Nangolkot-Doulkhar Road, Comilla",Nangalkot,নাঙ্গলকোট,Judda,জোড্ডা,23.104889,91.198927,coordinates,https://www.openstreetmap.org/node/7742796351
+253,marketplace,Kaliksar Kazi Market,,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.167857,91.319024,coordinates,https://www.openstreetmap.org/node/10250305639
+254,marketplace,Kalir bazar,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.237958,91.312870,coordinates,https://www.openstreetmap.org/node/10268924865
+255,marketplace,Karimpur Bazar,,,,,"Muradnagar-Ramchandrapur Road, Karim Pur",Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.663363,90.923190,coordinates,https://www.openstreetmap.org/way/904047314
+256,marketplace,Khila Bazar,খিলা বাজার,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.170438,91.129193,coordinates,https://www.openstreetmap.org/node/6226494132
+257,marketplace,Komolpur Bazar,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.434508,91.230871,coordinates,https://www.openstreetmap.org/node/6162842843
+258,marketplace,LAKSHMANPUR BAZAR,লক্ষনপুর বাজার,,,,,Manoharganj,মনোহরগঞ্জ,Shoroshpur,সরসপুর,23.112906,91.075781,coordinates,https://www.openstreetmap.org/way/1101624031
+259,marketplace,Lalchandpur Bazar,লালচাঁদপুর বাজার,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.198335,91.032101,coordinates,https://www.openstreetmap.org/way/1101866880
+260,marketplace,Laxmanpur Bazar,লক্ষণপুর বাজার,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Shoroshpur,সরসপুর,23.112104,91.075482,coordinates,https://www.openstreetmap.org/node/9655483859
+261,marketplace,Loipura Gorur Hat,,,,,,,,,,23.412088,91.197211,coordinates,https://www.openstreetmap.org/node/5124036035
+262,marketplace,Mainamati Sena Kalyan Market,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.479094,91.117058,coordinates,https://www.openstreetmap.org/node/5123674922
+263,marketplace,Mamta Jewellers,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479583,91.117710,coordinates,https://www.openstreetmap.org/node/5123682480
+264,marketplace,Metonghar Bazer,,,,,MURAD NAGHAR .COMILLA,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.744339,91.002356,coordinates,https://www.openstreetmap.org/node/6253214062
+265,marketplace,Mochagora Local Bazar,,,,,"Shreekail - Nabipur Road, Muchagora",Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.663294,90.947847,coordinates,https://www.openstreetmap.org/way/802263651
+266,marketplace,Modina Market,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.336002,91.271978,coordinates,https://www.openstreetmap.org/way/527190191
+267,marketplace,Moheshpur Choumuhoni Bazar,,,,,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,23.411931,91.033437,coordinates,https://www.openstreetmap.org/node/3944079943
+268,marketplace,Mohespur Puraton Bazar,,,,,,Barura,বরুড়া,South Khoshbas,দক্ষিন খোশবাস,23.408277,91.026757,coordinates,https://www.openstreetmap.org/node/8831688712
+269,marketplace,Monohorganj Bazar,মনোহরগঞ্জ বাজার,,,,"Laksam-Monohorganj Road, Cumilla",Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.162276,91.057478,coordinates,https://www.openstreetmap.org/relation/14024598
+270,marketplace,Muguji bazar,মুগুজি বাজার,,,,,Barura,বরুড়া,South Khoshbas,দক্ষিন খোশবাস,23.408443,91.054811,coordinates,https://www.openstreetmap.org/node/4455165044
+271,marketplace,Munshirhat Bazar,,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.139663,91.094377,coordinates,https://www.openstreetmap.org/node/10032900167
+272,marketplace,Munshirhat Bazar,,,,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.139755,91.094181,coordinates,https://www.openstreetmap.org/way/1207350146
+273,marketplace,Muradnagar Bazar,,,,,"Muradnagar - Companiganj Road, Muradnagar",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.638620,90.930369,coordinates,https://www.openstreetmap.org/way/795624053
+274,marketplace,Nangolkot Bazar,নাঙ্গলকোট বাজার,,,,Cumilla,Nangalkot,নাঙ্গলকোট,,,23.169577,91.198705,coordinates,https://www.openstreetmap.org/node/2481967214
+275,marketplace,Nazira Bazar,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478457,91.109155,coordinates,https://www.openstreetmap.org/node/3889036657
+276,marketplace,New Market,,,,,"Zilla School Road, Kandirpar, Comilla",,,,,23.461535,91.182063,coordinates,https://www.openstreetmap.org/node/2573132114
+277,marketplace,Nimsar Bazar,,,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.480877,91.057337,coordinates,https://www.openstreetmap.org/node/3889036658
+278,marketplace,Noabazar,,,,,,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.322093,91.281301,coordinates,https://www.openstreetmap.org/way/583687571
+279,marketplace,Norhoripur Bazar,,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.179477,91.022704,coordinates,https://www.openstreetmap.org/way/957523633
+280,marketplace,Omarganj Bazar,ওমরগঞ্জ বাজার,,,,,Nangalkot,নাঙ্গলকোট,Judda,জোড্ডা,23.140925,91.183538,coordinates,https://www.openstreetmap.org/node/11499325867
+281,marketplace,Orphanage Market,,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.198236,91.315199,coordinates,https://www.openstreetmap.org/node/10260278287
+282,marketplace,Purnomoti Bazar,,,,,,Burichang,বুড়িচং,Burichang Sadar,বুড়িচং সদর,23.580776,91.118710,coordinates,https://www.openstreetmap.org/node/2459291051
+283,marketplace,"Ramakrishnapur Bazar, Homna, cumilla",,,,,,Homna,হোমনা,Chanderchor,চান্দেরচর,23.724038,90.846349,coordinates,https://www.openstreetmap.org/node/10898666780
+284,marketplace,Rammohon Bazar,,,,,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,23.426916,91.004241,coordinates,https://www.openstreetmap.org/node/3944079945
+285,marketplace,Rampur,রামপুর,,,,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,23.354341,91.093177,coordinates,https://www.openstreetmap.org/node/3955339125
+286,marketplace,Ranir Bazar,,,,,,,,,,23.459657,91.173514,coordinates,https://www.openstreetmap.org/node/6153141057
+287,marketplace,Rasulpur Fish Market,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.519232,91.168820,coordinates,https://www.openstreetmap.org/node/6152934262
+288,marketplace,Santir Hat,শান্তির হাট,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.168889,91.006179,coordinates,https://www.openstreetmap.org/way/1241031613
+289,marketplace,Shahalam Super Market,,,,,,Daudkandi,দাউদকান্দি,,,23.531362,90.714724,coordinates,https://www.openstreetmap.org/node/5118896241
+290,marketplace,Shopping Center,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,23.495349,91.206950,coordinates,https://www.openstreetmap.org/node/6155030763
+291,marketplace,Shreeyang Bazar,,,,,"Sreeyang - Laksam Road, Laksam",Laksam,লাকসাম,Mudafargonj,মুদাফফর গঞ্জ,23.216584,91.050918,coordinates,https://www.openstreetmap.org/way/1118498178
+292,marketplace,Sonaimuri Bazar,,,,,,Barura,বরুড়া,Adra,আদ্রা,23.301552,90.988344,coordinates,https://www.openstreetmap.org/node/3894564063
+293,marketplace,Suagazi Gorur Hat,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.369760,91.244639,coordinates,https://www.openstreetmap.org/node/5124111283
+294,marketplace,Suagazi Market,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.376070,91.240906,coordinates,https://www.openstreetmap.org/node/6149095817
+295,marketplace,Sultanpur,,,,,,Barura,বরুড়া,North Shilmuri,উত্তর শিলমুড়ি,23.351624,91.074703,coordinates,https://www.openstreetmap.org/node/3955339127
+296,marketplace,Syedpur Market সৈয়দপুর বাজার,Syedpur Market সৈয়দপুর বাজার,,,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.288813,91.292100,coordinates,https://www.openstreetmap.org/relation/10107696
+297,marketplace,Town Hall Super Market,,,,,,,,,,23.460912,91.180439,coordinates,https://www.openstreetmap.org/node/6120563655
+298,marketplace,Tuguria Bazar,তুগুরিয়া বাজার,,,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.144106,91.124520,coordinates,https://www.openstreetmap.org/way/1237970990
+299,marketplace,Vaukshar Bazar,ভাউকশার বাজার,,,,,Barura,বরুড়া,Galimpur,গালিমপুর,23.305331,91.041790,coordinates,https://www.openstreetmap.org/node/3779505762
+300,marketplace,Vholain Bazar,ভোলাইন বাজার,,,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.137447,91.145959,coordinates,https://www.openstreetmap.org/node/11499326007
+301,marketplace,Vholain Bazar,ভোলাইন বাজার,,,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.137077,91.146222,coordinates,https://www.openstreetmap.org/way/1237970991
+302,marketplace,Zafrabad Market,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.231301,91.313542,coordinates,https://www.openstreetmap.org/way/527221478
+303,marketplace,ইছাপুরা বাজার,ইছাপুরা বাজার,,,,,Laksam,লাকসাম,Gobindapur,গোবিন্দপুর,23.216554,91.080990,coordinates,https://www.openstreetmap.org/node/12101758547
+304,marketplace,কাশিপুর বাজার,কাশিপুর বাজার,,,,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,23.141736,91.066600,coordinates,https://www.openstreetmap.org/way/1322063899
+305,marketplace,ঘারমোড়া বাজার,ঘারমোড়া বাজার,,,,,Homna,হোমনা,Garmora,ঘারমোড়া,23.669075,90.817197,coordinates,https://www.openstreetmap.org/node/14453196901
+306,marketplace,ঠাকুর বাজার,ঠাকুর বাজার,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.187045,91.068533,coordinates,https://www.openstreetmap.org/node/10033355953
+307,marketplace,ঠাকুর বাজার,ঠাকুর বাজার,,,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.186621,91.068290,coordinates,https://www.openstreetmap.org/way/1101866895
+308,marketplace,ঢেউয়াতলী বাজার,ঢেউয়াতলী বাজার,,,,,Barura,বরুড়া,Jhalam,ঝলম,23.368474,91.004514,coordinates,https://www.openstreetmap.org/node/3780938064
+309,marketplace,দৌলতপুর সেগুন বাগিচা বাজার,দৌলতপুর সেগুন বাগিচা বাজার,,,,,Muradnagar,মুরাদনগর,Bangara (East),বাঙ্গরা (পূর্ব),23.722643,90.995496,coordinates,https://www.openstreetmap.org/node/4455209938
+310,marketplace,নহল চৌমুহনী বাজার,নহল চৌমুহনী বাজার,,,,Bakhrabad-Pannar Pool Road,Muradnagar,মুরাদনগর,Damgar,ধামঘর,23.619107,90.930796,coordinates,https://www.openstreetmap.org/way/803835016
+311,marketplace,নাথেরপেটুয়া পুরাতন বাজার,নাথেরপেটুয়া পুরাতন বাজার,,,,,Manoharganj,মনোহরগঞ্জ,Natherpetua,নাথেরপেটুয়া,23.105084,91.112979,coordinates,https://www.openstreetmap.org/node/12234342806
+312,marketplace,নোয়াগাঁও বাজার,নোয়াগাঁও বাজার,,,,,Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.681787,90.916271,coordinates,https://www.openstreetmap.org/way/907084491
+313,marketplace,বিষ্ণুপুর বাজার,বিষ্ণুপুর বাজার,,,,,Muradnagar,মুরাদনগর,Bangara (West),বাঙ্গরা (পশ্চিম),23.713909,90.947110,coordinates,https://www.openstreetmap.org/node/4455210189
+314,marketplace,মরিয়ম এন্টারপ্রাইজ,মরিয়ম এন্টারপ্রাইজ,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.113801,91.336687,coordinates,https://www.openstreetmap.org/way/527413835
+315,marketplace,মেসার্স নূর এন্টারপ্রাইজ Nur Enterprise,মেসার্স নূর এন্টারপ্রাইজ Nur Enterprise,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.335539,91.271599,coordinates,https://www.openstreetmap.org/node/5125768344
+316,marketplace,শ্রীপুর বাজার,শ্রীপুর বাজার,,,,Muradnagar-Homna Road,Homna,হোমনা,Garmora,ঘারমোড়া,23.660312,90.823461,coordinates,https://www.openstreetmap.org/node/14453172425
+317,motel,Hotel Tokyo,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.419881,91.172205,coordinates,https://www.openstreetmap.org/node/14084675961
+318,office,5no Poschim Jorkanan Union Porishad,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.373983,91.240317,coordinates,https://www.openstreetmap.org/node/10288666967
+319,office,Adda Complain Centre,,,,,,Barura,বরুড়া,Adda,আড্ডা,23.344754,90.989002,coordinates,https://www.openstreetmap.org/node/3894563743
+322,office,Alam Enterprise আলম এন্টারপ্রাইজ,Alam Enterprise আলম এন্টারপ্রাইজ,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.337150,91.269222,coordinates,https://www.openstreetmap.org/node/5125766116
+323,office,Alinokipur Bohumukhi High School,আলিনকিপুর বহুমুখী উচ্চ বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Hasnabad,হাসনাবাদ,23.125305,91.003136,coordinates,https://www.openstreetmap.org/node/12017670808
+324,office,Ashirpar High School,আশিরপাড় উচ্চ বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.188613,91.089611,coordinates,https://www.openstreetmap.org/node/12167826862
+325,office,Atakora High School & College,,,,,,Laksam,লাকসাম,Uttarda,উত্তরদা,23.195891,91.110345,coordinates,https://www.openstreetmap.org/node/11363583957
+326,office,B R B Cable Industries Limited,,,,,,,,,,23.452440,91.179094,coordinates,https://www.openstreetmap.org/node/6112530803
+327,office,Bakra Primary School,বকরা প্রাইমারী স্কুল,,,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.104547,91.098769,coordinates,https://www.openstreetmap.org/node/12234342771
+328,office,Bangladesh National Cadet Corps,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.458417,91.165994,coordinates,https://www.openstreetmap.org/node/4363405577
+329,office,Bangladesh National Cadet Corps Air,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.458315,91.166005,coordinates,https://www.openstreetmap.org/node/4363405576
+330,office,Bangladesh Rice Research Institute,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.467683,91.159009,coordinates,https://www.openstreetmap.org/node/6180271930
+331,office,Bara Keshtala Bohumukhi High School,,,,,"Bara Keshtola - Amtoli Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195011,91.045633,coordinates,https://www.openstreetmap.org/node/10046422477
+332,office,Bara Keshtala Darussunnat Chalehia Mohebbia Dinia Madrasah,,,,,"Bara Keshtala Bazar Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.193392,91.045844,coordinates,https://www.openstreetmap.org/node/11407765907
+333,office,Bara Keshtola Govt. Primary School,,,,https://www.dpe.gov.bd/,"Bara Keshtola Bazar - Haria Hossainpur Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.194841,91.045438,coordinates,https://www.openstreetmap.org/way/1097689698
+334,office,Barura T&T,,,,,,Barura,বরুড়া,,,23.378302,91.050948,coordinates,https://www.openstreetmap.org/node/3784879665
+335,office,Beeztola,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479211,91.122167,coordinates,https://www.openstreetmap.org/node/5123709179
+336,office,Beltali Kinder Garden,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.428516,91.157799,coordinates,https://www.openstreetmap.org/way/1132361626
+337,office,Berger Paints Cumilla Sales Office,,,,http://www.bergerbd.com/,,,,,,23.449544,91.183576,coordinates,https://www.openstreetmap.org/node/11916076666
+338,office,Bhakadda High School,ভাকড্যা উচ্চ বিদ্যালয়,,,,,Laksam,লাকসাম,Kandirpar,কান্দিরপাড়,23.245361,91.084158,coordinates,https://www.openstreetmap.org/node/11556625432
+339,office,Bipulasar Fazil Madrasah,,,,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.077180,91.107031,coordinates,https://www.openstreetmap.org/way/1217710256
+340,office,Borolla High School,বরল্লা উচ্চ বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.124792,91.098081,coordinates,https://www.openstreetmap.org/node/11222891904
+341,office,"BRAC Area Office, Chauddogram ব্র্যাক এরিয়া অফিস","BRAC Area Office, Chauddogram ব্র্যাক এরিয়া অফিস",,,,,Chauddagram,চৌদ্দগ্রাম,,,23.247284,91.310738,coordinates,https://www.openstreetmap.org/way/527195606
+342,office,BRAC Office,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.377930,91.238115,coordinates,https://www.openstreetmap.org/node/10288667106
+343,office,"BRAC, Illiotgonj Area & Branch Office",,,,,,Daudkandi,দাউদকান্দি,South Eliotgonj,দক্ষিন ইলিয়টগঞ্জ,23.511143,90.870581,coordinates,https://www.openstreetmap.org/node/5119318683
+344,office,Chauddagram Sub-registry Office,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.226542,91.312996,coordinates,https://www.openstreetmap.org/way/667828909
+345,office,Chomok digital printing and packeging,,,,,,,,,,23.452876,91.179914,coordinates,https://www.openstreetmap.org/node/4364218564
+346,office,chouddagram Secondary Pilot Girls High School,,,,,Chauddagram,Chauddagram,চৌদ্দগ্রাম,,,23.227917,91.314958,coordinates,https://www.openstreetmap.org/node/9692060729
+347,office,"Comilla Palli Vidyut Samiti-2, Chouddagram Zonal Office",,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.181998,91.316625,coordinates,https://www.openstreetmap.org/node/10252193241
+348,office,Comilla University,কুমিল্লা বিশ্ববিদ্যালয়,,,https://www.cou.ac.bd/,Cumilla,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.418395,91.134911,coordinates,https://www.openstreetmap.org/node/12187556598
+349,office,Cumilla Fish Hatchery,,,,,,,,,,23.386948,91.231220,coordinates,https://www.openstreetmap.org/node/10288967537
+350,office,Cumilla Residential School & College,,,,,,,,,,23.454328,91.179322,coordinates,https://www.openstreetmap.org/node/6120540618
+351,office,Cumilla Victoria Govt. College(Intermediate section),,,,,"Kandirpar Road, Comilla",,,,,23.459387,91.182411,coordinates,https://www.openstreetmap.org/node/6148044505
+352,office,Daiara Govt. Primary School,,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.188693,91.033288,coordinates,https://www.openstreetmap.org/node/10083101955
+353,office,Daily Comilla News,,,,https://dailycomillanews.com/,"Amotoli, Dhaka-Chittagong Highway, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478712,91.124389,coordinates,https://www.openstreetmap.org/node/8943011830
+354,office,Daoatol Hoque Madrasha,,,,,,,,,,23.473643,91.163469,coordinates,https://www.openstreetmap.org/node/6180365573
+355,office,Department of Accounting,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740414,91.001150,coordinates,https://www.openstreetmap.org/node/4464927419
+356,office,Department of Bangla,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740334,91.001144,coordinates,https://www.openstreetmap.org/node/4449054010
+357,office,Department of Political Scince,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740230,91.001129,coordinates,https://www.openstreetmap.org/node/4449055424
+358,office,Department of Social Work,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740368,91.001150,coordinates,https://www.openstreetmap.org/node/4449056167
+359,office,Doulot pur alim R D S alim madrasha,,,,,,Muradnagar,মুরাদনগর,Bangara (East),বাঙ্গরা (পূর্ব),23.725933,90.991686,coordinates,https://www.openstreetmap.org/node/6253213773
+360,office,DOULOT PUR RAHMANIA D S ALIM MADRASHA,,,,,"DOULOT PUR, MURAD NAGHAR .COMILLA",Muradnagar,মুরাদনগর,Bangara (East),বাঙ্গরা (পূর্ব),23.725884,90.991975,coordinates,https://www.openstreetmap.org/node/6253213771
+361,office,Goaliara Government Primary School,,,,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.170409,91.075362,coordinates,https://www.openstreetmap.org/node/11153196636
+362,office,Gora Hafezia Madrasa,,,,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.285195,91.281822,coordinates,https://www.openstreetmap.org/way/1132718250
+363,office,Government Laboratory High School,"গভর্নমেন্ট ল্যাবরেটরি হাই স্কুল, কুমিল্লা",,,,Cumilla,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.438416,91.137229,coordinates,https://www.openstreetmap.org/node/12187556271
+364,office,Grameenphone Service Point,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.419173,91.172663,coordinates,https://www.openstreetmap.org/node/10298095070
+365,office,Harunur rashid bhabon,,,,,kurer par .Murad Naghar .comilla,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740104,91.001860,coordinates,https://www.openstreetmap.org/way/445488248
+366,office,Hatirpar Nurani Madrasha,আনছার আলী ছেরাং ফোরকানিয়া মাদ্রাসা,,,,"Hatirpar Road, Comilla",Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.165222,91.065088,coordinates,https://www.openstreetmap.org/node/10115631749
+367,office,Hatirpar Nurani Madrasha,হাটিরপাড় নূরে মাদীনা নূরানী হাফেজীয়া মাদ্রাসা,,,,"Hatirpar Road, Comilla",Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.165203,91.065057,coordinates,https://www.openstreetmap.org/way/956388436
+368,office,Hatiyamuri West Govt. Primary School,হাতিয়ামুড়ি (পশ্চিম) সরকারী প্রাথমিক বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.168359,91.101384,coordinates,https://www.openstreetmap.org/node/11752099888
+369,office,Homeland Life Insurance Co. Ltd.,হোমল্যান্ড লাইফ ইনস্যুরেন্স কোং লিঃ,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.160185,91.058608,coordinates,https://www.openstreetmap.org/node/11188175632
+370,office,"Hon, s bhaban",,,,,"west, kurer par .Murad Naghar .comilla",Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740296,91.001103,coordinates,https://www.openstreetmap.org/way/447834592
+371,office,Human Development Center improve service,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.415304,91.178129,coordinates,https://www.openstreetmap.org/node/10296886484
+372,office,Jambari,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,23.513260,91.203158,coordinates,https://www.openstreetmap.org/node/7446813655
+373,office,Jamia Islamia Darul Aman Sawratali,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.425773,91.156806,coordinates,https://www.openstreetmap.org/way/1132359229
+374,office,Jonokollan shongstha,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.240609,91.308670,coordinates,https://www.openstreetmap.org/node/10268919979
+375,office,Kalam Enterprise কালাম এন্টারপ্রাইজ,Kalam Enterprise কালাম এন্টারপ্রাইজ,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.234131,91.313365,coordinates,https://www.openstreetmap.org/way/527218374
+376,office,Kalikapur North Para Talimul Quran Noorani Madrasa,,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.198483,91.320369,coordinates,https://www.openstreetmap.org/way/1132432952
+377,office,Kashipur Madrasa,কাশিপুর মাদ্রাসা,,,,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,23.143127,91.066264,coordinates,https://www.openstreetmap.org/node/11335360081
+378,office,Khadi Bhaban খাদি ভবন,Khadi Bhaban খাদি ভবন,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.331037,91.274820,coordinates,https://www.openstreetmap.org/node/5125770704
+379,office,Khanatua Government Primary School,,,,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.176531,91.084516,coordinates,https://www.openstreetmap.org/node/11153196400
+380,office,Khila Aziz Ullah High School,,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.169117,91.128936,coordinates,https://www.openstreetmap.org/node/11883039994
+381,office,Khurua Anwara Primary School,খুড়ুয়া আনোয়ারা প্রাইমারী স্কুল,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.163515,91.006978,coordinates,https://www.openstreetmap.org/node/12074694088
+382,office,Kolokakoli Adorsh Bidya Niketon,,,,,"Duaria, Cumilla",Debidwar,দেবিদ্বার,Rajameher,রাজামেহার,23.550729,90.937888,coordinates,https://www.openstreetmap.org/node/12964038281
+383,office,KORER PAR GOV.PRIMARY SCHOOL,,,,,"KORER PAR, Korer Par .MUrad Naghar, Comilla",Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740773,90.998143,coordinates,https://www.openstreetmap.org/node/4604335330
+384,office,KORER PAR GOV.PRIMARY SCHOOL,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740760,90.998191,coordinates,https://www.openstreetmap.org/way/465477259
+385,office,Korer Par Madrasha,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740612,91.000900,coordinates,https://www.openstreetmap.org/way/439344311
+386,office,Lakshmanpur Islamia Fazil Madrasah,লক্ষণপুর ইসলামিয়া ফাজিল মাদরাসা,,,,,Manoharganj,মনোহরগঞ্জ,Shoroshpur,সরসপুর,23.112659,91.075888,coordinates,https://www.openstreetmap.org/node/14098641506
+387,office,Lalchandpur High School,,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.199152,91.032491,coordinates,https://www.openstreetmap.org/node/10083101753
+388,office,Lalmai Food Products Limited লালমাই ফুড প্রোডাক্টস লিমিটেড,Lalmai Food Products Limited লালমাই ফুড প্রোডাক্টস লিমিটেড,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.346642,91.261933,coordinates,https://www.openstreetmap.org/way/527187803
+389,office,Laxmanpur Nurul Haq High School,লক্ষণপুর নুরুল হক হাই স্কুল,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Shoroshpur,সরসপুর,23.114091,91.073853,coordinates,https://www.openstreetmap.org/node/9655483860
+390,office,Mandargaon High School,মান্দারগাঁও উচ্চ বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Baishgaon,বাইশগাঁও,23.143009,91.040176,coordinates,https://www.openstreetmap.org/node/12313457734
+391,office,Maria Enterprise,,,,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.531347,90.783438,coordinates,https://www.openstreetmap.org/node/5119209594
+392,office,MATS(Medical Assistant Training School),,,,,"Altaf Ali road (আলতাফ আলী সড়ক), Comilla",,,,,23.452023,91.195801,coordinates,https://www.openstreetmap.org/node/5331030671
+393,office,Meghna Life Insurance Company Ltd.,মেঘনা ইন্সুরেন্স কোম্পানী লিঃ,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.162578,91.058028,coordinates,https://www.openstreetmap.org/node/11188175629
+394,office,METANGHAR B R I M HIGH SCHOLL,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.743141,91.002226,coordinates,https://www.openstreetmap.org/way/465482205
+395,office,METANGHAR B R I M HIGH SCHOOL,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.743069,91.001503,coordinates,https://www.openstreetmap.org/way/465482344
+396,office,METANGHAR B R I M HIGH SCHOOL,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.743179,91.002041,coordinates,https://www.openstreetmap.org/way/465483425
+397,office,METANGHAR B R I M HIGH SCHOOL,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.742928,91.001644,coordinates,https://www.openstreetmap.org/way/465484263
+398,office,Mirzapur High School,মির্জাপুর উচ্চ বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.179491,91.013403,coordinates,https://www.openstreetmap.org/node/12313457719
+399,office,Mirzapur Satpukuria Government Primary School,মির্জাপুর সাতপুকুরিয়া সরকারি প্রাথমিক বিদ্যালয়,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.169911,91.006604,coordinates,https://www.openstreetmap.org/node/11530852962
+400,office,Mirzapur Satpukuria High School,মির্জাপুর সাতপুকুরিয়া উচ্চ বিদ্যালয়,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.169697,91.006770,coordinates,https://www.openstreetmap.org/node/11530852942
+401,office,Moishatua Government Primary School,মৈশাতুয়া সরকারি প্রাথমিক বিদ্যালয়,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.184723,91.067700,coordinates,https://www.openstreetmap.org/node/12228976322
+402,office,Monohorgonj Government College,,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.160099,91.057866,coordinates,https://www.openstreetmap.org/node/10965288142
+403,office,Monohorgonj Ideal school,,,,https://www.monohorgonjidealschool.com/,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.162564,91.055061,coordinates,https://www.openstreetmap.org/node/11188190338
+404,office,Mozammal Hoque Foundation,মোজাম্মেল হক ফাউন্ডেশন,+8809638-325600,foundation@mozammalhoque-group.com.bd,https://foundation.mozammalhoque-group.com.bd/,"South Tulagaon, Mozammal Hoque Villa, Bhaukshar Bazar, Vauksar Bazar-South Tulagaon Road, Cumilla",Barura,বরুড়া,Galimpur,গালিমপুর,23.300032,91.046304,coordinates,https://www.openstreetmap.org/node/11942833759
+405,office,Mozammal Hoque Group,মোজাম্মেল হক গ্রুপ,+8809638325600,info@mozammalhoque-group.com.bd,https://www.mozammalhoque-group.com.bd/,"Bhaukshar Bazar, Mozammal Hoque Market, Vaukshar Road; Vauksar Road, Cumilla",Barura,বরুড়া,Galimpur,গালিমপুর,23.305627,91.042912,coordinates,https://www.openstreetmap.org/node/12160474564
+406,office,Ms Zilane Tradas,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.334182,91.270370,coordinates,https://www.openstreetmap.org/node/5125772880
+407,office,N M SiAM,এন এম সিয়াম,,info@nmsiam.com.bd,https://www.nmsiam.com.bd/,"Dakshin Tulagaon, Dakshin Tulagaon, Cumilla",Barura,বরুড়া,Galimpur,গালিমপুর,23.300048,91.046348,coordinates,https://www.openstreetmap.org/node/11942904685
+408,office,Natherpetua High School,নাথেরপেটুয়া উচ্চ বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Natherpetua,নাথেরপেটুয়া,23.106715,91.111354,coordinates,https://www.openstreetmap.org/node/11283006457
+409,office,National Life Insurance Co. Ltd.,ন্যাশনাল লাইফ ইন্সুরেন্স কোম্পানী লিঃ,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.162551,91.058031,coordinates,https://www.openstreetmap.org/node/11188175630
+410,office,Nawab Fayzunnesa Govt. College,নওয়াব ফয়জুন্নেছা সরকারি কলেজ লাকসাম,,,,Cumilla,Laksam,লাকসাম,,,23.228777,91.112365,coordinates,https://www.openstreetmap.org/node/12167685538
+411,office,Nilkanto Govt. Degree College,নীলকান্ত সরকারি ডিগ্রি কলেজ,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.186400,91.067146,coordinates,https://www.openstreetmap.org/node/10033355969
+412,office,Norhoripur Fazil Degree Madrasha,নরহরিপুর ফাজিল ডিগ্রি মাদ্রাসা,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.179473,91.022709,coordinates,https://www.openstreetmap.org/node/10083085984
+413,office,Omex Courier & Logistics Ltd.,,,,,,,,,,23.459501,91.180873,coordinates,https://www.openstreetmap.org/node/6120559999
+414,office,"Overseas Study and Migration Services, Cumilla",,,,https://www.overseasstudy.com.au/,"44/2 Baytun Nahar, Judge Court Road, Comilla, Comilla",,,,,23.470022,91.180484,coordinates,https://www.openstreetmap.org/node/12015953312
+415,office,Panchra Public Welfare Organization,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.238135,91.312850,coordinates,https://www.openstreetmap.org/node/10268919093
+416,office,Paradise Kindergarten School,,,,https://barakeshtolaworldhp.blogspot.com/,"Bara Keshtola - Amtoli Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.194892,91.046492,coordinates,https://www.openstreetmap.org/way/1118647424
+417,office,Patdda Bazar Noorani Madrasa,,,,,,Chauddagram,চৌদ্দগ্রাম,Cheora,চিওড়া,23.166319,91.309516,coordinates,https://www.openstreetmap.org/way/1132423848
+418,office,Payalgacha Area Office,,,,,,Barura,বরুড়া,,,23.285761,90.998792,coordinates,https://www.openstreetmap.org/node/3894564057
+419,office,PDB High School,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.431681,91.172017,coordinates,https://www.openstreetmap.org/node/6056518798
+420,office,Piyal Telecom Electronics Store,,,,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.530411,90.781448,coordinates,https://www.openstreetmap.org/node/5119202354
+421,office,Post Office Training Center,,,,,,,,,,23.449880,91.179318,coordinates,https://www.openstreetmap.org/node/6112195507
+422,office,principal office,,,,,,Muradnagar,মুরাদনগর,Bangara (East),বাঙ্গরা (পূর্ব),23.725880,90.992038,coordinates,https://www.openstreetmap.org/node/4488620787
+423,office,prncipal office,,,,,"North block, kurer par .Murad Naghar .comilla",Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740538,91.001375,coordinates,https://www.openstreetmap.org/way/447835144
+424,office,Razapur Government Primary School,,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.214852,91.035093,coordinates,https://www.openstreetmap.org/node/11340735579
+425,office,"Red Crescent Youth, Victoria College",,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.458168,91.166005,coordinates,https://www.openstreetmap.org/node/4363405588
+426,office,Rfl Depot,,,,,,,,,,23.403157,91.219488,coordinates,https://www.openstreetmap.org/way/527005663
+427,office,"RFL Sales Office, Comilla আরএফএল সেলস অফিস, কুমিল্লা","RFL Sales Office, Comilla আরএফএল সেলস অফিস, কুমিল্লা",,,,,,,,,23.402575,91.219727,coordinates,https://www.openstreetmap.org/way/527005578
+428,office,ROSE BURD KINDER GARDEN,,,,,COLLEGE ROAD,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.741618,91.002721,coordinates,https://www.openstreetmap.org/way/465481938
+429,office,Rover Scout,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.458369,91.166006,coordinates,https://www.openstreetmap.org/node/4363415789
+430,office,S.A. Paribahan (Pvt) Ltd.,,,,,,,,,,23.459136,91.180786,coordinates,https://www.openstreetmap.org/node/6120559285
+431,office,Shah Sharif (R:) Cadet School and College,শাহ শরীফ (রহ.) ক্যাডেট স্কুল এন্ড কলেজ,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.171277,91.006068,coordinates,https://www.openstreetmap.org/node/11530852919
+432,office,Shah Sharif Degree College,শাহ শরীফ ডিগ্রি কলেজ,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.171541,91.006855,coordinates,https://www.openstreetmap.org/node/11530852920
+433,office,Shekh Rasel ICT Lab,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740275,91.001095,coordinates,https://www.openstreetmap.org/node/4449044975
+434,office,Shikchail Government Primary School,শিকচাইল সরকারী প্রাথমিক বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.160996,91.093778,coordinates,https://www.openstreetmap.org/node/11302355498
+435,office,Shreeyang ASR High School,,,,,"Sreeyang - Laksam Road, Laksam",Laksam,লাকসাম,Mudafargonj,মুদাফফর গঞ্জ,23.216436,91.051677,coordinates,https://www.openstreetmap.org/node/10229640990
+436,office,Shreeyang Govt. Primary School,,,,,,Laksam,লাকসাম,Mudafargonj,মুদাফফর গঞ্জ,23.216601,91.050640,coordinates,https://www.openstreetmap.org/way/1118499263
+437,office,South Kaichuti Moinul Ulum Madrasah,,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.077151,91.364029,coordinates,https://www.openstreetmap.org/way/1132134483
+438,office,Taju Store and Telecom,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.340458,91.266239,coordinates,https://www.openstreetmap.org/way/527189316
+439,office,The Institution of Engineers Bangladesh,,,,,,,,,,23.447658,91.177220,coordinates,https://www.openstreetmap.org/node/6092273316
+440,office,Torab Ali High School,তোরাব আলী হাই স্কুল,,,,,Laksam,লাকসাম,Mudafargonj,মুদাফফর গঞ্জ,23.232050,91.057191,coordinates,https://www.openstreetmap.org/node/12101758600
+441,office,"Upazila Resource Center, Manoharganj","উপজেলা রিসোর্স সেন্টার, মনোহরগঞ্জ",,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.148022,91.059078,coordinates,https://www.openstreetmap.org/node/10105387908
+442,office,"Upazila Resource Center, Manoharganj","উপজেলা রিসোর্স সেন্টার, মনোহরগঞ্জ",,,,Comilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.148026,91.059079,coordinates,https://www.openstreetmap.org/way/1098520281
+443,office,Upazilla Land Office,,,,,,Barura,বরুড়া,,,23.375688,91.056030,coordinates,https://www.openstreetmap.org/node/3894564066
+444,office,Uttar Hawla High School & College,,,,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.137935,91.086558,coordinates,https://www.openstreetmap.org/node/11187205430
+445,office,VCDS,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.457699,91.166447,coordinates,https://www.openstreetmap.org/node/4363415791
+446,office,আলহেলাল প্রিক্যাডেট মাদরাসা,আলহেলাল প্রিক্যাডেট মাদরাসা,,,,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,23.111158,91.078174,coordinates,https://www.openstreetmap.org/node/14098608098
+447,office,ইছাপুরা কেন্দ্রীয় সরকারি প্রাথমিক বিদ্যালয়,ইছাপুরা কেন্দ্রীয় সরকারি প্রাথমিক বিদ্যালয়,,,,,Laksam,লাকসাম,Gobindapur,গোবিন্দপুর,23.216385,91.082357,coordinates,https://www.openstreetmap.org/node/12101758546
+448,office,উত্তর হাওলা এতিমখানা ও মাদ্রাসা,উত্তর হাওলা এতিমখানা ও মাদ্রাসা,,,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.138208,91.086959,coordinates,https://www.openstreetmap.org/node/10032998810
+449,office,উত্তর হাওলা প্রাথমিক বিদ্যালয়,উত্তর হাওলা উচ্চ বিদ্যালয় এবং কলেজ,,,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.138257,91.087404,coordinates,https://www.openstreetmap.org/node/10032998809
+450,office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-৪, মনোহরগঞ্জ জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-৪, মনোহরগঞ্জ জোনাল অফিস",,comillapbs4mzo@gmail.com,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.161630,91.058919,coordinates,https://www.openstreetmap.org/node/11222880680
+451,office,"জোড্ডা সাব জোনাল অফিস, কুমিল্লা পবিস-৪","জোড্ডা সাব জোনাল অফিস, কুমিল্লা পবিস-৪",,,,,Nangalkot,নাঙ্গলকোট,Judda,জোড্ডা,23.108147,91.198105,coordinates,https://www.openstreetmap.org/way/1495823025
+452,office,দঃ শাকতলী সরকারি প্রাথমিক বিদ্যালয়,দঃ শাকতলী সরকারি প্রাথমিক বিদ্যালয়,,,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.136283,91.173267,coordinates,https://www.openstreetmap.org/node/11499325808
+453,office,নরহরিপু দেবপুর উচ্চ বিদ্যালয়,নরহরিপু দেবপুর উচ্চ বিদ্যালয়,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.180567,91.022911,coordinates,https://www.openstreetmap.org/node/10105387835
+454,office,নাথেরপেটুয়া ডিগ্রি কলেজ,নাথেরপেটুয়া ডিগ্রি কলেজ,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Natherpetua,নাথেরপেটুয়া,23.112764,91.117178,coordinates,https://www.openstreetmap.org/node/12434941214
+455,office,পরানপুর সরকারি প্রাথমিক বিদ্যালয়,পরানপুর সরকারি প্রাথমিক বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Natherpetua,নাথেরপেটুয়া,23.112753,91.104091,coordinates,https://www.openstreetmap.org/node/11222892021
+456,office,ফুলহার ফুটওয়্যার লিমিটেড,ফুলহার ফুটওয়্যার লিমিটেড,,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.479287,91.070935,coordinates,https://www.openstreetmap.org/way/526948748
+457,office,বড় কাঁছি সরকারি প্রাথমিক বিদ্যালয়,বড় কাঁছি সরকারি প্রাথমিক বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.094154,91.106359,coordinates,https://www.openstreetmap.org/node/12234342818
+458,office,ভরণী খন্ড সর:প্রা বিদ্যালয়,ভরণী খন্ড সর:প্রা বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.143710,91.072998,coordinates,https://www.openstreetmap.org/node/12234342856
+459,office,ভাকড্যা সরকারি প্রাথমিক বিদ্যালয়,ভাকড্যা সরকারি প্রাথমিক বিদ্যালয়,,,,,Laksam,লাকসাম,Kandirpar,কান্দিরপাড়,23.245362,91.083576,coordinates,https://www.openstreetmap.org/node/11556625404
+460,office,মনোহরগন্জ আলিম মাদরাসা,মনোহরগন্জ আলিম মাদরাসা,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.162103,91.057986,coordinates,https://www.openstreetmap.org/node/10079349722
+461,office,মনোহরগন্জ দারুল উলুম কেরামতিয়া আলিম মাদরাসা,মনোহরগন্জ দারুল উলুম কেরামতিয়া আলিম মাদরাসা,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.162142,91.057705,coordinates,https://www.openstreetmap.org/node/10079349723
+462,office,মিয়াজী ইসলামিয়া নূরানী তা'লিমুল কোরআন মাদ্রাসা,মিয়াজী ইসলামিয়া নূরানী তা'লিমুল কোরআন মাদ্রাসা,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.162965,91.033713,coordinates,https://www.openstreetmap.org/node/11199967114
+463,office,রাজাপুর উচ্চ বিদ্যালয়,রাজাপুর উচ্চ বিদ্যালয়,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.214635,91.034901,coordinates,https://www.openstreetmap.org/node/11340735578
+464,office,লালচাদপুর আযহারিয়া ফাযিল মাদ্রাসা,লালচাদপুর আযহারিয়া ফাযিল মাদ্রাসা,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.192107,91.029196,coordinates,https://www.openstreetmap.org/node/11340676839
+465,office,শাকতলী উচ্চ বিদ্যালয়,শাকতলী উচ্চ বিদ্যালয়,,,,,Nangalkot,নাঙ্গলকোট,Adra,আদ্রা,23.136079,91.172869,coordinates,https://www.openstreetmap.org/node/11499325809
+466,office,শোকরেন্নেছা নূরাণী ও হাফেজিয়া মাদ্রাসা,শোকরেন্নেছা নূরাণী ও হাফেজিয়া মাদ্রাসা,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.073991,91.105995,coordinates,https://www.openstreetmap.org/way/479846247
+467,office,সাতঘর আনছারীয়া নূরানী হাফেজিয়া মাদ্রাসা ও এতিমখানা,সাতঘর আনছারীয়া নূরানী হাফেজিয়া মাদ্রাসা ও এতিমখানা,,,,,Laksam,লাকসাম,Gobindapur,গোবিন্দপুর,23.215709,91.080468,coordinates,https://www.openstreetmap.org/way/1366028470
+468,office,হাজীপুরা সমশেরপুর সরকারী প্রাথমিক বিদ্যালয়,হাজীপুরা সমশেরপুর সরকারী প্রাথমিক বিদ্যালয়,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.203337,91.057797,coordinates,https://www.openstreetmap.org/node/11340632757
+469,other,Bara Keshtola Bazar Public Toilet,,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195877,91.045580,coordinates,https://www.openstreetmap.org/way/1118651319
+470,other,Ekhon Charge,এখন চার্জ,,,,"ঢাকা-চট্টগ্রাম মহাসড়ক, Comilla",Chauddagram,চৌদ্দগ্রাম,Cheora,চিওড়া,23.153395,91.324112,coordinates,https://www.openstreetmap.org/way/1330826427
+471,pharmacy,Alom Medical Hall,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.445734,91.176314,coordinates,https://www.openstreetmap.org/node/6092157234
+472,pharmacy,Bashir Medical Hall বশির মেডিকেল হল,Bashir Medical Hall বশির মেডিকেল হল,,,,Comilla,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.322408,91.281173,coordinates,https://www.openstreetmap.org/node/5125777816
+473,pharmacy,Bismillah Medical Hall,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.335173,91.271175,coordinates,https://www.openstreetmap.org/node/5125770022
+474,pharmacy,Day Night Pharmacy ডে নাইট ফার্মেসি,Day Night Pharmacy ডে নাইট ফার্মেসি,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.226848,91.313763,coordinates,https://www.openstreetmap.org/way/527223425
+475,pharmacy,Es Das Medical Hall,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.493889,91.189855,coordinates,https://www.openstreetmap.org/node/6154816810
+476,pharmacy,Haque Homeo Hall,,,,,,,,,,23.450908,91.178723,coordinates,https://www.openstreetmap.org/node/6112235828
+477,pharmacy,JMI Syringes & Medical Devices Ltd.,,,,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.264078,91.306940,coordinates,https://www.openstreetmap.org/node/5125806767
+478,pharmacy,Josim Pharmacy,,,,,,Manoharganj,মনোহরগঞ্জ,Natherpetua,নাথেরপেটুয়া,23.112113,91.092639,coordinates,https://www.openstreetmap.org/node/14061437654
+479,pharmacy,Kakoli Pharmacy,,,,,,,,,,23.466570,91.168267,coordinates,https://www.openstreetmap.org/node/5233004566
+480,pharmacy,M Hossain Pharmacy,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.335202,91.270973,coordinates,https://www.openstreetmap.org/node/5125767718
+481,pharmacy,M/s Khan Pharmacy,,,,,,,,,,23.450099,91.178466,coordinates,https://www.openstreetmap.org/node/6112195660
+482,pharmacy,Nipa pharmacy Comilla,,,,,"EPZ Gate, Medical Road, Cumilla",,,,,23.449246,91.184313,coordinates,https://www.openstreetmap.org/node/11916074730
+483,pharmacy,Nipro JMI Pharma Ltd.Pharmaceutical Company,,,,,Dhaka - Chittagong Hwy,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.262587,91.307547,coordinates,https://www.openstreetmap.org/way/527195506
+484,pharmacy,Nirob Medical Hall,,,,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.123755,91.101675,coordinates,https://www.openstreetmap.org/node/11222891840
+485,pharmacy,Usha Homeo Hall,,,,,,,,,,23.447107,91.177333,coordinates,https://www.openstreetmap.org/node/6092199175
+486,pharmacy,জাকির মেডিকেল হল,জাকির মেডিকেল হল,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.335101,91.271016,coordinates,https://www.openstreetmap.org/node/5125770021
+487,pharmacy,ফারিয়া মেডিকেল হল,ফারিয়া মেডিকেল হল,,,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.123783,91.102206,coordinates,https://www.openstreetmap.org/node/11222891841
+488,pharmacy,শারিকা আই কেয়ার,শারিকা আই কেয়ার,,sharikapharmacy@gmail.com,https://sharikapharmacy.webs.com/,"শংকরপুর, চক্ষু হাসপাতাল, ঢাকা-চট্টগ্রাম মহাসড়ক, কুমিল্লা",Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.469322,91.137763,coordinates,https://www.openstreetmap.org/node/7400247785
+489,pharmacy,সেলিনা হোমিও হল,সেলিনা হোমিও হল,,,,,,,,,23.450633,91.178610,coordinates,https://www.openstreetmap.org/node/6112197885
+490,pitch,Bakhrabad Gas Colony Cricket Field,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.449964,91.211350,coordinates,https://www.openstreetmap.org/way/897682414
+491,pitch,daudkandi pilot high school play ground,,,,,,Daudkandi,দাউদকান্দি,,,23.536993,90.716018,coordinates,https://www.openstreetmap.org/way/687175279
+492,pitch,Play Ground,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.455726,91.167017,coordinates,https://www.openstreetmap.org/way/438623364
+493,pitch,খেলার-মাঠ,খেলার-মাঠ,,,,,,,,,23.462731,91.181363,coordinates,https://www.openstreetmap.org/way/656404269
+494,playground,Bara Keshtala High School Playground,,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195004,91.045924,coordinates,https://www.openstreetmap.org/way/1097165372
+495,playground,Bara Keshtola Westpara Cricket Playground,,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195562,91.039054,coordinates,https://www.openstreetmap.org/node/10230904249
+496,playground,College Field,,,,,,Muradnagar,মুরাদনগর,Nobipur (East),নবীপুর (পুর্ব),23.638735,90.970180,coordinates,https://www.openstreetmap.org/way/661994870
+497,playground,College Playground,,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.186761,91.067418,coordinates,https://www.openstreetmap.org/way/1095598246
+498,playground,Comilla Modern School Playground,,,,,,,,,,23.458948,91.176034,coordinates,https://www.openstreetmap.org/way/1231401209
+499,playground,Comilla Yusuf Multi Technical High School Field,,,,,,,,,,23.461960,91.186956,coordinates,https://www.openstreetmap.org/way/441260879
+500,playground,Damar Para Central Playground,,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.087309,91.348319,coordinates,https://www.openstreetmap.org/node/10241391440
+501,playground,Housing Estate Lau Dighi Playground,,,,,"Housing Estate, Comilla, Comilla",,,,,23.452862,91.197963,coordinates,https://www.openstreetmap.org/node/2572655412
+502,playground,Lalchandpur Primary & High School Playground,,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.199025,91.032817,coordinates,https://www.openstreetmap.org/way/1101866882
+503,playground,Masjid Field,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,23.481694,91.188676,coordinates,https://www.openstreetmap.org/way/657221850
+504,playground,Metonghar Play ground,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.743419,91.002806,coordinates,https://www.openstreetmap.org/way/438861161
+505,playground,Monohorgonj College Playground,,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.160888,91.057966,coordinates,https://www.openstreetmap.org/way/957453958
+506,playground,Muradnagar Playground,মুরাদনগর খেলার মাঠ,,,,,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.637093,90.930224,coordinates,https://www.openstreetmap.org/way/795634993
+507,playground,N.F.G College Playground,,,,,,Laksam,লাকসাম,,,23.228597,91.112593,coordinates,https://www.openstreetmap.org/way/432344873
+508,playground,Nawab Faizunnesa Girls High School,,,,,,,,,,23.462404,91.177312,coordinates,https://www.openstreetmap.org/way/656405607
+509,playground,PDB High School Playground,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.431041,91.172173,coordinates,https://www.openstreetmap.org/way/660075094
+510,playground,Plice Line Playground,,,,,,,,,,23.466917,91.172120,coordinates,https://www.openstreetmap.org/way/250813915
+511,playground,Public playground,,,,,,,,,,23.461989,91.181335,coordinates,https://www.openstreetmap.org/node/5216264639
+512,playground,Rasulpur Playground,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.518459,91.166207,coordinates,https://www.openstreetmap.org/way/656886900
+513,playground,School Field,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.451652,91.210822,coordinates,https://www.openstreetmap.org/way/898017194
+514,playground,School Playground,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.403626,91.172038,coordinates,https://www.openstreetmap.org/way/337401404
+515,playground,School Playground,,,,,,Lalmai,লালমাই,,,23.339621,91.146194,coordinates,https://www.openstreetmap.org/way/657483848
+516,playground,School Playground,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.442415,91.247568,coordinates,https://www.openstreetmap.org/way/658055626
+517,playground,School Playground,,,,,,Debidwar,দেবিদ্বার,,,23.636088,90.967547,coordinates,https://www.openstreetmap.org/way/661945920
+518,playground,Talagram School Field,,,,,,Barura,বরুড়া,,,23.372928,91.043448,coordinates,https://www.openstreetmap.org/node/6148063603
+519,playground,Victoria college playground,,,,,,,,,,23.459231,91.182009,coordinates,https://www.openstreetmap.org/way/656407046
+520,playground,Yusufnagar Playground,ইউসুফনগর খেলার মাঠ,,,,,Muradnagar,মুরাদনগর,Camalla,কামাল্লা,23.660958,90.903892,coordinates,https://www.openstreetmap.org/way/800545562
+521,playground,ধনীরামপুর খেলার মাঠ,ধনীরামপুর খেলার মাঠ,,,,,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.646684,90.899588,coordinates,https://www.openstreetmap.org/way/800541105
+522,playground,হাই স্কুল খেলার মাঠ,হাই স্কুল খেলার মাঠ,,,,,Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,23.663172,90.948399,coordinates,https://www.openstreetmap.org/way/802089557
+523,power_plant,Bangla Daudkandi Trac Power Unit-1 Ltd.,,,,,,Titas,তিতাস,Zearkandi,জিয়ারকান্দি,23.545484,90.777266,coordinates,https://www.openstreetmap.org/relation/13942189
+524,power_plant,Lakdhanavi Bangla Power Plant,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.430024,91.170023,coordinates,https://www.openstreetmap.org/way/548799924
+525,power_plant,Summit Chandina Power Plant,Summit Gas Power Plant সামিট গ্যাস পাওয়ার প্ল্যান্ট,,,,,Chandina,চান্দিনা,Madhaiya,মাধাইয়া,23.504718,90.912914,coordinates,https://www.openstreetmap.org/way/666244714
+526,power_plant,Summit Jangalia Power Plant,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.442158,91.152524,coordinates,https://www.openstreetmap.org/way/1043477790
+527,power_plant,Titas Peaking Power Plant,,,,,,Titas,তিতাস,Zearkandi,জিয়ারকান্দি,23.545539,90.777548,coordinates,https://www.openstreetmap.org/way/369680738
+528,power_substation,Barura-1,,,,,,Barura,বরুড়া,,,23.380721,91.039732,coordinates,https://www.openstreetmap.org/way/373612235
+529,power_substation,Barura-2,,,,,Ekbaria,Barura,বরুড়া,Adra,আদ্রা,23.312105,91.019113,coordinates,https://www.openstreetmap.org/way/374556264
+530,power_substation,Chandina,,,,,,Debidwar,দেবিদ্বার,,,23.493963,90.973376,coordinates,https://www.openstreetmap.org/way/1429591777
+531,power_substation,Chandina-1,,,,,,Chandina,চান্দিনা,,,23.488923,90.993939,coordinates,https://www.openstreetmap.org/way/425841223
+532,power_substation,Chouddagram,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.229393,91.290921,coordinates,https://www.openstreetmap.org/way/1043456897
+533,power_substation,Comilla North,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.508757,91.101829,coordinates,https://www.openstreetmap.org/way/316539667
+534,power_substation,Comilla South,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.428792,91.169691,coordinates,https://www.openstreetmap.org/way/211045545
+535,power_substation,Daudkandi,,,,,,Titas,তিতাস,Zearkandi,জিয়ারকান্দি,23.553198,90.784027,coordinates,https://www.openstreetmap.org/way/369680740
+536,power_substation,Daudkandi PP,,,,,,Titas,তিতাস,Zearkandi,জিয়ারকান্দি,23.546138,90.777199,coordinates,https://www.openstreetmap.org/way/369680737
+537,power_substation,Laksam,,,,,,Laksam,লাকসাম,Uttarda,উত্তরদা,23.201666,91.133356,coordinates,https://www.openstreetmap.org/way/1429610303
+538,power_substation,Poranpur Palli Bidyut Substation 33KV,,,,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.111681,91.094031,coordinates,https://www.openstreetmap.org/node/10536579237
+539,power_substation,"কুমিল্লা পবিস-৪ (মনোহরগঞ্জ-২, খিলা)","কুমিল্লা পবিস-৪ (মনোহরগঞ্জ-২, খিলা)",,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.164646,91.125244,coordinates,https://www.openstreetmap.org/node/11883039972
+540,restaurant,71 Sweets & Bakers,,,,,,,,,,23.465878,91.172953,coordinates,https://www.openstreetmap.org/node/6180222995
+541,restaurant,Abdul Malek Hotel & Restaurant,,,,,,,,,,23.447048,91.177531,coordinates,https://www.openstreetmap.org/node/6092198862
+542,restaurant,Adorsho Misti Ghor,,,,,,,,,,23.449904,91.179039,coordinates,https://www.openstreetmap.org/node/6112191274
+543,restaurant,Ahmed Bekari,,,,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.534106,90.831122,coordinates,https://www.openstreetmap.org/node/5119274891
+544,restaurant,Ajmir Hotel & Restaurant,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.437802,91.172856,coordinates,https://www.openstreetmap.org/node/6091664235
+545,restaurant,Al-Saad Hotel & Restaurant,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.417091,91.176981,coordinates,https://www.openstreetmap.org/node/10298133191
+546,restaurant,Alif Highway Restaurant,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.380046,91.239078,coordinates,https://www.openstreetmap.org/node/6149095802
+547,restaurant,AMIN VAI,,,,,,Muradnagar,মুরাদনগর,Bangara (East),বাঙ্গরা (পূর্ব),23.725544,90.991778,coordinates,https://www.openstreetmap.org/node/4488596370
+548,restaurant,Ananya Hotel & Restaurant অনন্যা হোটেল এড রেস্টুরেন্ট,Ananya Hotel & Restaurant অনন্যা হোটেল এড রেস্টুরেন্ট,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.422047,91.166761,coordinates,https://www.openstreetmap.org/node/5123971472
+549,restaurant,Arab Restaurant And Chinese,,,,,,,,,,23.449973,91.178874,coordinates,https://www.openstreetmap.org/node/6112186230
+550,restaurant,Babuchi Bazar বাবুচি বাজার,Babuchi Bazar বাবুচি বাজার,,,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.285849,91.293952,coordinates,https://www.openstreetmap.org/node/5125799472
+551,restaurant,Baishakhi Hotel & Restaurant,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.475600,91.137434,coordinates,https://www.openstreetmap.org/node/5292977749
+552,restaurant,Bangla Garden,,,,,,Burichang,বুড়িচং,Mokam,মোকাম,23.477251,91.077142,coordinates,https://www.openstreetmap.org/node/6177911758
+553,restaurant,Barfi Restaurant,,,,,,,,,,23.462161,91.178825,coordinates,https://www.openstreetmap.org/node/6120559229
+554,restaurant,Bichmillah Hotel বিছমিল্লাহ হোটেল,Bichmillah Hotel বিছমিল্লাহ হোটেল,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.431954,91.171603,coordinates,https://www.openstreetmap.org/node/6091629027
+555,restaurant,Biroti Restaurant,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478085,91.098554,coordinates,https://www.openstreetmap.org/node/6180227530
+556,restaurant,Bismillah bhorta hotel,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.480044,91.127130,coordinates,https://www.openstreetmap.org/node/5123727161
+557,restaurant,Bismillah Hotel,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478024,91.108486,coordinates,https://www.openstreetmap.org/node/5123644010
+558,restaurant,Blue Diamond Restaurant,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479970,91.125577,coordinates,https://www.openstreetmap.org/node/5123724036
+559,restaurant,Bogdad Hotel বোগদাদ হোটেল,Bogdad Hotel বোগদাদ হোটেল,,,,,,,,,23.450041,91.179091,coordinates,https://www.openstreetmap.org/node/6112186231
+560,restaurant,Bombay Birani House বম্বে বিরানি হাউস,Bombay Birani House বম্বে বিরানি হাউস,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.235507,91.313430,coordinates,https://www.openstreetmap.org/way/527218149
+561,restaurant,CanteenCEMEC Canteen সিমেক ক্যান্টিন,CanteenCEMEC Canteen সিমেক ক্যান্টিন,,,,,,,,,23.411186,91.184545,coordinates,https://www.openstreetmap.org/way/527002175
+562,restaurant,Chittagong Hotels চট্টগ্রাম হোটেল,Chittagong Hotels চট্টগ্রাম হোটেল,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.420274,91.170349,coordinates,https://www.openstreetmap.org/node/5123977597
+563,restaurant,Coffe House,,,,,"Dhaka–Chittagong Highway, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478668,91.118637,coordinates,https://www.openstreetmap.org/node/4869287653
+564,restaurant,Coffee House & Restaurant হোটেলের কফি ও রেষ্টুরেন্ট,Coffee House & Restaurant হোটেলের কফি ও রেষ্টুরেন্ট,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478590,91.118718,coordinates,https://www.openstreetmap.org/node/5123686877
+565,restaurant,Comilla Briani House,,,,,,,,,,23.463264,91.177387,coordinates,https://www.openstreetmap.org/node/2500291940
+566,restaurant,Comilla City Restaurant,কুমিল্লা সিটি রেষ্টুরেন্ট,,,,,,,,,23.460591,91.180554,coordinates,https://www.openstreetmap.org/node/5755151586
+567,restaurant,Dhaka Highway Hotel & Restaurant ঢাকা হাইওয়ে হোটেল এন্ড রেস্টুরেন্ট,Dhaka Highway Hotel & Restaurant ঢাকা হাইওয়ে হোটেল এন্ড রেস্টুরেন্ট,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.462360,91.141582,coordinates,https://www.openstreetmap.org/way/526980414
+568,restaurant,Dhanshiri Restora,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.467778,91.139718,coordinates,https://www.openstreetmap.org/node/5123795384
+569,restaurant,Dhanshiri resturant,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478596,91.091186,coordinates,https://www.openstreetmap.org/node/5123632078
+570,restaurant,Doly Resort,,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.207017,91.316810,coordinates,https://www.openstreetmap.org/node/3988152357
+571,restaurant,Domestic Hotel ঘরোয়া হোটেল,Domestic Hotel ঘরোয়া হোটেল,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.224225,91.313744,coordinates,https://www.openstreetmap.org/way/527229260
+572,restaurant,Dream Food,,,,,,Burichang,বুড়িচং,Sholonal,ষোলনল,23.485176,91.134510,coordinates,https://www.openstreetmap.org/node/6162829476
+573,restaurant,Dream House Restaurant,,,,,"Kotbari, Bisshoroad, Batabaria, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.445344,91.149685,coordinates,https://www.openstreetmap.org/way/491372190
+574,restaurant,Dream House স্বপ্নের ঘর,Dream House স্বপ্নের ঘর,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.445323,91.149397,coordinates,https://www.openstreetmap.org/way/491372189
+575,restaurant,Falguni Restaurant,,,,,"Chaddagram, Comilla",Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.214000,91.315758,coordinates,https://www.openstreetmap.org/node/4698149990
+576,restaurant,"Food Palace, Highway Restaurant ফুড প্যালেস","Food Palace, Highway Restaurant ফুড প্যালেস",,,,Comilla,Chauddagram,চৌদ্দগ্রাম,,,23.325354,91.276641,coordinates,https://www.openstreetmap.org/way/527191455
+577,restaurant,Golden Highway Restaurant গোল্ডেন হোটেল,Golden Highway Restaurant গোল্ডেন হোটেল,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478769,91.124344,coordinates,https://www.openstreetmap.org/node/5123718569
+578,restaurant,Golden INN,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.480013,91.126470,coordinates,https://www.openstreetmap.org/node/5123727423
+579,restaurant,Highway Hotel and Restaurant,,,,,"Dhaka - Chittagong Hwy, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.449140,91.147346,coordinates,https://www.openstreetmap.org/way/526983004
+580,restaurant,Highway Hotel and Restura,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.423324,91.162364,coordinates,https://www.openstreetmap.org/way/526995682
+581,restaurant,Highway Inn,,,,,Dhaka–Chittagong Highway,Chauddagram,চৌদ্দগ্রাম,,,23.340710,91.266274,coordinates,https://www.openstreetmap.org/node/2459319089
+582,restaurant,Hotel Green View হোটেল গ্রীন ভিউ,Hotel Green View হোটেল গ্রীন ভিউ,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.345804,91.262779,coordinates,https://www.openstreetmap.org/way/527189031
+583,restaurant,Hotel Kismot,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478331,91.107578,coordinates,https://www.openstreetmap.org/node/6180480124
+584,restaurant,Hotel Miami Complex,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478532,91.134241,coordinates,https://www.openstreetmap.org/node/2813728816
+585,restaurant,Hotel Noorjahan,হোটেল নূরজাহান,,,,ঢাকা-চট্টগ্রাম মহাসড়ক,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.417372,91.174290,coordinates,https://www.openstreetmap.org/node/3945956081
+586,restaurant,Hotel Salauddin,,,,,"Comilla - Laksam Rd, Comilla",,,,,23.456015,91.180046,coordinates,https://www.openstreetmap.org/node/2509565204
+587,restaurant,Hotel Shad,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.380934,91.238402,coordinates,https://www.openstreetmap.org/node/5124084014
+588,restaurant,Hotel Tajmahal,,,,,,Barura,বরুড়া,,,23.376122,91.052811,coordinates,https://www.openstreetmap.org/node/3842754219
+589,restaurant,Hotel Tazmahal,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.349998,91.259439,coordinates,https://www.openstreetmap.org/node/4609880293
+590,restaurant,Hotel Tazmahal,হোটেল টাজমহল,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.350029,91.259494,coordinates,https://www.openstreetmap.org/node/6618287682
+591,restaurant,Hotel Zamzam Restaurant and Sweetmeat হোটেল জমজমের রেঁস্তোরা এবং মিষ্টির,Hotel Zamzam Restaurant and Sweetmeat হোটেল জমজমের রেঁস্তোরা এবং মিষ্টির,,,,Chauddagram,Chauddagram,চৌদ্দগ্রাম,,,23.223782,91.313805,coordinates,https://www.openstreetmap.org/way/527230621
+592,restaurant,Iris Hill,,,,,"Batabaria, Road, Halimanagar, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.443342,91.150177,coordinates,https://www.openstreetmap.org/way/526992437
+593,restaurant,JAMJAM HOTEL,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.470044,91.139037,coordinates,https://www.openstreetmap.org/node/5123787721
+594,restaurant,Jamuna Hotel যমুনা হোটেল,Jamuna Hotel যমুনা হোটেল,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.380026,91.239039,coordinates,https://www.openstreetmap.org/way/527009145
+595,restaurant,Jol Torongo,জল তরঙ্গ,,,,,,,,,23.455662,91.180167,coordinates,https://www.openstreetmap.org/node/14280880170
+596,restaurant,Kabab Express,কাবাব এক্সপ্রেস,,,,"ঢাকা-চট্টগ্রাম মহাসড়ক, Comilla",Chauddagram,চৌদ্দগ্রাম,Cheora,চিওড়া,23.153246,91.324152,coordinates,https://www.openstreetmap.org/node/12864707688
+597,restaurant,Kakoli Restourent,,,,,"Dhaka–Chittagong Highway, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479275,91.118536,coordinates,https://www.openstreetmap.org/node/4869287660
+598,restaurant,Kashmiri Restora,,,,,,,,,,23.462076,91.178949,coordinates,https://www.openstreetmap.org/node/6120567276
+599,restaurant,Khandaker Food Gallery and Chinese Bengali Restaurants,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478232,91.100181,coordinates,https://www.openstreetmap.org/node/6180227497
+600,restaurant,Kingfisher bangla & chinese party centre,,,,,"Epz gate, Medical Road, Cumilla",,,,,23.449466,91.184085,coordinates,https://www.openstreetmap.org/way/1284419608
+601,restaurant,Madina Hotel & Restaurant,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.443661,91.175425,coordinates,https://www.openstreetmap.org/node/6092154723
+602,restaurant,Mainamati Highway Restaurant ময়নামতি হাইওয়ে রেঁস্তোরা,Mainamati Highway Restaurant ময়নামতি হাইওয়ে রেঁস্তোরা,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478367,91.122960,coordinates,https://www.openstreetmap.org/node/5123709130
+603,restaurant,Mainamati Highway Restuarent & Community Center,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478390,91.122966,coordinates,https://www.openstreetmap.org/way/526963117
+604,restaurant,Majid Hotel & Sweets মজিদ হোটেল এন্ড সুইটস,Majid Hotel & Sweets মজিদ হোটেল এন্ড সুইটস,,,,,,,,,23.411708,91.197346,coordinates,https://www.openstreetmap.org/way/527002837
+605,restaurant,Mamber Hotel & Restaurant,,,,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.534075,90.830720,coordinates,https://www.openstreetmap.org/node/5119272783
+606,restaurant,Matre Bhander Hotel and Sweet মাতৃ ভান্ডার হোটেল এন্ড সুইট,Matre Bhander Hotel and Sweet মাতৃ ভান্ডার হোটেল এন্ড সুইট,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.468755,91.139753,coordinates,https://www.openstreetmap.org/way/526975174
+607,restaurant,Mowchak,মৌচাক,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.418407,91.172309,coordinates,https://www.openstreetmap.org/node/4385299494
+608,restaurant,Nabab's Dine,,,,,"college road, Laksam-Monohorganj Road, cumilla",Laksam,লাকসাম,,,23.229832,91.116040,coordinates,https://www.openstreetmap.org/node/8399182639
+609,restaurant,Nandan Restaurant,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.447566,91.147984,coordinates,https://www.openstreetmap.org/node/2813725861
+610,restaurant,Neel Padma Restaura নীলপদ্ম রেস্তোরা,Neel Padma Restaura নীলপদ্ম রেস্তোরা,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.466175,91.139358,coordinates,https://www.openstreetmap.org/way/526976250
+611,restaurant,New Royal Host Restaurant নিউ রয়েল হোস্ট রেঁস্তোরা,New Royal Host Restaurant নিউ রয়েল হোস্ট রেঁস্তোরা,,,,Dhaka - Chittagong Hwy,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.198661,91.316730,coordinates,https://www.openstreetmap.org/way/527234977
+612,restaurant,New Star Hotel,,,,,,Barura,বরুড়া,,,23.376315,91.055364,coordinates,https://www.openstreetmap.org/node/3842754221
+613,restaurant,Nongor restaurant,,,,,,,,,,23.462957,91.177683,coordinates,https://www.openstreetmap.org/node/6120572355
+614,restaurant,Off Beat Resturent অফ বিট রেসটুরেন্ট,Off Beat Resturent অফ বিট রেসটুরেন্ট,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.246024,91.311187,coordinates,https://www.openstreetmap.org/relation/10119288
+615,restaurant,PC Restora,,,,,,,,,,23.467072,91.182504,coordinates,https://www.openstreetmap.org/way/548276424
+616,restaurant,Popular Food Palace Highway Restaurant পপুলার ফুড প্যালেস হাইওয়ে রেস্টুরেন্ট,Popular Food Palace Highway Restaurant পপুলার ফুড প্যালেস হাইওয়ে রেস্টুরেন্ট,,,,,,,,,23.411252,91.203247,coordinates,https://www.openstreetmap.org/way/527004017
+617,restaurant,Rajni Hotel and Restaurant,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.420701,91.169454,coordinates,https://www.openstreetmap.org/node/5123976171
+618,restaurant,Robi Hotel,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.438614,91.173068,coordinates,https://www.openstreetmap.org/node/6091665218
+619,restaurant,Rongdhanu Highway Restaurant,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.462438,91.141396,coordinates,https://www.openstreetmap.org/node/2813731270
+620,restaurant,Sadhin Bangla Restora Restaurant,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479119,91.119408,coordinates,https://www.openstreetmap.org/node/5123701990
+621,restaurant,Salam Mistanno Bhandar ছালাম মিষ্টান্ন ভাণ্ডার,Salam Mistanno Bhandar ছালাম মিষ্টান্ন ভাণ্ডার,,,,,Debidwar,দেবিদ্বার,Vani,ভানী,23.503556,90.937688,coordinates,https://www.openstreetmap.org/node/5119380015
+622,restaurant,Shawarma House,,,,,,,,,,23.468082,91.181155,coordinates,https://www.openstreetmap.org/node/5755197233
+623,restaurant,Silver Spoon Fast Food & Cake House,,,,,,,,,,23.461956,91.179134,coordinates,https://www.openstreetmap.org/node/6120567713
+624,restaurant,Sobuj Bangla,,,,,"Sabuj Bangla Restaurent, Gouripur - Homna Highway, Chittagong",Titas,তিতাস,Satani,সাতানী,23.626043,90.798729,coordinates,https://www.openstreetmap.org/way/666597094
+625,restaurant,Sondu Hotel & Restaurant ছন্দু হোটেল এন্ড রেস্টুরেন্ট,Sondu Hotel & Restaurant ছন্দু হোটেল এন্ড রেস্টুরেন্ট,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.420153,91.168491,coordinates,https://www.openstreetmap.org/node/5123975508
+626,restaurant,Soudia Hotel & Resturent,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.480028,91.124627,coordinates,https://www.openstreetmap.org/node/5123718562
+627,restaurant,Station Club,,,,,,,,,,23.467562,91.180760,coordinates,https://www.openstreetmap.org/node/2494780338
+628,restaurant,sujata food and cafe,,+88757832,,,"1, Daudkandi Bazar Road, Daudkandi",Daudkandi,দাউদকান্দি,,,23.531375,90.715673,coordinates,https://www.openstreetmap.org/node/6547251746
+629,restaurant,Sun Moon Hotel & Restaurant সানমুন হোটেল এন্ড রেস্টুরেন্ট,Sun Moon Hotel & Restaurant সানমুন হোটেল এন্ড রেস্টুরেন্ট,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.422823,91.165138,coordinates,https://www.openstreetmap.org/node/5123969902
+630,restaurant,Sundrbon Restaurant,,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.130377,91.328581,coordinates,https://www.openstreetmap.org/way/527247768
+631,restaurant,Tajmahal,,,,,ঢাকা-চট্টগ্রাম মহাসড়ক,Chauddagram,চৌদ্দগ্রাম,,,23.349937,91.259310,coordinates,https://www.openstreetmap.org/node/7047482185
+632,restaurant,Tajmahal Hotel তাজমহল হোটেল,Tajmahal Hotel তাজমহল হোটেল,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479640,91.117670,coordinates,https://www.openstreetmap.org/node/5123682484
+633,restaurant,Time Square,,,,,Dhaka–Chittagong Highway,Chauddagram,চৌদ্দগ্রাম,,,23.331275,91.274846,coordinates,https://www.openstreetmap.org/way/435909660
+634,restaurant,Tripti Hotel and Restaurent,,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.135042,91.327105,coordinates,https://www.openstreetmap.org/way/527247064
+635,restaurant,Ujala Highway Resort,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.454087,91.145164,coordinates,https://www.openstreetmap.org/node/5123858659
+636,restaurant,Vita orld,,,,,"Chiora, Chauddagram Upazila, Bangladesh",Chauddagram,চৌদ্দগ্রাম,Cheora,চিওড়া,23.146293,91.327476,coordinates,https://www.openstreetmap.org/node/6822387760
+637,restaurant,Vojon Restora,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.376421,91.239899,coordinates,https://www.openstreetmap.org/node/6149095800
+638,restaurant,Well Food,,,,,"Badurtola, Comilla",,,,,23.462416,91.178177,coordinates,https://www.openstreetmap.org/node/6120568818
+639,restaurant,আইডিয়েল ভাত ঘর,,,mostafizredoy786@gmail.com,http://www.google.com,comilla medical collage,,,,,23.415916,91.196050,coordinates,https://www.openstreetmap.org/node/4408687596
+640,restaurant,আইডিয়েল ভাত ঘর,আইডিয়েল ভাত ঘর,,comillacml@gmail.com,,comilla,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.450696,91.203200,coordinates,https://www.openstreetmap.org/node/4410661691
+641,restaurant,আল-মদিনা রেস্তোরাঁ,আল-মদিনা রেস্তোরাঁ,,,,"Muradnagar-Homna Road, Muradnagar",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.639431,90.930085,coordinates,https://www.openstreetmap.org/way/689584896
+642,restaurant,আসমা হোটেল এন্ড রেস্টুরেন্ট,আসমা হোটেল এন্ড রেস্টুরেন্ট,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.446899,91.148377,coordinates,https://www.openstreetmap.org/node/5123940126
+643,restaurant,গাউছিয়া হোটেল এন্ড রেস্টুরেন্ট,গাউছিয়া হোটেল এন্ড রেস্টুরেন্ট,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.419659,91.172123,coordinates,https://www.openstreetmap.org/node/4385329416
+644,restaurant,তৃপ্তি হোটেল এন্ড রেস্টুরেন্ট,তৃপ্তি হোটেল এন্ড রেস্টুরেন্ট,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.126364,91.330306,coordinates,https://www.openstreetmap.org/way/527248291
+645,restaurant,বাগদাদ ক্যাফে এন্ড রেস্তোরাঁ,বাগদাদ ক্যাফে এন্ড রেস্তোরাঁ,,,,"Muradnagar-Homna Road, Muradnagar",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.639336,90.930870,coordinates,https://www.openstreetmap.org/way/692521349
+646,restaurant,মাতৃ ভান্ডার হোটেল এন্ড সুইটস,মাতৃ ভান্ডার হোটেল এন্ড সুইটস,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.475350,91.136079,coordinates,https://www.openstreetmap.org/node/6630118960
+647,restaurant,রুচি বিলাস চাইনিজ এন্ড পার্টি সেন্টার,রুচি বিলাস চাইনিজ এন্ড পার্টি সেন্টার,,,,মহিতপুর রোড,Barura,বরুড়া,Jhalam,ঝলম,23.378451,90.989662,coordinates,https://www.openstreetmap.org/node/9691028786
+648,restaurant,সাদ্দাম টি স্টল,সাদ্দাম টি স্টল,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.113537,91.335803,coordinates,https://www.openstreetmap.org/way/527413249
+649,shelter,Shelter,আশ্রয় কেন্দ্র,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.160495,91.057708,coordinates,https://www.openstreetmap.org/node/10008130573
+650,shelter,কৃষ্ণপুর আশ্রয়ণ প্রকল্প,কৃষ্ণপুর আশ্রয়ণ প্রকল্প,,,,,Laksam,লাকসাম,Azgora,আজগরা,23.187594,91.133825,coordinates,https://www.openstreetmap.org/way/1217710228
+651,shop,Aber Talecom,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.334406,91.270663,coordinates,https://www.openstreetmap.org/node/5125770982
+652,shop,Abul Mudi Store আবুল মুদি স্টোর,Abul Mudi Store আবুল মুদি স্টোর,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.416759,91.177299,coordinates,https://www.openstreetmap.org/node/5124017969
+653,shop,ahangir Telecom (জাহাঙ্গীর টেলিকম),ahangir Telecom (জাহাঙ্গীর টেলিকম),,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478435,91.108720,coordinates,https://www.openstreetmap.org/node/6180480104
+654,shop,Akhi Tailor's,,,,,"Bara Keshtola - Bernaia Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195479,91.045615,coordinates,https://www.openstreetmap.org/node/10230898695
+655,shop,Al-Modina Autobike Center,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.433613,91.171728,coordinates,https://www.openstreetmap.org/node/6091626633
+656,shop,Amania Confectionary,,,,,,,,,,23.449659,91.178569,coordinates,https://www.openstreetmap.org/node/4364198455
+657,shop,Amin Traders আমিন ব্যবসায়ীরা,Amin Traders আমিন ব্যবসায়ীরা,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.233182,91.313370,coordinates,https://www.openstreetmap.org/way/527218518
+658,shop,Amjader Bazar,,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.167853,91.320716,coordinates,https://www.openstreetmap.org/way/527238201
+659,shop,Apex,,,,,"Bhuiyan Market (2nd floor), Chauddagran, Comilla",Chauddagram,চৌদ্দগ্রাম,,,23.224152,91.313443,coordinates,https://www.openstreetmap.org/way/527228679
+660,shop,Apu new hair style,,,,,,Barura,বরুড়া,Jhalam,ঝলম,23.380972,90.986592,coordinates,https://www.openstreetmap.org/node/8099247821
+661,shop,Arafat Noor Mazumdar Store আরাফাত নূর মজুমদার স্টোর,Arafat Noor Mazumdar Store আরাফাত নূর মজুমদার স্টোর,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.415896,91.175671,coordinates,https://www.openstreetmap.org/node/5124019722
+662,shop,ASIA SHOPPING CENTER,,,,,Comilla-Chittagong Bypass Road,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.473003,91.140023,coordinates,https://www.openstreetmap.org/node/5530286229
+663,shop,Atapur Bazar,আতাপুর বাজার,,,,,Debidwar,দেবিদ্বার,,,23.500570,90.963372,coordinates,https://www.openstreetmap.org/node/5119393686
+664,shop,Barura Puraton Madrasha Market,,,,,,Barura,বরুড়া,,,23.375950,91.056704,coordinates,https://www.openstreetmap.org/node/3894563748
+665,shop,"Bazar, মিরশান্নী বাজার","Bazar, মিরশান্নী বাজার",,,,,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.307885,91.286854,coordinates,https://www.openstreetmap.org/node/5125786244
+666,shop,Beli Gazi Market,,,,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.286036,91.295177,coordinates,https://www.openstreetmap.org/way/527194329
+667,shop,Best Electronics,,,,,,,,,,23.465086,91.174930,coordinates,https://www.openstreetmap.org/node/6180215412
+668,shop,Bhai Bhai Engineering Works,,,,,,Muradnagar,মুরাদনগর,Babutipara,বাবুটিপাড়া,23.511242,90.874422,coordinates,https://www.openstreetmap.org/node/5119322348
+669,shop,Bhuiyan Departmental Store Grocery Store,,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.113541,91.335634,coordinates,https://www.openstreetmap.org/way/527413362
+670,shop,Bhuiyan variety store ভূঁইয়া বিভিন্ন দোকান,Bhuiyan variety store ভূঁইয়া বিভিন্ন দোকান,,,,Dhaka - Chittagong Hwy,Burichang,বুড়িচং,Mokam,মোকাম,23.480419,91.037469,coordinates,https://www.openstreetmap.org/node/5123571546
+671,shop,Bisillah Hardware,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.336347,91.270066,coordinates,https://www.openstreetmap.org/way/527190083
+672,shop,BIZLI BATTERY CO.,,,momin0000024@gmail.com,,Dhaka–Chittagong Highway,Daudkandi,দাউদকান্দি,,,23.530939,90.714632,coordinates,https://www.openstreetmap.org/node/5304482459
+673,shop,Borpokor Par,,,,,"Comilla Durlovpur Road, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.440962,91.232540,coordinates,https://www.openstreetmap.org/node/4767273052
+674,shop,Bowara Bazar,,,,,Comilla,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.443402,91.249303,coordinates,https://www.openstreetmap.org/node/4767115090
+675,shop,Butcher Shop,,,,,,Barura,বরুড়া,,,23.376197,91.053350,coordinates,https://www.openstreetmap.org/node/3842754217
+676,shop,Car Hospital গাড়ি হাসপাতালের,Car Hospital গাড়ি হাসপাতালের,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.420281,91.168102,coordinates,https://www.openstreetmap.org/node/5123975189
+677,shop,City Motors Auto Repair Shop,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.233894,91.313438,coordinates,https://www.openstreetmap.org/way/527218421
+678,shop,Comilla Auto Mobiles & Engineering,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.416894,91.174811,coordinates,https://www.openstreetmap.org/node/3945956079
+679,shop,Comilla Mathrivandar(sweet shop),,,,,Comilla,,,,,23.461541,91.182217,coordinates,https://www.openstreetmap.org/node/3442603323
+680,shop,Ditpur Bazar দীতপুর বাজার,Ditpur Bazar দীতপুর বাজার,,,,,Daudkandi,দাউদকান্দি,Zinglatoli,জিংলাতলী,23.532405,90.816036,coordinates,https://www.openstreetmap.org/node/5119242285
+681,shop,Eammu Holidays - Travel Agency Bangladesh,,,info@eammu.com,https://eammu.com/,"A-14, কুমিল্লা-সিলেট মহাসড়ক, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479839,91.118542,coordinates,https://www.openstreetmap.org/node/13935617500
+682,shop,Eliotgonj Bazar ইলিয়টগঞ্জ বাজার,Eliotgonj Bazar ইলিয়টগঞ্জ বাজার,,,,,Daudkandi,দাউদকান্দি,South Eliotgonj,দক্ষিন ইলিয়টগঞ্জ,23.512738,90.869052,coordinates,https://www.openstreetmap.org/way/526438475
+683,shop,Ershad Telecom & Deparmental Store,,,,,"Bara Keshtala - Amtali Road, Monohorganj",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.194657,91.045651,coordinates,https://www.openstreetmap.org/way/1097768878
+684,shop,Farid Tea Store,,,,,"Bara Keshtola Bazar - Haria Hossainpur Road, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195026,91.045498,coordinates,https://www.openstreetmap.org/way/1118648224
+685,shop,Fish Market,,,,,,Barura,বরুড়া,,,23.376338,91.053480,coordinates,https://www.openstreetmap.org/node/3842754218
+686,shop,Five Star Varity Stor,,,,,"Uttor Laksam, Laksam",Laksam,লাকসাম,,,23.241340,91.119647,coordinates,https://www.openstreetmap.org/way/315702409
+687,shop,Foyez Store ফয়েজ স্টোর,Foyez Store ফয়েজ স্টোর,,,,"Dhaka - Chittagong Highway, Chauddagram, Chittagong Division",Chauddagram,চৌদ্দগ্রাম,,,23.239688,91.313330,coordinates,https://www.openstreetmap.org/way/527213737
+688,shop,Ginagazi Bazar,,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.087183,91.351311,coordinates,https://www.openstreetmap.org/way/527415250
+689,shop,Gp Service Center,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.477163,91.099549,coordinates,https://www.openstreetmap.org/node/5123639428
+690,shop,Habib Departmental Store,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.445315,91.176359,coordinates,https://www.openstreetmap.org/node/6092155244
+691,shop,Haji Md jaru Mia Market Grocery Store,,,,,,Chandina,চান্দিনা,Madhaiya,মাধাইয়া,23.503118,90.939229,coordinates,https://www.openstreetmap.org/node/5119386932
+692,shop,Harisarder Bazar,,,,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.258101,91.307270,coordinates,https://www.openstreetmap.org/node/10270519445
+693,shop,Hazi Electronics & Electric,,,,,,Barura,বরুড়া,Jhalam,ঝলম,23.381030,90.987028,coordinates,https://www.openstreetmap.org/node/8869110514
+694,shop,Helal Motors হেলাল মটরস,Helal Motors হেলাল মটরস,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.237520,91.313426,coordinates,https://www.openstreetmap.org/way/527214028
+695,shop,Homayon Store,,,,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.534805,90.826709,coordinates,https://www.openstreetmap.org/node/5119248277
+696,shop,Home Improvement Store.নাজমুল পর্দা গ্যালারী,Home Improvement Store.নাজমুল পর্দা গ্যালারী,,,,Chauddagram,Chauddagram,চৌদ্দগ্রাম,,,23.225812,91.313734,coordinates,https://www.openstreetmap.org/way/527224559
+697,shop,Housing Estate Gol Market,,,,,Comilla,,,,,23.453021,91.195486,coordinates,https://www.openstreetmap.org/node/5317566978
+698,shop,Housing Plaza,,,,,"Medical-Nurpur Road, Comilla",Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.455396,91.199678,coordinates,https://www.openstreetmap.org/way/546036836
+699,shop,Ismail Confectionery And Telecom,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.437093,91.172502,coordinates,https://www.openstreetmap.org/node/6091663488
+700,shop,IT Soldier BD আইটি সোলজার বিডি,IT Soldier BD আইটি সোলজার বিডি,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.479116,91.117444,coordinates,https://www.openstreetmap.org/node/5123682333
+701,shop,Janata Power Bike And Golden Auto,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.436049,91.172431,coordinates,https://www.openstreetmap.org/node/6082233783
+702,shop,Japan Shopping Complex,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.419979,91.171911,coordinates,https://www.openstreetmap.org/node/4385329418
+703,shop,Jisun Tea Stole,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.360112,91.249916,coordinates,https://www.openstreetmap.org/node/6149346174
+704,shop,Jolil Store জলিল স্টোর,Jolil Store জলিল স্টোর,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.089891,91.350235,coordinates,https://www.openstreetmap.org/way/527415114
+705,shop,Jute mill,,,,,,,,,,23.449410,91.183831,coordinates,https://www.openstreetmap.org/node/5216667524
+706,shop,Kasem tiles and sanitary House কাশেম টাইলস এন্ড সেনেটারি হাউজ,Kasem tiles and sanitary House কাশেম টাইলস এন্ড সেনেটারি হাউজ,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478340,91.107295,coordinates,https://www.openstreetmap.org/node/6180480126
+707,shop,Kazi Wahidur Rahman and Sons কাজী ওয়াহিদুর রহমান ও সন্স,Kazi Wahidur Rahman and Sons কাজী ওয়াহিদুর রহমান ও সন্স,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.232168,91.313375,coordinates,https://www.openstreetmap.org/way/527219379
+708,shop,Khidmah Verti Store,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.491680,91.109481,coordinates,https://www.openstreetmap.org/node/6177760649
+709,shop,Lampur Bazar,,,,,"Suagonj to Talpatri Road, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.374976,91.256748,coordinates,https://www.openstreetmap.org/node/2582094415
+710,shop,M/S ALAUDDIN ENTERPRISE,,,,,COMILLA,Daudkandi,দাউদকান্দি,Podua,পদুয়া,23.486694,90.695303,coordinates,https://www.openstreetmap.org/way/672620074
+711,shop,M/s Kader Traders Electronics Store,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.376358,91.241744,coordinates,https://www.openstreetmap.org/node/5124106427
+712,shop,M/S Khorshed Traders,,,misazib@gmail.com,,"4-5, Homna Bazar",Homna,হোমনা,,,23.683721,90.779503,coordinates,https://www.openstreetmap.org/node/4704652799
+713,shop,M/S Lamicha Motors মেসার্স লামিছা মটরস্,M/S Lamicha Motors মেসার্স লামিছা মটরস্,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.432817,91.171709,coordinates,https://www.openstreetmap.org/node/6091627929
+714,shop,M/s Moni Electric Store এম / সেকেন্ড মনি ইলেকট্রিক দোকান,M/s Moni Electric Store এম / সেকেন্ড মনি ইলেকট্রিক দোকান,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.226408,91.313716,coordinates,https://www.openstreetmap.org/way/527224079
+715,shop,M/s. Forman Shoe-Store,,,,,,,,,,23.450558,91.178560,coordinates,https://www.openstreetmap.org/node/6112197272
+716,shop,M/s. Monowara Traders,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.480274,91.127985,coordinates,https://www.openstreetmap.org/node/5123730214
+717,shop,Ma al-Tabuk Motor Parts মা আল-তাবুক মোটর পার্টস Auto Parts Store,Ma al-Tabuk Motor Parts মা আল-তাবুক মোটর পার্টস Auto Parts Store,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.232685,91.313356,coordinates,https://www.openstreetmap.org/way/527218901
+718,shop,Madhaiya Bazar Khan Telecom মাধাইয়া বাজার খান টেলিকম,Madhaiya Bazar Khan Telecom মাধাইয়া বাজার খান টেলিকম,,,,,Chandina,চান্দিনা,Madhaiya,মাধাইয়া,23.502656,90.938996,coordinates,https://www.openstreetmap.org/way/526449054
+719,shop,Madhaiya Bazar মাধাইয়া বাজার,Madhaiya Bazar মাধাইয়া বাজার,,,,,Debidwar,দেবিদ্বার,Vani,ভানী,23.503207,90.937143,coordinates,https://www.openstreetmap.org/way/526448127
+720,shop,Madhaiya Fazlul Haque Super Market মাধাইয়া ফজলুল হক সুপার মার্কেট,Madhaiya Fazlul Haque Super Market মাধাইয়া ফজলুল হক সুপার মার্কেট,,,,,Chandina,চান্দিনা,Madhaiya,মাধাইয়া,23.503532,90.938996,coordinates,https://www.openstreetmap.org/node/5119389371
+721,shop,Mahi Power Bike,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.439532,91.173508,coordinates,https://www.openstreetmap.org/node/6091676495
+722,shop,Maimuna Electrons,,,,,Adda-Jhalam,Barura,বরুড়া,Jhalam,ঝলম,23.380858,90.986506,coordinates,https://www.openstreetmap.org/node/8138103197
+723,shop,Mainamati Hardware & Electronic,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.490057,91.109928,coordinates,https://www.openstreetmap.org/node/6163004498
+724,shop,Majumdar Store মজুমদার দোকান,Majumdar Store মজুমদার দোকান,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.232519,91.313348,coordinates,https://www.openstreetmap.org/way/527219088
+725,shop,Majumder Square,মজুমদার স্কয়ার,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.180148,91.022967,coordinates,https://www.openstreetmap.org/way/1221275574
+726,shop,MALAI Sweets Bakery,,,,,,,,,,23.458152,91.180247,coordinates,https://www.openstreetmap.org/node/6120552539
+727,shop,Mamun Store,,,,,"Birahimpur Kamolpur Road, Comilla",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.381520,91.273520,coordinates,https://www.openstreetmap.org/node/2585462351
+728,shop,Marhaba Air International Travel Agency,,,,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.530904,90.784593,coordinates,https://www.openstreetmap.org/node/5119209779
+729,shop,Mayer Dowa Auto Bike মায়ের দোয়া অটো বাইক,Mayer Dowa Auto Bike মায়ের দোয়া অটো বাইক,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.430925,91.171569,coordinates,https://www.openstreetmap.org/node/6070216188
+730,shop,Mayer Dua CNG Workshop,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.436882,91.172609,coordinates,https://www.openstreetmap.org/node/6091662581
+731,shop,Meer Hossain Tea Stall,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.357741,91.253955,coordinates,https://www.openstreetmap.org/node/6149384519
+732,shop,Mega mall,,,,,,,,,,23.450027,91.183838,coordinates,https://www.openstreetmap.org/node/5216660855
+733,shop,Messrs al-Madina Sanatori,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.489721,91.110644,coordinates,https://www.openstreetmap.org/node/6163004508
+734,shop,Messrs Alauddin and Salahuddin Enter Prize,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.490251,91.109732,coordinates,https://www.openstreetmap.org/node/6163004493
+735,shop,Messrs Masum Verti Store,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.489913,91.110835,coordinates,https://www.openstreetmap.org/node/6163004503
+736,shop,Messrs Satata Telecom Center and Satyarthi Enterprises,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.493851,91.189650,coordinates,https://www.openstreetmap.org/node/6154816811
+737,shop,Miah Bazar মিয়া বাজার,Miah Bazar মিয়া বাজার,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.334711,91.271655,coordinates,https://www.openstreetmap.org/way/527190525
+738,shop,Mintu Departmental Store,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.489844,91.109819,coordinates,https://www.openstreetmap.org/node/6163004499
+739,shop,Mizan Store,,,,,,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.079275,91.232061,coordinates,https://www.openstreetmap.org/way/829196977
+740,shop,MK,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.477654,91.104954,coordinates,https://www.openstreetmap.org/node/5123643723
+741,shop,Mofiz Hardware,,,,,,Barura,বরুড়া,Bhabanipur,ভবানীপুর,23.400289,91.100095,coordinates,https://www.openstreetmap.org/node/8465178917
+742,shop,Mokrom Ali Market Shopping Mall,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.226691,91.313272,coordinates,https://www.openstreetmap.org/way/527223359
+743,shop,Monir Store,মনির স্টোর,,,,"Narayanpur, Uttar Narayanpur",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.648659,91.159730,coordinates,https://www.openstreetmap.org/node/13440320700
+744,shop,Motaher Electric & Sanitary,,,,,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,23.420593,91.032425,coordinates,https://www.openstreetmap.org/node/8559008461
+745,shop,"Motortol Bazar, Bordain, Chauddagram, Comilla Shopping Mall",,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.122504,91.324217,coordinates,https://www.openstreetmap.org/way/527411787
+746,shop,Moynamoti Tea Vandar,,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.491772,91.109385,coordinates,https://www.openstreetmap.org/node/6177760648
+747,shop,Mozammal Hoque Market,,+8809638-325600,market@mozammalhoque-group.com.bd,https://market.mozammalhoque-group.com.bd/,"Bhaukshar Bazar, Mozammal Hoque Market, Vaukshar Road; Vauksar Road, Cumilla",Barura,বরুড়া,Galimpur,গালিমপুর,23.305495,91.042917,coordinates,https://www.openstreetmap.org/node/11938102985
+748,shop,Mr. Bull Agro,,,,https://mr-bull-agro.business.site/,"Munshi Bari, Central Road. Gungra, Cumilla",Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.111798,91.334936,coordinates,https://www.openstreetmap.org/node/9292053214
+749,shop,Muslim sweet,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.376304,91.240262,coordinates,https://www.openstreetmap.org/node/6149095801
+750,shop,Nabila Porda Bitan,,,,,,,,,,23.448106,91.177652,coordinates,https://www.openstreetmap.org/node/6092346383
+751,shop,Nafiza Enterprize,,,,,,Chauddagram,চৌদ্দগ্রাম,Cheora,চিওড়া,23.149720,91.324812,coordinates,https://www.openstreetmap.org/way/527244029
+752,shop,Nahar Electronics & Watch House,,,,,,Chandina,চান্দিনা,,,23.487564,91.003856,coordinates,https://www.openstreetmap.org/node/8425711690
+753,shop,New Supermarket,,,,,,,,,,23.450245,91.186732,coordinates,https://www.openstreetmap.org/node/5216275246
+754,shop,Niloy Hero Showroom নিলয় হিরো শোরুম,Niloy Hero Showroom নিলয় হিরো শোরুম,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479702,91.128530,coordinates,https://www.openstreetmap.org/way/526966694
+755,shop,Nitol TATA-Depot,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.473478,91.139898,coordinates,https://www.openstreetmap.org/node/6180295920
+756,shop,Noksha,,,,,,,,,,23.463213,91.177509,coordinates,https://www.openstreetmap.org/node/2500293400
+757,shop,Patwary Shopping Complex,,,,,,Barura,বরুড়া,,,23.375724,91.054030,coordinates,https://www.openstreetmap.org/way/380989920
+758,shop,Peu Persona,,,,,,,,,,23.464520,91.172741,coordinates,https://www.openstreetmap.org/node/6214248529
+759,shop,Podua Bazar,,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.092238,91.347843,coordinates,https://www.openstreetmap.org/way/527415053
+760,shop,Prince Hair Cutting Salon,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.443539,91.175296,coordinates,https://www.openstreetmap.org/node/6092153806
+761,shop,PROMI BEAUTY PARLAR,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.229958,91.313577,coordinates,https://www.openstreetmap.org/way/527221833
+762,shop,PROMI FOREIGN FURNITURE,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.230062,91.313575,coordinates,https://www.openstreetmap.org/way/527221737
+763,shop,R & H Banglow,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.362038,91.249069,coordinates,https://www.openstreetmap.org/node/5124124867
+764,shop,Raipur Bazar রায়পুর বাজার,Raipur Bazar রায়পুর বাজার,,,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.534225,90.830921,coordinates,https://www.openstreetmap.org/node/5119262803
+765,shop,Raypura Bazar রায়পুরা বাজার,Raypura Bazar রায়পুরা বাজার,,,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.534824,90.827024,coordinates,https://www.openstreetmap.org/node/5119249854
+766,shop,Razzak Telecom,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.380588,91.237737,coordinates,https://www.openstreetmap.org/node/6149048406
+767,shop,Rehan Tea Break রেহান চা বিরতি,Rehan Tea Break রেহান চা বিরতি,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.446929,91.147746,coordinates,https://www.openstreetmap.org/node/5123872414
+768,shop,RFL Best Buy,,,,,,,,,,23.451957,91.178966,coordinates,https://www.openstreetmap.org/node/6112520995
+769,shop,Ridoy confectionary,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.493888,91.189550,coordinates,https://www.openstreetmap.org/node/6154816813
+770,shop,Rj Tvs,,,,https://www.fb.com/rjtvs,"A.M Haji Market, ক্যান্টনমেন্ট",Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479194,91.120617,coordinates,https://www.openstreetmap.org/node/6813093491
+771,shop,Rob Store রব স্টোর,Rob Store রব স্টোর,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.232310,91.313346,coordinates,https://www.openstreetmap.org/way/527219096
+772,shop,Robi Customer Care রবি সেবা সেন্টার,Robi Customer Care রবি সেবা সেন্টার,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.479139,91.117461,coordinates,https://www.openstreetmap.org/node/5123679295
+773,shop,Robi Sheba Comilla,,,,,,,,,,23.464837,91.175383,coordinates,https://www.openstreetmap.org/node/6180199810
+774,shop,Rohmania Defartmantal Store,,,,,Chauddagram,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.213845,91.314656,coordinates,https://www.openstreetmap.org/way/527234082
+775,shop,SA bari market,,,,,"Comilla-Chittagong Bypass Road, Comilla",,,,,23.465954,91.171437,coordinates,https://www.openstreetmap.org/node/2571782775
+776,shop,Sadai Store,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.357753,91.254350,coordinates,https://www.openstreetmap.org/node/6149384520
+777,shop,Salma Madical Hall,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479761,91.117620,coordinates,https://www.openstreetmap.org/node/5123682604
+778,shop,Samsung smart phone cafe(Ane telecom),,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.478739,91.117411,coordinates,https://www.openstreetmap.org/node/5123680348
+779,shop,Secure Computers সিকিউর কম্পিউটার,Secure Computers সিকিউর কম্পিউটার,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478488,91.118439,coordinates,https://www.openstreetmap.org/node/5123686873
+780,shop,Secure Cyber Cafe,,,securecybercafe@gmail.com,,"A-14, Comilla-Sylhet Highway",Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.480318,91.118235,coordinates,https://www.openstreetmap.org/node/4946394521
+781,shop,SEL Fatema Jahanara Tower,,,,,,,,,,23.463905,91.176215,coordinates,https://www.openstreetmap.org/node/6127741106
+782,shop,Seven Star Departmental Store,,,,,,,,,,23.469090,91.180666,coordinates,https://www.openstreetmap.org/node/5755197242
+783,shop,Shadin telecom & computer,,,mdbashir500@yahoo.com,,Comilla,Nangalkot,নাঙ্গলকোট,Satbaria,সাতবাড়ীয়া,23.076849,91.267673,coordinates,https://www.openstreetmap.org/node/4347568197
+784,shop,Shafayet Variety Store,শাফায়েত ভ্যারাইটিজ ষ্টোর,,,,"Narayanpur, Uttar Narayanpur",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.649200,91.159747,coordinates,https://www.openstreetmap.org/node/13440332901
+785,shop,Shahjahan Store শাহজাহান ষ্টোর,Shahjahan Store শাহজাহান ষ্টোর,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.431140,91.171678,coordinates,https://www.openstreetmap.org/node/6070217592
+786,shop,Shamim Enterprise,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Goliara,গলিয়ারা,23.401125,91.229031,coordinates,https://www.openstreetmap.org/way/1078804849
+787,shop,Shodai Mega Shop,,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.223258,91.313337,coordinates,https://www.openstreetmap.org/way/527230920
+788,shop,SHOPEYBD,,+8809696434322,contact@shopeybd.com,https://shopeybd.com,"Choto Bari, Abeda Noor Foundation, Gollai, Chandina, Cumilla",Chandina,চান্দিনা,Gollai,গল্লাই,23.417862,90.901261,coordinates,https://www.openstreetmap.org/node/10660694950
+789,shop,Shuagazi Bazar সুয়াগাজী বাজার,Shuagazi Bazar সুয়াগাজী বাজার,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.375828,91.240950,coordinates,https://www.openstreetmap.org/node/5124106823
+790,shop,Shwapno Cumilla EPZ,,,,,"EPZ, 1st Gate Road, Medical Road, Cumilla",,,,,23.449674,91.183968,coordinates,https://www.openstreetmap.org/node/11916074754
+791,shop,SINGER PLUS সিঙ্গার প্লাস,SINGER PLUS সিঙ্গার প্লাস,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479178,91.122495,coordinates,https://www.openstreetmap.org/node/5123712442
+792,shop,SINGER Plus সিঙ্গার প্লাস,SINGER Plus সিঙ্গার প্লাস,,,,Chauddagram,Chauddagram,চৌদ্দগ্রাম,,,23.228023,91.314120,coordinates,https://www.openstreetmap.org/way/527222180
+793,shop,SKYTONE....electronics,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.459000,91.141763,coordinates,https://www.openstreetmap.org/node/5123847674
+794,shop,Soner Bangla thai aluminium,,,,,"Uttor Laksam, Laksam",Laksam,লাকসাম,,,23.244334,91.121259,coordinates,https://www.openstreetmap.org/way/315703739
+795,shop,Sree Joy Hair Cutting Salon,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.493852,91.189721,coordinates,https://www.openstreetmap.org/node/6154816812
+796,shop,Sun Medical Services,,,,,,,,,,23.466752,91.170417,coordinates,https://www.openstreetmap.org/node/6180238497
+797,shop,syed mazharul hoq,,,valobashitmak69@gmail.com,,chandla bazar,Brahmanpara,ব্রাহ্মণপাড়া,Chandla,চান্দলা,23.673702,91.084274,coordinates,https://www.openstreetmap.org/node/4576671292
+798,shop,Talpatri Bazar,,,,,"Birahimpur Road, Comilla Sadar South",Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.375987,91.272384,coordinates,https://www.openstreetmap.org/node/2582079155
+799,shop,Tanvir Electronics,,,,,,Barura,বরুড়া,Jhalam,ঝলম,23.381011,90.986385,coordinates,https://www.openstreetmap.org/node/8869138708
+800,shop,"Tea Store, ভাই ভাই টি স্টোর","Tea Store, ভাই ভাই টি স্টোর",,,,,Chauddagram,চৌদ্দগ্রাম,,,23.225600,91.313692,coordinates,https://www.openstreetmap.org/way/527225671
+801,shop,Tipra Bazar Bus Stop টিপড়া বাজার বাস স্টপ,Tipra Bazar Bus Stop টিপড়া বাজার বাস স্টপ,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479706,91.117645,coordinates,https://www.openstreetmap.org/node/5123683550
+802,shop,Tomson Bridge Fruits Shop,,,,,,,,,,23.449638,91.178869,coordinates,https://www.openstreetmap.org/node/6092393728
+803,shop,Transcom/ All Electro International,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.479643,91.124499,coordinates,https://www.openstreetmap.org/node/5123717518
+804,shop,Tvs Auto Bangladesh Ltd.,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.478337,91.123164,coordinates,https://www.openstreetmap.org/node/6813079936
+805,shop,Vill:Shawratoli.Beltoli bazar,,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.425734,91.159350,coordinates,https://www.openstreetmap.org/node/5123963617
+806,shop,Walton Mobile ওয়ালটন মোবাইল,Walton Mobile ওয়ালটন মোবাইল,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.478794,91.117557,coordinates,https://www.openstreetmap.org/node/5123679379
+807,shop,Walton Plaza ওয়ালটন প্লাজা,Walton Plaza ওয়ালটন প্লাজা,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.446729,91.147682,coordinates,https://www.openstreetmap.org/node/5123873583
+808,shop,Yousup Store,,,,,,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.078645,91.230874,coordinates,https://www.openstreetmap.org/way/1387733962
+809,shop,Yusof Tea Stall,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.518591,91.167716,coordinates,https://www.openstreetmap.org/node/6152934283
+810,shop,আশা সুপার মার্কেট,আশা সুপার মার্কেট,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.419263,91.172609,coordinates,https://www.openstreetmap.org/node/4385329413
+811,shop,এ্যাবাকাস কম্পিউটার এন্ড ভিডিও এডিটিং সেন্টার,এ্যাবাকাস কম্পিউটার এন্ড ভিডিও এডিটিং সেন্টার,,,,,Burichang,বুড়িচং,Moynamoti,ময়নামতি,23.478349,91.108169,coordinates,https://www.openstreetmap.org/node/5123644421
+812,shop,কাঁচা বাজার,কাঁচা বাজার,,,,,Barura,বরুড়া,,,23.376200,91.053480,coordinates,https://www.openstreetmap.org/node/3842755934
+813,shop,কাশেম টি ষ্টল,কাশেম টি ষ্টল,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.458944,91.142085,coordinates,https://www.openstreetmap.org/node/5123853121
+814,shop,কুমিল্লা মেডিসিন কমপ্লেক্স,কুমিল্লা মেডিসিন কমপ্লেক্স,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.474799,91.138795,coordinates,https://www.openstreetmap.org/node/5292956605
+815,shop,খন্দকার মারকেট,খন্দকার মারকেট,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.417139,91.176352,coordinates,https://www.openstreetmap.org/node/5124017968
+816,shop,গোমতী কমিউনিটি মার্কেট,গোমতী কমিউনিটি মার্কেট,,,,"Muradnagar - Companiganj Road, Muradnagar",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.638634,90.931121,coordinates,https://www.openstreetmap.org/way/792631353
+817,shop,ধনুসাড়া দৈনিক বাজার,ধনুসাড়া দৈনিক বাজার,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.222316,91.314586,coordinates,https://www.openstreetmap.org/way/527232221
+818,shop,পাঁচতারা সুপার মার্কেট,পাঁচতারা সুপার মার্কেট,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.419711,91.171715,coordinates,https://www.openstreetmap.org/node/4385329417
+819,shop,পায়েল স্টোর,পায়েল স্টোর,,,,"Dhaka - Chittagong Highway, Chauddagram, Chittagong Division",Chauddagram,চৌদ্দগ্রাম,,,23.239444,91.313276,coordinates,https://www.openstreetmap.org/way/527213887
+820,shop,মুন্সীবাড়ী টি স্টল,মুন্সীবাড়ী টি স্টল,,,,,Muradnagar,মুরাদনগর,Babutipara,বাবুটিপাড়া,23.512986,90.879861,coordinates,https://www.openstreetmap.org/node/5119328128
+821,shop,রহমানিয়া স্টোর,রহমানিয়া স্টোর,,,,,,,,,23.468383,91.180969,coordinates,https://www.openstreetmap.org/node/5755197234
+822,shop,লোকনাথ মিষ্টি বিতান,লোকনাথ মিষ্টি বিতান,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.224092,91.313783,coordinates,https://www.openstreetmap.org/way/527229534
+823,shop,সদাই মেগা শপ্,সদাই মেগা শপ্,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.223034,91.313443,coordinates,https://www.openstreetmap.org/way/527231167
+824,shop,সুমন ভ্যারাইটিজ ষ্টোর,সুমন ভ্যারাইটিজ ষ্টোর,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.416664,91.171631,coordinates,https://www.openstreetmap.org/node/7335114811
+825,shop,সেলিম মিয়ার দোকান,সেলিম মিয়ার দোকান,,,,,Chauddagram,চৌদ্দগ্রাম,,,23.330496,91.280257,coordinates,https://www.openstreetmap.org/node/5125776918
+826,sports_centre,Warda Complex ওয়ারদা কমপ্লেক্স,Warda Complex ওয়ারদা কমপ্লেক্স,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.446927,91.147668,coordinates,https://www.openstreetmap.org/node/5123872977
+827,swimming_pool,বীর মুক্তিযোদ্ধা রফিকুল ইসলাম সুইমিংপুল,বীর মুক্তিযোদ্ধা রফিকুল ইসলাম সুইমিংপুল,,,,,,,,,23.465460,91.181749,coordinates,https://www.openstreetmap.org/way/1317130031
+828,theatre,Victoria College theatre,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,23.457691,91.166638,coordinates,https://www.openstreetmap.org/node/4363415792
+829,toilets,Public Toilet,পাবলিক টয়লেট,,,,,,,,,23.467224,91.178855,coordinates,https://www.openstreetmap.org/node/12189998186
+830,townhall,Comilla Town Hall,,,,,,,,,,23.461510,91.181014,coordinates,https://www.openstreetmap.org/node/1620951483
+831,workshop,Al-Madina Automobiles Motor Workshop আল-মদিনা অটোমোবাইলস্ মটর ওয়ার্কসপ,Al-Madina Automobiles Motor Workshop আল-মদিনা অটোমোবাইলস্ মটর ওয়ার্কসপ,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.429326,91.155439,coordinates,https://www.openstreetmap.org/way/526993562
+832,workshop,Juel Electric,,,,,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,23.365778,91.110311,coordinates,https://www.openstreetmap.org/node/8465157954

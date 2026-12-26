@@ -1,0 +1,133 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1,bridge,Y Bridge (শেখ হাসিনা Y সেতু),Y Bridge (শেখ হাসিনা Y সেতু),,Homna,হোমনা,Chanderchor,চান্দেরচর,23.726094,90.848332,coordinates,https://www.openstreetmap.org/way/1291253662
+2,canal,Argonga,আরগোঙ্গা,,Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.653659,91.155570,coordinates,https://www.openstreetmap.org/way/1461481328
+3,canal,Ghagoriya KHAL,খাল,,Nangalkot,নাঙ্গলকোট,Heshakhal,হেসাখাল,23.174373,91.156299,coordinates,https://www.openstreetmap.org/way/1043802293
+4,canal,IRRI Scim Canel,,,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,23.652275,90.919766,coordinates,https://www.openstreetmap.org/way/804450365
+5,canal,KHAL,খাল,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.137687,91.102076,coordinates,https://www.openstreetmap.org/way/956331996
+6,canal,KHAL,গাগুরিয়া খাল,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.163016,91.062836,coordinates,https://www.openstreetmap.org/way/1043808899
+7,canal,Singho Nali River,Singho Nali River,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.372685,91.269535,coordinates,https://www.openstreetmap.org/way/252094680
+8,canal,Sutanali Khal,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.189952,91.046081,coordinates,https://www.openstreetmap.org/way/1044439653
+9,canal,Sutanoli Khal,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.187114,91.025518,coordinates,https://www.openstreetmap.org/way/1101866883
+10,canal,হুজুরকান্দি বিল,হুজুরকান্দি বিল,,Homna,হোমনা,Dulalpur,দুলালপুর,23.680767,90.812813,coordinates,https://www.openstreetmap.org/way/1589030227
+11,forest,Akashia,,,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.323829,91.288151,coordinates,https://www.openstreetmap.org/way/584115157
+12,forest,Shuagaji Forest Check Station,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.380396,91.237963,coordinates,https://www.openstreetmap.org/node/10288677467
+13,protected_area,Rajeshpur Eco-Park,রাজেশপুর ইকোপার্ক,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.356351,91.281781,coordinates,https://www.openstreetmap.org/way/1012210592
+14,river,Curzon,কার্জন,,Laksam,লাকসাম,Mudafargonj,মুদাফফর গঞ্জ,23.218561,91.050925,coordinates,https://www.openstreetmap.org/way/1101868396
+15,river,Dakatia River,,,Chauddagram,চৌদ্দগ্রাম,Moonshirhat,মুন্সীরহাট,23.212713,91.259611,coordinates,https://www.openstreetmap.org/way/174640970
+16,river,Dakatia River,ডাকাতিয়া নদী,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.163975,91.057492,coordinates,https://www.openstreetmap.org/way/660865900
+17,river,Gomati River,গোমতি নদী,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,23.479282,91.188128,coordinates,https://www.openstreetmap.org/way/657221638
+18,river,Gomati River,,,Burichang,বুড়িচং,Sholonal,ষোলনল,23.482851,91.133138,coordinates,https://www.openstreetmap.org/way/658054205
+19,river,Gomati Riverc,গোমতী নদী,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,23.483636,91.160093,coordinates,https://www.openstreetmap.org/way/657547208
+20,river,Gomti River,গোমতি নদী,,Debidwar,দেবিদ্বার,South Gunaighor,দক্ষিণ গুনাইঘর,23.563828,90.995065,coordinates,https://www.openstreetmap.org/way/661947700
+21,river,Meghna River,মেঘনা নদী,,Meghna,মেঘনা,Chandanpur,চন্দনপুর,23.648712,90.654837,coordinates,https://www.openstreetmap.org/way/288284422
+22,water_body,Aam Dighi,আম দীঘি,"section-1, housing estate, Comilla",,,,,23.451314,91.194198,coordinates,https://www.openstreetmap.org/way/359608853
+23,water_body,Alauddin Member Bari,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.166394,91.066309,coordinates,https://www.openstreetmap.org/way/961932712
+24,water_body,Alinokipur Dighi,আলিনকিপুর দীঘি,,Manoharganj,মনোহরগঞ্জ,Hasnabad,হাসনাবাদ,23.123763,91.003899,coordinates,https://www.openstreetmap.org/way/1359524298
+25,water_body,Amir Dighi,,,,,,,23.463493,91.195874,coordinates,https://www.openstreetmap.org/way/238066701
+26,water_body,Ananda Rajar Dighi,আনন্দ রাজার দীঘি,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.449837,91.133389,coordinates,https://www.openstreetmap.org/way/1316849711
+27,water_body,Angaria Choto Digi,আঙ্গারিয়া ছোট দিঘী,,Laksam,লাকসাম,Gobindapur,গোবিন্দপুর,23.177529,91.101453,coordinates,https://www.openstreetmap.org/way/1044416870
+28,water_body,Bashpur Dighi,,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,23.335161,91.113189,coordinates,https://www.openstreetmap.org/way/384679433
+29,water_body,Bizra School Pond,,,Laksam,লাকসাম,Bakoi,বাকই,23.311466,91.084618,coordinates,https://www.openstreetmap.org/way/336058091
+30,water_body,Boro Dighi,বড় দিঘি,Comilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.167264,91.066999,coordinates,https://www.openstreetmap.org/way/945719738
+31,water_body,Boro Pukur,,,,,,,23.478736,91.173406,coordinates,https://www.openstreetmap.org/way/511321221
+32,water_body,Borpukor Par,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.440169,91.231851,coordinates,https://www.openstreetmap.org/way/657257903
+33,water_body,Boxer Pukur,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.378536,91.276960,coordinates,https://www.openstreetmap.org/way/252093405
+34,water_body,caswell pond,,,Meghna,মেঘনা,Chalibanga,চালিভাঙ্গা,23.669863,90.679581,coordinates,https://www.openstreetmap.org/way/950084312
+35,water_body,Choto Dighi,ছোট দিঘি,Cumilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.167106,91.066014,coordinates,https://www.openstreetmap.org/way/957495601
+36,water_body,Choto pukur,,,,,,,23.478455,91.172967,coordinates,https://www.openstreetmap.org/way/511321222
+37,water_body,Chowdhury Pukur,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.381311,91.271650,coordinates,https://www.openstreetmap.org/way/252495400
+38,water_body,College Pond,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740322,91.000355,coordinates,https://www.openstreetmap.org/way/439342870
+39,water_body,College Pukur,,"Upazilla Road, barura",Barura,বরুড়া,,,23.374800,91.049056,coordinates,https://www.openstreetmap.org/way/656295694
+40,water_body,Comilla DC Office Pond,,,,,,,23.468203,91.179584,coordinates,https://www.openstreetmap.org/way/242559002
+41,water_body,Comilla Zila School Pond,,,,,,,23.462111,91.180435,coordinates,https://www.openstreetmap.org/way/241669581
+42,water_body,Daroga Bari Pond,,,,,,,23.460571,91.187274,coordinates,https://www.openstreetmap.org/way/441259475
+43,water_body,Dejar Khad,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.195738,91.040124,coordinates,https://www.openstreetmap.org/way/1545380311
+44,water_body,Dhormo Sagor,ধর্ম সাগর,,,,,,23.464721,91.179428,coordinates,https://www.openstreetmap.org/way/149069041
+45,water_body,Dottashar Dighi,দত্তসার দিঘী,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.071450,91.360766,coordinates,https://www.openstreetmap.org/relation/9321985
+46,water_body,Durlovpur Old Pond,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.441768,91.244206,coordinates,https://www.openstreetmap.org/way/484017765
+47,water_body,Eidgah Pond,,,Brahmanpara,ব্রাহ্মণপাড়া,Shahebabad,সাহেবাবাদ,23.588106,91.115914,coordinates,https://www.openstreetmap.org/way/238064900
+48,water_body,Fire Brigade Pond,,,,,,,23.465321,91.171463,coordinates,https://www.openstreetmap.org/way/250812921
+49,water_body,Fresh water pond,,,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.323963,91.287083,coordinates,https://www.openstreetmap.org/way/583108487
+50,water_body,Gang Pukur,,,,,,,23.463991,91.189052,coordinates,https://www.openstreetmap.org/way/441257650
+51,water_body,govindhapur Mosque Pond,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.380001,91.268352,coordinates,https://www.openstreetmap.org/way/252506538
+52,water_body,Himmoth Pur Pukur,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.375141,91.264003,coordinates,https://www.openstreetmap.org/way/252093668
+53,water_body,Hossainpur Dighi,,,Chauddagram,চৌদ্দগ্রাম,Sreepur,শ্রীপুর,23.297792,91.207949,coordinates,https://www.openstreetmap.org/way/549535162
+54,water_body,Hossainpur Dighir paser Fisheries,,,Chauddagram,চৌদ্দগ্রাম,Sreepur,শ্রীপুর,23.298226,91.209570,coordinates,https://www.openstreetmap.org/way/1539417433
+55,water_body,Ilias Fish Firm,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.110648,91.093196,coordinates,https://www.openstreetmap.org/way/1545617088
+56,water_body,Jaam Dighi,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.454559,91.201001,coordinates,https://www.openstreetmap.org/way/250931900
+57,water_body,Jagannath Dighi,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.134999,91.328806,coordinates,https://www.openstreetmap.org/way/527247289
+58,water_body,"Jagannath Dighi, Laksam","জগন্নাথ দীঘি, লাকসাম",Laksam,Laksam,লাকসাম,,,23.237570,91.121092,coordinates,https://www.openstreetmap.org/way/361659749
+59,water_body,Jamaddar Bari Pukur,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.379594,91.274985,coordinates,https://www.openstreetmap.org/way/252494354
+60,water_body,Kabila Eidgah Pond,,,Burichang,বুড়িচং,Mokam,মোকাম,23.477877,91.078320,coordinates,https://www.openstreetmap.org/way/546000674
+61,water_body,kailash sarker bari pond,,,Burichang,বুড়িচং,Mokam,মোকাম,23.491469,91.043108,coordinates,https://www.openstreetmap.org/way/436826626
+62,water_body,Kalikapur Mosjid pond,কালিকাপুর মসজিদ পুকুর,,Lalmai,লালমাই,Bhuloin (South),ভূলইন (দক্ষিন),23.312024,91.193661,coordinates,https://www.openstreetmap.org/way/550026955
+63,water_body,Kamolpur mazumdar bari pond,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.378717,91.262883,coordinates,https://www.openstreetmap.org/way/252503751
+64,water_body,Kamolpur mosque pond 1,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.379465,91.261861,coordinates,https://www.openstreetmap.org/way/252503576
+65,water_body,Kamolpur mosque pond 2,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.379072,91.261694,coordinates,https://www.openstreetmap.org/way/252503565
+66,water_body,Kanon South Dighee Pond Fish Supplier,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.361009,91.249104,coordinates,https://www.openstreetmap.org/way/527012858
+67,water_body,Kuddus Fish Firm,,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,23.111796,91.090938,coordinates,https://www.openstreetmap.org/way/1545617086
+68,water_body,Lampur Pukur,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.376719,91.260781,coordinates,https://www.openstreetmap.org/way/252503274
+69,water_body,Lau Dighi,,,,,,,23.451692,91.196708,coordinates,https://www.openstreetmap.org/way/250920544
+70,water_body,Madrash pond,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.740255,91.000854,coordinates,https://www.openstreetmap.org/way/439351789
+71,water_body,Mahdi Family Pond,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.110405,91.092235,coordinates,https://www.openstreetmap.org/way/1545617079
+72,water_body,MAJUMDER AGRO AND FISHERIES,,,Chauddagram,চৌদ্দগ্রাম,Ghulpasha,ঘোলপাশা,23.291219,91.281481,coordinates,https://www.openstreetmap.org/way/730964330
+73,water_body,Mia Bari Boro pukur,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.149024,91.058617,coordinates,https://www.openstreetmap.org/way/1193932347
+74,water_body,Mitha Pukhur,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.080115,91.355889,coordinates,https://www.openstreetmap.org/way/1531467485
+75,water_body,MKH,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.197407,91.054399,coordinates,https://www.openstreetmap.org/way/1120240204
+76,water_body,Moggha Dhigi,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.380634,91.273269,coordinates,https://www.openstreetmap.org/way/252094228
+77,water_body,Mollikar Dighi,মল্লিকার দীঘি,,Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.648004,91.144499,coordinates,https://www.openstreetmap.org/way/1216254852
+78,water_body,Monohorganj College Pond,,Cumilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.160287,91.058188,coordinates,https://www.openstreetmap.org/way/957453957
+79,water_body,Mori pukur,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.381877,91.274526,coordinates,https://www.openstreetmap.org/way/252092219
+80,water_body,Moulovipara Pukur,,,,,,,23.477640,91.174811,coordinates,https://www.openstreetmap.org/way/439342082
+81,water_body,Mowlobi Bari Pond,,,Laksam,লাকসাম,Bakoi,বাকই,23.315637,91.083178,coordinates,https://www.openstreetmap.org/way/337159769
+82,water_body,Munshi Pukur,মুন্সী পুকুর,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.112205,91.335325,coordinates,https://www.openstreetmap.org/way/730138003
+83,water_body,Nagarpar Deeghi,,,Muradnagar,মুরাদনগর,Nobipur (East),নবীপুর (পুর্ব),23.643048,90.968208,coordinates,https://www.openstreetmap.org/way/397254893
+84,water_body,Nanua Dighi,,,,,,,23.459328,91.188991,coordinates,https://www.openstreetmap.org/way/441129020
+85,water_body,Narayanpur Old Pond,নারায়নপুর পুরাতন পুকুর,,Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.649464,91.158454,coordinates,https://www.openstreetmap.org/way/1211575647
+86,water_body,Natun Bari Pond,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),23.194372,91.040007,coordinates,https://www.openstreetmap.org/way/1096357099
+87,water_body,Noilla Pukur,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.083550,91.358148,coordinates,https://www.openstreetmap.org/way/1531464807
+88,water_body,Norhoripur Dighi,,Cumilla,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),23.180000,91.018476,coordinates,https://www.openstreetmap.org/way/957523634
+89,water_body,Padma Pukur,,"Thana Road, barura",Barura,বরুড়া,,,23.374570,91.046744,coordinates,https://www.openstreetmap.org/way/359769796
+90,water_body,Pishari,পিসারি,,Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.648053,91.155676,coordinates,https://www.openstreetmap.org/way/1211575672
+91,water_body,Police Line Pond,,,,,,,23.467984,91.172204,coordinates,https://www.openstreetmap.org/way/541064199
+92,water_body,Polkot Dighi,পলকোট দীঘি,,Laksam,লাকসাম,Gobindapur,গোবিন্দপুর,23.188338,91.106799,coordinates,https://www.openstreetmap.org/way/1225365636
+93,water_body,Pond,,,Titas,তিতাস,Balorampur,বলরামপুর,23.626011,90.813841,coordinates,https://www.openstreetmap.org/way/1588896594
+94,water_body,Pond (Fish Culture),,,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,23.323426,91.288091,coordinates,https://www.openstreetmap.org/way/583113146
+95,water_body,Pond - Batisha Dighee,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.194730,91.317766,coordinates,https://www.openstreetmap.org/way/527236925
+96,water_body,Pond - পুকুর,Pond - পুকুর,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.209209,91.314177,coordinates,https://www.openstreetmap.org/way/527234465
+97,water_body,R & H Lake,,,Chauddagram,চৌদ্দগ্রাম,,,23.348987,91.259134,coordinates,https://www.openstreetmap.org/way/1133034970
+98,water_body,R & H Lake,,,Chauddagram,চৌদ্দগ্রাম,,,23.346793,91.260739,coordinates,https://www.openstreetmap.org/way/1133034971
+99,water_body,Raj Bari Pond,,,,,,,23.463937,91.184771,coordinates,https://www.openstreetmap.org/way/657164406
+100,water_body,Ranir Dhighi,,,,,,,23.459298,91.183210,coordinates,https://www.openstreetmap.org/way/149070511
+101,water_body,s,,,Brahmanpara,ব্রাহ্মণপাড়া,Madhabpur,মাধবপুর,23.713469,91.056670,coordinates,https://www.openstreetmap.org/way/663383588
+102,water_body,sarker bari pond,,,Burichang,বুড়িচং,Mokam,মোকাম,23.491904,91.043918,coordinates,https://www.openstreetmap.org/way/436826548
+103,water_body,Shingiri Lake,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.111849,91.092525,coordinates,https://www.openstreetmap.org/way/1545617089
+104,water_body,Shingiri Pukur,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.111222,91.092003,coordinates,https://www.openstreetmap.org/way/1545705001
+105,water_body,Suagazi Dhigi,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),23.374769,91.240551,coordinates,https://www.openstreetmap.org/way/252093909
+106,water_body,SUNATAN NATH POND,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.739916,90.999416,coordinates,https://www.openstreetmap.org/way/439339569
+107,water_body,Tal Pukur,,,,,,,23.461482,91.175382,coordinates,https://www.openstreetmap.org/way/149078086
+108,water_body,Talpukur,,,,,,,23.461570,91.178096,coordinates,https://www.openstreetmap.org/way/656292757
+109,water_body,Thakur Pond,ঠাকুর পুকুর,Comilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.166069,91.065920,coordinates,https://www.openstreetmap.org/way/956387571
+110,water_body,Thana Pukur Par,,,,,,,23.465250,91.187420,coordinates,https://www.openstreetmap.org/way/541082644
+111,water_body,Uttor Hawla Dighi,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,23.137462,91.087133,coordinates,https://www.openstreetmap.org/way/1545705002
+112,water_body,Uzir Dhigi,উজির দীঘি,,,,,,23.464554,91.183439,coordinates,https://www.openstreetmap.org/way/242559001
+113,water_body,আন্ধী,আন্ধী,,Barura,বরুড়া,Adra,আদ্রা,23.319747,91.012633,coordinates,https://www.openstreetmap.org/way/1354472454
+114,water_body,আরিফপুর ভূঁইয়া পুকুর,আরিফপুর ভূঁইয়া পুকুর,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,23.425824,91.038511,coordinates,https://www.openstreetmap.org/way/940307445
+115,water_body,ইন্দ্রার পুকুর,ইন্দ্রার পুকুর,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.080114,91.355882,coordinates,https://www.openstreetmap.org/way/735382326
+116,water_body,খাইয়ার বক্তার বাড়ীর মাসজিদের পুকুর,খাইয়ার বক্তার বাড়ীর মাসজিদের পুকুর,,Debidwar,দেবিদ্বার,Rasulpur,রসুলপুর,23.647906,91.025313,coordinates,https://www.openstreetmap.org/way/731824446
+117,water_body,খাঢির পার (পুকুর),খাঢির পার (পুকুর),,Titas,তিতাস,Jagatpur,জগতপুর,23.602448,90.759028,coordinates,https://www.openstreetmap.org/way/1034071802
+118,water_body,জলাশয়,জলাশয়,Cumilla,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.164137,91.061314,coordinates,https://www.openstreetmap.org/way/957468248
+119,water_body,নইল্লা পুকুর,নইল্লা পুকুর,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,23.083591,91.358155,coordinates,https://www.openstreetmap.org/way/735384621
+120,water_body,পুকুর,পুকুর,,Chandina,চান্দিনা,,,23.489839,90.993669,coordinates,https://www.openstreetmap.org/way/375102708
+121,water_body,পুকুর,পুকুর,,Barura,বরুড়া,,,23.376547,91.060527,coordinates,https://www.openstreetmap.org/way/380787533
+122,water_body,পুকুর,পুকুর,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,23.347600,91.094624,coordinates,https://www.openstreetmap.org/way/380787534
+123,water_body,পুকুর,পুকুর,,Barura,বরুড়া,,,23.375948,91.056113,coordinates,https://www.openstreetmap.org/way/380989929
+124,water_body,পুকুর,পুকুর,,Barura,বরুড়া,Galimpur,গালিমপুর,23.305112,91.051083,coordinates,https://www.openstreetmap.org/way/380989930
+125,water_body,বড় পুকুর,বড় পুকুর,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,23.427083,91.038052,coordinates,https://www.openstreetmap.org/way/940307444
+126,water_body,বানঘর মধ্যপাড়া পুকুর,বানঘর মধ্যপাড়া পুকুর,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,23.108695,91.084558,coordinates,https://www.openstreetmap.org/way/1545617074
+127,water_body,মন্ধার পুকুর,মন্ধার পুকুর,,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.077767,91.231287,coordinates,https://www.openstreetmap.org/way/829087935
+128,water_body,"মসজিদ পুকুর, বল্লভপুর","মসজিদ পুকুর, বল্লভপুর",,Lalmai,লালমাই,Bhuloin (South),ভূলইন (দক্ষিন),23.312877,91.197252,coordinates,https://www.openstreetmap.org/way/660122145
+129,water_body,রাজার দিঘী,রাজার দিঘী,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,23.212340,91.314911,coordinates,https://www.openstreetmap.org/way/527234336
+130,water_body,শেয়ার পুকুর,শেয়ার পুকুর,,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,23.066700,91.232966,coordinates,https://www.openstreetmap.org/way/829087925
+131,water_body,সদরঘাট-রামচন্দ্রপুর নৌপথ,সদরঘাট-রামচন্দ্রপুর নৌপথ,,Homna,হোমনা,Chanderchor,চান্দেরচর,23.725795,90.850677,coordinates,https://www.openstreetmap.org/way/805543419
+132,water_body,সুয়াজির পুকুর,সুয়াজির পুকুর,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,23.166131,91.068752,coordinates,https://www.openstreetmap.org/way/961932711

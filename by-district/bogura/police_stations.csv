@@ -1,0 +1,16 @@
+﻿source_id,category,name,bn_name,phone,email,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+198,thana,Kahaloo Thana,কাহালু থানা,01320126778,,Kahaloo,কাহালু,,,24.831619,89.268547,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+199,thana,Bogura Sadar Thana,বগুড়া সদর থানা,01320126606,ocsadarbogra@police.gov.bd,Bogura Sadar,বগুড়া সদর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+200,thana,Sariakandi Thana,সারিয়াকান্দি থানা,01320126710,ocsariyakandibogra@police.gov.bd,Sariakandi,সারিয়াকান্দি,,,24.888330,89.569411,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+201,thana,Shajahanpur Thana,শাজাহানপুর থানা,01320126882,,Shajahanpur,শাজাহানপুর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+202,thana,Dupchachia Thana,দুপচাচিঁয়া থানা,01320126752,,Dupchachia,দুপচাচিঁয়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+203,thana,Adamdighi Thana,আদমদিঘি থানা,01320126726,ocadamdighibogra@police.gov.bd,Adamdighi,আদমদিঘি,Adamdighi,আদমদিঘি,24.819327,89.038133,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+204,thana,Nandigram Thana,নন্দিগ্রাম থানা,01320126856,,Nandigram,নন্দিগ্রাম,,,24.645723,89.249578,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+205,thana,Sonatala Thana,সোনাতলা থানা,01320126658,ocsonatalabogra@police.gov.bd,Sonatala,সোনাতলা,,,25.037486,89.501604,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+206,thana,Dhunat Thana,ধুনট থানা,01320126830,,Dhunat,ধুনট,,,24.690294,89.532545,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+207,thana,Gabtali Thana,গাবতলী থানা,01320126684,ocgabtalibogra@police.gov.bd,Gabtali,গাবতলী,,,24.879625,89.449059,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+208,thana,Sherpur Thana,শেরপুর থানা,01320126804,,Sherpur,শেরপুর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+209,thana,Shibganj Thana,শিবগঞ্জ থানা,01320126632,ocshibgonjbogra@police.gov.bd,Shibganj,শিবগঞ্জ,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+210,investigation_centre,মোকামতলা পুলিশ তদন্ত কেন্দ্র,মোকামতলা পুলিশ তদন্ত কেন্দ্র,,,Shibganj,শিবগঞ্জ,Mokamtala,মোকামতলা,25.019185,89.368511,coordinates,https://www.openstreetmap.org/way/531218278
+211,police_office,Bogura District Police Control Room,,01320127498,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+212,police_outpost,Koigari Police Fari,,,,Shajahanpur,শাজাহানপুর,,,24.830237,89.366386,coordinates,https://www.openstreetmap.org/node/11365877469

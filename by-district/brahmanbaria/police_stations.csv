@@ -1,0 +1,12 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+30,thana,Kasba Thana,কসবা থানা,01320115142,,Kasba,কসবা,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+31,thana,Nasirnagar Thana,নাসিরনগর থানা,01320115064,,Nasirnagar,নাসিরনগর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+32,river_police,Dubajail (Panishwar) River Police Outpost,দুবাজাইল নৌ ফাঁড়ি (পানিশ্বর),01320165604,থানা: সরাইল,Sarail,সরাইল,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+33,thana,Sarail Thana,সরাইল থানা,01320115038,,Sarail,সরাইল,Sarail,সরাইল সদর,24.069302,91.112326,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+34,thana,Ashuganj Thana,আশুগঞ্জ থানা,01320115012,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.037426,91.012376,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+35,thana,Akhaura Thana,আখাউড়া থানা,01320115168,,Akhaura,আখাউড়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+36,river_police,Salimganj River Police Outpost,ছলিমগঞ্জ নৌ ফাঁড়ি,01320165594,থানা: নবীনগর,Nabinagar,নবীনগর,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+37,thana,Nabinagar Thana,নবীনগর থানা,01320115090,,Nabinagar,নবীনগর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+38,thana,Banchharampur Model Thana,বাঞ্ছারামপুর মডেল থানা,01320115116,,Banchharampur,বাঞ্ছারামপুর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+39,thana,Bijoynagar Thana,বিজয়নগর থানা,01320115194,,Bijoynagar,বিজয়নগর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+40,police_office,Brahmanbaria District Police Control Room,,01320115898,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx

@@ -1,0 +1,698 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+11230,atm,Dutch Bangla Bank,ডাচ-বাংলা ব্যাংক,,,,,,,,,24.408728,88.608465,coordinates,https://www.openstreetmap.org/node/3590204864
+11231,atm,EBL 365,,,,,,,,,,24.363178,88.604695,coordinates,https://www.openstreetmap.org/node/13925627802
+11232,atm,EBL 365,,,,,,,,,,24.367530,88.601040,coordinates,https://www.openstreetmap.org/node/14018294102
+11233,bureau_de_change,Hasan money changer,,,,,,,,,,24.364474,88.600039,coordinates,https://www.openstreetmap.org/node/13347332801
+11234,cafe,Amin Mama's Tea Stall আমিন মা'র টি স্টল,Amin Mama's Tea Stall আমিন মা'র টি স্টল,,,,,,,,,24.366134,88.597522,coordinates,https://www.openstreetmap.org/node/5132467979
+11235,cafe,Babor tea stall বাবর চায়ের দোকান,Babor tea stall বাবর চায়ের দোকান,,,,,Puthia,পুঠিয়া,Belpukuria,বেলপুকুরিয়া,24.378801,88.708244,coordinates,https://www.openstreetmap.org/node/5128305811
+11236,cafe,babu mama's tea stall বাবু মামার চায়ের দোকান,babu mama's tea stall বাবু মামার চায়ের দোকান,,,,Binodpur,,,,,24.367939,88.645841,coordinates,https://www.openstreetmap.org/node/5128215301
+11237,cafe,Babu Tea Stall,,,,,Katakhali,Paba,পবা,,,24.365241,88.675245,coordinates,https://www.openstreetmap.org/node/5128059839
+11238,cafe,Babu Tea stall বাবু চা দোকান,Babu Tea stall বাবু চা দোকান,,,,shibpur,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.381423,88.770489,coordinates,https://www.openstreetmap.org/node/5127762433
+11239,cafe,Bacchu Tea Stall বাচ্চু টি স্টল,Bacchu Tea Stall বাচ্চু টি স্টল,,,,,,,,,24.365828,88.644927,coordinates,https://www.openstreetmap.org/node/5130395072
+11240,cafe,Edu-Stall ইদু স্টল,Edu-Stall ইদু স্টল,,,,,,,,,24.364593,88.633077,coordinates,https://www.openstreetmap.org/node/5130419360
+11241,cafe,Faruk Tea Stall ফারুক টি স্টল,Faruk Tea Stall ফারুক টি স্টল,,,,,,,,,24.368188,88.581509,coordinates,https://www.openstreetmap.org/node/5132640254
+11242,cafe,Masud Tea Stall,,,,,,,,,,24.366434,88.596583,coordinates,https://www.openstreetmap.org/node/5132520751
+11243,cafe,One Cup Coffee Bar,,,,,,,,,,24.368230,88.646598,coordinates,https://www.openstreetmap.org/node/6588425486
+11244,cafe,Raihan Coffee Shop রায়হান কফি শপ্,Raihan Coffee Shop রায়হান কফি শপ্,,,,,,,,,24.367859,88.645102,coordinates,https://www.openstreetmap.org/node/5128218664
+11245,cafe,Rubel Tea Stall and Cafe রুবেল টি স্টল এবং ক্যাফে,Rubel Tea Stall and Cafe রুবেল টি স্টল এবং ক্যাফে,,,,Rajshahi,,,,,24.360259,88.620104,coordinates,https://www.openstreetmap.org/node/5130472690
+11246,cafe,Sekander Ali Coffee Shop সেকান্দারনগর আলী কফি'র দোকান,Sekander Ali Coffee Shop সেকান্দারনগর আলী কফি'র দোকান,,,,,,,,,24.363525,88.631691,coordinates,https://www.openstreetmap.org/node/5130433955
+11247,cafe,Tea Stall টি স্টল,Tea Stall টি স্টল,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.368073,88.751498,coordinates,https://www.openstreetmap.org/node/5127874377
+11248,cafe,Tea Stall টি স্টল,Tea Stall টি স্টল,,,,Binodpur,,,,,24.367984,88.648879,coordinates,https://www.openstreetmap.org/node/5128145855
+11249,cafe,Tojammel Tea Store,,,,,,Paba,পবা,,,24.455177,88.614900,coordinates,https://www.openstreetmap.org/node/5142382733
+11250,cafe,Village Cafe ভিলেজ ক্যাফে,Village Cafe ভিলেজ ক্যাফে,,,,Rajshahi,,,,,24.407850,88.608264,coordinates,https://www.openstreetmap.org/node/5129980121
+11251,cafe,"আবির চা কর্ণার, প্রোঃ রাজু আহমেদ","আবির চা কর্ণার, প্রোঃ রাজু আহমেদ",,,,Katakhali,Paba,পবা,,,24.365185,88.672682,coordinates,https://www.openstreetmap.org/node/5128093416
+11252,cafe,দেওয়ান পাড়া মোড়,দেওয়ান পাড়া মোড়,,,,,Paba,পবা,,,24.365081,88.667464,coordinates,https://www.openstreetmap.org/node/5128116375
+11253,cafe,"মুক্তার টি স্টল, কাপাশিয়া","মুক্তার টি স্টল, কাপাশিয়া",,,,kapashia,Paba,পবা,,,24.359486,88.699611,coordinates,https://www.openstreetmap.org/node/5128011641
+11254,cafe,রহমত চা স্টোর,রহমত চা স্টোর,,,,Katakhali,Paba,পবা,,,24.365164,88.672019,coordinates,https://www.openstreetmap.org/node/5128093517
+11255,cafe,শান্তর চায়ের দোকান,শান্তর চায়ের দোকান,,,,,,,,,24.361356,88.626642,coordinates,https://www.openstreetmap.org/node/5130374688
+11256,cinema,Babul Cinema Hall বাবুল সিনেমা হলের,Babul Cinema Hall বাবুল সিনেমা হলের,,,,,Paba,পবা,,,24.456508,88.612625,coordinates,https://www.openstreetmap.org/way/529354106
+11257,cinema,Star Cineplex - Rajshahi,,,,,,,,,,24.372747,88.557776,coordinates,https://www.openstreetmap.org/way/1059421223
+11258,community_centre,Bagha Upazila Building,,,,,,Bagha,বাঘা,,,24.196015,88.834020,coordinates,https://www.openstreetmap.org/way/531628266
+11259,community_centre,BIHAS Community Center,,,,,,,,,,24.364123,88.656840,coordinates,https://www.openstreetmap.org/node/6559358906
+11260,community_centre,Charghat Paurashava Building,,,,,,Charghat,চারঘাট,,,24.286768,88.749138,coordinates,https://www.openstreetmap.org/way/531608789
+11261,community_centre,Seyamoon Community Center,,,,,,,,,,24.364547,88.632978,coordinates,https://www.openstreetmap.org/node/6768710942
+11262,community_centre,Yeang King Community Centre,,,,,,,,,,24.369242,88.575683,coordinates,https://www.openstreetmap.org/node/5346247671
+11263,community_centre,কেশরহাট পৌরসভা ভবন,কেশরহাট পৌরসভা ভবন,,,,Keshorhat,Mohanpur,মোহনপুর,,,24.590973,88.652191,coordinates,https://www.openstreetmap.org/way/529370752
+11264,factory,KAMALL AUTO RICE MILL,,,,,,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,24.382734,88.475775,coordinates,https://www.openstreetmap.org/node/5132769330
+11265,fast_food,Dining Room Of Shurawardy Hall,,,,https://ru.ac.bd,,,,,,24.374014,88.644570,coordinates,https://www.openstreetmap.org/node/10596039012
+11266,fast_food,IBA Canteen,,,,,,,,,,24.368483,88.648800,coordinates,https://www.openstreetmap.org/way/1136152656
+11267,fast_food,KFC,,+8809613885588,kfcrajshahi@tfl.transcombd.com,https://kfcbd.com,"Alupotti Mor আলুপট্টি মোড়, Rajshahi",,,,,24.363460,88.604626,coordinates,https://www.openstreetmap.org/node/12647283984
+11268,fast_food,RUET Cafeteria,,,,,"RUET, Rajshahi",,,,,24.363329,88.629950,coordinates,https://www.openstreetmap.org/way/1040912041
+11269,fast_food,Ziz Fastfood & Chinese,,,,,,,,,,24.363913,88.631647,coordinates,https://www.openstreetmap.org/node/6768786586
+11270,food_court,Bismillah Fuchka-Chotpoti,,,,,,,,,,24.367576,88.644147,coordinates,https://www.openstreetmap.org/node/6615761188
+11271,food_court,Fresh Food Corner,,,,,,,,,,24.367974,88.647556,coordinates,https://www.openstreetmap.org/node/6581142962
+11272,fuel_station,Airport Filling Station বিমানবন্দর ফিলিং স্টেশনে,Airport Filling Station বিমানবন্দর ফিলিং স্টেশনে,,,,,Paba,পবা,,,24.443532,88.612553,coordinates,https://www.openstreetmap.org/way/529353351
+11273,fuel_station,"Al-Amin Motors, Rajshahi Bypass, Rajshahi",,,,,,,,,,24.408899,88.599669,coordinates,https://www.openstreetmap.org/node/10576255900
+11274,fuel_station,Amin fueling station আমিন পেট্রোল পাম্প,Amin fueling station আমিন পেট্রোল পাম্প,,,,,,,,,24.383550,88.547206,coordinates,https://www.openstreetmap.org/way/528088881
+11275,fuel_station,Asadullah & Brothers Filling Station আসাদুল্লাহ & ব্রাদার্স ফিলিং স্টেশনে,Asadullah & Brothers Filling Station আসাদুল্লাহ & ব্রাদার্স ফিলিং স্টেশনে,,,,,Paba,পবা,Harian,হরিয়ান,24.388664,88.690660,coordinates,https://www.openstreetmap.org/way/527523532
+11276,fuel_station,Babul Filling Station বাবুল ফিলিং স্টেশন,Babul Filling Station বাবুল ফিলিং স্টেশন,,,,,,,,,24.372241,88.622777,coordinates,https://www.openstreetmap.org/way/527751447
+11277,fuel_station,Bagha Petrol Pump,,,,,,Bagha,বাঘা,Monigram,মনিগ্রাম,24.199384,88.828774,coordinates,https://www.openstreetmap.org/way/531617137
+11278,fuel_station,Baneshwar Filling Station,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.371029,88.759275,coordinates,https://www.openstreetmap.org/way/527442027
+11279,fuel_station,Bismilla filling station,,,,,,Puthia,পুঠিয়া,Belpukuria,বেলপুকুরিয়া,24.366493,88.725522,coordinates,https://www.openstreetmap.org/way/527014442
+11280,fuel_station,"Chonda Filling Station, Rajshahi",,,,,,,,,,24.406862,88.596234,coordinates,https://www.openstreetmap.org/way/528090015
+11281,fuel_station,"Faridpur Petrol Pump Market, Rajshahi - Nawabganj Hwy",,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.498715,88.312010,coordinates,https://www.openstreetmap.org/way/1137981946
+11282,fuel_station,Filling Station,,,,,,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,24.400835,88.440783,coordinates,https://www.openstreetmap.org/way/528096527
+11283,fuel_station,Gas station,,,,,,Mohanpur,মোহনপুর,Mougachi,মৌগাছি,24.515174,88.637053,coordinates,https://www.openstreetmap.org/way/529366121
+11284,fuel_station,Gas station,,,,,Keshorhat,Mohanpur,মোহনপুর,,,24.590286,88.653805,coordinates,https://www.openstreetmap.org/way/529370686
+11285,fuel_station,GM Filling Station,,,,,"amchottor, Nowdapara",,,,,24.408647,88.610851,coordinates,https://www.openstreetmap.org/way/527724978
+11286,fuel_station,Gul Gofur Petrolium গুল গফুর পেট্রোলিয়াম,Gul Gofur Petrolium গুল গফুর পেট্রোলিয়াম,,,,,,,,,24.364438,88.602590,coordinates,https://www.openstreetmap.org/way/527800303
+11287,fuel_station,Haque Filling Station,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.371057,88.760028,coordinates,https://www.openstreetmap.org/way/527442042
+11288,fuel_station,Keshorhat Filling Station,,,,,Keshorhat,Mohanpur,মোহনপুর,,,24.588289,88.653546,coordinates,https://www.openstreetmap.org/way/529370585
+11289,fuel_station,Lata Filling Station লতা ফিলিং ষ্টেশন,Lata Filling Station লতা ফিলিং ষ্টেশন,,,,"রাজশাহী শহর বাইপাস, rajshahi",,,,,24.407788,88.615690,coordinates,https://www.openstreetmap.org/way/527544384
+11290,fuel_station,"M/S Abdus Samad Filling Station, Rajshahi",,,,,,,,,,24.408427,88.605669,coordinates,https://www.openstreetmap.org/way/1060933315
+11291,fuel_station,"M/S. Afrin Filling Station, Rajshahi",,,,,,,,,,24.362681,88.606143,coordinates,https://www.openstreetmap.org/way/1054981032
+11292,fuel_station,M/S. Godagari Filling Station,,,,,,Godagari,গোদাগাড়ী,,,24.465717,88.325731,coordinates,https://www.openstreetmap.org/way/528105585
+11293,fuel_station,Markaz Filling Station,,,,,,Paba,পবা,Parila,পারিলা,24.402310,88.626166,coordinates,https://www.openstreetmap.org/way/527543866
+11294,fuel_station,Messrs Chaity Filling Station,,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.499007,88.311639,coordinates,https://www.openstreetmap.org/way/528111574
+11295,fuel_station,"National Fuel Station, Rajshahi",,,,,,Paba,পবা,Horipur,হরিপুর,24.381161,88.479347,coordinates,https://www.openstreetmap.org/way/528092796
+11296,fuel_station,Nayan Petroleum,,,,,,,,,,24.362479,88.629331,coordinates,https://www.openstreetmap.org/way/205098868
+11297,fuel_station,Petronus Filling Station,,,,,,Puthia,পুঠিয়া,Belpukuria,বেলপুকুরিয়া,24.366753,88.729394,coordinates,https://www.openstreetmap.org/way/527464311
+11298,fuel_station,Preo Filling Station,,,,,Natore,Puthia,পুঠিয়া,Jewpara,জিউপাড়া,24.368047,88.867334,coordinates,https://www.openstreetmap.org/way/527435722
+11299,fuel_station,Rahman Petrol Pump রহমান পেট্রোল পাম্প,Rahman Petrol Pump রহমান পেট্রোল পাম্প,,,,,Paba,পবা,Horogram,হড়গ্রাম,24.382512,88.542751,coordinates,https://www.openstreetmap.org/node/5132759306
+11300,fuel_station,Ruchita Filling Station,,,,,,Paba,পবা,,,24.457119,88.613058,coordinates,https://www.openstreetmap.org/way/529354211
+11301,fuel_station,Sarkar Filling Station,,,,,,,,,,24.404106,88.620201,coordinates,https://www.openstreetmap.org/way/527543931
+11302,fuel_station,SHUVO Petrol Pump,,,,,Rajshahi,,,,,24.374263,88.612958,coordinates,https://www.openstreetmap.org/way/527745184
+11303,graveyard,Koyerdara Graveyard,,,,,,,,,,24.398348,88.598197,coordinates,https://www.openstreetmap.org/node/4901660820
+11304,graveyard,Tika Para Graveyard,,,,,,,,,,24.367173,88.612740,coordinates,https://www.openstreetmap.org/way/186299511
+11305,guest_house,BRRI Guest House,,,,,,,,,,24.371628,88.660736,coordinates,https://www.openstreetmap.org/node/6579492671
+11306,guest_house,"Guest House, BCSIR, Rajshahi",,,,,,,,,,24.365039,88.652563,coordinates,https://www.openstreetmap.org/node/6580916220
+11307,guest_house,haqs inn,,,,,,,,,,24.374139,88.612583,coordinates,https://www.openstreetmap.org/node/4423928089
+11308,guest_house,RUET Guest House,গেস্ট হাউজ,,,,"Guest House Road, Rajshahi",,,,,24.366986,88.629340,coordinates,https://www.openstreetmap.org/way/1040920000
+11309,hostel,Bismillah Tower Boys Hostel,,,,,,,,,,24.367189,88.643366,coordinates,https://www.openstreetmap.org/node/6669654597
+11310,hostel,Chistia Nibash Prvt. Ltd,,,,,,,,,,24.370323,88.623666,coordinates,https://www.openstreetmap.org/node/5130331735
+11311,hostel,"Ebela Chatrabash, Rajshahi",,,,,,,,,,24.362215,88.599600,coordinates,https://www.openstreetmap.org/way/1058062066
+11312,hostel,Falguni Girls' Hostel,,,,,,,,,,24.366426,88.642128,coordinates,https://www.openstreetmap.org/node/6768451660
+11313,hostel,Hosen Lodge - হোসেন লজ,Hosen Lodge - হোসেন লজ,,,,Ghosh Para Road,,,,,24.368996,88.590277,coordinates,https://www.openstreetmap.org/node/13624107001
+11314,hostel,"IBS Hostel, Rajshahi University",,,,,,,,,,24.368650,88.646628,coordinates,https://www.openstreetmap.org/node/6588434729
+11315,hostel,Islami Bank Medical College Hospital hostel,,,,,,,,,,24.412233,88.607737,coordinates,https://www.openstreetmap.org/way/529350006
+11316,hostel,Kashim House,,,,,,Charghat,চারঘাট,,,24.312491,88.718815,coordinates,https://www.openstreetmap.org/way/531605745
+11317,hostel,Khalid house,,,,,,Charghat,চারঘাট,,,24.312371,88.717643,coordinates,https://www.openstreetmap.org/way/531605647
+11318,hostel,Mohanpur Circuit House মোহনপুর সার্কিট হাউসে,Mohanpur Circuit House মোহনপুর সার্কিট হাউসে,,,,Rajshahi,Mohanpur,মোহনপুর,Baksimoil,বাকশিমইল,24.546173,88.647067,coordinates,https://www.openstreetmap.org/node/5142460545
+11319,hostel,Mohila Hostel (RMPI),,,,,Nowdapara,,,,,24.408551,88.612563,coordinates,https://www.openstreetmap.org/node/5129968933
+11320,hostel,MoniMukta Boys Hostel,,,,,,,,,,24.364817,88.634384,coordinates,https://www.openstreetmap.org/node/6768589646
+11321,hostel,"Mothpukur Student's Hostel, Rajshahi",,,,,,,,,,24.371851,88.612490,coordinates,https://www.openstreetmap.org/way/1054587088
+11322,hostel,MS Students Mess,,,,,,,,,,24.364147,88.632896,coordinates,https://www.openstreetmap.org/way/205108647
+11323,hostel,Nawab Faizunnesa Choudhurani Hall,"নওয়াব ফয়জুন্নেসা চৌধুরানী হল, রুয়েট",,,,,,,,,24.370895,88.624660,coordinates,https://www.openstreetmap.org/node/1986833240
+11324,hostel,"ND LODGE, Girls Hostel",,,,,Nowdapara,,,,,24.407270,88.611820,coordinates,https://www.openstreetmap.org/way/527724763
+11325,hostel,New Block,,,,,,,,,,24.365939,88.594460,coordinates,https://www.openstreetmap.org/way/528052537
+11326,hostel,"Postal Academy Hostel, Rajshahi",,,,,,,,,,24.401134,88.605107,coordinates,https://www.openstreetmap.org/way/498908085
+11327,hostel,Raypara Ladies Hostel,,,,,Nowdapara,,,,,24.407592,88.610729,coordinates,https://www.openstreetmap.org/way/527724809
+11328,hostel,Residence of Hostel Super,,,,,,,,,,24.367055,88.588527,coordinates,https://www.openstreetmap.org/way/1058067135
+11329,hostel,Rest House,,,,,,Bagha,বাঘা,,,24.195257,88.839771,coordinates,https://www.openstreetmap.org/way/531629594
+11330,hostel,RGLHS hostel,,,,,,,,,,24.370898,88.580658,coordinates,https://www.openstreetmap.org/node/5346680469
+11331,hostel,Rh students hostel,,,,,,,,,,24.368700,88.624556,coordinates,https://www.openstreetmap.org/node/11047686609
+11332,hostel,Safiuddin Chattrabas,,,,,,,,,,24.366601,88.641363,coordinates,https://www.openstreetmap.org/node/6768439600
+11333,hostel,Shahid Monayam Boys Hostel,,,,,,,,,,24.380289,88.607808,coordinates,https://www.openstreetmap.org/node/5344340673
+11334,hostel,Tariq House,,,,,,Charghat,চারঘাট,,,24.312776,88.718892,coordinates,https://www.openstreetmap.org/way/531605774
+11335,hostel,পদ্মা ছাত্রাবাস,পদ্মা ছাত্রাবাস,,,,,,,,,24.369927,88.623530,coordinates,https://www.openstreetmap.org/node/5130341635
+11336,hotel,Bangladesh Bank Guest House,বাংলাদেশ ব্যাংকের অতিথিশালা,,,,,,,,,24.367802,88.577884,coordinates,https://www.openstreetmap.org/way/499137205
+11337,hotel,Bindu Hotel & Restaurant,,,,,,,,,,24.374121,88.603299,coordinates,https://www.openstreetmap.org/node/6846629239
+11338,hotel,Chez Razzak Suites,,,,,,,,,,24.377629,88.624419,coordinates,https://www.openstreetmap.org/way/448640694
+11339,hotel,Fatema Mansion ফাতেমা ম্যানশন,Fatema Mansion ফাতেমা ম্যানশন,,,,,,,,,24.367608,88.647505,coordinates,https://www.openstreetmap.org/way/527502200
+11340,hotel,"Galaxy Flying Academy Hostel, Rajshahi",,,,,,,,,,24.407720,88.606881,coordinates,https://www.openstreetmap.org/way/528089290
+11341,hotel,Hotel Dalas International,হোটেল ডালাস ইন্টারন্যাশনাল,,,,,,,,,24.373670,88.603709,coordinates,https://www.openstreetmap.org/node/4854949723
+11342,hotel,Hotel Gulshan,,,,,,,,,,24.373584,88.603714,coordinates,https://www.openstreetmap.org/node/6846625288
+11343,hotel,Hotel Habib হোটেল হাবিব (আবাসিক),Hotel Habib হোটেল হাবিব (আবাসিক),,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.367997,88.757745,coordinates,https://www.openstreetmap.org/way/527444849
+11344,hotel,Hotel Madaripur (6Item Hotel),,,,,Dhaka - Rajshahi Highway,,,,,24.374918,88.642699,coordinates,https://www.openstreetmap.org/node/11054131606
+11345,hotel,Hotel Nice International,,,,,,,,,,24.365363,88.601103,coordinates,https://www.openstreetmap.org/node/4621585489
+11346,hotel,Hotel Star International হোটেল স্টার ইন্টারন্যাশনাল,Hotel Star International হোটেল স্টার ইন্টারন্যাশনাল,,,,Nowdapara,,,,,24.407171,88.614243,coordinates,https://www.openstreetmap.org/way/527544600
+11347,hotel,IBS Dormitory,,,,,Binodpur,,,,,24.368700,88.646980,coordinates,https://www.openstreetmap.org/way/527509118
+11348,hotel,Khonik Asroy ক্ষনিক আশ্রয়,Khonik Asroy ক্ষনিক আশ্রয়,,,,,,,,,24.408744,88.604137,coordinates,https://www.openstreetmap.org/way/528089531
+11349,hotel,Nupur Ladies Hostel নুপুর লেডিস হোস্টেল,Nupur Ladies Hostel নুপুর লেডিস হোস্টেল,,,,,,,,,24.360041,88.623634,coordinates,https://www.openstreetmap.org/node/5130471672
+11350,hotel,"Railway Officers Rest House, Rajshahi",,,,,Rajshahi,,,,,24.375031,88.614282,coordinates,https://www.openstreetmap.org/node/5130124352
+11351,hotel,Rajshahi Metropolitan Hotel,মেট্রোপলিটন হোটেল,,,,Station Road,,,,,24.371057,88.602870,coordinates,https://www.openstreetmap.org/node/4384236190
+11352,hotel,RGLHS hostel,,,,,Rajshahi,,,,,24.370913,88.580649,coordinates,https://www.openstreetmap.org/way/369336437
+11353,hotel,Safrin Cottage,,,,,,Paba,পবা,Parila,পারিলা,24.398277,88.649055,coordinates,https://www.openstreetmap.org/node/5128486066
+11354,hotel,Sondhan Hotel,,,,,,,,,,24.361693,88.612894,coordinates,https://www.openstreetmap.org/node/6782125868
+11355,hotel,Way Home,ওয়ে হোম,,,,Station Road,,,,,24.371440,88.602825,coordinates,https://www.openstreetmap.org/node/4384267189
+11356,hotel,লালমন হোটেল,লালমন হোটেল,,,,,,,,,24.373330,88.561684,coordinates,https://www.openstreetmap.org/way/528088149
+11357,industrial_area,Bangladesh Small and Cottage Industries Corporation (BSCIC),,,,,,,,,,24.386992,88.603385,coordinates,https://www.openstreetmap.org/way/498603771
+11358,industrial_area,"City Cow Market, Rajshahi Bypass, Rajshahi",,,,,,,,,,24.409782,88.591580,coordinates,https://www.openstreetmap.org/node/4899880994
+11359,industrial_area,Jamuna Edible Oil Industries Ltd,,,,,,Godagari,গোদাগাড়ী,Matikata,মাটিকাটা,24.427903,88.400962,coordinates,https://www.openstreetmap.org/way/528096699
+11360,industrial_area,"Kamal Auto Rice Mills, Rajshahi - Nawabganj Hwy, Rajshahi",,,,,,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,24.384776,88.473055,coordinates,https://www.openstreetmap.org/way/1136889328
+11361,industrial_area,"M/S M.K Trade International, Nawabganj, Rajshahi",,,,,,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,24.384438,88.470171,coordinates,https://www.openstreetmap.org/way/1136892420
+11362,industrial_area,Rajshahi Jute Mills ltd,,,,,"Dhaka - Rajshahi Highway, Rajshahi",Paba,পবা,,,24.367107,88.679835,coordinates,https://www.openstreetmap.org/way/243558677
+11363,industrial_area,Rajshahi Textile Mills,,,,,,,,,,24.406549,88.609232,coordinates,https://www.openstreetmap.org/way/559616071
+11364,industrial_area,"Rajshahi Textile Mills Compound, Rajshahi",,,,,,,,,,24.405604,88.610303,coordinates,https://www.openstreetmap.org/way/1134438746
+11365,industrial_area,Rice Mills,,,,,,,,,,24.392577,88.602516,coordinates,https://www.openstreetmap.org/way/498911482
+11366,marketplace,Aamchattar Kancha Bazaar,,,,,,,,,,24.408389,88.608410,coordinates,https://www.openstreetmap.org/way/527725517
+11367,marketplace,Bagha Farmer Market,,,,,,Bagha,বাঘা,,,24.194312,88.839017,coordinates,https://www.openstreetmap.org/node/5160411006
+11368,marketplace,Bakshimoil Hat,,,,,Mohanpur,Mohanpur,মোহনপুর,Baksimoil,বাকশিমইল,24.547602,88.647216,coordinates,https://www.openstreetmap.org/node/5142462825
+11369,marketplace,BANESHWAR HAT,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.367448,88.758118,coordinates,https://www.openstreetmap.org/way/527445175
+11370,marketplace,Baneswar Islamia High School,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.366367,88.754765,coordinates,https://www.openstreetmap.org/way/527449102
+11371,marketplace,"Basantapur Bazar, Rajshahi - Nawabganj Hwy",,,,,,Godagari,গোদাগাড়ী,Gogram,গোগ্রাম,24.423732,88.413010,coordinates,https://www.openstreetmap.org/node/10600491338
+11372,marketplace,Binodpur Bazar City Market,,,,,,,,,,24.367741,88.644696,coordinates,https://www.openstreetmap.org/node/6615603593
+11373,marketplace,Binodpur Bazar বিনোদপুর বাজার,Binodpur Bazar বিনোদপুর বাজার,,,,,Bagha,বাঘা,Monigram,মনিগ্রাম,24.222091,88.779956,coordinates,https://www.openstreetmap.org/node/5160299740
+11374,marketplace,Biraldha Mypara Bazar,,,,,,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.380280,88.795584,coordinates,https://www.openstreetmap.org/node/5127745022
+11375,marketplace,Boubazar,,,,,,,,,,24.358688,88.629737,coordinates,https://www.openstreetmap.org/way/1044505084
+11376,marketplace,Chandipur Bazar,,,,,,Bagha,বাঘা,Bajubagha,বাজুবাঘা,24.198805,88.867569,coordinates,https://www.openstreetmap.org/node/10956829597
+11377,marketplace,Chandipur Bazar চন্ডিপুর বাজার,Chandipur Bazar চন্ডিপুর বাজার,,,,,Bagha,বাঘা,Bajubagha,বাজুবাঘা,24.198723,88.867189,coordinates,https://www.openstreetmap.org/node/5160414637
+11378,marketplace,Chandipur Cow Bazar,,,,,,Bagha,বাঘা,Bajubagha,বাজুবাঘা,24.200128,88.867335,coordinates,https://www.openstreetmap.org/node/10956815882
+11379,marketplace,Court New Market কোর্ট নিউ মার্কেট,Court New Market কোর্ট নিউ মার্কেট,,,,,,,,,24.374323,88.562273,coordinates,https://www.openstreetmap.org/way/528084879
+11380,marketplace,Ekdiltola Bazar,,,,,Rajshahi,Mohanpur,মোহনপুর,Baksimoil,বাকশিমইল,24.553429,88.646752,coordinates,https://www.openstreetmap.org/node/5142476979
+11381,marketplace,"Gopalpur Bazar, Gopalpur Bus Stop, Rajshahi - Nawabganj Hwy",,,,,,Godagari,গোদাগাড়ী,Matikata,মাটিকাটা,24.432054,88.390417,coordinates,https://www.openstreetmap.org/node/10600471545
+11382,marketplace,Habuspur Bazar হাবাসপুর বাজার,Habuspur Bazar হাবাসপুর বাজার,,,,,Bagha,বাঘা,Monigram,মনিগ্রাম,24.219603,88.784652,coordinates,https://www.openstreetmap.org/node/5160305026
+11383,marketplace,"Harishankarpur Market, Godagori",,,,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.421858,88.363896,coordinates,https://www.openstreetmap.org/node/10600410189
+11384,marketplace,Kacha Bazar Home Delivery,,,,,,,,,,24.382980,88.608087,coordinates,https://www.openstreetmap.org/node/10567165712
+11385,marketplace,Katalbaria General Market,,,,,,Paba,পবা,Horipur,হরিপুর,24.377954,88.547860,coordinates,https://www.openstreetmap.org/node/6787666861
+11386,marketplace,Kazla Bazar,,,,,,,,,,24.364265,88.632816,coordinates,https://www.openstreetmap.org/node/2148268584
+11387,marketplace,Keshore Hat,,,,,,Mohanpur,মোহনপুর,,,24.592565,88.654587,coordinates,https://www.openstreetmap.org/way/440313808
+11388,marketplace,Koyerdara Kacha Bazar,,,,,"Koyerdara Road, Rajshahi",,,,,24.395639,88.599002,coordinates,https://www.openstreetmap.org/node/4901660830
+11389,marketplace,"Masum Stores, Saroil, Rajabari hat, Nawabganj, Rajshahi",,,,,,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,24.388247,88.467137,coordinates,https://www.openstreetmap.org/node/10598141611
+11390,marketplace,Mougachi Bazar,,,,,Rajshahi,Mohanpur,মোহনপুর,Mougachi,মৌগাছি,24.507701,88.628725,coordinates,https://www.openstreetmap.org/node/5142431895
+11391,marketplace,Mougachi Paner Hat মৌগাছি পানের হাট,Mougachi Paner Hat মৌগাছি পানের হাট,,,,Rajshahi,Mohanpur,মোহনপুর,Mougachi,মৌগাছি,24.507918,88.628650,coordinates,https://www.openstreetmap.org/node/5142454288
+11392,marketplace,"Nawdapara Bazar, General Traders Market, Rajshahi",,,,,,,,,,24.403716,88.607646,coordinates,https://www.openstreetmap.org/node/10576089435
+11393,marketplace,"Nawdapara Bazar, Rajshahi - Naogaon Hwy, Rajshahi",,,,,,,,,,24.403467,88.608041,coordinates,https://www.openstreetmap.org/node/10576045359
+11394,marketplace,Nawdapara Haat নওদাপাড়া হাট,Nawdapara Haat নওদাপাড়া হাট,,,,Rajshahi,,,,,24.402560,88.607331,coordinates,https://www.openstreetmap.org/node/5129992090
+11395,marketplace,Poribohon matket,,,,,,,,,,24.368897,88.637453,coordinates,https://www.openstreetmap.org/way/1085529315
+11396,marketplace,Railgate Bypass Bazar,,,,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.446324,88.347234,coordinates,https://www.openstreetmap.org/way/871766220
+11397,marketplace,Rajabari Hat রাজাবাড়ী হাট,Rajabari Hat রাজাবাড়ী হাট,,,,Rajshahi,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,24.393869,88.454506,coordinates,https://www.openstreetmap.org/node/5132780881
+11398,marketplace,Rajshahi New Market,,,,,,,,,,24.372339,88.602678,coordinates,https://www.openstreetmap.org/node/12700376302
+11399,marketplace,"Rajshahi New Market, Rajshahi",,,,,,,,,,24.372217,88.602321,coordinates,https://www.openstreetmap.org/way/1058254848
+11400,marketplace,"Saheb Bazar Rd, Rajshahi, Rajshahi",,,,,,,,,,24.367108,88.589366,coordinates,https://www.openstreetmap.org/way/1066642153
+11401,marketplace,Sardah Bazar,সারদা বাজার,,,,,Charghat,চারঘাট,,,24.297282,88.740434,coordinates,https://www.openstreetmap.org/node/2825542251
+11402,marketplace,Sarker Alam Super Market সরকার আলম সুপার মার্কেট,Sarker Alam Super Market সরকার আলম সুপার মার্কেট,,,,,Charghat,চারঘাট,,,24.275191,88.754858,coordinates,https://www.openstreetmap.org/node/5160260232
+11403,marketplace,Sattar Super Market সাত্তার সুপার মার্কেট,Sattar Super Market সাত্তার সুপার মার্কেট,,,,Rajshahi,,,,,24.403604,88.606940,coordinates,https://www.openstreetmap.org/way/527726615
+11404,marketplace,School Market,,,,,Rajshahi,,,,,24.403872,88.607673,coordinates,https://www.openstreetmap.org/way/795727302
+11405,marketplace,Shalbagan Bazar,,,,,,,,,,24.381010,88.609091,coordinates,https://www.openstreetmap.org/node/5344340663
+11406,marketplace,"Sluice Gate Bazar, Godagari, Rajshahi",,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.532214,88.314585,coordinates,https://www.openstreetmap.org/node/10607504274
+11407,marketplace,Stadium Market,,,,,,,,,,24.377544,88.605819,coordinates,https://www.openstreetmap.org/way/498882984
+11408,marketplace,Talaimari bazar,,,,,,,,,,24.361217,88.626552,coordinates,https://www.openstreetmap.org/node/5130466298
+11409,marketplace,Trimohoni Bazar,,,,,,Mohanpur,মোহনপুর,Mougachi,মৌগাছি,24.513069,88.636209,coordinates,https://www.openstreetmap.org/node/5142460390
+11410,marketplace,আন্ধারকোঠা বাজার,আন্ধারকোঠা বাজার,,,,,Paba,পবা,Horipur,হরিপুর,24.376276,88.498201,coordinates,https://www.openstreetmap.org/node/5132757170
+11411,marketplace,ঝলমলিয়া বাজার Jhalmalia Bazar,ঝলমলিয়া বাজার Jhalmalia Bazar,,,,Jholmolia,Puthia,পুঠিয়া,Jewpara,জিউপাড়া,24.367332,88.861903,coordinates,https://www.openstreetmap.org/way/527435800
+11412,marketplace,নতুন হাট,নতুন হাট,,,,,,,,,24.391755,88.607711,coordinates,https://www.openstreetmap.org/node/5130008414
+11413,marketplace,ফরাদপুর বাজার,ফরাদপুর বাজার,,,,,Godagari,গোদাগাড়ী,,,24.455696,88.335932,coordinates,https://www.openstreetmap.org/node/10600507693
+11414,marketplace,বায়া বাজার,বায়া বাজার,,,,,Paba,পবা,,,24.427924,88.610712,coordinates,https://www.openstreetmap.org/node/5142360664
+11415,marketplace,বালিয়াঘাট্টা মাছের বাজার,বালিয়াঘাট্টা মাছের বাজার,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.558085,88.305779,coordinates,https://www.openstreetmap.org/way/1137989611
+11416,motel,"Parjatan Motel, Rajshahi",,,,,Rajshahi,,,,,24.367972,88.572943,coordinates,https://www.openstreetmap.org/way/528078352
+11417,office,2 No. Ward Councillor Office,2 নো. ওয়ার্ড কাউন্সিলর অফিস,,,,,,,,,24.387387,88.565723,coordinates,https://www.openstreetmap.org/node/13142808540
+11418,office,Ahsania Mission University of Science & Technology,,,,,,,,,,24.364508,88.625856,coordinates,https://www.openstreetmap.org/way/1055275365
+11419,office,Al-Huda Developers,আল-হুদা ডেভেলপারস,,alhudadevelopers512@gmail.com,,,,,,,24.363072,88.606120,coordinates,https://www.openstreetmap.org/node/14138873401
+11420,office,ANB Unique Real Estate,,,,https://anbuniquerealestate.com/,"Uposhohor New Market, Rajshahi",,,,,24.377788,88.600110,coordinates,https://www.openstreetmap.org/node/11195252665
+11421,office,Baneswar Girls School and College,,,,,,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.365059,88.755941,coordinates,https://www.openstreetmap.org/way/1078168796
+11422,office,Bangladesh Agricultural Research Institute,,,,,,,,,,24.368777,88.661864,coordinates,https://www.openstreetmap.org/node/6569083676
+11423,office,"Bangladesh Council of Scientific and Industrial Research, Rajshahi",,,,,,,,,,24.366321,88.651421,coordinates,https://www.openstreetmap.org/node/6569186435
+11424,office,"Bangladesh Polytechnic Institute, Rajshahi",,,,,,,,,,24.372570,88.591573,coordinates,https://www.openstreetmap.org/way/1041235973
+11425,office,Bangladesh Rice Research Institute,,,,,,,,,,24.369533,88.659997,coordinates,https://www.openstreetmap.org/node/6569133359
+11426,office,Bangladesh Standards and Testing Institution,,,,,,,,,,24.408130,88.614389,coordinates,https://www.openstreetmap.org/way/527544837
+11427,office,"Bangladesh Television, Rajshahi.",,,,,,,,,,24.367901,88.578380,coordinates,https://www.openstreetmap.org/node/5346338517
+11428,office,"Basudebpur Furqania Hafizia and Islamia Madrasa, Basudebpur",,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.529029,88.314294,coordinates,https://www.openstreetmap.org/way/1137985949
+11429,office,Basudebpur Islamia Dakhil Madrasah,,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.528714,88.313430,coordinates,https://www.openstreetmap.org/way/528301034
+11430,office,"BCSIR Central Laboratory, Rajshahi বিসিএসআইআর সেন্ট্রাল ল্যাবরেটরি, রাজশাহী","BCSIR Central Laboratory, Rajshahi বিসিএসআইআর সেন্ট্রাল ল্যাবরেটরি, রাজশাহী",,,,,,,,,24.365844,88.654174,coordinates,https://www.openstreetmap.org/way/1055487924
+11431,office,BCSIR Rajshahi Laboratories। বিসিএসআইআর রাজশাহী গবেষণাগার। Bangladesh Council of Scientific and Industrial Research (BCSIR),BCSIR Rajshahi Laboratories। বিসিএসআইআর রাজশাহী গবেষণাগার। Bangladesh Council of Scientific and Industrial Research (BCSIR),,,,,,,,,24.366648,88.654257,coordinates,https://www.openstreetmap.org/node/10593929712
+11432,office,"BRAC Learning Centre, Rajshahi",,,,,,Paba,পবা,,,24.421713,88.611280,coordinates,https://www.openstreetmap.org/way/529352882
+11433,office,Chaldal Rajshahi Office,,,,,,,,,,24.371291,88.559555,coordinates,https://www.openstreetmap.org/node/10591455580
+11434,office,D.I.G of Prisons Bungalow,,,,,,,,,,24.363803,88.583906,coordinates,https://www.openstreetmap.org/way/1058920274
+11435,office,Department oF ICT ডিপার্টমেন্ট আইসিটির,Department oF ICT ডিপার্টমেন্ট আইসিটির,,,,,Mohanpur,মোহনপুর,Baksimoil,বাকশিমইল,24.549326,88.646388,coordinates,https://www.openstreetmap.org/way/529367535
+11436,office,"District Education Office, Rajshahi",,,,,,,,,,24.366488,88.596433,coordinates,https://www.openstreetmap.org/way/1041818015
+11437,office,"District Primary Education Office, Rajshahi",,,,,,,,,,24.370411,88.566521,coordinates,https://www.openstreetmap.org/way/553416757
+11438,office,Employee Union,কর্মচারী সমিতি,,,,"ECE Road, Rajshahi",,,,,24.363913,88.629127,coordinates,https://www.openstreetmap.org/way/1420264956
+11439,office,"Ena Ready Mix, Rajshahi Bypass, Rajshahi",,,,,,Paba,পবা,Horogram,হড়গ্রাম,24.401755,88.582797,coordinates,https://www.openstreetmap.org/node/10576309344
+11440,office,Engineering & Survey Institute,,,,,,,,,,24.369021,88.590717,coordinates,https://www.openstreetmap.org/node/10578873486
+11441,office,Fareast Islami Life Insurance Co. Ltd ফারইস্ট ইসলামী লাইফ ইন্স্যুরেন্স কোং লিঃ,Fareast Islami Life Insurance Co. Ltd ফারইস্ট ইসলামী লাইফ ইন্স্যুরেন্স কোং লিঃ,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.367704,88.752300,coordinates,https://www.openstreetmap.org/way/527460576
+11442,office,Forestry Sceience and Techonology Institute,,,,,"Koyerdara Road, Rajshahi",,,,,24.395237,88.605536,coordinates,https://www.openstreetmap.org/way/498914547
+11443,office,"Garage, Fruit Research Institute Research institute",,,,,,,,,,24.367699,88.655928,coordinates,https://www.openstreetmap.org/way/552981436
+11444,office,"Godagari Traffic Office, Godagori, Rajshahi",,,,,,Godagari,গোদাগাড়ী,,,24.470899,88.321637,coordinates,https://www.openstreetmap.org/way/1137977439
+11445,office,Grameen Phone Center,,,,,,,,,,24.363184,88.604426,coordinates,https://www.openstreetmap.org/node/6787288712
+11446,office,"Imam Training Academy Rajshahi, Islamic Foundation",,,,,,,,,,24.393685,88.608946,coordinates,https://www.openstreetmap.org/way/1133535040
+11447,office,Islam Tower,,,,,,,,,,24.365087,88.649000,coordinates,https://www.openstreetmap.org/node/6569238640
+11448,office,"Islamic Foundation Child Education Centre, Ujanpara - Bijoynagar Rd, Godagori",,,,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.435779,88.352942,coordinates,https://www.openstreetmap.org/way/1137148252
+11449,office,"Islamic Foundation, Rajshahi",,,,,,,,,,24.382497,88.608228,coordinates,https://www.openstreetmap.org/way/1133548239
+11450,office,"Jamia Islamia Darul Uloom Madania Madrassa, Rajshahi",,,,,,,,,,24.382115,88.607740,coordinates,https://www.openstreetmap.org/node/10567147520
+11451,office,Janata Bani Head Office,জনতা বানি হেড অফিস,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.366684,88.753997,coordinates,https://www.openstreetmap.org/node/5127824059
+11452,office,"Jannatul Ferdous Women Hafezia Model Madrasa, Darusha - Ct Station Rd, Rajshahi",,,,,,,,,,24.394852,88.568427,coordinates,https://www.openstreetmap.org/way/1044082683
+11453,office,M/S. Emon traders,,,,,,Godagari,গোদাগাড়ী,,,24.453434,88.340751,coordinates,https://www.openstreetmap.org/way/1137159587
+11454,office,"Natural Products Research Division, BCSIR Rajshahi Laboratories",,,,,,,,,,24.366267,88.654538,coordinates,https://www.openstreetmap.org/way/1055487926
+11455,office,"Navjagaran Shikshaniketan, Navjagaran Foundation, Rajshahi",,,,,,,,,,24.374661,88.656582,coordinates,https://www.openstreetmap.org/way/552985189
+11456,office,NewResultBD,,,,https://newresultbd.com,"Charghat, Rajshahi",Charghat,চারঘাট,,,24.281435,88.751184,coordinates,https://www.openstreetmap.org/node/6897516914
+11457,office,NRECA international Ltd. Nesco Offjce,,,,,,,,,,24.377555,88.620127,coordinates,https://www.openstreetmap.org/way/1040510408
+11458,office,"Office of the Deputy Director General, Rajshahi",,,,,,,,,,24.366937,88.579308,coordinates,https://www.openstreetmap.org/way/553004035
+11459,office,Pashchimanchal Gas Company Limited,,,,,,,,,,24.397481,88.608143,coordinates,https://www.openstreetmap.org/way/499051484
+11460,office,Physical Educational Institute,,,,,"Shahmukhdum Thana Road, Rajshahi",,,,,24.396706,88.605734,coordinates,https://www.openstreetmap.org/way/498836322
+11461,office,"Police Commissioner Residence, Rajshahi",,,,,,,,,,24.363873,88.572378,coordinates,https://www.openstreetmap.org/way/1058985970
+11462,office,"Premtali Jasim Uddin Dakhil Madrasa, Godagari, Rajshahi.",,,,,,Godagari,গোদাগাড়ী,Matikata,মাটিকাটা,24.395035,88.409181,coordinates,https://www.openstreetmap.org/way/871762954
+11463,office,Rajshahi Betar,,,,,,,,,,24.368565,88.576230,coordinates,https://www.openstreetmap.org/node/5346281827
+11464,office,Rajshahi Central Law College,,,,,,,,,,24.364861,88.625668,coordinates,https://www.openstreetmap.org/way/1055275364
+11465,office,Rajshahi College Campus,,,,https://www.rc.gov.bd/,"Saheb Bazar Rd, Rajshahi 6100, নাটোর সড়ক, Rajshahi",,,,,24.366002,88.596297,coordinates,https://www.openstreetmap.org/node/13006336410
+11466,office,Rajshahi Court Academy,,,,,,,,,,24.371434,88.565605,coordinates,https://www.openstreetmap.org/way/1136139454
+11467,office,Rajshahi Election Commission Office রাজশাহী নির্বাচন কমিশন অফিস,Rajshahi Election Commission Office রাজশাহী নির্বাচন কমিশন অফিস,,,,,,,,,24.369592,88.574017,coordinates,https://www.openstreetmap.org/way/528077499
+11468,office,Rajshahi Institute Of Biosciences,,,,,,,,,,24.366081,88.659415,coordinates,https://www.openstreetmap.org/way/1044315819
+11469,office,Rajshahi Institute Of Business & Technology,,,,,,,,,,24.361901,88.628248,coordinates,https://www.openstreetmap.org/way/1136413111
+11470,office,Rajshahi Polytecnic Institute,,,,,"Airport Road, Rajshahi",,,,,24.379761,88.608062,coordinates,https://www.openstreetmap.org/way/498882975
+11471,office,Rajshahir Somoy রাজশাহীর সময়,Rajshahir Somoy রাজশাহীর সময়,,,,,,,,,24.363064,88.630344,coordinates,https://www.openstreetmap.org/node/5130438762
+11472,office,S & S Architects & Consultant,এস এন্ড এস আর্কিটেক্ট এন্ড কনসালটেন্ট,,ssarchitects2012@gmail.com,,,,,,,24.363082,88.606177,coordinates,https://www.openstreetmap.org/node/14138873402
+11473,office,Sardah Degree College,সারদা ডিগ্রী কলেজ,,,,,Charghat,চারঘাট,,,24.299721,88.737897,coordinates,https://www.openstreetmap.org/node/12151662283
+11474,office,Science Laboratory Office,,,,,,,,,,24.366614,88.654539,coordinates,https://www.openstreetmap.org/way/1136434738
+11475,office,"Shah Sultan (RA) Kamil Madrasa, Godagari, Rajshahi.",,,,,,Godagari,গোদাগাড়ী,,,24.457334,88.333651,coordinates,https://www.openstreetmap.org/node/10600539055
+11476,office,"Shah Sultan Kamil Madrasa, Godagari, Rajshahi.",,,,,,Godagari,গোদাগাড়ী,,,24.457026,88.333323,coordinates,https://www.openstreetmap.org/way/1137159988
+11477,office,Shyampur Dakhil Madrasha,,,,,,Paba,পবা,,,24.356418,88.659489,coordinates,https://www.openstreetmap.org/way/1044296524
+11478,office,SilkCity Group,,,,https://www.silkcity.group/,"2/1, Boro Bongram, Chalk Para, Rajshahi",,,,,24.403054,88.624125,coordinates,https://www.openstreetmap.org/node/10873778005
+11479,office,Soil Resource Development Institute,,,,,,,,,,24.369198,88.662119,coordinates,https://www.openstreetmap.org/node/6569104573
+11480,office,Symphony Customer Care সিম্ফোনি কাস্টমার কেয়ার,Symphony Customer Care সিম্ফোনি কাস্টমার কেয়ার,,,,,,,,,24.364854,88.603199,coordinates,https://www.openstreetmap.org/node/5130515166
+11481,office,"Tahsinul Quran Girls Madrasa, Rajshahi",,,,,,,,,,24.382986,88.559740,coordinates,https://www.openstreetmap.org/way/1058763795
+11482,office,"Teacher's Training College, Medical Road, Rajshahi",,,,,,,,,,24.370230,88.587058,coordinates,https://www.openstreetmap.org/node/10578788761
+11483,office,"Teacher's Training College, Medical Road, Rajshahi, Rajshahi",,,,,,,,,,24.370367,88.586352,coordinates,https://www.openstreetmap.org/way/1042083013
+11484,office,The SilkCity Company,,,,https://cl.silkcity.group/,"2/1, Boro Bongram, Sopura, Rajshahi",,,,,24.403041,88.624148,coordinates,https://www.openstreetmap.org/node/10873820337
+11485,office,"Training Dormitory, Fruit Research Institute ফলের রিসার্চ ইন্সটিটিউট","Training Dormitory, Fruit Research Institute ফলের রিসার্চ ইন্সটিটিউট",,,,,,,,,24.368025,88.655925,coordinates,https://www.openstreetmap.org/way/552981434
+11486,office,"Upazila Election Office, Godagari, Rajshahi উপজেলা নির্বাচন অফিস, গোদাগাড়ী, রাজশাহী","Upazila Election Office, Godagari, Rajshahi উপজেলা নির্বাচন অফিস, গোদাগাড়ী, রাজশাহী",,,,Godagari,Godagari,গোদাগাড়ী,,,24.468968,88.322278,coordinates,https://www.openstreetmap.org/way/528110492
+11487,office,"Varendra Driving Training Centre, Rajshahi",,,,,,,,,,24.408405,88.607465,coordinates,https://www.openstreetmap.org/node/10576172945
+11488,office,Western Gas Company Limited (PGCL),,,,,,,,,,24.397500,88.607788,coordinates,https://www.openstreetmap.org/way/1134223908
+11489,office,কাতিলা দারুস সালাম ক্বওমী মাদরাসা,কাতিলা দারুস সালাম ক্বওমী মাদরাসা,,alimnaga1982@gmail.com,https://www.nagabazarshoppingcentre.com/,"নাগা বাজার–মুলিভিটা সড়ক, রাজশাহী",Bagmara,বাগমারা,Jogipara,যোগিপাড়া,24.577443,88.946527,coordinates,https://www.openstreetmap.org/node/13417167204
+11490,office,গোদাগাড়ী ভূমি রেজিস্ট্রি অফিস,গোদাগাড়ী ভূমি রেজিস্ট্রি অফিস,,,,Godagari,Godagari,গোদাগাড়ী,,,24.470759,88.322526,coordinates,https://www.openstreetmap.org/way/528110753
+11491,office,গোপীনাথপুর নুরানী হাফেজিয়া মাদ্রাসা,গোপীনাথপুর নুরানী হাফেজিয়া মাদ্রাসা,,alimnaga1982@gmail.com,https://www.nagabazarshoppingcentre.com/,"Naga Bazar-Birkutsha Road, Rajshahi",Bagmara,বাগমারা,Jogipara,যোগিপাড়া,24.567086,88.951555,coordinates,https://www.openstreetmap.org/node/13503018589
+11492,office,"ডিসি বাংলো, রাজশাহী","ডিসি বাংলো, রাজশাহী",,,,,,,,,24.364277,88.577817,coordinates,https://www.openstreetmap.org/way/553004046
+11493,office,"নুরে কুরআন হিফজ মাদরাসা, রাজশাহী","নুরে কুরআন হিফজ মাদরাসা, রাজশাহী",,,,,,,,,24.392506,88.607347,coordinates,https://www.openstreetmap.org/way/553399349
+11494,other,Sabas Bangla Play Ground,,,,,,,,,,24.366665,88.636926,coordinates,https://www.openstreetmap.org/way/204839298
+11495,pharmacy,Adis Medical Hall,,,,,,,,,,24.360461,88.624678,coordinates,https://www.openstreetmap.org/node/9590402418
+11496,pharmacy,Aiyon Pharmacy,,,,,,,,,,24.371784,88.582196,coordinates,https://www.openstreetmap.org/node/9587894878
+11497,pharmacy,Alif Pharmacy,,,,,,,,,,24.371358,88.583388,coordinates,https://www.openstreetmap.org/node/9587894850
+11498,pharmacy,Aroggo Niketon,,,,,,,,,,24.371346,88.583441,coordinates,https://www.openstreetmap.org/node/9587894849
+11499,pharmacy,Asha Pharmacy,,,,,,,,,,24.361599,88.612436,coordinates,https://www.openstreetmap.org/node/6782123005
+11500,pharmacy,Bismillah Pharmacy,,,,,,,,,,24.379898,88.564249,coordinates,https://www.openstreetmap.org/node/6801200655
+11501,pharmacy,Bismillah Pharmacy,,,,,,,,,,24.372765,88.583144,coordinates,https://www.openstreetmap.org/node/9587894870
+11502,pharmacy,D.M. Enterprise Rabbani,,,,,,Paba,পবা,Harian,হরিয়ান,24.394556,88.684751,coordinates,https://www.openstreetmap.org/node/5128358533
+11503,pharmacy,Dental Pharmacy,,,,,,,,,,24.372251,88.580783,coordinates,https://www.openstreetmap.org/node/9589195169
+11504,pharmacy,Drug House,,,,,,,,,,24.372330,88.582918,coordinates,https://www.openstreetmap.org/node/9587894875
+11505,pharmacy,Drug House,,,,,,,,,,24.372439,88.580159,coordinates,https://www.openstreetmap.org/node/9589195182
+11506,pharmacy,Fahim Pharmacy,,,,,,,,,,24.372273,88.580455,coordinates,https://www.openstreetmap.org/node/9589195176
+11507,pharmacy,Halima Pharmacy,,,,,,,,,,24.367226,88.643763,coordinates,https://www.openstreetmap.org/node/6618333406
+11508,pharmacy,Hamdard,,,,,,,,,,24.368700,88.579023,coordinates,https://www.openstreetmap.org/node/5346365227
+11509,pharmacy,Hamdard হামদর্দ,Hamdard হামদর্দ,,,,Rajshahi,,,,,24.368724,88.579027,coordinates,https://www.openstreetmap.org/way/528076331
+11510,pharmacy,Haque Medico,,,,,,,,,,24.371368,88.583826,coordinates,https://www.openstreetmap.org/node/9587894855
+11511,pharmacy,Hasib Pharmacy,,,,,,,,,,24.367252,88.643886,coordinates,https://www.openstreetmap.org/node/6618323605
+11512,pharmacy,J C Pharmacy জে সি ফার্মেসী,J C Pharmacy জে সি ফার্মেসী,,,,,,,,,24.365937,88.643544,coordinates,https://www.openstreetmap.org/node/5130394402
+11513,pharmacy,Jahan Pharmacy,,,,,,,,,,24.378739,88.580306,coordinates,https://www.openstreetmap.org/node/6801569107
+11514,pharmacy,Jahangir Pharmacy,,,,,,,,,,24.371527,88.583365,coordinates,https://www.openstreetmap.org/node/9587894843
+11515,pharmacy,Janosheba Pharmacy,,,,,,,,,,24.371539,88.583273,coordinates,https://www.openstreetmap.org/node/9587894841
+11516,pharmacy,Joti Pharmacy,,,,,,,,,,24.372671,88.583094,coordinates,https://www.openstreetmap.org/node/9587894872
+11517,pharmacy,Kamla Pharmacy,,,,,,,,,,24.371754,88.582260,coordinates,https://www.openstreetmap.org/node/9587894877
+11518,pharmacy,Kazi Pharmacy,,,,,,,,,,24.372744,88.583124,coordinates,https://www.openstreetmap.org/node/9587894871
+11519,pharmacy,Khan Medicine,,,,,,,,,,24.372648,88.583082,coordinates,https://www.openstreetmap.org/node/9587894873
+11520,pharmacy,Laskhipur Owshodghor,,,,,,,,,,24.370796,88.582032,coordinates,https://www.openstreetmap.org/node/9590393401
+11521,pharmacy,Laz Pharma,,,,,,,,,,24.372269,88.580729,coordinates,https://www.openstreetmap.org/node/9589195170
+11522,pharmacy,Madina Pharmacy,,,,,,,,,,24.370870,88.582069,coordinates,https://www.openstreetmap.org/node/9590393400
+11523,pharmacy,Maharajpur Pharmacy,,,,,,,,,,24.371386,88.583762,coordinates,https://www.openstreetmap.org/node/9587894853
+11524,pharmacy,Mimi Pharmacy,,,,,,,,,,24.372202,88.580660,coordinates,https://www.openstreetmap.org/node/9589195173
+11525,pharmacy,Moriom Pharmacy,,,,,,,,,,24.379906,88.564142,coordinates,https://www.openstreetmap.org/node/6801183725
+11526,pharmacy,Neela Pharmacy,,,,,Katakhali,Paba,পবা,,,24.365461,88.673738,coordinates,https://www.openstreetmap.org/node/5128075347
+11527,pharmacy,Owshi Pharmacy,,,,,,,,,,24.371352,88.583889,coordinates,https://www.openstreetmap.org/node/9587894856
+11528,pharmacy,Owshod Bhandar,,,,,,,,,,24.371319,88.583517,coordinates,https://www.openstreetmap.org/node/9587894847
+11529,pharmacy,Oxford Dental,,,,,,,,,,24.372419,88.582710,coordinates,https://www.openstreetmap.org/node/9587894863
+11530,pharmacy,Palash Dental,,,,,,,,,,24.368645,88.580983,coordinates,https://www.openstreetmap.org/node/9590393413
+11531,pharmacy,Palash Pharmacy,,,,,,,,,,24.371379,88.583792,coordinates,https://www.openstreetmap.org/node/9587894854
+11532,pharmacy,Prity Pharmacy,,,,,,Charghat,চারঘাট,,,24.282462,88.751593,coordinates,https://www.openstreetmap.org/node/5160254579
+11533,pharmacy,Prottasha Pharmacy,,,,,,,,,,24.361199,88.617322,coordinates,https://www.openstreetmap.org/node/6782045716
+11534,pharmacy,Prottasha pharmacy প্রত্যাশা ফার্মেসী,Prottasha pharmacy প্রত্যাশা ফার্মেসী,,,,,,,,,24.361568,88.615875,coordinates,https://www.openstreetmap.org/node/5130483149
+11535,pharmacy,Rafi pharmacy,,,,,,,,,,24.372753,88.582884,coordinates,https://www.openstreetmap.org/node/9587894866
+11536,pharmacy,Rahman Pharmacy,,,,,,,,,,24.371805,88.582125,coordinates,https://www.openstreetmap.org/node/9587894879
+11537,pharmacy,Rajib Pharmacy,,,,,,,,,,24.371917,88.581693,coordinates,https://www.openstreetmap.org/node/9589195162
+11538,pharmacy,Rajshahi Pharmacy,,,,,,,,,,24.371522,88.583342,coordinates,https://www.openstreetmap.org/node/9587894842
+11539,pharmacy,Sakib Pharmacy,,,,,,,,,,24.371499,88.583385,coordinates,https://www.openstreetmap.org/node/9587894844
+11540,pharmacy,Salma Pharmacy,,,,,,,,,,24.371157,88.582186,coordinates,https://www.openstreetmap.org/node/9590393398
+11541,pharmacy,Sarjikal Drug House,,,,,,,,,,24.371201,88.582223,coordinates,https://www.openstreetmap.org/node/9590393397
+11542,pharmacy,Sarker Madecal center,,,,,,Bagha,বাঘা,,,24.195198,88.851262,coordinates,https://www.openstreetmap.org/node/5160411895
+11543,pharmacy,Seba pharmacy,,,,,,,,,,24.380074,88.564682,coordinates,https://www.openstreetmap.org/node/6801227189
+11544,pharmacy,Setara Medicine Corner,,,,,,,,,,24.393573,88.607563,coordinates,https://www.openstreetmap.org/way/1133535186
+11545,pharmacy,Shahin Pharmacy,,,,,,,,,,24.380058,88.564873,coordinates,https://www.openstreetmap.org/node/6801208600
+11546,pharmacy,Shaila Pharmacy শায়লা ফার্মেসী,Shaila Pharmacy শায়লা ফার্মেসী,,,,Keshorhat,Mohanpur,মোহনপুর,,,24.592577,88.654484,coordinates,https://www.openstreetmap.org/node/5142499162
+11547,pharmacy,Shawon Pharmacy শাওন ফার্মেসী,Shawon Pharmacy শাওন ফার্মেসী,,,,,,,,,24.361480,88.627212,coordinates,https://www.openstreetmap.org/node/5130451969
+11548,pharmacy,Shovon Drugs,,,,,,,,,,24.372176,88.580725,coordinates,https://www.openstreetmap.org/node/9589195172
+11549,pharmacy,Somadhan Pharmacy,,,,,,,,,,24.378550,88.580297,coordinates,https://www.openstreetmap.org/node/6801576709
+11550,pharmacy,Sorbokhon Owshadhaloi,,,,,,,,,,24.371333,88.583472,coordinates,https://www.openstreetmap.org/node/9587894848
+11551,pharmacy,Tanor Pharmacy,,,,,,,,,,24.372390,88.582691,coordinates,https://www.openstreetmap.org/node/9587894862
+11552,pharmacy,The Pharma,,,,,,,,,,24.371397,88.583725,coordinates,https://www.openstreetmap.org/node/9587894852
+11553,pharmacy,আল্-ইমরান হোমিও হল,আল্-ইমরান হোমিও হল,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.560352,88.304906,coordinates,https://www.openstreetmap.org/node/5134446929
+11554,pitch,I badh Football Field,,,,,,,,,,24.370592,88.557101,coordinates,https://www.openstreetmap.org/way/1136148379
+11555,pitch,Juberi Tennis Ground,,,,,,,,,,24.367123,88.632698,coordinates,https://www.openstreetmap.org/way/205210860
+11556,pitch,Lone teniss ground,,,,,,Charghat,চারঘাট,,,24.311850,88.717523,coordinates,https://www.openstreetmap.org/way/531605487
+11557,pitch,Mohisalbari College Field,,,,,,Godagari,গোদাগাড়ী,,,24.458727,88.329785,coordinates,https://www.openstreetmap.org/node/10600526444
+11558,pitch,Pirijpur Cricket Field,,,,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.416834,88.372319,coordinates,https://www.openstreetmap.org/way/1137141914
+11559,pitch,Railway Field,,,,,,,,,,24.376856,88.616705,coordinates,https://www.openstreetmap.org/node/10593806921
+11560,pitch,Rajshahi Tennis Complex,,,,,,,,,,24.365297,88.571801,coordinates,https://www.openstreetmap.org/way/499137194
+11561,pitch,RUET Basketball Court,,,,,,,,,,24.367583,88.627247,coordinates,https://www.openstreetmap.org/way/553955901
+11562,pitch,RUET Tennis Ground,,,,,,,,,,24.368042,88.627184,coordinates,https://www.openstreetmap.org/way/553955903
+11563,pitch,"Sheikher Para football field, sekerpara, Godagari, Rajshahi.",,,,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.398695,88.396985,coordinates,https://www.openstreetmap.org/way/1323499403
+11564,pitch,Tennis Courts,,,,,,,,,,24.364879,88.571900,coordinates,https://www.openstreetmap.org/way/1058985976
+11565,pitch,পিরিজপুর ফুটবল মাঠ,পিরিজপুর ফুটবল মাঠ,,,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.417038,88.372269,coordinates,https://www.openstreetmap.org/node/10600399118
+11566,playground,Abhaya High School Playground,,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.504301,88.315116,coordinates,https://www.openstreetmap.org/node/10607457257
+11567,playground,"Agrani school and college, ruet chottor, Rajshahi",,,,,,,,,,24.371483,88.624316,coordinates,https://www.openstreetmap.org/node/10593825087
+11568,playground,"Al-Markazul Islami As-Salafi playground, Rajshahi - Naogaon Hwy, Rajshahi, Rajshahi",,,,,,,,,,24.409385,88.608116,coordinates,https://www.openstreetmap.org/node/10576157880
+11569,playground,"Basudebpur Playground, Basudebpur, Rajshahi",,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.527119,88.314622,coordinates,https://www.openstreetmap.org/node/10607526375
+11570,playground,Central Playground,কেন্দ্রীয় খেলার মাঠ,,,,,,,,,24.367481,88.628083,coordinates,https://www.openstreetmap.org/way/628994008
+11571,playground,Charghat Pilot High School Playground,,,,,,Charghat,চারঘাট,,,24.282968,88.752732,coordinates,https://www.openstreetmap.org/way/531610158
+11572,playground,Collectorate Playground,,,,,,,,,,24.366363,88.579620,coordinates,https://www.openstreetmap.org/node/10581042581
+11573,playground,College Playground,,,,,,,,,,24.377604,88.598090,coordinates,https://www.openstreetmap.org/way/1189855729
+11574,playground,field,,,,,,,,,,24.380720,88.565572,coordinates,https://www.openstreetmap.org/way/1259333448
+11575,playground,Godagari Government College Playground,,,,,,Godagari,গোদাগাড়ী,,,24.477360,88.318150,coordinates,https://www.openstreetmap.org/way/1137977981
+11576,playground,Habibur Rahman field,,,,,,,,,,24.372446,88.639888,coordinates,https://www.openstreetmap.org/way/1195990215
+11577,playground,"Haji Mohsin School Play Ground, School Rd, Rajshahi",,,,,,,,,,24.366040,88.587670,coordinates,https://www.openstreetmap.org/node/10580895076
+11578,playground,Hazrat Shah Mukhdum Central Eidgah,,,,,"eidgah road, Rajshahi",,,,,24.364278,88.588473,coordinates,https://www.openstreetmap.org/way/440315389
+11579,playground,Hosenigonj Primary School Playing Field,,,,,,,,,,24.368754,88.591194,coordinates,https://www.openstreetmap.org/node/10578879769
+11580,playground,Housing Quarter Playground,,,,,,,,,,24.381965,88.617363,coordinates,https://www.openstreetmap.org/node/10596076522
+11581,playground,Iblish Field,,,,,,,,,,24.368606,88.633040,coordinates,https://www.openstreetmap.org/way/1189558851
+11582,playground,"Kashiadanga College Field, Kashiadanga, Rajshahi",,,,,,Paba,পবা,Horogram,হড়গ্রাম,24.383905,88.545577,coordinates,https://www.openstreetmap.org/node/10578615565
+11583,playground,Matikata Adarsha Degree College Playground,,,,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.444216,88.349158,coordinates,https://www.openstreetmap.org/node/10600432727
+11584,playground,Medical College Mosque Playground,,,,,,,,,,24.374230,88.587282,coordinates,https://www.openstreetmap.org/node/10578824778
+11585,playground,Mission Girls' High School Playground,,,,,,,,,,24.372754,88.564435,coordinates,https://www.openstreetmap.org/node/10583993012
+11586,playground,Padma Residential Area,,,,,,,,,,24.376240,88.619554,coordinates,https://www.openstreetmap.org/node/10596159346
+11587,playground,"Padma residential area Eidgah field, Rajshahi",,,,,,,,,,24.381110,88.623394,coordinates,https://www.openstreetmap.org/node/10595988175
+11588,playground,Play ground,,,,,,Bagha,বাঘা,Monigram,মনিগ্রাম,24.203589,88.817770,coordinates,https://www.openstreetmap.org/way/531617102
+11589,playground,"PN School Playground, Rajshahi",,,,,,,,,,24.365651,88.602151,coordinates,https://www.openstreetmap.org/node/10583091190
+11590,playground,Postal Academy,,,,,,,,,,24.400917,88.605790,coordinates,https://www.openstreetmap.org/way/498908058
+11591,playground,"Rajshahi College Field, Rajshahi",,,,,,,,,,24.364013,88.595888,coordinates,https://www.openstreetmap.org/way/440313865
+11592,playground,"Rajshahi Collegiate School and College, Rajshahi, Rajshahi",,,,,,,,,,24.365693,88.596892,coordinates,https://www.openstreetmap.org/node/10580970420
+11593,playground,RRF Training Center Ground,,,,,,,,,,24.371050,88.562386,coordinates,https://www.openstreetmap.org/way/1135412349
+11594,playground,school Field,,,,,,Charghat,চারঘাট,Charghat,চারঘাট,24.252088,88.777136,coordinates,https://www.openstreetmap.org/way/1040803494
+11595,playground,Shaheed Mamun Mahmud School and College Playground,,,,,,,,,,24.366508,88.567267,coordinates,https://www.openstreetmap.org/node/10591418351
+11596,playground,Shahid Minar Playground,,,,,,,,,,24.363190,88.629151,coordinates,https://www.openstreetmap.org/way/628487988
+11597,playground,"Sonadighi High School Playground, Rajshahi - Nawabganj Hwy",,,,,,Godagari,গোদাগাড়ী,Matikata,মাটিকাটা,24.429440,88.400929,coordinates,https://www.openstreetmap.org/node/10600478203
+11598,playground,গুলগফুর খেলার মাঠ,গুলগফুর খেলার মাঠ,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.556849,88.306629,coordinates,https://www.openstreetmap.org/node/10607598154
+11599,playground,বাসুদেবপুর মাদ্রাসা মাঠ,বাসুদেবপুর মাদ্রাসা মাঠ,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.528836,88.313423,coordinates,https://www.openstreetmap.org/node/10607550812
+11600,playground,বাসুদেবপুর স্কুল মাঠ,বাসুদেবপুর স্কুল মাঠ,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.527181,88.313490,coordinates,https://www.openstreetmap.org/node/10607457096
+11601,playground,বিদিরপুর ফুটবল মাঠ,বিদিরপুর ফুটবল মাঠ,,,,,Godagari,গোদাগাড়ী,Asariadaha,আষাড়িয়াদহ,24.411798,88.378308,coordinates,https://www.openstreetmap.org/node/10600380106
+11602,power_plant,Katakhali Power Plant,,,,,,Paba,পবা,,,24.367967,88.675927,coordinates,https://www.openstreetmap.org/way/243559196
+11603,power_substation,Katakhali Power plant,,,,,,Paba,পবা,,,24.366095,88.676450,coordinates,https://www.openstreetmap.org/way/274387971
+11604,power_substation,Rajshahi(N),,,,,,Paba,পবা,Horogram,হড়গ্রাম,24.411945,88.572229,coordinates,https://www.openstreetmap.org/way/957137779
+11605,restaurant,2nd Science Chipa,,,,,,,,,,24.370850,88.637545,coordinates,https://www.openstreetmap.org/node/11054131610
+11606,restaurant,Baikali Hotel বৈকালী হোটেল,Baikali Hotel বৈকালী হোটেল,,,,,,,,,24.362352,88.628828,coordinates,https://www.openstreetmap.org/node/5130443960
+11607,restaurant,Bangla Tiffin,বাংলা টিফিন,,,,,,,,,24.366924,88.642625,coordinates,https://www.openstreetmap.org/way/553428857
+11608,restaurant,Berlin Fastfood & Restaurant বার্লিন ফাস্টফুড & রেঁস্তোরা,Berlin Fastfood & Restaurant বার্লিন ফাস্টফুড & রেঁস্তোরা,,,,,,,,,24.364070,88.632402,coordinates,https://www.openstreetmap.org/node/5130429033
+11609,restaurant,Bishal Confectionary বিশাল কসফেকশনারী,Bishal Confectionary বিশাল কসফেকশনারী,,,,,,,,,24.364906,88.598812,coordinates,https://www.openstreetmap.org/node/5132411046
+11610,restaurant,Bismillah Hotel বিসমিল্লাহ হোটেল,Bismillah Hotel বিসমিল্লাহ হোটেল,,,,,Godagari,গোদাগাড়ী,,,24.468505,88.323605,coordinates,https://www.openstreetmap.org/node/5132892169
+11611,restaurant,Bismillah Restaurant,,,,,Puthia,Puthia,পুঠিয়া,,,24.371857,88.839754,coordinates,https://www.openstreetmap.org/node/5127722926
+11612,restaurant,Boishaki Restaurant বৈশাখী রেস্টুরেন্ট,Boishaki Restaurant বৈশাখী রেস্টুরেন্ট,,,,,,,,,24.361678,88.627461,coordinates,https://www.openstreetmap.org/node/5130445679
+11613,restaurant,Bot Tola Hotel,,,,,Dhaka - Rajshahi Highway,,,,,24.375214,88.643104,coordinates,https://www.openstreetmap.org/node/11054131607
+11614,restaurant,C- Block Canteen,,,,,,,,,,24.365287,88.593043,coordinates,https://www.openstreetmap.org/way/528052765
+11615,restaurant,Canteen zia Hall,,,,,,,,,,24.374351,88.639390,coordinates,https://www.openstreetmap.org/node/11054131608
+11616,restaurant,Canteen zia hall,,,,,,,,,,24.374214,88.640839,coordinates,https://www.openstreetmap.org/node/11054134306
+11617,restaurant,Chan Tara Hotel চান তারা হোটেল,Chan Tara Hotel চান তারা হোটেল,,,,,,,,,24.370869,88.623026,coordinates,https://www.openstreetmap.org/node/5130219787
+11618,restaurant,Chilis Chinese & Restaurant চিলিস চাইনিজ এন্ড রেস্টুরেন্ট,Chilis Chinese & Restaurant চিলিস চাইনিজ এন্ড রেস্টুরেন্ট,,,,,,,,,24.365425,88.600592,coordinates,https://www.openstreetmap.org/node/5130518498
+11619,restaurant,Cookie Jar,,,,,,,,,,24.368711,88.581282,coordinates,https://www.openstreetmap.org/node/3588042990
+11620,restaurant,Dilkhos Hotel and mistanno vandar 2,,,,,,Godagari,গোদাগাড়ী,,,24.468120,88.323873,coordinates,https://www.openstreetmap.org/node/5132878338
+11621,restaurant,Dining Zia Hall,,,,,,,,,,24.374512,88.639403,coordinates,https://www.openstreetmap.org/node/11054134307
+11622,restaurant,Dining zia Hall,,,,,,,,,,24.374119,88.640835,coordinates,https://www.openstreetmap.org/node/11054134405
+11623,restaurant,"Dining, Mader Bux Hall",,,,,,,,,,24.373241,88.641540,coordinates,https://www.openstreetmap.org/node/11054133906
+11624,restaurant,Dyning Hall,,,,,,Charghat,চারঘাট,,,24.312520,88.718235,coordinates,https://www.openstreetmap.org/way/531607043
+11625,restaurant,Golden Chef,,,,,,,,,,24.377887,88.583055,coordinates,https://www.openstreetmap.org/node/6801599686
+11626,restaurant,Golden Food,,,,,,,,,,24.366923,88.642547,coordinates,https://www.openstreetmap.org/node/6734851766
+11627,restaurant,Good Chef,,,,,,Charghat,চারঘাট,,,24.283569,88.752144,coordinates,https://www.openstreetmap.org/node/5160253742
+11628,restaurant,Grill House,গ্রিল হাউজ,,ashikur2005@gmail.com,,"Kazla Mor কাজলা মোড়, Rajshahi",,,,,24.364226,88.632334,coordinates,https://www.openstreetmap.org/node/12660706748
+11629,restaurant,Halal Restaurant,,,,,,Godagari,গোদাগাড়ী,,,24.469262,88.323373,coordinates,https://www.openstreetmap.org/node/5132908024
+11630,restaurant,Hotel Rajonigondha হোটেল রজনীগন্ধা,Hotel Rajonigondha হোটেল রজনীগন্ধা,,,,,,,,,24.374302,88.611534,coordinates,https://www.openstreetmap.org/node/5130110677
+11631,restaurant,Hotel Surjomukhi হোটেল সূর্যমুখী,Hotel Surjomukhi হোটেল সূর্যমুখী,,,,,,,,,24.364489,88.599696,coordinates,https://www.openstreetmap.org/node/5132380480
+11632,restaurant,Iqbal Hotel,,,,,Rajshahi,,,,,24.367496,88.625032,coordinates,https://www.openstreetmap.org/node/5130347347
+11633,restaurant,Ishak kala vuna,,,,,Katakhali,Paba,পবা,,,24.365021,88.678414,coordinates,https://www.openstreetmap.org/node/5128049929
+11634,restaurant,Islami Bank Medical College Hospital Canteen,ইসলামী ব্যাংক মেডিকেল কলেজ হাসপাতালের ক্যান্টিন,,,,,,,,,24.412141,88.608980,coordinates,https://www.openstreetmap.org/node/5142357354
+11635,restaurant,Jamjam One Time Store,,,,,Rajshahi,,,,,24.365030,88.599296,coordinates,https://www.openstreetmap.org/node/5132389450
+11636,restaurant,Jilapi Vandar Hotel and Restaurant,,,,,,,,,,24.367752,88.644904,coordinates,https://www.openstreetmap.org/node/6615592323
+11637,restaurant,Kalam Food Corner,,,,,,,,,,24.370649,88.636540,coordinates,https://www.openstreetmap.org/node/11054134605
+11638,restaurant,Kashem Restaurant কাসেম রেস্টুরেন্ট,Kashem Restaurant কাসেম রেস্টুরেন্ট,,,,,,,,,24.368220,88.624318,coordinates,https://www.openstreetmap.org/node/5130343492
+11639,restaurant,Kuddus Ali Restaurant কুদ্দুস আলী রেঁস্তোরা,Kuddus Ali Restaurant কুদ্দুস আলী রেঁস্তোরা,,,,,Paba,পবা,,,24.457449,88.612688,coordinates,https://www.openstreetmap.org/node/5142387003
+11640,restaurant,Kudos,,,,https://kudos.com.bd/,,,,,,24.367636,88.601574,coordinates,https://www.openstreetmap.org/node/12989077582
+11641,restaurant,Madar Bux Hall Canteen (Khurshid Canteen),,,,,,,,,,24.373346,88.641604,coordinates,https://www.openstreetmap.org/node/11054134305
+11642,restaurant,Master Chef,,,,,,,,,,24.370584,88.602313,coordinates,https://www.openstreetmap.org/node/4859699522
+11643,restaurant,Mayer Dowa Hotel and Resturent,,,,,Belpukuria,Puthia,পুঠিয়া,Belpukuria,বেলপুকুরিয়া,24.365971,88.725188,coordinates,https://www.openstreetmap.org/node/5127993815
+11644,restaurant,Mehedi Restaurant,,,,,"Sadhur More, Boalia, Rajshahi",,,,,24.366798,88.618517,coordinates,https://www.openstreetmap.org/node/7817068942
+11645,restaurant,Mezban(মেজবান),Mezban(মেজবান),,,,,,,,,24.364659,88.599813,coordinates,https://www.openstreetmap.org/node/5132378123
+11646,restaurant,Mouchak Hotel মৌচাক হোটেল,Mouchak Hotel মৌচাক হোটেল,,,,Rajshahi,,,,,24.374492,88.611100,coordinates,https://www.openstreetmap.org/node/5130110056
+11647,restaurant,Mughal Biriyani & Bangla Restora,,,,,Rajshahi,,,,,24.366205,88.597408,coordinates,https://www.openstreetmap.org/node/5132484683
+11648,restaurant,Nanking Chinese Resturant,নানকিং চাইনিজ রেস্টুরেন্ট,,,,,,,,,24.367697,88.581502,coordinates,https://www.openstreetmap.org/way/353023396
+11649,restaurant,New Tripti Hotel and Restaurant নিউ তৃপ্তি হোটেল এন্ড রেস্টুরেন্ট,New Tripti Hotel and Restaurant নিউ তৃপ্তি হোটেল এন্ড রেস্টুরেন্ট,,,,Nowdapara,,,,,24.407043,88.615389,coordinates,https://www.openstreetmap.org/node/5128499090
+11650,restaurant,Nice Mistanna Vander,,,,,,Godagari,গোদাগাড়ী,Matikata,মাটিকাটা,24.432242,88.390412,coordinates,https://www.openstreetmap.org/node/5132799376
+11651,restaurant,Nirala Hotel And Resturant,,,,,,,,,,24.367835,88.624897,coordinates,https://www.openstreetmap.org/node/5130346236
+11652,restaurant,Nirala Hotel And Resturant নিরালা,Nirala Hotel And Resturant নিরালা,,,,,,,,,24.368525,88.624252,coordinates,https://www.openstreetmap.org/node/5130344328
+11653,restaurant,orders up / legacy,,,,,,,,,,24.365039,88.601095,coordinates,https://www.openstreetmap.org/node/5040180221
+11654,restaurant,Otithi Hotel & Restaurant,,,,,,,,,,24.374716,88.622269,coordinates,https://www.openstreetmap.org/node/5130142263
+11655,restaurant,Parjatan Bar & Restaurent রাজশাহী পর্যটন বার ও রেস্তোঁরা,Parjatan Bar & Restaurent রাজশাহী পর্যটন বার ও রেস্তোঁরা,,,,Rajshahi,,,,,24.368356,88.572082,coordinates,https://www.openstreetmap.org/node/5132683769
+11656,restaurant,Rajib Hotels and Restaurants রাজীব হোটেল এন্ড রেস্টুরেন্ট,Rajib Hotels and Restaurants রাজীব হোটেল এন্ড রেস্টুরেন্ট,,,,,,,,,24.366002,88.643282,coordinates,https://www.openstreetmap.org/node/5130394329
+11657,restaurant,Rana Misti Ghar,,,,,,,,,,24.367935,88.581174,coordinates,https://www.openstreetmap.org/node/5132638734
+11658,restaurant,Razia Chinese and Thai Restuarant,,,,,,,,,,24.383840,88.608064,coordinates,https://www.openstreetmap.org/node/5344390094
+11659,restaurant,Razia Chinese and Thai Restuarant,,,,,Rajshahi,,,,,24.383855,88.608043,coordinates,https://www.openstreetmap.org/way/527732232
+11660,restaurant,Riyad Hotel and Restaurant,,,,,Binodpur,,,,,24.367711,88.645487,coordinates,https://www.openstreetmap.org/node/5128218870
+11661,restaurant,Rowsonara Ara Hotel,,,,,,Bagha,বাঘা,,,24.195543,88.834696,coordinates,https://www.openstreetmap.org/node/5160404327
+11662,restaurant,ROYAL KITCHEN রাজকীয় রান্নাঘর,ROYAL KITCHEN রাজকীয় রান্নাঘর,,,,,,,,,24.367389,88.643679,coordinates,https://www.openstreetmap.org/node/5130386674
+11663,restaurant,Seasoning continental & fast food সীজনিং কন্টিনেন্টাল এন্ড ফাস্টফুড,Seasoning continental & fast food সীজনিং কন্টিনেন্টাল এন্ড ফাস্টফুড,,,,,,,,,24.370268,88.567926,coordinates,https://www.openstreetmap.org/node/5132696890
+11664,restaurant,Seyamoon Restaurant সেয়ামুন রেস্তোঁরা,Seyamoon Restaurant সেয়ামুন রেস্তোঁরা,,,,,,,,,24.364460,88.632773,coordinates,https://www.openstreetmap.org/node/5130420238
+11665,restaurant,Shah Hotel & Restaurant শাহ হোটেল এন্ড রেঁস্তোরা,Shah Hotel & Restaurant শাহ হোটেল এন্ড রেঁস্তোরা,,,,,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,24.394282,88.455026,coordinates,https://www.openstreetmap.org/node/5132786132
+11666,restaurant,Shibgonj Sweets,,,,,,,,,,24.365876,88.597868,coordinates,https://www.openstreetmap.org/node/5132458546
+11667,restaurant,Shifa Hotel and Restaurant,,,,,Binodpur,,,,,24.367885,88.645228,coordinates,https://www.openstreetmap.org/node/5128217721
+11668,restaurant,Star Kabab And Restaurant স্টার কাবাব পাবেন এবং রেস্টুরেন্ট,Star Kabab And Restaurant স্টার কাবাব পাবেন এবং রেস্টুরেন্ট,,,,,,,,,24.365602,88.599372,coordinates,https://www.openstreetmap.org/node/5132413323
+11669,restaurant,Surmhamad Hotel,,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.558523,88.305728,coordinates,https://www.openstreetmap.org/node/5134444644
+11670,restaurant,Talukdar Restuarant,,,,,,Paba,পবা,,,24.428118,88.610518,coordinates,https://www.openstreetmap.org/node/5142373885
+11671,restaurant,The Hideout Cafe,,,,,,,,,,24.371598,88.602906,coordinates,https://www.openstreetmap.org/node/14438319201
+11672,restaurant,TOIMUR Hotel and Restaurant,,,,,,Godagari,গোদাগাড়ী,,,24.466594,88.325545,coordinates,https://www.openstreetmap.org/node/5132857435
+11673,restaurant,Twist & Taste,,,,,Rajshahi,,,,,24.366020,88.600177,coordinates,https://www.openstreetmap.org/node/2859439632
+11674,restaurant,Vai Vai Hotel ভাই ভাই হোটেল,Vai Vai Hotel ভাই ভাই হোটেল,,,,,,,,,24.374823,88.620154,coordinates,https://www.openstreetmap.org/node/5130127216
+11675,restaurant,Wonder Fry,,,,,,,,,,24.365488,88.598085,coordinates,https://www.openstreetmap.org/node/5132455186
+11676,restaurant,ইয়াং কিং কমিউনিটি সেন্টার,ইয়াং কিং কমিউনিটি সেন্টার,,,,,,,,,24.369269,88.575698,coordinates,https://www.openstreetmap.org/way/528076646
+11677,restaurant,মৌচাক মিষ্টি ভান্ডার,মৌচাক মিষ্টি ভান্ডার,,,,,,,,,24.366024,88.598069,coordinates,https://www.openstreetmap.org/node/5132456383
+11678,shop,"319/B - Mader Bux Hall, RU",,,,http://abidhasan.com.bd,Station Bazar Road,,,,,24.373493,88.642626,coordinates,https://www.openstreetmap.org/node/11054133905
+11679,shop,Afia Fashion World আফিয়া ফ্যাশন বিশ্বের,Afia Fashion World আফিয়া ফ্যাশন বিশ্বের,,,,,,,,,24.361131,88.617460,coordinates,https://www.openstreetmap.org/node/5130481112
+11680,shop,Akhi Enterprise আঁখি এন্টারপ্রাইজ,Akhi Enterprise আঁখি এন্টারপ্রাইজ,,,,,Bagha,বাঘা,Monigram,মনিগ্রাম,24.210413,88.804470,coordinates,https://www.openstreetmap.org/node/5160306162
+11681,shop,Al Helal Trader's,,,,,,Godagari,গোদাগাড়ী,,,24.469284,88.322886,coordinates,https://www.openstreetmap.org/node/5132907583
+11682,shop,Al MODINA DECORATOR,,,,,Godagari,Godagari,গোদাগাড়ী,,,24.469161,88.323590,coordinates,https://www.openstreetmap.org/node/5132905222
+11683,shop,Alim Store,,,,,Belpukuria,Puthia,পুঠিয়া,Belpukuria,বেলপুকুরিয়া,24.366541,88.728214,coordinates,https://www.openstreetmap.org/way/527464648
+11684,shop,Anamika Cloth Store অনামিকা কাপড়ের দোকান,Anamika Cloth Store অনামিকা কাপড়ের দোকান,,,,Rajshahi,,,,,24.365601,88.599290,coordinates,https://www.openstreetmap.org/node/5132401281
+11685,shop,Ananda Bazar আনন্দ বাজার,Ananda Bazar আনন্দ বাজার,,,,,,,,,24.375850,88.622472,coordinates,https://www.openstreetmap.org/node/5130128757
+11686,shop,Anonnaya Tailor অনন্যা টেইলর,Anonnaya Tailor অনন্যা টেইলর,,,,,,,,,24.361075,88.617651,coordinates,https://www.openstreetmap.org/node/5130478831
+11687,shop,Anwar Tea Stall,,,,,,,,,,24.368057,88.645303,coordinates,https://www.openstreetmap.org/node/6615532313
+11688,shop,Arif Telecom & Store,,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.558450,88.304019,coordinates,https://www.openstreetmap.org/node/5134446031
+11689,shop,Aristocart Pastry shop,,,,,Rajshahi,,,,,24.365785,88.599186,coordinates,https://www.openstreetmap.org/node/5132434509
+11690,shop,Arongo Store & Bkash- Dutch Bangla Bank,আড়ং স্টোর ও বিকাশ-ডাচ বাংলা ব্যাংক,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.557669,88.305837,coordinates,https://www.openstreetmap.org/node/5134442835
+11691,shop,Arosh Confectionery And Variety Store,,,,,,,,,,24.362283,88.606419,coordinates,https://www.openstreetmap.org/node/6787249662
+11692,shop,ASTGD - Software Company Rajshahi,,,,,,,,,,24.372004,88.559464,coordinates,https://www.openstreetmap.org/node/10591443743
+11693,shop,Ataur Garments,,,,,,,,,,24.367464,88.644009,coordinates,https://www.openstreetmap.org/node/6615781028
+11694,shop,Aynal Tea store,,,,,Between 2nd & 3rd science,,,,,24.370971,88.637596,coordinates,https://www.openstreetmap.org/node/11046149137
+11695,shop,Azad Traders,,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.531392,88.314654,coordinates,https://www.openstreetmap.org/node/5134416522
+11696,shop,Baatighar,,,,,,,,,,24.365421,88.604411,coordinates,https://www.openstreetmap.org/node/13323884501
+11697,shop,Babu's Shop,,,,,,,,,,24.393414,88.607940,coordinates,https://www.openstreetmap.org/way/1219679239
+11698,shop,Badsha Store,বাদশা স্টোর,,,,"RUET Road, Rajshahi",,,,,24.366986,88.626154,coordinates,https://www.openstreetmap.org/way/1419205301
+11699,shop,BAGHA COSMETIC,,,,,,Bagha,বাঘা,,,24.195515,88.837288,coordinates,https://www.openstreetmap.org/node/5160405381
+11700,shop,Banglalion Wimax Customer Care Rajshahi,,,,,,,,,,24.405012,88.619451,coordinates,https://www.openstreetmap.org/node/5128495647
+11701,shop,Bastra Sombhar,,,,,,,,,,24.367695,88.643772,coordinates,https://www.openstreetmap.org/node/6615761165
+11702,shop,Basudeppur Sohid Plaza,,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.531316,88.314800,coordinates,https://www.openstreetmap.org/node/5134425521
+11703,shop,BD Store বিডি স্টোর,BD Store বিডি স্টোর,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.366771,88.755080,coordinates,https://www.openstreetmap.org/node/5127802276
+11704,shop,Beeztola,,,,,Rajshahi,Paba,পবা,,,24.457794,88.612673,coordinates,https://www.openstreetmap.org/node/5142408327
+11705,shop,Bengal Confectionary,,,,,,,,,,24.364796,88.602923,coordinates,https://www.openstreetmap.org/node/6787389336
+11706,shop,Bidirpur Hat,,,,,,Godagari,গোদাগাড়ী,,,24.458374,88.332435,coordinates,https://www.openstreetmap.org/node/5132848780
+11707,shop,bidyasagor library,,,,,"University of rajshahi, rajshahi",,,,,24.368965,88.636164,coordinates,https://www.openstreetmap.org/way/1189564679
+11708,shop,Binodpur Meat Bazar বিনোদপুর মাংস বাজার,Binodpur Meat Bazar বিনোদপুর মাংস বাজার,,,,,,,,,24.367644,88.643669,coordinates,https://www.openstreetmap.org/node/5130387029
+11709,shop,Bisal Bakery বিশাল বেকারী,Bisal Bakery বিশাল বেকারী,,,,,,,,,24.365855,88.599937,coordinates,https://www.openstreetmap.org/node/5130576506
+11710,shop,"Bismillah Decorator, Rajshahi",,,,,,Paba,পবা,Horogram,হড়গ্রাম,24.393123,88.570903,coordinates,https://www.openstreetmap.org/node/10576212770
+11711,shop,Bismillah Store,,,,,,,,,,24.360384,88.629021,coordinates,https://www.openstreetmap.org/node/13713390456
+11712,shop,Blush & Beauty গোলাপী আভা ও সৌন্দর্য,Blush & Beauty গোলাপী আভা ও সৌন্দর্য,,,,,,,,,24.365364,88.599814,coordinates,https://www.openstreetmap.org/node/5132355197
+11713,shop,Bodrul Enterprise,,,,,Rajshahi,,,,,24.383015,88.608045,coordinates,https://www.openstreetmap.org/node/5130039059
+11714,shop,Boi Mela Library বই মেলা,Boi Mela Library বই মেলা,,,,,Charghat,চারঘাট,,,24.283750,88.752640,coordinates,https://www.openstreetmap.org/node/5160253162
+11715,shop,Boishakhi Misti Bagan,,,,,,,,,,24.367788,88.645011,coordinates,https://www.openstreetmap.org/node/6615565106
+11716,shop,Bondhon Confectionery & Rokomary Shop,,,,,,,,,,24.367082,88.643761,coordinates,https://www.openstreetmap.org/node/6618339205
+11717,shop,Bulbul Library,,,,,Sardah muktarpur Road,Charghat,চারঘাট,,,24.297612,88.740023,coordinates,https://www.openstreetmap.org/node/5219501921
+11718,shop,Channel Electronic Ltd,চ্যানেল ইলেকট্রনিক লিমিটেড,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.366754,88.753770,coordinates,https://www.openstreetmap.org/node/5127864230
+11719,shop,Computer Home,,,,,,,,,,24.367233,88.642603,coordinates,https://www.openstreetmap.org/node/6669732899
+11720,shop,daigy genarel store ডেইজী জেনারেল স্টোর,daigy genarel store ডেইজী জেনারেল স্টোর,,,,,,,,,24.367710,88.644597,coordinates,https://www.openstreetmap.org/node/5128222615
+11721,shop,Department of Radiology and Imaging,,,,,,,,,,24.370338,88.586579,coordinates,https://www.openstreetmap.org/way/1042083014
+11722,shop,Diamond Furniture House,,,,,,,,,,24.364008,88.631867,coordinates,https://www.openstreetmap.org/node/6768774439
+11723,shop,"Dingi Restaurant & Tea House, Rajshahi",,,,,,Paba,পবা,Harian,হরিয়ান,24.361087,88.604871,coordinates,https://www.openstreetmap.org/node/10581355311
+11724,shop,Dream Group,,,,,,Mohanpur,মোহনপুর,Mougachi,মৌগাছি,24.482693,88.610335,coordinates,https://www.openstreetmap.org/node/5142451021
+11725,shop,Durjoy Store দূর্জয় ষ্টোর,Durjoy Store দূর্জয় ষ্টোর,,,,Rajshahi,,,,,24.373913,88.561972,coordinates,https://www.openstreetmap.org/node/5132735294
+11726,shop,Forhad Store ফরহাদ স্টোর,Forhad Store ফরহাদ স্টোর,,,,,,,,,24.367954,88.644663,coordinates,https://www.openstreetmap.org/node/5128223158
+11727,shop,Fozli Mango Pack,,,,,Rajshahi,,,,,24.365930,88.598278,coordinates,https://www.openstreetmap.org/node/5132458369
+11728,shop,Friends Fashion,,,,,,Bagha,বাঘা,,,24.195562,88.837034,coordinates,https://www.openstreetmap.org/node/5160404253
+11729,shop,Gallery Apex গ্যালারি এপেক্স,Gallery Apex গ্যালারি এপেক্স,,,,,Bagha,বাঘা,,,24.195284,88.837474,coordinates,https://www.openstreetmap.org/node/5160405498
+11730,shop,Gorgeous Tailors & Fabric,,,,,,,,,,24.364904,88.598685,coordinates,https://www.openstreetmap.org/node/5132415471
+11731,shop,Government Dairy and Cattle Improvement Farm,,,,,,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,24.392421,88.450725,coordinates,https://www.openstreetmap.org/node/10599301898
+11732,shop,Habiba Telecom,,,,,,Charghat,চারঘাট,Charghat,চারঘাট,24.251561,88.776771,coordinates,https://www.openstreetmap.org/node/9582826531
+11733,shop,halur Mor ঢালুর মোড় Rajshahi,halur Mor ঢালুর মোড় Rajshahi,,,,,,,,,24.374141,88.559230,coordinates,https://www.openstreetmap.org/node/5132740527
+11734,shop,Huawei Showroom হুয়াওয়ে শোরুম,Huawei Showroom হুয়াওয়ে শোরুম,,,,Keshorhat,Mohanpur,মোহনপুর,,,24.592124,88.654338,coordinates,https://www.openstreetmap.org/node/5142499691
+11735,shop,Index Plaza,,,,,,,,,,24.369622,88.572573,coordinates,https://www.openstreetmap.org/node/5346247562
+11736,shop,Index Plaza ইন্ডেক্স প্লাজা,Index Plaza ইন্ডেক্স প্লাজা,,,,Rajshahi,,,,,24.369679,88.572573,coordinates,https://www.openstreetmap.org/way/528077981
+11737,shop,Ishita Computer &Studio,,,,,,Godagari,গোদাগাড়ী,,,24.458839,88.331709,coordinates,https://www.openstreetmap.org/node/5132850312
+11738,shop,Jalal Traders জালাল ট্রেডার্স,Jalal Traders জালাল ট্রেডার্স,,,,Binodpur,,,,,24.367609,88.644245,coordinates,https://www.openstreetmap.org/node/5130376398
+11739,shop,Jalal Varieties Store জালাল বৈচিত্র্যের স্টোর,Jalal Varieties Store জালাল বৈচিত্র্যের স্টোর,,,,Rajshahi,,,,,24.403334,88.607195,coordinates,https://www.openstreetmap.org/node/5129979115
+11740,shop,Jalil Biswas Point জলিল বিশ্বাস পয়েন্ট,Jalil Biswas Point জলিল বিশ্বাস পয়েন্ট,,,,,,,,,24.365222,88.599784,coordinates,https://www.openstreetmap.org/node/5132355399
+11741,shop,Jewel Pan Store.talaimari,,,,,,,,,,24.361576,88.627167,coordinates,https://www.openstreetmap.org/node/5130451794
+11742,shop,Jewel Store জুয়েল স্টোর,Jewel Store জুয়েল স্টোর,,,,Belpukuria,Puthia,পুঠিয়া,Belpukuria,বেলপুকুরিয়া,24.365452,88.723466,coordinates,https://www.openstreetmap.org/node/5127992564
+11743,shop,Jibon-Likhon Super Market,,,,,,Charghat,চারঘাট,Charghat,চারঘাট,24.251306,88.776388,coordinates,https://www.openstreetmap.org/node/9582804404
+11744,shop,JM Classic Fashion,,,,,"223, Station Road",,,,,24.371049,88.603095,coordinates,https://www.openstreetmap.org/node/4384207692
+11745,shop,Joynal Motors,,,,,,,,,,24.361686,88.615471,coordinates,https://www.openstreetmap.org/node/6782079703
+11746,shop,kabir's shop,,,,,,Charghat,চারঘাট,,,24.258228,88.760146,coordinates,https://www.openstreetmap.org/node/9582861162
+11747,shop,Kachabazar Sahebbazar,,,,,,,,,,24.365781,88.597350,coordinates,https://www.openstreetmap.org/node/5132460648
+11748,shop,Kakramari Bazar কাকড়ামারি বাজার,Kakramari Bazar কাকড়ামারি বাজার,,,,,Charghat,চারঘাট,,,24.258166,88.759952,coordinates,https://www.openstreetmap.org/node/5160281881
+11749,shop,Kamal Store,,,,,Sardah Bazar 2 No. Goli,Charghat,চারঘাট,,,24.297307,88.740043,coordinates,https://www.openstreetmap.org/node/5219501223
+11750,shop,kamarpara am bazar কামারপাড়া বাজার,kamarpara am bazar কামারপাড়া বাজার,,,,,Mohanpur,মোহনপুর,Raighati,রায়ঘাটি,24.630302,88.666675,coordinates,https://www.openstreetmap.org/node/5142511340
+11751,shop,Kaporpotti,,,,,,,,,,24.365866,88.598658,coordinates,https://www.openstreetmap.org/node/5132440608
+11752,shop,Karima Enterprise,,,,,,,,,,24.392222,88.607703,coordinates,https://www.openstreetmap.org/node/11345613977
+11753,shop,Katakhali Sports,,,,,Katakhali,Paba,পবা,,,24.365201,88.674236,coordinates,https://www.openstreetmap.org/node/5128064937
+11754,shop,Kazla Hair Dreser কাজলা হেয়ার ড্রেসার,Kazla Hair Dreser কাজলা হেয়ার ড্রেসার,,,,,,,,,24.364278,88.632940,coordinates,https://www.openstreetmap.org/node/5130421141
+11755,shop,Keshorhat Plaza,,,,,,Mohanpur,মোহনপুর,,,24.594742,88.654956,coordinates,https://www.openstreetmap.org/node/5142501238
+11756,shop,khalid store,,,,,,Paba,পবা,,,24.460272,88.613523,coordinates,https://www.openstreetmap.org/node/5142432506
+11757,shop,Khan Garments খাঁন গার্মেন্টস,Khan Garments খাঁন গার্মেন্টস,,,,,,,,,24.374098,88.562037,coordinates,https://www.openstreetmap.org/node/5132719100
+11758,shop,KhodaBox shopping center,,,,,"Kakramari - Paranpur Road, Rajshahi",Charghat,চারঘাট,Charghat,চারঘাট,24.251837,88.776420,coordinates,https://www.openstreetmap.org/way/1072807159
+11759,shop,Konika Biponi,,,,,,,,,,24.367969,88.644828,coordinates,https://www.openstreetmap.org/node/6615611987
+11760,shop,Labib Auto,,,,,,,,,,24.378052,88.582027,coordinates,https://www.openstreetmap.org/node/6801585290
+11761,shop,Ladies Corner লেডিস কর্ণার,Ladies Corner লেডিস কর্ণার,,,,,,,,,24.366643,88.643738,coordinates,https://www.openstreetmap.org/node/5130384738
+11762,shop,Lalon Auto Rikshaw Workshop,,,,,,,,,,24.360434,88.620260,coordinates,https://www.openstreetmap.org/node/6782005036
+11763,shop,Lalu Store,,,,,Charghat-Bagha Rd,Charghat,চারঘাট,,,24.288752,88.749368,coordinates,https://www.openstreetmap.org/node/5217378221
+11764,shop,Lalur Garage লালুর গ্যারেজ,Lalur Garage লালুর গ্যারেজ,,,,,Paba,পবা,,,24.365169,88.670688,coordinates,https://www.openstreetmap.org/node/5128095625
+11765,shop,laundrette,,,,,,,,,,24.368238,88.626623,coordinates,https://www.openstreetmap.org/node/1986833241
+11766,shop,LG-Butterfly showroom,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.368650,88.758415,coordinates,https://www.openstreetmap.org/node/5127774300
+11767,shop,LIGHT HOUSE লাইট হাউস,LIGHT HOUSE লাইট হাউস,,,,"Airport Road, Rajshahi",,,,,24.403766,88.607540,coordinates,https://www.openstreetmap.org/node/7442768374
+11768,shop,LIGHTHOUSE POWER & SECURITY SOLUTION,,,,,Rajshahi,,,,,24.403743,88.607528,coordinates,https://www.openstreetmap.org/node/7442768375
+11769,shop,Lopa Store লোপা স্টোর,Lopa Store লোপা স্টোর,,,,,,,,,24.367004,88.643880,coordinates,https://www.openstreetmap.org/node/5130383649
+11770,shop,Lotto Sales Point লোটো সেলস্ পয়েন্ট,Lotto Sales Point লোটো সেলস্ পয়েন্ট,,,,Rajshahi,,,,,24.365403,88.600231,coordinates,https://www.openstreetmap.org/node/5132367181
+11771,shop,Lucky Shoe Store লাকি জুতোর দোকান,Lucky Shoe Store লাকি জুতোর দোকান,,,,,Charghat,চারঘাট,,,24.283620,88.751474,coordinates,https://www.openstreetmap.org/node/5160251353
+11772,shop,M R Furniture Mart,,,,,,,,,,24.380088,88.561644,coordinates,https://www.openstreetmap.org/node/6801190269
+11773,shop,m/s babu traders,,,,,,Godagari,গোদাগাড়ী,Matikata,মাটিকাটা,24.431950,88.390488,coordinates,https://www.openstreetmap.org/node/5132797338
+11774,shop,M/s Julikha Traders,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.366832,88.756899,coordinates,https://www.openstreetmap.org/node/5127791610
+11775,shop,M/s Sarder Plastics,,,,,Katakhali,Paba,পবা,,,24.364372,88.682490,coordinates,https://www.openstreetmap.org/node/5128031027
+11776,shop,M/s Tonmoy Garment's And Bastra Bitan,,,,,Katakhali,Paba,পবা,,,24.361431,88.693568,coordinates,https://www.openstreetmap.org/node/5128019132
+11777,shop,Ma Enterprise মা এন্টারপ্রাইজ,Ma Enterprise মা এন্টারপ্রাইজ,,,,Rajshahi,,,,,24.403658,88.607081,coordinates,https://www.openstreetmap.org/node/5129986458
+11778,shop,Ma Enterprise মা এন্টারপ্রাইজ,Ma Enterprise মা এন্টারপ্রাইজ,,,,,Paba,পবা,,,24.463828,88.614285,coordinates,https://www.openstreetmap.org/node/5142435155
+11779,shop,MADANI TRADERS,,,,,,Paba,পবা,Harian,হরিয়ান,24.394082,88.684805,coordinates,https://www.openstreetmap.org/node/5128355413
+11780,shop,Majeda Complex মাজেদা কমপ্লেক্স,Majeda Complex মাজেদা কমপ্লেক্স,,,,,,,,,24.361566,88.627677,coordinates,https://www.openstreetmap.org/way/527792286
+11781,shop,Malda Colony Kacha Bazar,,,,,"Koyerdara Road, Rajshahi",,,,,24.392634,88.601856,coordinates,https://www.openstreetmap.org/node/4901548920
+11782,shop,malek store,,,,,Katakhali,Paba,পবা,,,24.365255,88.676446,coordinates,https://www.openstreetmap.org/node/5128054329
+11783,shop,Mango Market আম বাজার,Mango Market আম বাজার,,,,Puthia,Puthia,পুঠিয়া,,,24.371868,88.839034,coordinates,https://www.openstreetmap.org/node/5127738551
+11784,shop,Manik Computers & Telecom,,,,,,Charghat,চারঘাট,,,24.258138,88.760204,coordinates,https://www.openstreetmap.org/node/5160282791
+11785,shop,Matin Store মতিন স্টোর,Matin Store মতিন স্টোর,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.557663,88.305594,coordinates,https://www.openstreetmap.org/node/5134442710
+11786,shop,Mehedi Motorcycle Workshop,,,,,,,,,,24.379313,88.567485,coordinates,https://www.openstreetmap.org/node/6801251107
+11787,shop,Mina Cloth Store মীনা ক্লথ স্টোর,Mina Cloth Store মীনা ক্লথ স্টোর,,,,,,,,,24.367728,88.644110,coordinates,https://www.openstreetmap.org/node/5130380188
+11788,shop,"Minister Showroom, Dealer Fahim Electronics মন্ত্রী শোরুম, ব্যাপারী ফাহিম ইলেক্ট্রনিক্স","Minister Showroom, Dealer Fahim Electronics মন্ত্রী শোরুম, ব্যাপারী ফাহিম ইলেক্ট্রনিক্স",,,,Katakhali,Paba,পবা,,,24.365269,88.675805,coordinates,https://www.openstreetmap.org/node/5128057092
+11789,shop,Misal Super Store,,,,,Mohanpur,Mohanpur,মোহনপুর,Baksimoil,বাকশিমইল,24.547733,88.646989,coordinates,https://www.openstreetmap.org/node/5142466689
+11790,shop,Mithai Bazar,,,,,,,,,,24.367562,88.643411,coordinates,https://www.openstreetmap.org/node/6669635223
+11791,shop,Mitu Confectionary মিতু কনফেকশনারি,Mitu Confectionary মিতু কনফেকশনারি,,,,,Mohanpur,মোহনপুর,Mougachi,মৌগাছি,24.513070,88.636089,coordinates,https://www.openstreetmap.org/node/5142458108
+11792,shop,Mobile Care,,,,,,Charghat,চারঘাট,,,24.283549,88.752308,coordinates,https://www.openstreetmap.org/node/5160253723
+11793,shop,Mohishalbari Mango Market মহিশালবাড়ি আম বাজার,Mohishalbari Mango Market মহিশালবাড়ি আম বাজার,,,,,Godagari,গোদাগাড়ী,,,24.458708,88.331852,coordinates,https://www.openstreetmap.org/node/5132840401
+11794,shop,Mollah Enterprise,,,,,,Bagha,বাঘা,,,24.195499,88.832899,coordinates,https://www.openstreetmap.org/node/5160401491
+11795,shop,Motiur & Sons,,,,,,Paba,পবা,,,24.457916,88.612429,coordinates,https://www.openstreetmap.org/node/5142410799
+11796,shop,Mozibur's Shop,,,,,,Charghat,চারঘাট,,,24.258370,88.759985,coordinates,https://www.openstreetmap.org/node/5160282288
+11797,shop,Mukul Electronics/ মুকুল ইলেকট্রনিক্স,Mukul Electronics/ মুকুল ইলেকট্রনিক্স,,,,,Bagha,বাঘা,,,24.195676,88.833949,coordinates,https://www.openstreetmap.org/node/5160400799
+11798,shop,Munto Pan Store,,,,,,Mohanpur,মোহনপুর,Mougachi,মৌগাছি,24.513178,88.636157,coordinates,https://www.openstreetmap.org/node/5142459666
+11799,shop,Naga Bazar,,,,,"Naga Bazar, Rajshahi",Bagmara,বাগমারা,Jogipara,যোগিপাড়া,24.568583,88.947571,coordinates,https://www.openstreetmap.org/node/13375184858
+11800,shop,Nahar Electronics নাহার ইলেকট্রনিক্স,Nahar Electronics নাহার ইলেকট্রনিক্স,,,,,Bagha,বাঘা,,,24.195624,88.832576,coordinates,https://www.openstreetmap.org/node/5160396955
+11801,shop,Nahid Online,,,,,"Kamargaon, Rajshahi",Tanore,তানোর,Kamargaon,কামারগাঁ,24.634598,88.608602,coordinates,https://www.openstreetmap.org/node/7394092868
+11802,shop,National Travels,,,,,,,,,,24.368077,88.645222,coordinates,https://www.openstreetmap.org/node/6615541184
+11803,shop,New Confectionary & Biscuits Biponi.Rana,,,,,,Paba,পবা,Harian,হরিয়ান,24.394376,88.684853,coordinates,https://www.openstreetmap.org/node/5128353152
+11804,shop,New Genaration,,,,,Rajshahi,,,,,24.364712,88.598825,coordinates,https://www.openstreetmap.org/node/5132396062
+11805,shop,New Uttara Cold Storage Pvt.,,,,,,Paba,পবা,,,24.438226,88.610054,coordinates,https://www.openstreetmap.org/way/529353323
+11806,shop,"Next Natore IT Institute, Rajshahi - Dhaka Hwy, Natore",,,,,,Puthia,পুঠিয়া,Jewpara,জিউপাড়া,24.372014,88.894458,coordinates,https://www.openstreetmap.org/node/10818884009
+11807,shop,Nohir and Sons নহির এন্ড সন্স,Nohir and Sons নহির এন্ড সন্স,,,,Rajshahi,Godagari,গোদাগাড়ী,Dewpara,দেওপাড়া,24.393629,88.454548,coordinates,https://www.openstreetmap.org/node/5132773260
+11808,shop,Nowhata College Moor,,,,,,Paba,পবা,,,24.452923,88.614212,coordinates,https://www.openstreetmap.org/node/5142379183
+11809,shop,Noyon Trailers,,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.558403,88.304718,coordinates,https://www.openstreetmap.org/node/5134445526
+11810,shop,Ohidul Shop ওহিদুল দোকান,Ohidul Shop ওহিদুল দোকান,,,,,Charghat,চারঘাট,,,24.282885,88.751834,coordinates,https://www.openstreetmap.org/node/5160254185
+11811,shop,One Fashion,এক ফ্যাশন,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.366357,88.755653,coordinates,https://www.openstreetmap.org/node/5127794766
+11812,shop,Onkar,,,,,,,,,,24.369075,88.637734,coordinates,https://www.openstreetmap.org/node/11907288180
+11813,shop,Polash Store,,,,,"Koyerdara, Rajshahi",,,,,24.395320,88.600520,coordinates,https://www.openstreetmap.org/node/4899415439
+11814,shop,Priyo.in,,,,,,Mohanpur,মোহনপুর,Baksimoil,বাকশিমইল,24.547198,88.647682,coordinates,https://www.openstreetmap.org/node/5142455512
+11815,shop,Quince,,,,,,,,,,24.367614,88.601070,coordinates,https://www.openstreetmap.org/node/14429990801
+11816,shop,R.A.K Ceramics,,,,,,,,,,24.378522,88.576160,coordinates,https://www.openstreetmap.org/node/6801282440
+11817,shop,Rahi-Mahi Hotel,,,,,,Charghat,চারঘাট,,,24.258201,88.759969,coordinates,https://www.openstreetmap.org/node/9582885521
+11818,shop,Rahman Store,,,,,,Bagha,বাঘা,,,24.194975,88.838550,coordinates,https://www.openstreetmap.org/node/5160407692
+11819,shop,Raihan Vegetable Shop,,,,,,,,,,24.367792,88.644213,coordinates,https://www.openstreetmap.org/node/6615628040
+11820,shop,Raj. Bunon,,,,,,,,,,24.364837,88.599050,coordinates,https://www.openstreetmap.org/node/5132395748
+11821,shop,Rajlakkhi Jewelers রাজলক্ষী জয়েলার্স,Rajlakkhi Jewelers রাজলক্ষী জয়েলার্স,,,,,,,,,24.365803,88.599726,coordinates,https://www.openstreetmap.org/node/5132412309
+11822,shop,Rajshahi Crockeries,,,,,,,,,,24.365058,88.598559,coordinates,https://www.openstreetmap.org/node/5132412169
+11823,shop,Rajshahi Door and Furniture,,,,,,,,,,24.378409,88.577817,coordinates,https://www.openstreetmap.org/node/6801282442
+11824,shop,Rajshahi Rashom Gift Shop,,,,,,,,,,24.374199,88.606629,coordinates,https://www.openstreetmap.org/node/6846693588
+11825,shop,Raju Tea Stall,,,,,"hbh, bbb",,,,,24.370699,88.637601,coordinates,https://www.openstreetmap.org/node/11362318557
+11826,shop,Rana Motors,,,,,,,,,,24.380080,88.563275,coordinates,https://www.openstreetmap.org/node/6801195091
+11827,shop,Robiul Tea Stall রবিউল টি স্টল,Robiul Tea Stall রবিউল টি স্টল,,,,,Charghat,চারঘাট,,,24.297001,88.740706,coordinates,https://www.openstreetmap.org/node/5160240816
+11828,shop,Roy Super market,,,,,,Bagha,বাঘা,,,24.195054,88.838126,coordinates,https://www.openstreetmap.org/node/5160408053
+11829,shop,Rubel Confectionery রুবেল কনফেকশনারি,Rubel Confectionery রুবেল কনফেকশনারি,,,,,,,,,24.408788,88.608634,coordinates,https://www.openstreetmap.org/node/5142352570
+11830,shop,Rustom tea stall রুস্তম চায়ের দোকান,Rustom tea stall রুস্তম চায়ের দোকান,,,,Binodpur,,,,,24.368572,88.639828,coordinates,https://www.openstreetmap.org/node/2150778040
+11831,shop,Ryans Computers,,,,https://www.ryans.com/,"Floor 1, Jamal Super Market, Rajshahi",,,,,24.364974,88.601371,coordinates,https://www.openstreetmap.org/node/12985570654
+11832,shop,S R Khati Dugdho Khamar এস আর খাঁটি দুগ্ধ খামার,S R Khati Dugdho Khamar এস আর খাঁটি দুগ্ধ খামার,,,,,,,,,24.366073,88.642782,coordinates,https://www.openstreetmap.org/node/5130382413
+11833,shop,S.M Multimedia,,,,,,Godagari,গোদাগাড়ী,,,24.468605,88.323811,coordinates,https://www.openstreetmap.org/node/5132903852
+11834,shop,saiful store,,,,,Katakhali,Paba,পবা,,,24.365091,88.678141,coordinates,https://www.openstreetmap.org/node/5128050170
+11835,shop,Sajib Sports & Garments সজিব ক্রীড়া ও গার্মেন্টস,Sajib Sports & Garments সজিব ক্রীড়া ও গার্মেন্টস,,,,Katakhali,Paba,পবা,,,24.365168,88.677475,coordinates,https://www.openstreetmap.org/node/5128049270
+11836,shop,Sajjad Store সাজ্জাদ ষ্টোর,Sajjad Store সাজ্জাদ ষ্টোর,,,,,,,,,24.373738,88.561649,coordinates,https://www.openstreetmap.org/node/5132735638
+11837,shop,Salam Bhai er Teal Stall,,,,,,Mohanpur,মোহনপুর,Jahanabad,জাহানাবাদ,24.551481,88.680081,coordinates,https://www.openstreetmap.org/way/660432305
+11838,shop,Salam Store,,,,,,,,,,24.360500,88.619907,coordinates,https://www.openstreetmap.org/node/6782012260
+11839,shop,Samad Tula Ghar,,,,,Rajshahi,,,,,24.405298,88.607892,coordinates,https://www.openstreetmap.org/node/5129983925
+11840,shop,Samir Traders,,,,,,,,,,24.379949,88.563898,coordinates,https://www.openstreetmap.org/node/6801175895
+11841,shop,Samoly Express,,,,,,Bagha,বাঘা,,,24.195742,88.832798,coordinates,https://www.openstreetmap.org/node/5160399256
+11842,shop,Samsadipur Garage,,,,,Katakhali,Paba,পবা,,,24.363979,88.683204,coordinates,https://www.openstreetmap.org/node/5128030102
+11843,shop,Sanowar Telecom,,,,,,Charghat,চারঘাট,,,24.283758,88.751089,coordinates,https://www.openstreetmap.org/node/5160250369
+11844,shop,Santu Tea Stall সন্তু টি স্টল,Santu Tea Stall সন্তু টি স্টল,,,,,Bagha,বাঘা,,,24.195544,88.833254,coordinates,https://www.openstreetmap.org/node/5160399943
+11845,shop,Sapno Confectionary,,,,,,Paba,পবা,Parila,পারিলা,24.397817,88.650129,coordinates,https://www.openstreetmap.org/node/5128423246
+11846,shop,Saral and Son's Salon সরল এবং পুত্র এর পার্লার,Saral and Son's Salon সরল এবং পুত্র এর পার্লার,,,,,Paba,পবা,,,24.457705,88.612483,coordinates,https://www.openstreetmap.org/node/5142413554
+11847,shop,Sarker & Sons,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.367001,88.757095,coordinates,https://www.openstreetmap.org/node/5127791399
+11848,shop,Sazid Garments সাজিদ গার্মেন্টস্,Sazid Garments সাজিদ গার্মেন্টস্,,,,,,,,,24.364217,88.632983,coordinates,https://www.openstreetmap.org/node/5130421846
+11849,shop,Shah Enterprise শাহ এন্টারপ্রাইজ,Shah Enterprise শাহ এন্টারপ্রাইজ,,,,Rajshahi,Mohanpur,মোহনপুর,Baksimoil,বাকশিমইল,24.556320,88.648208,coordinates,https://www.openstreetmap.org/way/529369703
+11850,shop,Shameem Confectionary,,,,,,,,,,24.363751,88.604288,coordinates,https://www.openstreetmap.org/node/13713390457
+11851,shop,Shanto Furniture Center,,,,,,,,,,24.365931,88.637144,coordinates,https://www.openstreetmap.org/node/6768564664
+11852,shop,Sharif Store শরীফ স্টোর,Sharif Store শরীফ স্টোর,,,,,,,,,24.403352,88.606977,coordinates,https://www.openstreetmap.org/node/5129980137
+11853,shop,Shibpur Hat শিবপুর হাট,Shibpur Hat শিবপুর হাট,,,,shibpur,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.381401,88.770304,coordinates,https://www.openstreetmap.org/node/5127763421
+11854,shop,shongi shathir ghor,,,,,"SSH, Rajshahi",,,,,24.374448,88.644097,coordinates,https://www.openstreetmap.org/node/11045833553
+11855,shop,Shuvo Enterprise শুভ এন্টারপ্রাইজ,Shuvo Enterprise শুভ এন্টারপ্রাইজ,,,,Rajshahi,,,,,24.374455,88.613368,coordinates,https://www.openstreetmap.org/node/5130122611
+11856,shop,SINGER Plus,,,,,,Bagha,বাঘা,,,24.196788,88.831811,coordinates,https://www.openstreetmap.org/node/5160307718
+11857,shop,Singer Plus,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.367596,88.752420,coordinates,https://www.openstreetmap.org/way/527460487
+11858,shop,SINGER Plus সিঙ্গার প্লাস,SINGER Plus সিঙ্গার প্লাস,,,,,,,,,24.363556,88.631468,coordinates,https://www.openstreetmap.org/node/5130435374
+11859,shop,small convenience store,,,,,,,,,,24.368155,88.626709,coordinates,https://www.openstreetmap.org/node/1986833332
+11860,shop,Sohel Store & Cosmetic,,,,,,Godagari,গোদাগাড়ী,Basudebpur,বাসুদেবপুর,24.556952,88.305773,coordinates,https://www.openstreetmap.org/node/5134440943
+11861,shop,Sohrab Bike Garage,,,,,,,,,,24.367351,88.642911,coordinates,https://www.openstreetmap.org/node/6669719377
+11862,shop,Somoby Super Market,,,,,,,,,,24.366470,88.598195,coordinates,https://www.openstreetmap.org/node/5132479484
+11863,shop,Sona Miya Store সোনা মিয়া ষ্টোর,Sona Miya Store সোনা মিয়া ষ্টোর,,,,,,,,,24.374137,88.562458,coordinates,https://www.openstreetmap.org/node/5132712703
+11864,shop,sopna store স্বপ্না স্টোর,sopna store স্বপ্না স্টোর,,,,,,,,,24.361699,88.626168,coordinates,https://www.openstreetmap.org/node/5130372652
+11865,shop,South Milik Bagha,,,,,,Bagha,বাঘা,Bajubagha,বাজুবাঘা,24.200206,88.874683,coordinates,https://www.openstreetmap.org/node/10956832713
+11866,shop,Soyad Saloon,সোয়াদ সেলুন,,,,,,,,,24.360449,88.628894,coordinates,https://www.openstreetmap.org/node/13713339001
+11867,shop,Spark Gear,স্পার্ক গিয়ার,,,,"Alupotti, Rajshahi",,,,,24.363199,88.605245,coordinates,https://www.openstreetmap.org/way/440310534
+11868,shop,Stadium Supper Market,,,,,,,,,,24.378249,88.606201,coordinates,https://www.openstreetmap.org/node/5344340707
+11869,shop,Star Digital Studio স্টার ডিজিটাল স্টুডিও,Star Digital Studio স্টার ডিজিটাল স্টুডিও,,,,Katakhali,Paba,পবা,,,24.365441,88.674666,coordinates,https://www.openstreetmap.org/node/5128063892
+11870,shop,Sumaiya Digital,সুমাইয়া ডিজিটাল,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.366874,88.754680,coordinates,https://www.openstreetmap.org/node/5127820935
+11871,shop,Sumaya Sobje Vhander,,,,,,Paba,পবা,Parila,পারিলা,24.398247,88.650464,coordinates,https://www.openstreetmap.org/node/5128404511
+11872,shop,Sundarban Courier Service,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.368706,88.758473,coordinates,https://www.openstreetmap.org/node/5127780379
+11873,shop,Sundarban Courier Service Pvt. Limited Receiving Office,সুন্দরবন কুরিয়ার সার্ভিস,,,https://www.sundarbancourierltd.com,RDA market road,,,,,24.365393,88.601305,coordinates,https://www.openstreetmap.org/node/12421195801
+11874,shop,Surayya Clothing Store সুরাইয়া ক্লথিং ষ্টোর,Surayya Clothing Store সুরাইয়া ক্লথিং ষ্টোর,,,,,,,,,24.374317,88.562187,coordinates,https://www.openstreetmap.org/node/5132718493
+11875,shop,Suvo Electronics & ghori cornar,,,,,,Paba,পবা,,,24.365506,88.673335,coordinates,https://www.openstreetmap.org/node/5128091533
+11876,shop,Swapnil Telecom স্বপ্নিল টেলিকম,Swapnil Telecom স্বপ্নিল টেলিকম,,,,,,,,,24.366082,88.643585,coordinates,https://www.openstreetmap.org/node/5130394436
+11877,shop,"Swimming Pool, Physical Education College",,,,,,,,,,24.397001,88.604863,coordinates,https://www.openstreetmap.org/way/498599799
+11878,shop,Synergence Electronics,,,,,,,,,,24.363622,88.604558,coordinates,https://www.openstreetmap.org/node/13922983401
+11879,shop,Tamanna Store তামান্না স্টোর,Tamanna Store তামান্না স্টোর,,,,Binodpur,,,,,24.367667,88.644430,coordinates,https://www.openstreetmap.org/node/5130376310
+11880,shop,Tapan Jewellers তপন গহনা,Tapan Jewellers তপন গহনা,,,,Rajshahi,,,,,24.373776,88.561422,coordinates,https://www.openstreetmap.org/node/5132724025
+11881,shop,"Tarek Telecom, তারেক টেলিকম",,,,,Sardah muktarpur Road,Charghat,চারঘাট,,,24.297956,88.739969,coordinates,https://www.openstreetmap.org/node/5217378223
+11882,shop,"TCB Regional Office Rajshahi, Nawapara, Rajshahi",,,,,,,,,,24.406582,88.608385,coordinates,https://www.openstreetmap.org/way/1117635153
+11883,shop,The Rajshahi Florist,,,therajshahi.florist@gmail.com,https://therajshahiflorist.com/,,,,,,24.374209,88.603932,coordinates,https://www.openstreetmap.org/node/14081691710
+11884,shop,Theme Omor Plaza,,,,,,,,,,24.372992,88.601921,coordinates,https://www.openstreetmap.org/way/1041565771
+11885,shop,Top Ten Mart,,+880 9677000111,,https://toptenmartltd.com,"11851, New Market Rd, Rajshahi",,,,,24.367806,88.601191,coordinates,https://www.openstreetmap.org/node/13470515108
+11886,shop,Towhid shoe store,,,,,,Godagari,গোদাগাড়ী,,,24.467859,88.322277,coordinates,https://www.openstreetmap.org/node/5132881521
+11887,shop,Uttara Motors,,,,,,,,,,24.379632,88.564325,coordinates,https://www.openstreetmap.org/node/6801218337
+11888,shop,Vespa Corner,,,,,,,,,,24.367119,88.625227,coordinates,https://www.openstreetmap.org/node/5130349144
+11889,shop,Vikki Hardware Shop,,,,,,Charghat,চারঘাট,,,24.297874,88.740275,coordinates,https://www.openstreetmap.org/node/5160240821
+11890,shop,Vision Care,,,,,,,,,,24.367501,88.643187,coordinates,https://www.openstreetmap.org/node/6669719370
+11891,shop,Walton Show Room ওয়ালটন শো রুম,Walton Show Room ওয়ালটন শো রুম,,,,,Paba,পবা,,,24.454573,88.613753,coordinates,https://www.openstreetmap.org/way/529353839
+11892,shop,Walton Showroom,,,,,,,,,,24.379578,88.566117,coordinates,https://www.openstreetmap.org/node/6801243316
+11893,shop,Zareen Automotive Trading,,,,,Rajshahi,,,,,24.408325,88.606484,coordinates,https://www.openstreetmap.org/way/1060933312
+11894,shop,Zarin Enterprise,,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.368873,88.758826,coordinates,https://www.openstreetmap.org/node/5127775113
+11895,shop,অমর ইলেক্ট্রনিকস,অমর ইলেক্ট্রনিকস,,,,,Puthia,পুঠিয়া,Belpukuria,বেলপুকুরিয়া,24.365756,88.724642,coordinates,https://www.openstreetmap.org/node/5127991925
+11896,shop,আম বাগান,আম বাগান,,,,,,,,,24.363860,88.644888,coordinates,https://www.openstreetmap.org/node/9948486356
+11897,shop,আম ভান্ডার,আম ভান্ডার,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.367395,88.757539,coordinates,https://www.openstreetmap.org/node/5127790444
+11898,shop,একদর বস্ত্র বিতান,একদর বস্ত্র বিতান,,,,,Charghat,চারঘাট,,,24.283849,88.751853,coordinates,https://www.openstreetmap.org/node/5160252050
+11899,shop,খন্দকার প্লাজা,খন্দকার প্লাজা,,,,,,,,,24.363328,88.631071,coordinates,https://www.openstreetmap.org/node/5130437052
+11900,shop,তৌহিদ সুজ,তৌহিদ সুজ,,,,Godagari,Godagari,গোদাগাড়ী,,,24.468366,88.323100,coordinates,https://www.openstreetmap.org/node/5132892251
+11901,shop,দুই তারা খাদ্য ভান্ডার,দুই তারা খাদ্য ভান্ডার,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.367069,88.752707,coordinates,https://www.openstreetmap.org/way/527460146
+11902,shop,ফারুক এন্টারপ্রাইজ,ফারুক এন্টারপ্রাইজ,,,,Baneshwar,Puthia,পুঠিয়া,Baneswar,বানেশ্বর,24.367141,88.753206,coordinates,https://www.openstreetmap.org/way/527459129
+11903,shop,বিশুদ্ধ পানি,বিশুদ্ধ পানি,,,,,,,,,24.364290,88.643775,coordinates,https://www.openstreetmap.org/node/9948377178
+11904,shop,মিতালী ইলেকট্রনিক্স,মিতালী ইলেকট্রনিক্স,,,,,Bagha,বাঘা,,,24.195842,88.832575,coordinates,https://www.openstreetmap.org/node/5160345662
+11905,shop,মেসার্স সরকার হার্ডওয়্যার,মেসার্স সরকার হার্ডওয়্যার,,,,,Bagha,বাঘা,Bajubagha,বাজুবাঘা,24.198457,88.867091,coordinates,https://www.openstreetmap.org/node/10956837908
+11906,shop,রূপালী মেশিনারীজ এন্ড সাইকেল ষ্টোর,রূপালী মেশিনারীজ এন্ড সাইকেল ষ্টোর,,,,,Mohanpur,মোহনপুর,Mougachi,মৌগাছি,24.507527,88.628475,coordinates,https://www.openstreetmap.org/node/5142452292
+11907,shop,শেখসেলিম ভাইয়ের চায়ের দোকান,শেখসেলিম ভাইয়ের চায়ের দোকান,,,,,Charghat,চারঘাট,,,24.296610,88.741026,coordinates,https://www.openstreetmap.org/node/5160242935
+11908,shop,সাইফুলের মোবাইল এর দোকান,সাইফুলের মোবাইল এর দোকান,,,,Rajshahi,,,,,24.402688,88.607089,coordinates,https://www.openstreetmap.org/node/5129991376
+11909,shop,সিটি গার্লস ফ্যাশন,সিটি গার্লস ফ্যাশন,,,,,,,,,24.373306,88.621708,coordinates,https://www.openstreetmap.org/node/5130158450
+11910,sports_centre,Modern Boxing Club,,,,,"Airport Road, Rajshahi",,,,,24.377852,88.606177,coordinates,https://www.openstreetmap.org/way/498882970
+11911,sports_centre,Rajshahi District Judges' Court Swimming pool,,,,,,,,,,24.372343,88.562359,coordinates,https://www.openstreetmap.org/node/10583959218
+11912,swimming_pool,Rajshahi District Swimming Pool,,,,,,,,,,24.377820,88.606898,coordinates,https://www.openstreetmap.org/way/553686972
+11913,swimming_pool,RU Swimming Pool,,,,,,,,,,24.370062,88.643439,coordinates,https://www.openstreetmap.org/way/204840415
+11914,theatre,Guitar learning center,,,,,,,,,,24.369124,88.639151,coordinates,https://www.openstreetmap.org/node/10593950590
+11915,theatre,"Kazi Nazrul Islam Auditorium, RU",,,,,,,,,,24.369127,88.639157,coordinates,https://www.openstreetmap.org/way/1136433825
+11916,townhall,"Circuit House, Rajshahi",,,,,,,,,,24.366393,88.580631,coordinates,https://www.openstreetmap.org/node/10581073473
+11917,townhall,"Office of Commissioner of Police, Rajshahi Metro",,,,,,,,,,24.367768,88.580347,coordinates,https://www.openstreetmap.org/node/5346711981
+11918,townhall,Rajshahi City Center,,,,,,,,,,24.366502,88.596909,coordinates,https://www.openstreetmap.org/way/1041818026
+11919,workshop,Adi Chamcham,,,,,,,,,,24.379573,88.564848,coordinates,https://www.openstreetmap.org/node/6801233865
+11920,workshop,Fitting Shop,ফিটিং শপ,,,,"Central Field Road, Rajshahi",,,,,24.366721,88.628414,coordinates,https://www.openstreetmap.org/way/1040920001
+11921,workshop,Foundry Shop,,,,,"RUET Road, Rajshahi",,,,,24.365960,88.627037,coordinates,https://www.openstreetmap.org/way/1040912051
+11922,workshop,Machine Shop,মেশিন শপ,,,,"ECE Road, Rajshahi",,,,,24.366028,88.628648,coordinates,https://www.openstreetmap.org/way/1040919987
+11923,workshop,Smrity Shoshi Refrigeration Works,,,,,,,,,,24.378378,88.578057,coordinates,https://www.openstreetmap.org/node/6801545629
+11924,workshop,Welding & Sheet Metal Shop,,,,,"RUET Road, Rajshahi",,,,,24.366319,88.626922,coordinates,https://www.openstreetmap.org/way/1040912057
+11925,workshop,Wood Shop,,,,,"RUET Road, Rajshahi",,,,,24.365615,88.627119,coordinates,https://www.openstreetmap.org/way/1040912056
+11926,workshop,মিরগঞ্জ রেশম বোর্ড,মিরগঞ্জ রেশম বোর্ড,,,,,Bagha,বাঘা,Monigram,মনিগ্রাম,24.228865,88.752199,coordinates,https://www.openstreetmap.org/node/5160298487

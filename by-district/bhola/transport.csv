@@ -1,0 +1,11 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+681,ferry_ghat,Boat gorge (Ghat),,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.789197,90.634605,coordinates,https://www.openstreetmap.org/node/6128140024
+682,ferry_ghat,Ghat behind of Gulgulla bazar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.780356,90.574615,coordinates,https://www.openstreetmap.org/node/6128143547
+683,ferry_ghat,Ghat of Clozer Bazar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.768154,90.570447,coordinates,https://www.openstreetmap.org/node/6128143801
+684,ferry_ghat,Ilisha Ferry Terminal,ইলিশা ফেরি ঘাঁট,,Bhola Sadar,ভোলা সদর,Vheduria,ভেদুরিয়া,22.704709,90.564668,coordinates,https://www.openstreetmap.org/node/4076439927
+685,ferry_ghat,বেতুয়া লঞ্চ ঘাট,বেতুয়া লঞ্চ ঘাট,,Charfasson,চরফ্যাশন,Aslampur,আছলামপুর,22.192351,90.822210,coordinates,https://www.openstreetmap.org/node/9941193333
+686,ferry_ghat,"মির্জাকালু লঞ্চঘাট, হাকিমুদ্দিন","মির্জাকালু লঞ্চঘাট, হাকিমুদ্দিন","8321, হাকিমুদ্দিন সড়ক, বোরহানউদ্দিন",Borhanuddin,বোরহান উদ্দিন,,,22.492476,90.797064,coordinates,https://www.openstreetmap.org/node/9603371832
+687,other,Bir srestho Mostofa Kamal Bus Stop,,"Bhola To Charfassion Road, Bhola Shadar, 8300",Bhola Sadar,ভোলা সদর,Alinagor,আলীনগর,22.656250,90.662315,coordinates,https://www.openstreetmap.org/way/1189585924
+688,river_port,Betua River Port,বেতুয়া নদী বন্দর,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+689,river_port,Bhola River Port,ভোলা নদী বন্দর,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+690,river_port,Ilisha River Port,ইলিশা নদী বন্দর,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

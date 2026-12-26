@@ -1,0 +1,13 @@
+﻿source_id,category,name,bn_name,phone,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1266,airport,Thakurgaon Airport,ঠাকুরগাঁও বিমানবন্দর,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Rahimanpur,রহিমানপুর,26.015794,88.404925,coordinates,
+1267,bus_terminal,Art-Gallery Bus Station,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,,,26.033208,88.457175,coordinates,https://www.openstreetmap.org/way/367268681
+1268,bus_terminal,Central Bus Station,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Jagannathpur,জগন্নাথপুর,26.023931,88.474171,coordinates,https://www.openstreetmap.org/way/367209772
+1269,bus_terminal,Nabil Bus Kolorob,,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,,,26.031437,88.464053,coordinates,https://www.openstreetmap.org/node/3712156454
+1270,bus_terminal,Pirganj Bus Stand পীরগঞ্জ বাস স্ট্যান্ড,Pirganj Bus Stand পীরগঞ্জ বাস স্ট্যান্ড,,Pirganj,পীরগঞ্জ,,,25.856205,88.357541,coordinates,https://www.openstreetmap.org/node/5203808706
+1271,bus_terminal,Thakurgaon Bus Stand,,,Ranishankail,রাণীশংকৈল,Nekmorod,নেকমরদ,25.982627,88.264886,coordinates,https://www.openstreetmap.org/node/5211832761
+1272,other,Pirganj BRTC Bus Stop,,,Pirganj,পীরগঞ্জ,,,25.856940,88.359878,coordinates,https://www.openstreetmap.org/node/5203799495
+1273,other,Pirganj West Chourasta Bus Stop পীরগঞ্জ পশ্চিম চৌরাস্তা বাস স্ট্যান্ড,Pirganj West Chourasta Bus Stop পীরগঞ্জ পশ্চিম চৌরাস্তা বাস স্ট্যান্ড,,Pirganj,পীরগঞ্জ,,,25.856330,88.358378,coordinates,https://www.openstreetmap.org/node/5203806478
+1274,railway_station,Pirganj,পীরগঞ্জ,,Pirganj,পীরগঞ্জ,,,25.859262,88.357827,coordinates,https://www.openstreetmap.org/node/1412090871
+1275,railway_station,Ruhia Railway Station,রুহিয়া রেলওয়ে স্টেশন,,Ruhia,রূহিয়া,Ruhea,রুহিয়া,26.168245,88.405464,coordinates,https://www.openstreetmap.org/node/13447738495
+1276,railway_station,Shibganj Railway Station,শিবগঞ্জ রেলওয়ে স্টেশন,,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Jamalpur,জামালপুর,25.998261,88.403457,coordinates,https://www.openstreetmap.org/node/13447733249
+1277,railway_station,Thakurgaon Railway Station,ঠাকুরগাঁ রেলওয়ে স্টেশন,52097,Thakurgaon Sadar,ঠাকুরগাঁও সদর,Mohammadpur,মোহাম্মদপুর,26.040688,88.426635,coordinates,

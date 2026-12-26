@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thikana: offices, officers and services by place</title>
+<meta name="description" content="Click through Bangladesh from district to village and find the offices, officers, hospitals and police stations of each place. Bangla and English.">
+<meta property="og:title" content="ঠিকানা | Thikana">
+<meta property="og:description" content="আপনার এলাকার অফিস, কর্মকর্তা ও সেবার খোঁজ। Offices, officers and services in your area.">
+<meta name="theme-color" content="#f5ecd9">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/font/anek-bangla-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/font/anek-bangla-bengali-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/labels.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#panel" data-t="skip">Skip to the list</a>
+<header class="top">
+  <a class="brand" href="/" data-link>
+    <svg viewBox="0 0 14 18" width="21" height="27" aria-hidden="true"><circle cx="5" cy="1" r=".9"/><circle cx="7" cy="1" r=".9"/><circle cx="9" cy="1" r=".9"/><circle cx="3" cy="3" r=".9"/><circle cx="5" cy="3" r=".9"/><circle cx="7" cy="3" r=".9"/><circle cx="9" cy="3" r=".9"/><circle cx="11" cy="3" r=".9"/><circle cx="1" cy="5" r=".9"/><circle cx="3" cy="5" r=".9"/><circle cx="5" cy="5" r=".9"/><circle cx="9" cy="5" r=".9"/><circle cx="11" cy="5" r=".9"/><circle cx="13" cy="5" r=".9"/><circle cx="1" cy="7" r=".9"/><circle cx="3" cy="7" r=".9"/><circle cx="11" cy="7" r=".9"/><circle cx="13" cy="7" r=".9"/><circle cx="1" cy="9" r=".9"/><circle cx="3" cy="9" r=".9"/><circle cx="5" cy="9" r=".9"/><circle cx="9" cy="9" r=".9"/><circle cx="11" cy="9" r=".9"/><circle cx="13" cy="9" r=".9"/><circle cx="3" cy="11" r=".9"/><circle cx="5" cy="11" r=".9"/><circle cx="7" cy="11" r=".9"/><circle cx="9" cy="11" r=".9"/><circle cx="11" cy="11" r=".9"/><circle cx="3" cy="13" r=".9"/><circle cx="5" cy="13" r=".9"/><circle cx="7" cy="13" r=".9"/><circle cx="9" cy="13" r=".9"/><circle cx="11" cy="13" r=".9"/><circle cx="5" cy="15" r=".9"/><circle cx="7" cy="15" r=".9"/><circle cx="9" cy="15" r=".9"/><circle cx="7" cy="17" r=".9"/><circle class="spot" cx="7" cy="7" r=".9"/></svg>
+    <span id="brand"></span>
+  </a>
+  <nav class="nav" id="nav" data-label="main">
+    <a href="/" data-link data-nav="map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-2.500 6 2.500 6-2.500v14.500L15 20.500 9 18l-6 2.500zM9 3.500V18m6-12v14.500"/></svg><span data-t="map">Map</span></a>
+    <a href="/search" data-link data-nav="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg><span data-t="search">Search</span></a>
+    <a href="/download" data-link data-nav="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500v11.500m-4.500-4.500 4.500 4.500 4.500-4.500M4 19.500h16"/></svg><span data-t="download">Download</span></a>
+  </nav>
+  <div class="top-search" id="top-search"></div>
+  <a class="sos" id="sos" href="tel:999"></a>
+  <button class="lang" type="button" id="lang"></button>
+</header>
+<main id="main">
+  <section id="view-map" class="map-view">
+    <div class="map" id="map">
+      <svg id="svg" role="img" aria-label="Map of Bangladesh">
+        <defs><pattern id="matrix" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1"/></pattern></defs>
+        <rect class="matrix" width="100%" height="100%" fill="url(#matrix)"/><g id="world"></g>
+      </svg>
+      <div class="labels" id="labels" aria-hidden="true"></div>
+      <p class="map-hint" id="map-hint" hidden></p>
+      <nav class="trail" id="trail" data-label="menuPlace" hidden></nav>
+      <div class="tip" id="tip" hidden></div>
+      <p class="map-say" id="map-say" role="status" hidden></p>
+      <div class="stage" id="stage"></div>
+      <p class="legend" id="legend" hidden><span data-t="darker"></span><b id="least"></b><i></i><i></i><i></i><i></i><i></i><b id="most"></b></p>
+      <div class="map-tools"><button id="locate" type="button" data-label="locate" hidden></button><button id="recentre" type="button" data-label="recentre" hidden></button><button id="closer" type="button" data-label="closer"></button><button id="farther" type="button" data-label="farther"></button></div>
+      <p class="credit" id="credit"></p>
+    </div>
+    <p class="map-note" id="map-note" hidden></p>
+    <div class="panel" id="panel" tabindex="-1"><div class="wait" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+  </section>
+  <section id="view-search" class="page" hidden></section>
+  <section id="view-download" class="page" hidden></section>
+  <section id="view-about" class="page" hidden></section>
+  <section id="view-missing" class="page" hidden></section>
+</main>
+<div class="sr" aria-live="polite" id="live"></div>
+<noscript><p class="page">This site needs JavaScript.</p></noscript>
+</body>
+</html>

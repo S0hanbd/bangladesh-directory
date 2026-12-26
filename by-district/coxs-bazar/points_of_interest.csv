@@ -1,0 +1,442 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+8442,atm,Brac Bank ATM,,,,,,Chakaria,চকরিয়া,,,21.760575,92.076515,coordinates,https://www.openstreetmap.org/node/11246170593
+8443,atm,Dutch-Bangla Bank Limited ATM,ডাচ-বাংলা ব্যাংক লিমিটেড এটিএম,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426081,92.023603,coordinates,https://www.openstreetmap.org/node/5142226375
+8444,atm,IBBL ATM,আইবিবিএল এটিএম,,,,,Ukhia,উখিয়া,Ratnapalong,রত্নাপালং,21.275849,92.102893,coordinates,https://www.openstreetmap.org/node/6142003823
+8445,atm,Mutual Trust Bank Limited ATM,মিউচুয়াল ট্রাস্ট ব্যাংক লিমিটেড এটিএম,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.418009,91.983090,coordinates,https://www.openstreetmap.org/node/3622902606
+8446,atm,Southeast Bank ATM,,,,,,Chakaria,চকরিয়া,,,21.761696,92.075976,coordinates,https://www.openstreetmap.org/node/11246220557
+8447,atm,Standard Chartered,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.418582,91.982635,coordinates,https://www.openstreetmap.org/node/9608146426
+8448,cafe,Cafe,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.440051,91.977574,coordinates,https://www.openstreetmap.org/way/655867265
+8449,cafe,Coco Loco,,,,,"Marine Drive, Cox's Bazar",Ukhia,উখিয়া,Jaliapalong,জালিয়াপালং,21.215228,92.047750,coordinates,https://www.openstreetmap.org/way/1110556836
+8450,cafe,JS Cooling Corner,জেএস কুলিং কর্ণার,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.428396,92.026451,coordinates,https://www.openstreetmap.org/node/5142233969
+8451,cafe,North end,,,,,উখিয়া,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.242192,92.141207,coordinates,https://www.openstreetmap.org/node/6455309415
+8452,cafe,Salt Bistro & Cafe,,,saltbistro@outlook.com,,10,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427371,91.977729,coordinates,https://www.openstreetmap.org/node/5598146628
+8453,cinema,Toki Cinema Hall,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.445315,91.974990,coordinates,https://www.openstreetmap.org/node/1801742950
+8454,community_centre,DAPS Center,,,,,,Ukhia,উখিয়া,Palongkhali,পালংখালী,21.167369,92.148247,coordinates,https://www.openstreetmap.org/way/669053128
+8455,community_centre,Haq Square Community Centre,,,,,,Chakaria,চকরিয়া,Fashiakhali,ফাঁসিয়াখালী,21.734967,92.083816,coordinates,https://www.openstreetmap.org/way/586014734
+8456,community_centre,Mosque,,,,,,Ukhia,উখিয়া,Palongkhali,পালংখালী,21.199951,92.157262,coordinates,https://www.openstreetmap.org/node/5340291922
+8457,community_centre,Mosque,,,,,,Ukhia,উখিয়া,Palongkhali,পালংখালী,21.200803,92.155119,coordinates,https://www.openstreetmap.org/node/5340317925
+8458,community_centre,Mosque,,,,,,Ukhia,উখিয়া,Palongkhali,পালংখালী,21.200777,92.154934,coordinates,https://www.openstreetmap.org/node/5344029923
+8459,community_centre,Ramu City Park & Community Center,,,,,,Ramu,রামু,Fotekharkul,ফতেখাঁরকুল,21.428155,92.094694,coordinates,https://www.openstreetmap.org/way/527523179
+8460,community_centre,Shimanto Sommelon Kendra Urmee,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426030,91.974024,coordinates,https://www.openstreetmap.org/node/12261164472
+8461,community_centre,সাইফা কমিউনিটি সেন্টার,সাইফা কমিউনিটি সেন্টার,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.850584,92.061447,coordinates,https://www.openstreetmap.org/node/10147740093
+8462,factory,Chiringa Food Warehouse,,,,,,Chakaria,চকরিয়া,,,21.786111,92.080277,coordinates,https://www.openstreetmap.org/node/10539985105
+8463,factory,Purbani Fisheries,পূর্বাণী ফিশারিজ,,,https://www.purbanigroup.com/,Cox's Bazar,Coxs Bazar Sadar,কক্সবাজার সদর,Khurushkhul,খুরুশকুল,21.463284,91.967751,coordinates,https://www.openstreetmap.org/way/655594165
+8464,fast_food,Domino's,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.428113,91.972346,coordinates,https://www.openstreetmap.org/node/1752934353
+8465,fast_food,KFC,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427189,91.978282,coordinates,https://www.openstreetmap.org/node/1803124486
+8466,fast_food,Pankouri,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.418880,91.982967,coordinates,https://www.openstreetmap.org/node/1803256880
+8467,fuel_station,Chakaria Poura Filling Station চকরিয়া পৌর ফিলিং স্টেশন,Chakaria Poura Filling Station চকরিয়া পৌর ফিলিং স্টেশন,,,,,Chakaria,চকরিয়া,,,21.756407,92.076647,coordinates,https://www.openstreetmap.org/way/529370687
+8468,fuel_station,Chowdhury Jashim Filling Station চৌধুরী জসিম ফিলিং স্টেশন,Chowdhury Jashim Filling Station চৌধুরী জসিম ফিলিং স্টেশন,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.892259,92.059904,coordinates,https://www.openstreetmap.org/way/529593577
+8469,fuel_station,Fayez Filling Station,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.425210,92.021427,coordinates,https://www.openstreetmap.org/node/3872454051
+8470,fuel_station,Jamuna Oil Company Ltd: Ershad Filling Station যমুনা অয়েল কোম্পানি লিমিটেড: এরশাদ ফিলিং স্টেশন,Jamuna Oil Company Ltd: Ershad Filling Station যমুনা অয়েল কোম্পানি লিমিটেড: এরশাদ ফিলিং স্টেশন,,,,,Ramu,রামু,Rashidnagar,রশীদনগর,21.499124,92.075378,coordinates,https://www.openstreetmap.org/way/529349193
+8471,fuel_station,"Krishibid CNG, LPG & Gasoline Station",,,,,,Eidgaon,ঈদগাঁও,Islampur,ইসলামপুর,21.588360,92.064283,coordinates,https://www.openstreetmap.org/way/529358287
+8472,fuel_station,Kutupalong Petrol Pump,,,,,,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.216834,92.162358,coordinates,https://www.openstreetmap.org/node/6846852385
+8473,fuel_station,M/S Anu Meah Sikder Filling Station এম / এস আনু মিয়া সিকদার ফিলিং স্টেশনের,M/S Anu Meah Sikder Filling Station এম / এস আনু মিয়া সিকদার ফিলিং স্টেশনের,,,,,Eidgaon,ঈদগাঁও,Eidgaon,ঈদগাঁও,21.553383,92.068071,coordinates,https://www.openstreetmap.org/way/529354089
+8474,fuel_station,M/S Imon Filling Station,,,,,,Eidgaon,ঈদগাঁও,Eidgaon,ঈদগাঁও,21.558043,92.068315,coordinates,https://www.openstreetmap.org/node/3612042025
+8475,fuel_station,M/S Karim And Brothers Filling Station এম / এস করিম এবং ব্রাদার্স ফিলিং স্টেশনে,M/S Karim And Brothers Filling Station এম / এস করিম এবং ব্রাদার্স ফিলিং স্টেশনে,,,,,Eidgaon,ঈদগাঁও,Eidgaon,ঈদগাঁও,21.549427,92.067600,coordinates,https://www.openstreetmap.org/way/529353795
+8476,fuel_station,Petrol Okten Pump,,,,,,Ramu,রামু,Fotekharkul,ফতেখাঁরকুল,21.428297,92.095252,coordinates,https://www.openstreetmap.org/way/529340814
+8477,fuel_station,Petrol pump পেট্রোল পাম্প,Petrol pump পেট্রোল পাম্প,,,,,Eidgaon,ঈদগাঁও,Eidgaon,ঈদগাঁও,21.554109,92.067393,coordinates,https://www.openstreetmap.org/way/529355366
+8478,fuel_station,Petrol Station পেট্রোল স্টেশন,Petrol Station পেট্রোল স্টেশন,,,,,Chakaria,চকরিয়া,,,21.783040,92.079725,coordinates,https://www.openstreetmap.org/way/529592498
+8479,fuel_station,Rashed Filling station,,,,,,Eidgaon,ঈদগাঁও,Islamabad,ইসলামাবাদ,21.561660,92.069232,coordinates,https://www.openstreetmap.org/way/529357525
+8480,fuel_station,Samantha Mobile Cng Filling Station,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427557,92.056436,coordinates,https://www.openstreetmap.org/way/529335092
+8481,fuel_station,Siddik Ahmed Filling Station,,,,,,Chakaria,চকরিয়া,,,21.767613,92.077645,coordinates,https://www.openstreetmap.org/way/529401573
+8482,fuel_station,চকরিয়া DHL কুরিয়ার সার্ভিস চার্জ,চকরিয়া DHL কুরিয়ার সার্ভিস চার্জ,,,,,Chakaria,চকরিয়া,,,21.755083,92.077241,coordinates,https://www.openstreetmap.org/way/529369165
+8483,fuel_station,হাজী আব্দুল মোনাফ সওদাগর এন্ড সন্স,হাজী আব্দুল মোনাফ সওদাগর এন্ড সন্স,,,,,Chakaria,চকরিয়া,,,21.765986,92.076535,coordinates,https://www.openstreetmap.org/way/529397957
+8484,graveyard,Central Terminal Boro Koborsthan,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426422,92.005938,coordinates,https://www.openstreetmap.org/way/383939336
+8485,graveyard,Fasiakhali Local Community Graveyard,,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.718236,92.090109,coordinates,https://www.openstreetmap.org/node/5599090265
+8486,graveyard,হারবাং কবরস্থান,হারবাং কবরস্থান,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.845735,92.059032,coordinates,https://www.openstreetmap.org/way/484911737
+8487,guest_house,Bella Vista,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.604526,92.327074,coordinates,https://www.openstreetmap.org/node/10303773709
+8488,guest_house,Malumghat Guest House,,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.683848,92.071394,coordinates,https://www.openstreetmap.org/node/2070359696
+8489,guest_house,Mermaid Eco Resort,,,,,,Ramu,রামু,Khuniapalong,খুনিয়াপালং,21.297318,92.051334,coordinates,https://www.openstreetmap.org/node/2831149883
+8490,guest_house,Ramu Rubber Bagan Guest House রামু রাবার বাগান অতিথিশালা,Ramu Rubber Bagan Guest House রামু রাবার বাগান অতিথিশালা,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.458725,92.102998,coordinates,https://www.openstreetmap.org/way/529345111
+8491,guest_house,Sea Gold Guest House,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.633439,92.326426,coordinates,https://www.openstreetmap.org/node/6786732768
+8492,guest_house,Shahparirdwip LGED Guest House,,,,,,Teknaf,টেকনাফ,Subrang,সাবরাং,20.768192,92.336214,coordinates,https://www.openstreetmap.org/node/5883396226
+8493,guest_house,"Urmee Guest House, Cox's Bazar",,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426005,91.973995,coordinates,https://www.openstreetmap.org/node/12261164471
+8494,hotel,Al Haj Master Bashir Ahmed,,,,,,Chakaria,চকরিয়া,,,21.766247,92.076284,coordinates,https://www.openstreetmap.org/node/10314267788
+8495,hotel,Albatross Resort,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427198,91.978342,coordinates,https://www.openstreetmap.org/way/169143566
+8496,hotel,Alin Park,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.441809,91.968326,coordinates,https://www.openstreetmap.org/way/531382043
+8497,hotel,Arcane,আরকেন,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.420029,91.982694,coordinates,https://www.openstreetmap.org/way/1054183265
+8498,hotel,Aristo Inn,,,,,,Chakaria,চকরিয়া,,,21.759190,92.076293,coordinates,https://www.openstreetmap.org/node/11246170681
+8499,hotel,Aristocrat Pelican অভিজাত পেলিক্যান্,Aristocrat Pelican অভিজাত পেলিক্যান্,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.412503,91.986991,coordinates,https://www.openstreetmap.org/way/529315637
+8500,hotel,Bashati Bay Resort,,,kabirhcr@gmail.com,https://www.bashatibayresort.com/,"3 black c, Kolatoli Main Road",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.420394,91.981931,coordinates,https://www.openstreetmap.org/node/4709507290
+8501,hotel,Bay Touch Hotel Coxs' Bazar,,,kabirhcr@gmail.com,http://www.baytuch.com,"PWD Housing P63, Kolatoli Road",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.422869,91.981807,coordinates,https://www.openstreetmap.org/node/4708001401
+8502,hotel,Baywatch,,,,,,Ukhia,উখিয়া,Jaliapalong,জালিয়াপালং,21.222978,92.049122,coordinates,https://www.openstreetmap.org/way/1422770966
+8503,hotel,Best Western Plus Heritage,,,,,"10 N110, Cox's Bazar",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.416818,91.985668,coordinates,https://www.openstreetmap.org/way/532946655
+8504,hotel,"bKash Plus- Chakoria, Cox's Bazar","বিকাশ প্লাস, চকোরিয়া",,,,,Chakaria,চকরিয়া,,,21.765172,92.076262,coordinates,https://www.openstreetmap.org/way/529396260
+8505,hotel,Coral View,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.625304,92.326096,coordinates,https://www.openstreetmap.org/node/7570807085
+8506,hotel,Cos'Bazar,,,,,04,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.423490,91.980818,coordinates,https://www.openstreetmap.org/node/5205892821
+8507,hotel,Dhaka Hotel,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443808,91.974897,coordinates,https://www.openstreetmap.org/node/1801570206
+8508,hotel,Diamond Palace Guest House,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427728,91.978054,coordinates,https://www.openstreetmap.org/node/1803055368
+8509,hotel,Diamond Palace Guest House + Saint Martin Bus,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427523,91.978113,coordinates,https://www.openstreetmap.org/node/1803061674
+8510,hotel,El Marena Eco Resort,এল মারেনা ইকো রিসোর্ট,,admin@elmarena.com,https://elmarena.com,Saint Martin's Island,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.592074,92.327524,coordinates,https://www.openstreetmap.org/node/14272317411
+8511,hotel,Galaxy Resort + Hanif Bus Counter,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426884,91.978003,coordinates,https://www.openstreetmap.org/node/1803124487
+8512,hotel,Grace Cox,গ্রেস কক্স,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.419882,91.982770,coordinates,https://www.openstreetmap.org/way/1054183264
+8513,hotel,Hill Tower Hotel and Resort,,,info@hilltowerhotelandresort.com,http://www.hilltowerhotelandresort.com,Kolatoli Road,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.422449,91.982037,coordinates,https://www.openstreetmap.org/node/7273990486
+8514,hotel,Himchari Holiday Inn,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.396030,91.998623,coordinates,https://www.openstreetmap.org/way/529309067
+8515,hotel,Holiday,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.442025,91.968813,coordinates,https://www.openstreetmap.org/way/440313853
+8516,hotel,Honey Moon Resorts,,,kabirhcr@gmail.com,http://www.honeyoonesorts,"4 Black :B, Kolatoli Main Road",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.424068,91.980044,coordinates,https://www.openstreetmap.org/node/1756484473
+8517,hotel,Hotel Al Amin,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443666,91.972913,coordinates,https://www.openstreetmap.org/node/1801013492
+8518,hotel,Hotel Al Gani,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443707,91.973113,coordinates,https://www.openstreetmap.org/way/168918503
+8519,hotel,Hotel City Park,,,,,,Chakaria,চকরিয়া,,,21.765009,92.076142,coordinates,https://www.openstreetmap.org/node/10129922326
+8520,hotel,Hotel City Park,,,,,,Chakaria,চকরিয়া,,,21.764993,92.076225,coordinates,https://www.openstreetmap.org/way/1107051325
+8521,hotel,Hotel Coastal Peace,,,kabirhcr@gmail.com,http://www.cotelcoastalpeace.com,"H-6 Black -B, Kolatoli Main Road",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.423661,91.980290,coordinates,https://www.openstreetmap.org/node/1756484460
+8522,hotel,Hotel Coral Reef,,,kabirhcr@gmail.com,http://www.coralreefbd.com,"47, Kolatoli Main Road",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.423828,91.980835,coordinates,https://www.openstreetmap.org/node/1756484463
+8523,hotel,Hotel Garden,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.445185,91.975361,coordinates,https://www.openstreetmap.org/node/1801746889
+8524,hotel,Hotel Himaloy Abashik,,,,,,Chakaria,চকরিয়া,,,21.763272,92.076045,coordinates,https://www.openstreetmap.org/node/10312388487
+8525,hotel,Hotel Kollol,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.428544,91.973933,coordinates,https://www.openstreetmap.org/way/382404636
+8526,hotel,Hotel Media International,,,,,"Sea Beach Road, Hotel Motel Zone, Cox's Bazar",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427861,91.974495,coordinates,https://www.openstreetmap.org/way/163629750
+8527,hotel,Hotel Mostofa হোটেল মোস্তফা,Hotel Mostofa হোটেল মোস্তফা,,,,,Chakaria,চকরিয়া,,,21.758063,92.076961,coordinates,https://www.openstreetmap.org/way/529372531
+8528,hotel,Hotel Nishita,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.445032,91.975734,coordinates,https://www.openstreetmap.org/node/1801756961
+8529,hotel,Hotel Ovishar,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427539,91.974416,coordinates,https://www.openstreetmap.org/way/382404698
+8530,hotel,Hotel Renaissance,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.442926,91.970388,coordinates,https://www.openstreetmap.org/node/1800906028
+8531,hotel,Hotel Saikat,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443309,91.972217,coordinates,https://www.openstreetmap.org/node/1801610149
+8532,hotel,Hotel Sand Shore,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.633337,92.326621,coordinates,https://www.openstreetmap.org/node/5228121128
+8533,hotel,Hotel Sea Alif,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.422202,91.981109,coordinates,https://www.openstreetmap.org/way/163628171
+8534,hotel,Hotel Sea Palace,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.420910,91.980801,coordinates,https://www.openstreetmap.org/way/158472018
+8535,hotel,Hotel Sea Queen,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.442968,91.971428,coordinates,https://www.openstreetmap.org/way/163619508
+8536,hotel,Hotel Shaibal,,,,,"111, Motel Road",Coxs Bazar Sadar,কক্সবাজার সদর,,,21.435554,91.970566,coordinates,https://www.openstreetmap.org/way/530566516
+8537,hotel,Hotel Soudia and Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.445392,91.974948,coordinates,https://www.openstreetmap.org/node/1801738846
+8538,hotel,Hotel Sundarban,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.445350,91.974969,coordinates,https://www.openstreetmap.org/node/1801736820
+8539,hotel,Hotel Taj Sheba,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.446289,91.974014,coordinates,https://www.openstreetmap.org/node/1801506960
+8540,hotel,Hotel The Cox Today,,,,,"7, Road 2, Hotel Motel Zone, Cox's Bazar",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426186,91.976071,coordinates,https://www.openstreetmap.org/way/382404693
+8541,hotel,Hotel Vista Bay,,,hotelvistabay@gmail.com,https://www.coxvistabay.com,"50, 2",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.423343,91.981134,coordinates,https://www.openstreetmap.org/way/332244228
+8542,hotel,Hotel White Orchid,হোটেল হোয়াইট অর্কিড,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421070,91.982118,coordinates,https://www.openstreetmap.org/way/163628754
+8543,hotel,Jolpori Resort,জলপরী রিসোর্ট,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.631438,92.318859,coordinates,https://www.openstreetmap.org/node/368385552
+8544,hotel,Labiba Bilash,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.628786,92.315420,coordinates,https://www.openstreetmap.org/node/4637790830
+8545,hotel,Long Beach,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.425657,91.978388,coordinates,https://www.openstreetmap.org/way/382404641
+8546,hotel,Marine Bird A Luxurious Cottages,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.412976,91.986899,coordinates,https://www.openstreetmap.org/way/529315642
+8547,hotel,Mission La Bella Resort,,,,,,Ukhia,উখিয়া,Jaliapalong,জালিয়াপালং,21.234214,92.049383,coordinates,https://www.openstreetmap.org/node/2831135876
+8548,hotel,Moon Nest,,,,,,Ramu,রামু,Khuniapalong,খুনিয়াপালং,21.320232,92.037901,coordinates,https://www.openstreetmap.org/node/6942713385
+8549,hotel,Motel Laboni,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.429058,91.974125,coordinates,https://www.openstreetmap.org/way/382405599
+8550,hotel,Needs Bay Watch,,,,,Kalatali Road,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.419592,91.983767,coordinates,https://www.openstreetmap.org/node/6108816786
+8551,hotel,Nitol Bay Resort,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.418989,91.983010,coordinates,https://www.openstreetmap.org/way/157221080
+8552,hotel,Ocean Palace,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.419190,91.983513,coordinates,https://www.openstreetmap.org/node/8510436159
+8553,hotel,Ocean Valley,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.420088,91.982360,coordinates,https://www.openstreetmap.org/way/163628753
+8554,hotel,Porjoton Abokash,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.630307,92.317041,coordinates,https://www.openstreetmap.org/node/368385502
+8555,hotel,Praasad Paradise Hotel & Resort,,,,,"9, New Beach Road, Hotel Motel Zone, Cox's Bazar",Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.423759,91.976468,coordinates,https://www.openstreetmap.org/way/382404634
+8556,hotel,Radisson Blu,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426809,91.975230,coordinates,https://www.openstreetmap.org/way/531919289
+8557,hotel,Rahman Resort,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.445791,91.974181,coordinates,https://www.openstreetmap.org/node/1801402390
+8558,hotel,Resort Beach View,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.419561,91.982549,coordinates,https://www.openstreetmap.org/way/157221596
+8559,hotel,Resort Islandia,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.419271,91.982294,coordinates,https://www.openstreetmap.org/node/1803255511
+8560,hotel,Roads & Highways Guest House সড়ক ও জনপথ অতিথিশালা,Roads & Highways Guest House সড়ক ও জনপথ অতিথিশালা,,,,,Chakaria,চকরিয়া,,,21.767495,92.078402,coordinates,https://www.openstreetmap.org/way/529401745
+8561,hotel,Saint Martin Resort+Starline Counter,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426435,91.978753,coordinates,https://www.openstreetmap.org/way/163619411
+8562,hotel,Sandy Land,স্যান্ডী ল্যান্ড,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.413242,91.985444,coordinates,https://www.openstreetmap.org/node/5142167126
+8563,hotel,Sea Hill Rest House,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.420717,91.981924,coordinates,https://www.openstreetmap.org/way/792358712
+8564,hotel,Sea Park Hotel + Unique Bus Counter,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426915,91.978504,coordinates,https://www.openstreetmap.org/way/382404728
+8565,hotel,Sea Pearl Beach Resort & Spa,,+8809612600200,resv1@seapearlcoxsbazar.com,https://seapearlcoxsbazar.com/,"Marine Drive, Cox's Bazar",Ukhia,উখিয়া,Jaliapalong,জালিয়াপালং,21.215745,92.048745,coordinates,https://www.openstreetmap.org/way/528367926
+8566,hotel,Sea Princess,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421588,91.978091,coordinates,https://www.openstreetmap.org/way/382403200
+8567,hotel,Sea View Hotel and Sports,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.633889,92.321539,coordinates,https://www.openstreetmap.org/node/8400071254
+8568,hotel,Sea World,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427989,91.975116,coordinates,https://www.openstreetmap.org/way/382404740
+8569,hotel,Seagull,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.424894,91.976118,coordinates,https://www.openstreetmap.org/way/169122296
+8570,hotel,Shohag Regency সোহাগ কুটির,Shohag Regency সোহাগ কুটির,,,,,Eidgaon,ঈদগাঁও,Islamabad,ইসলামাবাদ,21.574340,92.070202,coordinates,https://www.openstreetmap.org/node/5142408398
+8571,hotel,Somudra Kutir Resort,সমুদ্র কুঠির রিসোর্ট,,kabirhcr@gmail.com,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.624648,92.319799,coordinates,https://www.openstreetmap.org/node/4716534689
+8572,hotel,Suite Sadaf,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.411375,91.986814,coordinates,https://www.openstreetmap.org/way/529315268
+8573,hotel,Uni Resort,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.419913,91.981911,coordinates,https://www.openstreetmap.org/node/1803245353
+8574,hotel,Urmee Guest House,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.420325,91.982178,coordinates,https://www.openstreetmap.org/way/163628752
+8575,hotel,Windy Terrace,উইন্ডি টেরেস,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.419880,91.983197,coordinates,https://www.openstreetmap.org/way/1054183250
+8576,hotel,Windy Terrace,উইন্ডি টেরেস,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.420003,91.983121,coordinates,https://www.openstreetmap.org/way/1054183251
+8577,industrial_area,Abul Khair Tobacoo Industry,,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.724032,92.083204,coordinates,https://www.openstreetmap.org/way/586013672
+8578,industrial_area,Brick Factory,,,,,,Eidgaon,ঈদগাঁও,Jalalabad,জালালাবাদ,21.548468,92.033083,coordinates,https://www.openstreetmap.org/way/1298754381
+8579,industrial_area,BSCIC Industrial Zone,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.419900,92.027334,coordinates,https://www.openstreetmap.org/way/792347602
+8580,industrial_area,Matarbari Power Plant Ash Pond,,,,,,Maheshkhali,মহেশখালী,Matarbari,মাতারবাড়ী,21.710176,91.883842,coordinates,https://www.openstreetmap.org/way/1537055661
+8581,industrial_area,Matarbari Power Plant Ash Pond,,,,,,Maheshkhali,মহেশখালী,Matarbari,মাতারবাড়ী,21.705002,91.897215,coordinates,https://www.openstreetmap.org/way/1537056321
+8582,industrial_area,N Alom Petrol Pupm,,,,,,Chakaria,চকরিয়া,Fashiakhali,ফাঁসিয়াখালী,21.726464,92.084328,coordinates,https://www.openstreetmap.org/way/571928948
+8583,marketplace,AR Center,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443604,91.977614,coordinates,https://www.openstreetmap.org/node/1801767277
+8584,marketplace,Aulia car market,,,,,,Chakaria,চকরিয়া,Kakhara,কাকারা,21.772591,92.083401,coordinates,https://www.openstreetmap.org/way/1132400414
+8585,marketplace,Azizia electronic & engineering market,,,,,,Teknaf,টেকনাফ,Subrang,সাবরাং,20.807113,92.313486,coordinates,https://www.openstreetmap.org/node/5884494340
+8586,marketplace,Bangla Bazar বাংলা বাজার,Bangla Bazar বাংলা বাজার,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.429249,92.035064,coordinates,https://www.openstreetmap.org/way/529164327
+8587,marketplace,Baniar Chara Bazar,,,,,,Chakaria,চকরিয়া,Kakhara,কাকারা,21.804125,92.077002,coordinates,https://www.openstreetmap.org/node/10139321015
+8588,marketplace,Burmese Market,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.428150,91.972671,coordinates,https://www.openstreetmap.org/node/1803371993
+8589,marketplace,Burmese Market,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.442324,91.980616,coordinates,https://www.openstreetmap.org/way/163640015
+8590,marketplace,Burmese Market,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426602,91.973043,coordinates,https://www.openstreetmap.org/way/169170986
+8591,marketplace,Dhurung Bazar,,,,,,Kutubdia,কুতুবদিয়া,Dakshi Dhurung,দক্ষিণ ধুরুং,21.879027,91.859308,coordinates,https://www.openstreetmap.org/way/791207604
+8592,marketplace,Dulahazra Bazar,,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.657589,92.075041,coordinates,https://www.openstreetmap.org/node/5453200629
+8593,marketplace,Eden Garden Market,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443832,91.974777,coordinates,https://www.openstreetmap.org/node/1801569594
+8594,marketplace,Ekota Bazar ( একতা বাজার),Ekota Bazar ( একতা বাজার),,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.830507,92.069476,coordinates,https://www.openstreetmap.org/node/10142175650
+8595,marketplace,Firoza Shopping Complex,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443739,91.977528,coordinates,https://www.openstreetmap.org/node/1801764577
+8596,marketplace,Gabgola Bzara,,,,,,Chakaria,চকরিয়া,Fashiakhali,ফাঁসিয়াখালী,21.734217,92.093609,coordinates,https://www.openstreetmap.org/node/5599675530
+8597,marketplace,Harbang Station Bazar,,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.846833,92.062258,coordinates,https://www.openstreetmap.org/node/4763807140
+8598,marketplace,Kalir Chara Bazar,,,,,,Eidgaon,ঈদগাঁও,Eidgaon,ঈদগাঁও,21.523825,92.065256,coordinates,https://www.openstreetmap.org/way/529351196
+8599,marketplace,Khutakhali Bazar খুটাখালী বাজার,Khutakhali Bazar খুটাখালী বাজার,,,,,Chakaria,চকরিয়া,Khuntakhali,খুটাখালী,21.614919,92.066985,coordinates,https://www.openstreetmap.org/way/529359468
+8600,marketplace,Kutupalong Station,,,,,,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.221127,92.162261,coordinates,https://www.openstreetmap.org/node/6180126511
+8601,marketplace,M/S Aklima General Store,,,,,,Teknaf,টেকনাফ,Subrang,সাবরাং,20.811711,92.310661,coordinates,https://www.openstreetmap.org/node/5895495519
+8602,marketplace,Manikpur Bazar,,,,,,Chakaria,চকরিয়া,Surajpur Manikpur,সুরজপুর মানিকপুর,21.752377,92.147399,coordinates,https://www.openstreetmap.org/node/4763809905
+8603,marketplace,Mayer dowa flower house,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.832406,92.069172,coordinates,https://www.openstreetmap.org/node/10553750404
+8604,marketplace,"Mohona ShilpyGushthy, Chakaria, Cox’s Bazar",,,,,,Chakaria,চকরিয়া,,,21.763849,92.076102,coordinates,https://www.openstreetmap.org/way/1132374688
+8605,marketplace,Nayapara Bazar,,,,,,Chakaria,চকরিয়া,Fashiakhali,ফাঁসিয়াখালী,21.740733,92.092586,coordinates,https://www.openstreetmap.org/node/5599683498
+8606,marketplace,New Super Market নিউ সুপার মার্কেট,New Super Market নিউ সুপার মার্কেট,,,,,Chakaria,চকরিয়া,,,21.764357,92.075668,coordinates,https://www.openstreetmap.org/way/529395318
+8607,marketplace,Noapara Bazar (নোয়াপাড়া বাজার),Noapara Bazar (নোয়াপাড়া বাজার),,,,,Teknaf,টেকনাফ,Subrang,সাবরাং,20.808472,92.312530,coordinates,https://www.openstreetmap.org/node/5886976757
+8608,marketplace,RFL Best Buy - Chakaria,,,,,,Chakaria,চকরিয়া,,,21.762894,92.076049,coordinates,https://www.openstreetmap.org/way/1132378752
+8609,marketplace,S Alam Market,,,,,,Ukhia,উখিয়া,Ratnapalong,রত্নাপালং,21.276021,92.102672,coordinates,https://www.openstreetmap.org/node/6142003824
+8610,marketplace,Sikandar Market সিকন্দর বাজার,Sikandar Market সিকন্দর বাজার,,,,,Eidgaon,ঈদগাঁও,Eidgaon,ঈদগাঁও,21.525682,92.065341,coordinates,https://www.openstreetmap.org/node/5142369705
+8611,marketplace,System Complex Chakaria,,,,,"Chittagog Coxs Bazar Highway, Chakaria",Chakaria,চকরিয়া,,,21.759208,92.076203,coordinates,https://www.openstreetmap.org/way/586014427
+8612,marketplace,ukhiya Bazar,,,,,,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.243820,92.138769,coordinates,https://www.openstreetmap.org/node/6142113264
+8613,marketplace,WALKAR FOOTWEAR Chokoria,,,,,,Chakaria,চকরিয়া,,,21.763066,92.076082,coordinates,https://www.openstreetmap.org/way/1132379621
+8614,marketplace,পদুয়া বাজার,পদুয়া বাজার,,,,,Chakaria,চকরিয়া,Kakhara,কাকারা,21.808594,92.077800,coordinates,https://www.openstreetmap.org/node/10141991628
+8615,marketplace,হাজী আব্দূল গণি মার্কেট,হাজী আব্দূল গণি মার্কেট,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.472472,92.099077,coordinates,https://www.openstreetmap.org/node/5142328542
+8616,motel,Duck Banglow,,,,,Kutubdia Upojela,Kutubdia,কুতুবদিয়া,Baragho,বড়ঘোপ,21.815613,91.849126,coordinates,https://www.openstreetmap.org/node/6165760589
+8617,motel,Motel Probal,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.431908,91.974392,coordinates,https://www.openstreetmap.org/way/531919305
+8618,motel,Motel Upal,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.435440,91.972466,coordinates,https://www.openstreetmap.org/way/659862313
+8619,office,Airtel Care,,,,,,Chakaria,চকরিয়া,,,21.760257,92.076573,coordinates,https://www.openstreetmap.org/node/11246221390
+8620,office,Amjadia Rafiqul Ulum Fazil Madrasah playground,,,,,,Chakaria,চকরিয়া,,,21.779753,92.079896,coordinates,https://www.openstreetmap.org/node/10135006303
+8621,office,Bangladesh Oceanographic Research Institute (BORI),,,,,মেরিন ড্রাইভ,Ramu,রামু,Khuniapalong,খুনিয়াপালং,21.299526,92.051839,coordinates,https://www.openstreetmap.org/way/529155424
+8622,office,Chakaria Polytechnic Institute,,,,,,Chakaria,চকরিয়া,,,21.764469,92.076167,coordinates,https://www.openstreetmap.org/way/529395569
+8623,office,Chakaria solar rickshaw Workers Welfare Multipurpose Cooperative Society Limited,,,,,,Chakaria,চকরিয়া,,,21.763173,92.075951,coordinates,https://www.openstreetmap.org/node/10312395073
+8624,office,Chamarkul office,,,,,,Teknaf,টেকনাফ,Whykong,হোয়াইক্যং,21.135815,92.157782,coordinates,https://www.openstreetmap.org/node/5667078974
+8625,office,Forest Office,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443126,91.973222,coordinates,https://www.openstreetmap.org/way/163637126
+8626,office,Harbang Chara Irrigation Project,,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.859579,92.059771,coordinates,https://www.openstreetmap.org/node/10155895828
+8627,office,International Organization for Migration,,,,,"Parjatan Luxury Cottage 1, 2 & 3, Motel Road, Cox's Bazar",Coxs Bazar Sadar,কক্সবাজার সদর,,,21.438613,91.969582,coordinates,https://www.openstreetmap.org/way/791771063
+8628,office,Logistics and Engineering Hub,,,,,,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.221425,92.142637,coordinates,https://www.openstreetmap.org/way/576199216
+8629,office,MetLife,,,,,,Chakaria,চকরিয়া,,,21.760674,92.076507,coordinates,https://www.openstreetmap.org/node/11246226916
+8630,office,Nitol Tata Ltd নিটল টাটা লিমিটেড,Nitol Tata Ltd নিটল টাটা লিমিটেড,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.656645,92.074227,coordinates,https://www.openstreetmap.org/way/529360930
+8631,office,North Harbang High School,,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.866584,92.059198,coordinates,https://www.openstreetmap.org/node/10147793127
+8632,office,Palong Model High School,,,,https://palongmodelsc-college.com,,Ukhia,উখিয়া,Ratnapalong,রত্নাপালং,21.273367,92.110718,coordinates,https://www.openstreetmap.org/node/14057009426
+8633,office,Quality Computers Training Institute,,,,,,Chakaria,চকরিয়া,,,21.763749,92.075609,coordinates,https://www.openstreetmap.org/node/10312427735
+8634,office,Robi Seba,,,,,,Chakaria,চকরিয়া,,,21.760180,92.076617,coordinates,https://www.openstreetmap.org/node/11246196315
+8635,office,S A Paribahan Parcel and Courier Service এস এ পরিবহন পার্সেল এন্ড কুরিয়ার সার্ভিস,S A Paribahan Parcel and Courier Service এস এ পরিবহন পার্সেল এন্ড কুরিয়ার সার্ভিস,,,,,Chakaria,চকরিয়া,,,21.756742,92.076298,coordinates,https://www.openstreetmap.org/way/529371653
+8636,office,Sah Omar Maa Enterprise,,,,,,Chakaria,চকরিয়া,,,21.768241,92.078740,coordinates,https://www.openstreetmap.org/way/529416244
+8637,office,South Dhurung Union Porishad,,,,,,Kutubdia,কুতুবদিয়া,Dakshi Dhurung,দক্ষিণ ধুরুং,21.866489,91.856198,coordinates,https://www.openstreetmap.org/node/7406103512
+8638,office,United Nations High Comissioner for Refugees,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.432837,91.973803,coordinates,https://www.openstreetmap.org/way/604147444
+8639,office,United Nations Populatin Fund,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421638,91.980679,coordinates,https://www.openstreetmap.org/node/9676251418
+8640,office,Water Development Board,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.438022,91.970826,coordinates,https://www.openstreetmap.org/way/163607924
+8641,office,WFP Logistics Hub,,,,,,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.221309,92.142568,coordinates,https://www.openstreetmap.org/node/5542805396
+8642,office,World Food Programme,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.438898,91.968761,coordinates,https://www.openstreetmap.org/node/9676235916
+8643,office,World Food Programme,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421694,91.980798,coordinates,https://www.openstreetmap.org/node/9676251417
+8644,office,World Health Organization,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421616,91.980759,coordinates,https://www.openstreetmap.org/node/9676251419
+8645,office,উত্তর হারবাং সরকারি প্রাথমিক বিদ্যালয়,উত্তর হারবাং সরকারি প্রাথমিক বিদ্যালয়,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.865799,92.059663,coordinates,https://www.openstreetmap.org/node/10147785229
+8646,office,কক্সবাজার রেন্জ অফিস,কক্সবাজার রেন্জ অফিস,,,,"সায়মন রোড, বাহার ছড়া, কক্সবাজার",Coxs Bazar Sadar,কক্সবাজার সদর,,,21.440356,91.971259,coordinates,https://www.openstreetmap.org/node/5815254354
+8647,office,চাইন্দা বিট অফিস,চাইন্দা বিট অফিস,,,,"চাইন্দা ফরেস্ট অফিস সড়ক, কক্সবাজার",Ramu,রামু,Dakkhin Mithachhari,দক্ষিণ মিঠাছড়ি,21.407400,92.039663,coordinates,https://www.openstreetmap.org/node/5692437644
+8648,office,দারুল ঈমান এতিমখানা,দারুল ঈমান এতিমখানা,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.862913,92.065467,coordinates,https://www.openstreetmap.org/node/10151859846
+8649,office,"মাদ্রাসাতুল আবরার, কৈয়ার বিল, ইসলাম নগর","মাদ্রাসাতুল আবরার, কৈয়ার বিল, ইসলাম নগর",,,,,Chakaria,চকরিয়া,Kakhara,কাকারা,21.796437,92.076833,coordinates,https://www.openstreetmap.org/node/10156133638
+8650,office,রতাপালং সরকারি প্রাথমিক বিদ্যালয়,রতাপালং সরকারি প্রাথমিক বিদ্যালয়,,,,,Ukhia,উখিয়া,Ratnapalong,রত্নাপালং,21.272963,92.111269,coordinates,https://www.openstreetmap.org/node/14056962852
+8651,office,হারবাং ওসমান বিন আফফান (রাযি.)কেন্দ্রীয় জামে মসজিদ ও মাদ্রাসা,হারবাং ওসমান বিন আফফান (রাযি.)কেন্দ্রীয় জামে মসজিদ ও মাদ্রাসা,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.856036,92.061557,coordinates,https://www.openstreetmap.org/node/10147765240
+8652,other,Parjatan Swimming Pool,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.434928,91.971770,coordinates,https://www.openstreetmap.org/way/530566512
+8653,pharmacy,A Rahman Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762373,92.075925,coordinates,https://www.openstreetmap.org/node/11246202577
+8654,pharmacy,Arif Medical Hall,,,,,,Chakaria,চকরিয়া,,,21.762358,92.075578,coordinates,https://www.openstreetmap.org/node/11246228612
+8655,pharmacy,Azad Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762237,92.075716,coordinates,https://www.openstreetmap.org/node/11246227062
+8656,pharmacy,Beauty Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762226,92.075738,coordinates,https://www.openstreetmap.org/node/11246221391
+8657,pharmacy,Bismillah Medico,,,,,,Chakaria,চকরিয়া,,,21.762385,92.075774,coordinates,https://www.openstreetmap.org/node/11246228613
+8658,pharmacy,Chakaria pharmacy চকরিয়া ঔষধালয়,Chakaria pharmacy চকরিয়া ঔষধালয়,,,,,Chakaria,চকরিয়া,,,21.763487,92.076004,coordinates,https://www.openstreetmap.org/node/5142634850
+8659,pharmacy,Ikbal Medical Store,,,,,,Chakaria,চকরিয়া,,,21.762224,92.075871,coordinates,https://www.openstreetmap.org/node/11246165565
+8660,pharmacy,Jarin Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762360,92.075944,coordinates,https://www.openstreetmap.org/node/11246199065
+8661,pharmacy,Kalam Medical Hall,,,,,,Chakaria,চকরিয়া,,,21.762231,92.075638,coordinates,https://www.openstreetmap.org/node/11246224266
+8662,pharmacy,Kiron Medical Corner,,,,,,Chakaria,চকরিয়া,,,21.762214,92.075812,coordinates,https://www.openstreetmap.org/node/11246227549
+8663,pharmacy,M/s A Hossain Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762216,92.075763,coordinates,https://www.openstreetmap.org/node/11246170028
+8664,pharmacy,M/s Medico,,,,,,Chakaria,চকরিয়া,,,21.762376,92.075825,coordinates,https://www.openstreetmap.org/node/11246218449
+8665,pharmacy,M/s Mim Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.759908,92.076333,coordinates,https://www.openstreetmap.org/node/11246216705
+8666,pharmacy,Manowara Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762385,92.075723,coordinates,https://www.openstreetmap.org/node/11246202014
+8667,pharmacy,Mayer Choya Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762160,92.075761,coordinates,https://www.openstreetmap.org/node/11246216708
+8668,pharmacy,Medicine Point,,,,,,Chakaria,চকরিয়া,,,21.762437,92.075992,coordinates,https://www.openstreetmap.org/node/11246128679
+8669,pharmacy,Messers Jarif Medico,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.633289,92.326479,coordinates,https://www.openstreetmap.org/node/8396413947
+8670,pharmacy,Mocca Medical Hall,,,,,,Chakaria,চকরিয়া,,,21.762404,92.075948,coordinates,https://www.openstreetmap.org/node/11246224267
+8671,pharmacy,Mohona Medico,,,,,,Chakaria,চকরিয়া,,,21.762412,92.075995,coordinates,https://www.openstreetmap.org/node/11246201401
+8672,pharmacy,Popular Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762195,92.075714,coordinates,https://www.openstreetmap.org/node/11246195329
+8673,pharmacy,R S Medico,,,,,,Chakaria,চকরিয়া,,,21.762353,92.075961,coordinates,https://www.openstreetmap.org/node/11246127317
+8674,pharmacy,S K I Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762361,92.075864,coordinates,https://www.openstreetmap.org/node/11246211516
+8675,pharmacy,Seif Medical Corner,,,,,,Chakaria,চকরিয়া,,,21.762387,92.075653,coordinates,https://www.openstreetmap.org/node/11246148858
+8676,pharmacy,Selina Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.762227,92.075600,coordinates,https://www.openstreetmap.org/node/11246227550
+8677,pharmacy,Shah Amin Pharmacy,,,,,,Chakaria,চকরিয়া,,,21.760434,92.076068,coordinates,https://www.openstreetmap.org/node/11246226939
+8678,pharmacy,Shonali Traders,,,,,,Chakaria,চকরিয়া,,,21.762236,92.075685,coordinates,https://www.openstreetmap.org/node/11246221502
+8679,pharmacy,Susowma Medicine House,,,,,,Chakaria,চকরিয়া,,,21.762378,92.075999,coordinates,https://www.openstreetmap.org/node/11246175322
+8680,pitch,Bir Muktijoddha Math,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.434315,91.973907,coordinates,https://www.openstreetmap.org/way/1104337844
+8681,pitch,College Ground,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.423444,92.019394,coordinates,https://www.openstreetmap.org/way/383941479
+8682,pitch,Malumghat Basketball Court (Hollywood Bowl),,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.684442,92.071699,coordinates,https://www.openstreetmap.org/way/196736896
+8683,pitch,MCH Football Field,,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.682615,92.076044,coordinates,https://www.openstreetmap.org/way/196736884
+8684,pitch,Playground,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.440274,91.978110,coordinates,https://www.openstreetmap.org/way/655859180
+8685,pitch,Upazila Central Playground,,,,,,Chakaria,চকরিয়া,Chiringa,চিরিঙ্গা,21.749333,92.069057,coordinates,https://www.openstreetmap.org/way/586581141
+8686,playground,Amjadia Rafiqul Ulum Fazil Madrasah playground,,,,,,Chakaria,চকরিয়া,,,21.779751,92.079946,coordinates,https://www.openstreetmap.org/way/1107673780
+8687,playground,Chakoria Government College Play Ground,,,,,,Chakaria,চকরিয়া,,,21.780391,92.079847,coordinates,https://www.openstreetmap.org/node/10539973322
+8688,playground,Dulahazra High School Stodium,,,,,,Chakaria,চকরিয়া,Khuntakhali,খুটাখালী,21.656303,92.075051,coordinates,https://www.openstreetmap.org/way/586026959
+8689,playground,North Chaira Khali Football Ground,,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.723374,92.078567,coordinates,https://www.openstreetmap.org/way/586013625
+8690,playground,Pata Bari Playground,,,,,,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.243313,92.150670,coordinates,https://www.openstreetmap.org/way/655581020
+8691,playground,ukhiya high school playground,,,,,ukhiya,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.246590,92.135657,coordinates,https://www.openstreetmap.org/node/4384849565
+8692,playground,Uttar Baraitali High School Playground,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.831580,92.070180,coordinates,https://www.openstreetmap.org/node/10142173259
+8693,playground,Uttar Baraitali Primary School Playground,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.830636,92.069131,coordinates,https://www.openstreetmap.org/node/10553711790
+8694,power_plant,Cox's Bazar 60 MW Wind Power Plant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Khurushkhul,খুরুশকুল,21.508201,92.004465,coordinates,https://www.openstreetmap.org/way/1382544488
+8695,power_plant,Matarbari power station,,,,,,Maheshkhali,মহেশখালী,Dhalghata,ধলঘাটা,21.700995,91.882101,coordinates,https://www.openstreetmap.org/way/1098932510
+8696,power_plant,Technaf Solartech Energy,,,,,,Teknaf,টেকনাফ,Hnila,হ্নীলা,20.982046,92.255685,coordinates,https://www.openstreetmap.org/way/599462098
+8697,power_substation,Cox's Bazar,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.423946,92.014261,coordinates,https://www.openstreetmap.org/way/210993420
+8698,power_substation,Cox's Bazar Substation,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421034,91.990959,coordinates,https://www.openstreetmap.org/node/3872416761
+8699,power_substation,Matarbari,,,,,,Maheshkhali,মহেশখালী,Matarbari,মাতারবাড়ী,21.712090,91.909443,coordinates,https://www.openstreetmap.org/way/802058919
+8700,power_substation,Matarbari power plant,,,,,,Maheshkhali,মহেশখালী,Dhalghata,ধলঘাটা,21.700965,91.889661,coordinates,https://www.openstreetmap.org/way/1301552541
+8701,power_substation,PDB Substation,,,,,,Chakaria,চকরিয়া,Fashiakhali,ফাঁসিয়াখালী,21.735289,92.083155,coordinates,https://www.openstreetmap.org/way/586014842
+8702,power_substation,Ukhiya 10/14 MVA,,,,,,Ukhia,উখিয়া,Jaliapalong,জালিয়াপালং,21.214637,92.050079,coordinates,https://www.openstreetmap.org/way/1110556837
+8703,restaurant,Al Madina Hotel & Restaurant,,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.883592,92.060585,coordinates,https://www.openstreetmap.org/node/10151928524
+8704,restaurant,Alif Hotel and Restaurant,,,,,,Chakaria,চকরিয়া,,,21.767056,92.077141,coordinates,https://www.openstreetmap.org/node/10315922864
+8705,restaurant,Amirabad Hotel & Restaurant,,,,,,Chakaria,চকরিয়া,,,21.755358,92.077229,coordinates,https://www.openstreetmap.org/way/529369690
+8706,restaurant,Aristo Dain,,,,,,Chakaria,চকরিয়া,,,21.759134,92.076331,coordinates,https://www.openstreetmap.org/node/11246202348
+8707,restaurant,Banoful & Co. বনফুল এন্ড কোং,Banoful & Co. বনফুল এন্ড কোং,,,,,Eidgaon,ঈদগাঁও,Eidgaon,ঈদগাঁও,21.552633,92.067333,coordinates,https://www.openstreetmap.org/way/529353877
+8708,restaurant,Boishakhi Sweets,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443888,91.973709,coordinates,https://www.openstreetmap.org/node/1801593307
+8709,restaurant,Broast,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.424198,91.979863,coordinates,https://www.openstreetmap.org/node/8507351882
+8710,restaurant,Cafe 14,,,,,Next to Long Beach Hotel,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.425924,91.978552,coordinates,https://www.openstreetmap.org/node/6117571385
+8711,restaurant,Canteen,,,,,,Ramu,রামু,Dakkhin Mithachhari,দক্ষিণ মিঠাছড়ি,21.416001,92.035878,coordinates,https://www.openstreetmap.org/way/586021426
+8712,restaurant,Chicken King (Malaysia),,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.419586,91.982568,coordinates,https://www.openstreetmap.org/node/1803252476
+8713,restaurant,Crystal Bay Resort Cox's Bazar,ক্রিস্টাল বে রিসোর্ট কক্সবাজার,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.399378,91.996530,coordinates,https://www.openstreetmap.org/node/5142143122
+8714,restaurant,Dhaka Hotel,,,,,,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.220746,92.161903,coordinates,https://www.openstreetmap.org/node/6846852585
+8715,restaurant,EFC-A Live Fish Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.434520,91.971491,coordinates,https://www.openstreetmap.org/way/659859403
+8716,restaurant,Enani Food Court,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443460,91.971823,coordinates,https://www.openstreetmap.org/node/1800999362
+8717,restaurant,Fanush,,,,,,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.245446,92.138170,coordinates,https://www.openstreetmap.org/node/7173277830
+8718,restaurant,FulKoli,,,,,,Chakaria,চকরিয়া,,,21.765383,92.075853,coordinates,https://www.openstreetmap.org/node/5142652662
+8719,restaurant,Green Chilli Restaurant কাঁচা মরিচ রেঁস্তোরা,Green Chilli Restaurant কাঁচা মরিচ রেঁস্তোরা,,,,,Chakaria,চকরিয়া,,,21.765179,92.075693,coordinates,https://www.openstreetmap.org/way/529396282
+8720,restaurant,Green City Hotel & Restaurant,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.832670,92.068242,coordinates,https://www.openstreetmap.org/node/10553695781
+8721,restaurant,Habiba Restora,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.425212,91.979601,coordinates,https://www.openstreetmap.org/node/9825735324
+8722,restaurant,Handi,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427475,91.974287,coordinates,https://www.openstreetmap.org/node/1803356558
+8723,restaurant,Hari Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.422824,91.976831,coordinates,https://www.openstreetmap.org/node/8510883309
+8724,restaurant,Hazi Biriyani House,,,,,,Chakaria,চকরিয়া,,,21.759721,92.076359,coordinates,https://www.openstreetmap.org/node/11246218213
+8725,restaurant,Hot kitchen,,,,,,Chakaria,চকরিয়া,,,21.765443,92.075262,coordinates,https://www.openstreetmap.org/node/10314277181
+8726,restaurant,Hotel Al Eshan হোটেল আল ঈশান,Hotel Al Eshan হোটেল আল ঈশান,,,,,Chakaria,চকরিয়া,,,21.759390,92.076401,coordinates,https://www.openstreetmap.org/way/529392594
+8727,restaurant,Hotel Al Gani,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.444133,91.973973,coordinates,https://www.openstreetmap.org/node/1801517277
+8728,restaurant,Inani Food ইনানি খাদ্য,Inani Food ইনানি খাদ্য,,,,,Eidgaon,ঈদগাঁও,Eidgaon,ঈদগাঁও,21.553720,92.067812,coordinates,https://www.openstreetmap.org/node/5142384947
+8729,restaurant,Inani Resort,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.837772,92.065750,coordinates,https://www.openstreetmap.org/way/787662102
+8730,restaurant,Inani Resort Restaurant,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.837828,92.065772,coordinates,https://www.openstreetmap.org/node/4763489223
+8731,restaurant,Jaman Hotel and Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443123,91.971708,coordinates,https://www.openstreetmap.org/node/4544141190
+8732,restaurant,Jhaubon,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.441924,91.970642,coordinates,https://www.openstreetmap.org/node/540053721
+8733,restaurant,Keyari Marzan Resturant,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.631173,92.317837,coordinates,https://www.openstreetmap.org/node/368385510
+8734,restaurant,Khaza Azmeri Restora and Biriyani House,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.424993,91.979341,coordinates,https://www.openstreetmap.org/node/9825712862
+8735,restaurant,Mag Darin Seafood Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.404127,91.991168,coordinates,https://www.openstreetmap.org/way/529313266
+8736,restaurant,Mecca Medina Hotel,,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.892054,92.061157,coordinates,https://www.openstreetmap.org/node/10151947736
+8737,restaurant,Mermaid Cafe,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421203,91.978606,coordinates,https://www.openstreetmap.org/node/2496469199
+8738,restaurant,New Boishakhi Restaurant and Birini House,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.416011,91.984016,coordinates,https://www.openstreetmap.org/node/5142225073
+8739,restaurant,New Rofique Hotel,,,,,,Teknaf,টেকনাফ,Hnila,হ্নীলা,20.922651,92.266111,coordinates,https://www.openstreetmap.org/node/8401926204
+8740,restaurant,Niribili,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.442643,91.973191,coordinates,https://www.openstreetmap.org/node/540052899
+8741,restaurant,Niribili,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427471,91.977625,coordinates,https://www.openstreetmap.org/node/1803035886
+8742,restaurant,Niribili,নিরিবিলি,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427424,91.977751,coordinates,https://www.openstreetmap.org/node/1803084780
+8743,restaurant,Ocean Dine,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.418998,91.983516,coordinates,https://www.openstreetmap.org/node/8510413260
+8744,restaurant,One Minute Resturant,,,,,,Ukhia,উখিয়া,Jaliapalong,জালিয়াপালং,21.232513,92.048363,coordinates,https://www.openstreetmap.org/node/368383248
+8745,restaurant,Pizza Hut,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426735,91.978575,coordinates,https://www.openstreetmap.org/node/6373542882
+8746,restaurant,Poushee Hotel and Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.442677,91.970468,coordinates,https://www.openstreetmap.org/node/4544141189
+8747,restaurant,Red Chilli,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.442556,91.970134,coordinates,https://www.openstreetmap.org/node/1801721712
+8748,restaurant,Red Chilli Chakaria,,,,,,Chakaria,চকরিয়া,,,21.764545,92.075657,coordinates,https://www.openstreetmap.org/way/529395667
+8749,restaurant,Ruposhi Bangla,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.424349,91.979760,coordinates,https://www.openstreetmap.org/node/8507267716
+8750,restaurant,Safai Park Canteen And Restroom,,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.668014,92.078608,coordinates,https://www.openstreetmap.org/node/5142437109
+8751,restaurant,Sahara Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421843,91.980943,coordinates,https://www.openstreetmap.org/node/1803195137
+8752,restaurant,Sea View Restaurant,,,,,,Teknaf,টেকনাফ,Saintmartin,সেন্ট মার্টিন,20.632918,92.321796,coordinates,https://www.openstreetmap.org/node/8398694297
+8753,restaurant,Sea-inn Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421993,91.977662,coordinates,https://www.openstreetmap.org/node/1803287883
+8754,restaurant,SHAAD,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426211,92.023325,coordinates,https://www.openstreetmap.org/way/529163359
+8755,restaurant,Shad,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443613,91.976235,coordinates,https://www.openstreetmap.org/way/655896193
+8756,restaurant,Shahjahan Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.445232,91.975372,coordinates,https://www.openstreetmap.org/node/1801751700
+8757,restaurant,Stone Forest Restaurant স্টোন ফরেস্ট রেষ্টুরেন্ট,Stone Forest Restaurant স্টোন ফরেস্ট রেষ্টুরেন্ট,,,,,Ramu,রামু,Khuniapalong,খুনিয়াপালং,21.356193,92.024098,coordinates,https://www.openstreetmap.org/way/529154696
+8758,restaurant,Sun Dancer সূর্যের নর্তকী,Sun Dancer সূর্যের নর্তকী,,,,,Ramu,রামু,Khuniapalong,খুনিয়াপালং,21.355270,92.024403,coordinates,https://www.openstreetmap.org/way/529154703
+8759,restaurant,Taranga Restaurant,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.422947,91.976761,coordinates,https://www.openstreetmap.org/node/1803316204
+8760,restaurant,Zaman Hotel and Restaurant জামান হোটেল ও রেষ্টুরেন্ট,Zaman Hotel and Restaurant জামান হোটেল ও রেষ্টুরেন্ট,,,,,Chakaria,চকরিয়া,,,21.759262,92.076821,coordinates,https://www.openstreetmap.org/way/529392503
+8761,restaurant,হোটেল শাহ জাব্বারিয়া,হোটেল শাহ জাব্বারিয়া,,,,,Chakaria,চকরিয়া,,,21.765688,92.076246,coordinates,https://www.openstreetmap.org/way/529397267
+8762,shelter,16 No. Joarianala GPS Cyclone Shelter,,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.470213,92.100116,coordinates,https://www.openstreetmap.org/way/529345790
+8763,shelter,Cyclone Shelter,ঘূর্ণিঝড় আশ্রয় কেন্দ্র,,,,,Maheshkhali,মহেশখালী,Kutubjum,কুতুবজোম,21.502651,91.868183,coordinates,https://www.openstreetmap.org/node/6344007547
+8764,shelter,Ukhiya Model GPS Cyclone Shelter,,,,,,Ukhia,উখিয়া,Rajapalong,রাজাপালং,21.246315,92.137121,coordinates,https://www.openstreetmap.org/node/6142090381
+8765,shelter,পাহাড়িকা আবাসন প্রকল্প( Paharika Shelter Project),পাহাড়িকা আবাসন প্রকল্প( Paharika Shelter Project),,,,,Ramu,রামু,Rashidnagar,রশীদনগর,21.500530,92.077528,coordinates,https://www.openstreetmap.org/node/7393029544
+8766,shop,"33/11KV substation, BREB, Chokoria-02, Cox's Bazar",,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.823117,92.071914,coordinates,https://www.openstreetmap.org/node/10548371132
+8767,shop,A K Enterprise,,,,,,Ramu,রামু,Kacchapia,কচ্ছপিয়া,21.441038,92.194726,coordinates,https://www.openstreetmap.org/node/11171803140
+8768,shop,Al Amin Youth Organization,,,,,,Chakaria,চকরিয়া,Kakhara,কাকারা,21.787468,92.083613,coordinates,https://www.openstreetmap.org/node/10548331803
+8769,shop,Al Ikra Library and Stationary,,,,,,Ramu,রামু,Kacchapia,কচ্ছপিয়া,21.441041,92.194763,coordinates,https://www.openstreetmap.org/node/11171803456
+8770,shop,Al-Amin Store আল আমিন স্টোর,Al-Amin Store আল আমিন স্টোর,,,,,Chakaria,চকরিয়া,Harbang,হারবাঙ্গ,21.846486,92.061893,coordinates,https://www.openstreetmap.org/way/529593146
+8771,shop,ALAM GLASS HOUSE,,,,,,Chakaria,চকরিয়া,,,21.759519,92.075495,coordinates,https://www.openstreetmap.org/way/529392751
+8772,shop,Antique,,,,,,Chakaria,চকরিয়া,,,21.759255,92.076270,coordinates,https://www.openstreetmap.org/node/11246192246
+8773,shop,Apex Footwear,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443267,91.971333,coordinates,https://www.openstreetmap.org/node/1800975070
+8774,shop,Arif Market,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.426449,92.023419,coordinates,https://www.openstreetmap.org/way/529163367
+8775,shop,Aulia car market,,,,,,Chakaria,চকরিয়া,Kakhara,কাকারা,21.772608,92.083429,coordinates,https://www.openstreetmap.org/node/10537329075
+8776,shop,Aziz Store,,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.471400,92.099653,coordinates,https://www.openstreetmap.org/way/529346066
+8777,shop,Babul Hairdresser,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443872,91.974572,coordinates,https://www.openstreetmap.org/node/1801530565
+8778,shop,Baghdad Express,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.421916,91.977574,coordinates,https://www.openstreetmap.org/node/1803286496
+8779,shop,Bangladesh Biman Airlines,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.435654,91.972350,coordinates,https://www.openstreetmap.org/node/6178028943
+8780,shop,BHAI BHAI STORE. Natun Office ভাই ভাই সংরক্ষণ করি। নতুন অফিস,BHAI BHAI STORE. Natun Office ভাই ভাই সংরক্ষণ করি। নতুন অফিস,,,,,Eidgaon,ঈদগাঁও,Islampur,ইসলামপুর,21.595466,92.061184,coordinates,https://www.openstreetmap.org/way/529358849
+8781,shop,Binimoy Store Chakaria,,,,,,Chakaria,চকরিয়া,,,21.764763,92.075139,coordinates,https://www.openstreetmap.org/node/10314235771
+8782,shop,Chakaria City Furniture Mart,,,,,,Chakaria,চকরিয়া,,,21.765655,92.076617,coordinates,https://www.openstreetmap.org/node/10314238262
+8783,shop,Chakaria Shopping Complex,,,,,,Chakaria,চকরিয়া,,,21.764563,92.076604,coordinates,https://www.openstreetmap.org/node/10130229989
+8784,shop,Chakaria solar rickshaw Workers Welfare Multipurpose Cooperative Society Limited,,,,,,Chakaria,চকরিয়া,,,21.763154,92.075966,coordinates,https://www.openstreetmap.org/way/1132380230
+8785,shop,Choimohoni Bazar,,,,,Lamshikhali,Kutubdia,কুতুবদিয়া,Lemsikhali,লেমসিখালী,21.856172,91.876698,coordinates,https://www.openstreetmap.org/node/6160619087
+8786,shop,Chowdhury Motors,,,,,,Chakaria,চকরিয়া,,,21.767712,92.078742,coordinates,https://www.openstreetmap.org/node/5142770138
+8787,shop,Coast Guard Contingent,,,,,Lamshikhali Union,Kutubdia,কুতুবদিয়া,Lemsikhali,লেমসিখালী,21.856445,91.878877,coordinates,https://www.openstreetmap.org/node/6160618987
+8788,shop,Computer Garden কম্পিউটার গার্ডেন,Computer Garden কম্পিউটার গার্ডেন,,,,,Chakaria,চকরিয়া,,,21.764985,92.075674,coordinates,https://www.openstreetmap.org/way/529396046
+8789,shop,Computer Source,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443735,91.972400,coordinates,https://www.openstreetmap.org/node/1800669400
+8790,shop,Decent Plus Tailors,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443215,91.971198,coordinates,https://www.openstreetmap.org/node/1800971149
+8791,shop,Eastern Motors Car Battery Store,,,,,,Chakaria,চকরিয়া,,,21.765523,92.076150,coordinates,https://www.openstreetmap.org/way/529396895
+8792,shop,Electro Mart Ltd,,,,,,Chakaria,চকরিয়া,,,21.759185,92.076353,coordinates,https://www.openstreetmap.org/node/11246177120
+8793,shop,Electronics+bkash,,,,,,Kutubdia,কুতুবদিয়া,Uttar Dhurung,উত্তর ধুরুং,21.886004,91.894382,coordinates,https://www.openstreetmap.org/node/7395525977
+8794,shop,Exchange Store Chakaria,,,,,,Chakaria,চকরিয়া,,,21.764403,92.075510,coordinates,https://www.openstreetmap.org/way/1132384115
+8795,shop,Fulkoli,,,,,,Chakaria,চকরিয়া,,,21.759321,92.076246,coordinates,https://www.openstreetmap.org/node/11246217665
+8796,shop,Gallerie Apex,,,,,,Chakaria,চকরিয়া,,,21.764273,92.075725,coordinates,https://www.openstreetmap.org/way/529395256
+8797,shop,Grocery Store,,,,,,Kutubdia,কুতুবদিয়া,Uttar Dhurung,উত্তর ধুরুং,21.890864,91.892968,coordinates,https://www.openstreetmap.org/node/7406103495
+8798,shop,Hanif Enterprise,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443745,91.972169,coordinates,https://www.openstreetmap.org/node/1800666908
+8799,shop,Hazera Shopping Complex,,,,,,Chakaria,চকরিয়া,,,21.765113,92.075406,coordinates,https://www.openstreetmap.org/way/604969884
+8800,shop,Hazera Shopping Complex হাজেরা শপিং কমপ্লেক্স,Hazera Shopping Complex হাজেরা শপিং কমপ্লেক্স,,,,,Chakaria,চকরিয়া,,,21.764720,92.075548,coordinates,https://www.openstreetmap.org/way/529395804
+8801,shop,Hong Kong Thai Spa,,,,,Laboni Road,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.428028,91.972555,coordinates,https://www.openstreetmap.org/node/6108819485
+8802,shop,Jahangir Store জাহাঙ্গীর ষ্টোর,Jahangir Store জাহাঙ্গীর ষ্টোর,,,,,Chakaria,চকরিয়া,,,21.758375,92.076849,coordinates,https://www.openstreetmap.org/way/529391837
+8803,shop,Jalal Traders,,,,,,Chakaria,চকরিয়া,,,21.763445,92.076041,coordinates,https://www.openstreetmap.org/node/10312385882
+8804,shop,Jamuna Plus,,,,,,Chakaria,চকরিয়া,,,21.761407,92.075943,coordinates,https://www.openstreetmap.org/node/11246200557
+8805,shop,Jashim Store জসিম ষ্টোর,Jashim Store জসিম ষ্টোর,,,,,Chakaria,চকরিয়া,,,21.756204,92.076883,coordinates,https://www.openstreetmap.org/node/5142489698
+8806,shop,Jony Store জনি ষ্টোর,Jony Store জনি ষ্টোর,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.447990,92.093932,coordinates,https://www.openstreetmap.org/node/5142302383
+8807,shop,Kangaroo Sandals,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.422768,91.976884,coordinates,https://www.openstreetmap.org/node/1803309281
+8808,shop,Kharulia Bazar,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427706,92.059894,coordinates,https://www.openstreetmap.org/node/5142271798
+8809,shop,M Rahman Complex এম রহমান কমপ্লেক্স,M Rahman Complex এম রহমান কমপ্লেক্স,,,,,Chakaria,চকরিয়া,,,21.759928,92.076245,coordinates,https://www.openstreetmap.org/way/529392880
+8810,shop,M/S Abu Syed Store মেসার্স আবু সৈয়দ ষ্টোর,M/S Abu Syed Store মেসার্স আবু সৈয়দ ষ্টোর,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.721994,92.083447,coordinates,https://www.openstreetmap.org/way/529367594
+8811,shop,M/S Al-Modina Auto rice mill,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.808554,92.059396,coordinates,https://www.openstreetmap.org/node/10548392295
+8812,shop,Ma Poltri and Fish Fed Center,,,,,,Chakaria,চকরিয়া,,,21.759018,92.076319,coordinates,https://www.openstreetmap.org/node/11246216703
+8813,shop,Madina Super Shop,,,,,,Chakaria,চকরিয়া,,,21.766769,92.076794,coordinates,https://www.openstreetmap.org/node/10315929616
+8814,shop,Mannan Store,,,,,,Kutubdia,কুতুবদিয়া,Dakshi Dhurung,দক্ষিণ ধুরুং,21.878093,91.857906,coordinates,https://www.openstreetmap.org/node/7396658483
+8815,shop,Mayer dowa flower house,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.832385,92.069157,coordinates,https://www.openstreetmap.org/way/1132417195
+8816,shop,Medakacchapia National Park Ticket Counter,,,,,,Chakaria,চকরিয়া,Khuntakhali,খুটাখালী,21.629258,92.077320,coordinates,https://www.openstreetmap.org/node/5599979323
+8817,shop,Media Colour Lab,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443308,91.971429,coordinates,https://www.openstreetmap.org/node/1800980560
+8818,shop,Milky Pharmecy,,,,,,Kutubdia,কুতুবদিয়া,Dakshi Dhurung,দক্ষিণ ধুরুং,21.879461,91.857899,coordinates,https://www.openstreetmap.org/node/7396658484
+8819,shop,Minister Park,,,,,,Chakaria,চকরিয়া,,,21.760536,92.076163,coordinates,https://www.openstreetmap.org/node/11246154661
+8820,shop,Monisha Fashion mall,,,,,,Ramu,রামু,Fotekharkul,ফতেখাঁরকুল,21.429240,92.103053,coordinates,https://www.openstreetmap.org/way/527577649
+8821,shop,Monjur Cloth Store,,,,,,Teknaf,টেকনাফ,Subrang,সাবরাং,20.767906,92.326414,coordinates,https://www.openstreetmap.org/node/5878253188
+8822,shop,N Alam & sons,,,,,,Eidgaon,ঈদগাঁও,Eidgaon,ঈদগাঁও,21.554565,92.062313,coordinates,https://www.openstreetmap.org/node/5142398055
+8823,shop,Naim Store(নাঈম ষ্টোর) নাঈম দোকান (নাঈম ষ্টোর),Naim Store(নাঈম ষ্টোর) নাঈম দোকান (নাঈম ষ্টোর),,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.698119,92.077946,coordinates,https://www.openstreetmap.org/node/5142460822
+8824,shop,New Chowdury Motors,,,,,,Chakaria,চকরিয়া,,,21.756164,92.077112,coordinates,https://www.openstreetmap.org/node/5142488242
+8825,shop,Nezam Store,,,,,,Kutubdia,কুতুবদিয়া,Dakshi Dhurung,দক্ষিণ ধুরুং,21.878079,91.857876,coordinates,https://www.openstreetmap.org/node/7396658482
+8826,shop,Nilgiri Telecom,,,,,,Chakaria,চকরিয়া,,,21.764414,92.076097,coordinates,https://www.openstreetmap.org/way/529395490
+8827,shop,Noori Fashion,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.830423,92.070002,coordinates,https://www.openstreetmap.org/node/10553695780
+8828,shop,Noori Fashion,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.830420,92.069961,coordinates,https://www.openstreetmap.org/way/1132413334
+8829,shop,Nur Surgical,,,,,Cox's Bazar,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443077,91.977131,coordinates,https://www.openstreetmap.org/node/5473371395
+8830,shop,Nuton Bazar নতুন বাজার,Nuton Bazar নতুন বাজার,,,,,Ramu,রামু,Rashidnagar,রশীদনগর,21.517634,92.067237,coordinates,https://www.openstreetmap.org/way/529351190
+8831,shop,Orchestra,,,,,,Chakaria,চকরিয়া,,,21.763794,92.076053,coordinates,https://www.openstreetmap.org/node/10310395391
+8832,shop,Pharmecy,,,,,"FAIZANIR PARA, KUTUBDIA",Kutubdia,কুতুবদিয়া,Uttar Dhurung,উত্তর ধুরুং,21.890814,91.893013,coordinates,https://www.openstreetmap.org/node/7394163470
+8833,shop,Pharmecy,,,,,,Kutubdia,কুতুবদিয়া,Uttar Dhurung,উত্তর ধুরুং,21.886014,91.894366,coordinates,https://www.openstreetmap.org/node/7396531985
+8834,shop,Rafiq Departmental Store,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.425131,91.979352,coordinates,https://www.openstreetmap.org/node/9825706645
+8835,shop,Rashed Telecom,,,,,,Teknaf,টেকনাফ,Subrang,সাবরাং,20.768741,92.325885,coordinates,https://www.openstreetmap.org/node/5878259834
+8836,shop,RFL Best Buy - Chakaria,,,,,,Chakaria,চকরিয়া,,,21.762880,92.076065,coordinates,https://www.openstreetmap.org/node/10312367637
+8837,shop,Robiul alam Store,রবিউল আলম স্টোর,,,,,Teknaf,টেকনাফ,Subrang,সাবরাং,20.803958,92.317538,coordinates,https://www.openstreetmap.org/node/6002107510
+8838,shop,Rtmobile Servining Center & Digital Studio,,,,,,Chakaria,চকরিয়া,Kakhara,কাকারা,21.804202,92.077000,coordinates,https://www.openstreetmap.org/node/5144297340
+8839,shop,S M Super Market,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.831936,92.069334,coordinates,https://www.openstreetmap.org/node/10142163794
+8840,shop,S.M. ENTERPRISE,,,smenterprige@gmail.com,,"Shop No-07, Chainda, Link Road, Teknaf Road, Cox's Bazar",Ramu,রামু,Dakkhin Mithachhari,দক্ষিণ মিঠাছড়ি,21.413013,92.040024,coordinates,https://www.openstreetmap.org/way/586018735
+8841,shop,SAJIB JEWELLERS,,,,,,Chakaria,চকরিয়া,,,21.764438,92.075745,coordinates,https://www.openstreetmap.org/node/5142647559
+8842,shop,Samsung,,,,,,Chakaria,চকরিয়া,,,21.760063,92.076236,coordinates,https://www.openstreetmap.org/node/11246202533
+8843,shop,Samsung Smart Plaza,,,,,,Chakaria,চকরিয়া,,,21.759910,92.076682,coordinates,https://www.openstreetmap.org/node/11246197366
+8844,shop,Sarabela,সারাবেলা,,,,,Chakaria,চকরিয়া,,,21.759052,92.076280,coordinates,https://www.openstreetmap.org/node/11246175318
+8845,shop,Satata Bedding Store,,,,,,Chakaria,চকরিয়া,,,21.764775,92.076255,coordinates,https://www.openstreetmap.org/way/529395849
+8846,shop,Seoul Library,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.829935,92.068773,coordinates,https://www.openstreetmap.org/node/10548409221
+8847,shop,Shutki (Dry Fish) Market,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.422150,91.978051,coordinates,https://www.openstreetmap.org/node/1803278981
+8848,shop,Shutki (Dry Fish) Market,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.427124,91.973092,coordinates,https://www.openstreetmap.org/node/1803354364
+8849,shop,Shutki (Dry Fish) Market,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.423397,91.979800,coordinates,https://www.openstreetmap.org/way/382403211
+8850,shop,Shyamoli Paribahan,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443433,91.972320,coordinates,https://www.openstreetmap.org/node/1801606427
+8851,shop,Singer Plus,,,,,,Chakaria,চকরিয়া,,,21.760921,92.076050,coordinates,https://www.openstreetmap.org/node/11246216707
+8852,shop,Sizzle,,,,,,Chakaria,চকরিয়া,,,21.759805,92.076327,coordinates,https://www.openstreetmap.org/node/11246221389
+8853,shop,Soudia Coach Service,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443350,91.971501,coordinates,https://www.openstreetmap.org/node/1800980559
+8854,shop,Subha Diprmentel Brmij Store,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.837916,92.066392,coordinates,https://www.openstreetmap.org/node/10142409770
+8855,shop,"Sumon Electronics, Kolatoli, Cox's Bazar",,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.407260,91.989408,coordinates,https://www.openstreetmap.org/node/6144265903
+8856,shop,T V S service center chakaria Cox’s Bazar,,,,,,Chakaria,চকরিয়া,Kakhara,কাকারা,21.772933,92.083712,coordinates,https://www.openstreetmap.org/node/10537333678
+8857,shop,Testy Treat,,,,,,Chakaria,চকরিয়া,,,21.761443,92.076279,coordinates,https://www.openstreetmap.org/node/11246175321
+8858,shop,Union porisod,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Chowfaldandi,চৌফলদন্ডী,21.515986,92.015420,coordinates,https://www.openstreetmap.org/node/6909656385
+8859,shop,VISION Exclusive Showroom,,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.472449,92.098620,coordinates,https://www.openstreetmap.org/node/5142328472
+8860,shop,WALKAR FOOTWEAR Chokoria,,,,,,Chakaria,চকরিয়া,,,21.763058,92.076082,coordinates,https://www.openstreetmap.org/node/10312378692
+8861,shop,Walton,,,,,,Chakaria,চকরিয়া,,,21.760009,92.076302,coordinates,https://www.openstreetmap.org/node/11246218214
+8862,shop,Walton Plaza ওয়ালটন প্লাজা,Walton Plaza ওয়ালটন প্লাজা,,,,,Chakaria,চকরিয়া,Fashiakhali,ফাঁসিয়াখালী,21.738137,92.083536,coordinates,https://www.openstreetmap.org/node/5142479220
+8863,shop,Western Plaza,,,,,,Chakaria,চকরিয়া,,,21.764274,92.075223,coordinates,https://www.openstreetmap.org/node/10312395876
+8864,shop,এসএস কম্পিউটার,এসএস কম্পিউটার,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.472283,92.098750,coordinates,https://www.openstreetmap.org/node/5142327840
+8865,shop,জেঠিরাস্তা স্টেশন,জেঠিরাস্তা স্টেশন,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.491812,92.079430,coordinates,https://www.openstreetmap.org/node/5142352664
+8866,shop,নওরীন কমপ্লেক্স,নওরীন কমপ্লেক্স,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.472728,92.099106,coordinates,https://www.openstreetmap.org/node/5142329612
+8867,shop,নিউ জনতা শপিং সেন্টার,নিউ জনতা শপিং সেন্টার,,,,,Chakaria,চকরিয়া,,,21.766279,92.075765,coordinates,https://www.openstreetmap.org/way/529397664
+8868,shop,ফরহাদ রেজা মার্কেট,ফরহাদ রেজা মার্কেট,,,,"চাইন্দা ষ্টেশন, কক্সবাজার",Ramu,রামু,Dakkhin Mithachhari,দক্ষিণ মিঠাছড়ি,21.412869,92.040384,coordinates,https://www.openstreetmap.org/way/531524880
+8869,shop,বৈশাখী মিষ্টি ভাণ্ডার,বৈশাখী মিষ্টি ভাণ্ডার,,,,,Chakaria,চকরিয়া,,,21.764093,92.076025,coordinates,https://www.openstreetmap.org/node/5142643618
+8870,shop,মা পোল্ট্রি ও ফিস ফিড সেন্টার,মা পোল্ট্রি ও ফিস ফিড সেন্টার,,,,,Chakaria,চকরিয়া,,,21.761426,92.076383,coordinates,https://www.openstreetmap.org/way/529393380
+8871,shop,মিনহাজ পান বিতান,মিনহাজ পান বিতান,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.680562,92.077995,coordinates,https://www.openstreetmap.org/way/529364184
+8872,shop,রহমান পোল্ট্রি এন্ড মেডিসিন সেন্টার,রহমান পোল্ট্রি এন্ড মেডিসিন সেন্টার,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.492335,92.079529,coordinates,https://www.openstreetmap.org/node/5142352691
+8873,shop,রিদুয়ান স্টোর,রিদুয়ান স্টোর,,,,,Ramu,রামু,Jouarianala,জোয়ারিয়া নালা,21.450173,92.099382,coordinates,https://www.openstreetmap.org/node/5142313942
+8874,shop,শাহ নেওয়াজ সুপার মার্কেট,শাহ নেওয়াজ সুপার মার্কেট,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.829797,92.069319,coordinates,https://www.openstreetmap.org/node/10142182627
+8875,swimming_pool,Malumghat Swimming Pool,,,,,,Chakaria,চকরিয়া,Dulahazara,ডুলাহাজারা,21.683502,92.073395,coordinates,https://www.openstreetmap.org/way/196736897
+8876,townhall,Jhilongjha Union Council office,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,Jhilongjha,ঝিলংঝা,21.429918,92.037156,coordinates,https://www.openstreetmap.org/node/3872478050
+8877,townhall,Kazi Plaza,,,,,,Chakaria,চকরিয়া,,,21.764235,92.076058,coordinates,https://www.openstreetmap.org/node/10129839126
+8878,townhall,Pouroshova (City Authority),,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443672,91.973572,coordinates,https://www.openstreetmap.org/way/791539649
+8879,workshop,Rshimie,,,,,,Coxs Bazar Sadar,কক্সবাজার সদর,,,21.443580,91.971723,coordinates,https://www.openstreetmap.org/node/11389798070
+8880,workshop,Shawn Engineering Workshop,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.831814,92.069012,coordinates,https://www.openstreetmap.org/node/10553755426
+8881,workshop,Shawn Engineering Workshop,,,,,,Chakaria,চকরিয়া,Baraitali,বড়ইতলী,21.831896,92.068902,coordinates,https://www.openstreetmap.org/way/1132416576
+8882,workshop,লোহাগাড়া ইইঞ্জিনিয়ারিং ওয়ার্কশপ,লোহাগাড়া ইইঞ্জিনিয়ারিং ওয়ার্কশপ,,,,,Chakaria,চকরিয়া,,,21.766558,92.077101,coordinates,https://www.openstreetmap.org/way/529401477

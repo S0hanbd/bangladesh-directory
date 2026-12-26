@@ -1,0 +1,503 @@
+﻿source_id,category,name,bn_name,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+7030,tourist_attraction,ভোলা কায়াকিং পয়েন্ট,ভোলা কায়াকিং পয়েন্ট,,ভোলা সদরের ভেলুমিয়া বাজার লেকে গড়ে তোলা হয়েছে ভোলা কায়াকিং পয়েন্ট,Bhola Sadar,ভোলা সদর,,,,,source,https://bhola.gov.bd/pages/tourist-spot/ভোলা-কায়াকিং-পয়েন্ট-b094e4-6978733435ce18e1c065e697
+7031,tourist_attraction,জ্যাকব টাওয়ার,জ্যাকব টাওয়ার,,ভোলা শহরের থেকে ৭০ কিলোমিটার দূরে সাগরকোল ঘেষে উপজেলা শহর চরফ্যাশন আধুনিক প্রযুক্তিতে নির্মিত জ্যাকব টাওয়ার পর্যটকদের জন্য অন্যতম আকর্ষণীয় স্থান,Charfasson,চরফ্যাশন,,,,,source,https://bhola.gov.bd/pages/tourist-spot/জ্যাকব-টাওয়ার-5564de-6978733435ce18e1c065e64c
+7032,tourist_attraction,"তাড়ুয়া সমুদ্র সৈকত ও ম্যানগ্রোভ বন, ঢালচর","তাড়ুয়া সমুদ্র সৈকত ও ম্যানগ্রোভ বন, ঢালচর",,তাড়ুয়া সমুদ্র সৈকত চরফ্যাশন উপজেলা সদর থেকে প্রায় ২০ কিলোমিটার দূরত্বে দক্ষিণ আইচা থানার ঢালচর ইউনিয়নে বঙ্গোপসাগর ঘেঁষে অবস্থিত,Charfasson,চরফ্যাশন,,,,,source,https://bhola.gov.bd/pages/tourist-spot/তাড়ুয়া-সমুদ্র-সৈকত-ও-ম্যানগ্রোভ-বন-ঢালচর-5a2882-6978733135ce18e1c065e321
+7033,tourist_attraction,সৌন্দর্যের দ্বীপ চর কুকরি-মুকরি,সৌন্দর্যের দ্বীপ চর কুকরি-মুকরি,,চরফ্যাশন উপজেলার দক্ষিণে মেঘনা নদীর অববাহিকায় বঙ্গোপসাগরের মাঝে অবস্থিত,Charfasson,চরফ্যাশন,,,,,source,https://bhola.gov.bd/pages/tourist-spot/সৌন্দর্যের-দ্বীপ-চর-কুকরি-মুকরি-2db505-6978733535ce18e1c065e742
+7034,tourist_attraction,চর মনপুরা,চর মনপুরা,,ভোলা জেলার মনপুরা উপজেলা,Monpura,মনপুরা,,,,,source,https://bhola.gov.bd/pages/tourist-spot/চর-মনপুরা-3ed342-6978733235ce18e1c065e486
+7035,park,লালমোহন পার্ক,লালমোহন পার্ক,,লালমোহন উপজেলা অবস্থিত,Lalmohan,লালমোহন,,,,,source,https://bhola.gov.bd/pages/tourist-spot/লালমোহন-পার্ক-f226d7-6978733535ce18e1c065e6d6
+7036,heritage_site,Abdul Hye Master Bari,,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.636430,90.674658,coordinates,https://www.openstreetmap.org/node/4625689089
+7037,heritage_site,Bhola Govt. High School Shaheed Minar,,,,Bhola Sadar,ভোলা সদর,,,22.687789,90.643314,coordinates,https://www.openstreetmap.org/node/11045799257
+7038,heritage_site,Central Shahid Minar,,,,Bhola Sadar,ভোলা সদর,,,22.689028,90.641988,coordinates,https://www.openstreetmap.org/node/5720920303
+7039,heritage_site,Kendrio Shahid Miner,কেন্দ্রীয় শহীদ মিনার,,,Charfasson,চরফ্যাশন,,,22.186558,90.759160,coordinates,https://www.openstreetmap.org/way/731554923
+7040,heritage_site,Selim Chattor,,,,Daulatkhan,দৌলতখান,,,22.597886,90.746754,coordinates,https://www.openstreetmap.org/node/9529235841
+7041,library,"জেলা সরকারি গণগ্রন্থাগার, ভোলা","জেলা সরকারি গণগ্রন্থাগার, ভোলা",http://publiclibrary.bhola.gov.bd,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922dfbd933eb65569e23c2d
+7042,mosque,3 no.moddo Batamara govt. Primary school Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.526990,90.735686,coordinates,https://www.openstreetmap.org/node/6105743446
+7043,mosque,5 n. South Joynagar Union Complex masque,,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.544643,90.690409,coordinates,https://www.openstreetmap.org/node/6018919448
+7044,mosque,Abadulla Foraji house Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.553138,90.670381,coordinates,https://www.openstreetmap.org/node/6021533956
+7045,mosque,Abbas Ali Bepari Bari Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.588280,90.689872,coordinates,https://www.openstreetmap.org/node/6106394857
+7046,mosque,Abdul Ajij Moulabi Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.532421,90.711882,coordinates,https://www.openstreetmap.org/node/6105743481
+7047,mosque,Abdul Aziz Bepari Bari Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.587225,90.667205,coordinates,https://www.openstreetmap.org/node/6106395189
+7048,mosque,Abdul Malak Melatri Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.519077,90.732904,coordinates,https://www.openstreetmap.org/node/6105743453
+7049,mosque,Abu Raj Mia'r Barir Jame Mosjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.695399,90.678309,coordinates,https://www.openstreetmap.org/node/5818416880
+7050,mosque,Adirso Bazaar Jami Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561782,90.738310,coordinates,https://www.openstreetmap.org/node/6105748321
+7051,mosque,Adorsha para Baitulfala Jama Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.536286,90.700773,coordinates,https://www.openstreetmap.org/node/6105743484
+7052,mosque,Adorshopara Jame mashjid,,,,Monpura,মনপুরা,North Sakuchia,উত্তর সাকুচিয়া,22.199859,90.953398,coordinates,https://www.openstreetmap.org/node/9152839408
+7053,mosque,Afiroddi Forize Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.565051,90.727317,coordinates,https://www.openstreetmap.org/node/6095950729
+7054,mosque,Ahamed Ali Sordar bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542060,90.743822,coordinates,https://www.openstreetmap.org/node/6105748318
+7055,mosque,Ahmader hat Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.552087,90.704686,coordinates,https://www.openstreetmap.org/node/6021533934
+7056,mosque,Aichak Mor Bazar Jami Mosque and Maktab,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561124,90.745142,coordinates,https://www.openstreetmap.org/node/6105748337
+7057,mosque,Akon house Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.456823,90.704426,coordinates,https://www.openstreetmap.org/node/6105053678
+7058,mosque,Al Aksa Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.791470,90.601450,coordinates,https://www.openstreetmap.org/node/6128225751
+7059,mosque,Al Aksa jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.586868,90.743755,coordinates,https://www.openstreetmap.org/node/6095950690
+7060,mosque,Al Fattah Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.434273,90.686447,coordinates,https://www.openstreetmap.org/node/6105053684
+7061,mosque,Al haz abdul goni Karimia Jame mosjid,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.546843,90.674416,coordinates,https://www.openstreetmap.org/node/6109850689
+7062,mosque,Al-Rifai Jame Masjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.591549,90.657872,coordinates,https://www.openstreetmap.org/node/6106395192
+7063,mosque,Alia Madrasha Mosjid,,,,Charfasson,চরফ্যাশন,,,22.189657,90.759138,coordinates,https://www.openstreetmap.org/way/731746897
+7064,mosque,Amir jomadar ar barir pase mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.788188,90.575691,coordinates,https://www.openstreetmap.org/node/6128225758
+7065,mosque,Anondo Bazar Nurani and Hafijiya Madrasa & mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.782910,90.583183,coordinates,https://www.openstreetmap.org/node/6128143530
+7066,mosque,Anor Ali Mia mosjid,,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.200856,90.957897,coordinates,https://www.openstreetmap.org/node/9152839409
+7067,mosque,Apporodi Baperi Jame Mosuqe,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.567857,90.721978,coordinates,https://www.openstreetmap.org/node/6095950730
+7068,mosque,Askor Patwary house Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579277,90.731138,coordinates,https://www.openstreetmap.org/node/6095950700
+7069,mosque,Aslam Frije Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.562515,90.750438,coordinates,https://www.openstreetmap.org/node/6095950723
+7070,mosque,Asraful ulum kowmi madrasa mosjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.573233,90.682464,coordinates,https://www.openstreetmap.org/node/6106394875
+7071,mosque,Azgar Hawaladar house of the Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.533560,90.724856,coordinates,https://www.openstreetmap.org/node/6105743471
+7072,mosque,Azim Haowla Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.585398,90.676082,coordinates,https://www.openstreetmap.org/node/6106394815
+7073,mosque,Azim Rari Hawla Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.587671,90.675520,coordinates,https://www.openstreetmap.org/node/6106394817
+7074,mosque,Bagmara bridge Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.589397,90.620369,coordinates,https://www.openstreetmap.org/node/6100898347
+7075,mosque,Bagulla house Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Pakshia,পক্ষিয়া,22.525026,90.748769,coordinates,https://www.openstreetmap.org/node/6105743440
+7076,mosque,Bahauddin house Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.556387,90.676067,coordinates,https://www.openstreetmap.org/node/6021533957
+7077,mosque,Baitl Mamur jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.587134,90.739587,coordinates,https://www.openstreetmap.org/node/6095950721
+7078,mosque,Baitul aman jame mosjid and madrasa,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.592785,90.648563,coordinates,https://www.openstreetmap.org/node/6100885970
+7079,mosque,Baitul Falah Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.563179,90.705743,coordinates,https://www.openstreetmap.org/node/6021533929
+7080,mosque,Baitul Falah Jame Mosque,,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.620758,90.665807,coordinates,https://www.openstreetmap.org/node/6106395209
+7081,mosque,Baitul Jame Mosque,,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.626476,90.670737,coordinates,https://www.openstreetmap.org/node/6106395210
+7082,mosque,Baitul jame Mosque,,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.630181,90.671073,coordinates,https://www.openstreetmap.org/node/6106395211
+7083,mosque,Baitul jannat jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571343,90.749972,coordinates,https://www.openstreetmap.org/node/6095950711
+7084,mosque,Baitul Khalil Jame mashjid,,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.270029,90.978298,coordinates,https://www.openstreetmap.org/node/9152869026
+7085,mosque,Baitul Mamur Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.732854,90.651761,coordinates,https://www.openstreetmap.org/node/5909300375
+7086,mosque,Baitul Noor Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.576564,90.683252,coordinates,https://www.openstreetmap.org/node/6106394867
+7087,mosque,Baitul Noor Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.725774,90.665566,coordinates,https://www.openstreetmap.org/node/5909300898
+7088,mosque,Baitul Nur jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574672,90.733800,coordinates,https://www.openstreetmap.org/node/6095950702
+7089,mosque,Baklai Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.511902,90.709529,coordinates,https://www.openstreetmap.org/node/6105748306
+7090,mosque,Balia Mosque and madrasha,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.597490,90.630601,coordinates,https://www.openstreetmap.org/node/6098342985
+7091,mosque,Baliarhat Jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.598065,90.641209,coordinates,https://www.openstreetmap.org/node/6100885974
+7092,mosque,Baliyakhandi Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.721196,90.658254,coordinates,https://www.openstreetmap.org/node/5817748749
+7093,mosque,Bangla bazar Fatema khanom Mosque,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.588040,90.659217,coordinates,https://www.openstreetmap.org/node/6021533942
+7094,mosque,Bangla Bazar Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.589984,90.669238,coordinates,https://www.openstreetmap.org/node/6106394811
+7095,mosque,Barkandaj Jame Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.721489,90.658254,coordinates,https://www.openstreetmap.org/node/5817748750
+7096,mosque,Barkondaj Jame Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.714249,90.660444,coordinates,https://www.openstreetmap.org/node/5817748747
+7097,mosque,Basur Dhali jame mosjid.,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.563273,90.694119,coordinates,https://www.openstreetmap.org/node/6106394882
+7098,mosque,Baytul Aman Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.526303,90.743473,coordinates,https://www.openstreetmap.org/node/6105743441
+7099,mosque,Baytul Nur Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.528723,90.695135,coordinates,https://www.openstreetmap.org/node/6105748298
+7100,mosque,Baytulla Aman Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Pakshia,পক্ষিয়া,22.520852,90.746271,coordinates,https://www.openstreetmap.org/node/6105743449
+7101,mosque,Bepari Barir Dorjer Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.696700,90.676200,coordinates,https://www.openstreetmap.org/node/5818416882
+7102,mosque,Bepari Bary Jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.581034,90.636375,coordinates,https://www.openstreetmap.org/node/6111493922
+7103,mosque,Bepari house jame masque,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.564130,90.699220,coordinates,https://www.openstreetmap.org/node/6021533930
+7104,mosque,Bepari house jame masque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.538775,90.675289,coordinates,https://www.openstreetmap.org/node/6021533966
+7105,mosque,Bepary bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.432624,90.691060,coordinates,https://www.openstreetmap.org/node/6105055715
+7106,mosque,Beshu bepari house ar samne mosjid / madrasa,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.767595,90.588629,coordinates,https://www.openstreetmap.org/node/6128143572
+7107,mosque,Bhola Govt. High School Mosque,,,,Bhola Sadar,ভোলা সদর,,,22.687050,90.644050,coordinates,https://www.openstreetmap.org/way/1029627422
+7108,mosque,Bhola Palli Biddut jama Mosque,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.584558,90.659888,coordinates,https://www.openstreetmap.org/node/6021533943
+7109,mosque,Bhuiya bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.428519,90.695293,coordinates,https://www.openstreetmap.org/node/6105055685
+7110,mosque,Bokter Howladar house Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.578191,90.729506,coordinates,https://www.openstreetmap.org/node/6095950701
+7111,mosque,Borhanuddin Upazila Parishad Jame Masjid,,,,Borhanuddin,বোরহান উদ্দিন,,,22.492550,90.711126,coordinates,https://www.openstreetmap.org/node/14105323059
+7112,mosque,Borodholi fazil madrasa.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561554,90.734936,coordinates,https://www.openstreetmap.org/node/6095950719
+7113,mosque,Borodholi Madrasa jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561940,90.735573,coordinates,https://www.openstreetmap.org/node/6098350520
+7114,mosque,Borodholi Madrasa jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.569484,90.732844,coordinates,https://www.openstreetmap.org/node/6098366986
+7115,mosque,Bosu patowary jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574719,90.749514,coordinates,https://www.openstreetmap.org/node/6095950710
+7116,mosque,Bot tola bazar Jame Mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.560953,90.663434,coordinates,https://www.openstreetmap.org/node/6109850582
+7117,mosque,Bottola Bazar Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.592927,90.641436,coordinates,https://www.openstreetmap.org/node/6100885972
+7118,mosque,Bottola Jame Mosuqe,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.561416,90.664488,coordinates,https://www.openstreetmap.org/node/6021533950
+7119,mosque,Bottola Notun Mosque,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.605471,90.658273,coordinates,https://www.openstreetmap.org/node/6106395202
+7120,mosque,Box e Ali Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.556962,90.685744,coordinates,https://www.openstreetmap.org/node/6021533960
+7121,mosque,Bro Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.518677,90.740862,coordinates,https://www.openstreetmap.org/node/6105743451
+7122,mosque,Buletar badh Jame mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.779068,90.587074,coordinates,https://www.openstreetmap.org/node/6128225753
+7123,mosque,Chairman Bazar Darus Salam Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.452675,90.698308,coordinates,https://www.openstreetmap.org/node/6105053676
+7124,mosque,Chan Mia Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.563764,90.663047,coordinates,https://www.openstreetmap.org/node/6021533949
+7125,mosque,Chan Miar Hat Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.443143,90.727640,coordinates,https://www.openstreetmap.org/node/6105055697
+7126,mosque,Char Algi Fazle Karim Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.430996,90.720380,coordinates,https://www.openstreetmap.org/node/6105055690
+7127,mosque,Charfasson College Mosjid,,,,Charfasson,চরফ্যাশন,,,22.189970,90.753325,coordinates,https://www.openstreetmap.org/way/731843834
+7128,mosque,Charfasson College Mosque,,,,Charfasson,চরফ্যাশন,,,22.189998,90.753324,coordinates,https://www.openstreetmap.org/node/6851390529
+7129,mosque,Charfasson Upazila Mosque,,,"কলেজ রোড, Charfasson",Charfasson,চরফ্যাশন,,,22.187047,90.756323,coordinates,https://www.openstreetmap.org/way/1424719010
+7130,mosque,Charshuvi Baitul Aman jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.582168,90.746617,coordinates,https://www.openstreetmap.org/node/6095950707
+7131,mosque,Charshuvi Madrasa Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.585545,90.745617,coordinates,https://www.openstreetmap.org/node/6095950691
+7132,mosque,Choukidar Bari Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.717292,90.676965,coordinates,https://www.openstreetmap.org/node/5817418295
+7133,mosque,Chowkidar bari jame mosjid and madrasha,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.569686,90.657053,coordinates,https://www.openstreetmap.org/node/6109850576
+7134,mosque,Chowkider Bari Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.696600,90.676200,coordinates,https://www.openstreetmap.org/node/5818416881
+7135,mosque,Dagar hat jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.540447,90.708476,coordinates,https://www.openstreetmap.org/node/6105748289
+7136,mosque,Dakkhin Balia Baitul Noor Jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.566107,90.634959,coordinates,https://www.openstreetmap.org/node/6112242853
+7137,mosque,Dakkhin Digholdi Masjid A Nabobi Jame masjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.574553,90.649484,coordinates,https://www.openstreetmap.org/node/6109850562
+7138,mosque,Dakkhin koralia madrasha & mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.562969,90.658013,coordinates,https://www.openstreetmap.org/node/6109850580
+7139,mosque,Dalal bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.427820,90.685245,coordinates,https://www.openstreetmap.org/node/6105055716
+7140,mosque,Daraga bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.522225,90.732462,coordinates,https://www.openstreetmap.org/node/6105743447
+7141,mosque,Daulatkhan Markaj Mosjid,,,"daulatkhan, bhola",Daulatkhan,দৌলতখান,,,22.603703,90.745862,coordinates,https://www.openstreetmap.org/way/262572553
+7142,mosque,Dawlotkhan Azimuddin Bazar Jame Mosjid.,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.588857,90.700530,coordinates,https://www.openstreetmap.org/node/6106394861
+7143,mosque,Didar Jame Mosque in front of Amir uddin house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.585544,90.691744,coordinates,https://www.openstreetmap.org/node/6106394859
+7144,mosque,Doctor Bari Jame Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.706502,90.658477,coordinates,https://www.openstreetmap.org/node/5817761902
+7145,mosque,Dorbesh Ali Hawloder Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.568968,90.698888,coordinates,https://www.openstreetmap.org/node/6106394879
+7146,mosque,Easin Munsi Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.528567,90.702108,coordinates,https://www.openstreetmap.org/node/6105748295
+7147,mosque,Eatimkhana Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.589157,90.744356,coordinates,https://www.openstreetmap.org/node/6095943482
+7148,mosque,Eatimkhana Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.588165,90.741350,coordinates,https://www.openstreetmap.org/node/6095943483
+7149,mosque,Eid ga Jami Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.544809,90.724922,coordinates,https://www.openstreetmap.org/node/6105748314
+7150,mosque,Eid ga of Harun Hat,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.550101,90.734126,coordinates,https://www.openstreetmap.org/node/6105748328
+7151,mosque,Eid Gha field beside of Forije house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.534191,90.719277,coordinates,https://www.openstreetmap.org/node/6105748310
+7152,mosque,Faraji Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.525676,90.704534,coordinates,https://www.openstreetmap.org/node/6105748294
+7153,mosque,Faraji Bari Panje khana Mosque,,,,Borhanuddin,বোরহান উদ্দিন,,,22.524938,90.717848,coordinates,https://www.openstreetmap.org/node/6105743480
+7154,mosque,Fojullah Mizi jame masque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.548327,90.697122,coordinates,https://www.openstreetmap.org/node/6021533939
+7155,mosque,Fokir bari jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.551396,90.666821,coordinates,https://www.openstreetmap.org/node/6109850687
+7156,mosque,Foraji House Jame Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.712806,90.656901,coordinates,https://www.openstreetmap.org/node/5817748746
+7157,mosque,Foyjul Haji House jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.566746,90.736325,coordinates,https://www.openstreetmap.org/node/6095950717
+7158,mosque,Foyzul Ulum Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.583763,90.731106,coordinates,https://www.openstreetmap.org/node/6095950698
+7159,mosque,Gabtola bazar mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.589957,90.629506,coordinates,https://www.openstreetmap.org/node/6100885962
+7160,mosque,Gafurgonj Bazar Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.536598,90.716456,coordinates,https://www.openstreetmap.org/node/6105748290
+7161,mosque,Gaji Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.532024,90.702846,coordinates,https://www.openstreetmap.org/node/6105748297
+7162,mosque,Gandi bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.528597,90.722845,coordinates,https://www.openstreetmap.org/node/6105743462
+7163,mosque,Ghosher Hat bazaar jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.578934,90.748634,coordinates,https://www.openstreetmap.org/node/6097835047
+7164,mosque,Goer Kha bari Jame Mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.595009,90.624016,coordinates,https://www.openstreetmap.org/node/6100886692
+7165,mosque,Gol par jame mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.759534,90.577300,coordinates,https://www.openstreetmap.org/node/6128225767
+7166,mosque,Golam Saroar Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.541716,90.711063,coordinates,https://www.openstreetmap.org/node/6105743483
+7167,mosque,Golder Bari Jame Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.704238,90.668267,coordinates,https://www.openstreetmap.org/node/5817748741
+7168,mosque,Goni Hajee Jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.594899,90.628101,coordinates,https://www.openstreetmap.org/node/6100886691
+7169,mosque,Goni mier bari jame mosjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.577909,90.691634,coordinates,https://www.openstreetmap.org/node/6106394869
+7170,mosque,Guhor Sikder Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.581869,90.660322,coordinates,https://www.openstreetmap.org/node/6021533944
+7171,mosque,Gupto Ganje bazaar mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.585814,90.752124,coordinates,https://www.openstreetmap.org/node/6095943484
+7172,mosque,Habu Midda house jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.582116,90.741114,coordinates,https://www.openstreetmap.org/node/6095950689
+7173,mosque,Hafaj Sirajul Ulla Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.522861,90.723511,coordinates,https://www.openstreetmap.org/node/6105743454
+7174,mosque,Hafez Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.524519,90.694478,coordinates,https://www.openstreetmap.org/node/6105748299
+7175,mosque,Haji Khorshed Ali Khan Jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.569899,90.634098,coordinates,https://www.openstreetmap.org/node/6112242883
+7176,mosque,Hajir Hat Bazer Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.431300,90.732865,coordinates,https://www.openstreetmap.org/node/6105055701
+7177,mosque,Hajir Juma Mosque Borhanuddin,,,,Lalmohan,লালমোহন,Kalma,কালমা,22.414733,90.727104,coordinates,https://www.openstreetmap.org/node/6105055703
+7178,mosque,Hakim Patwary house Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.573518,90.726330,coordinates,https://www.openstreetmap.org/node/6095950703
+7179,mosque,Hamid Barir Samner Jame Masjid,,,,Charfasson,চরফ্যাশন,Nurabad,নুরাবাদ,22.160671,90.577486,coordinates,https://www.openstreetmap.org/node/6089314066
+7180,mosque,Haoladar barir mosjid,,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.727053,90.647652,coordinates,https://www.openstreetmap.org/node/5909300381
+7181,mosque,Hashim matabbar bari jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.559194,90.656413,coordinates,https://www.openstreetmap.org/node/6109850581
+7182,mosque,Hawladar bari Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.782260,90.604291,coordinates,https://www.openstreetmap.org/node/6128225749
+7183,mosque,Hawlader bari Jame mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.776546,90.580877,coordinates,https://www.openstreetmap.org/node/9414932158
+7184,mosque,Hawlader Bari Mosque,,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.730736,90.646952,coordinates,https://www.openstreetmap.org/node/5909300382
+7185,mosque,Hazi bari jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.564237,90.642082,coordinates,https://www.openstreetmap.org/node/6109850560
+7186,mosque,Hiji house jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.561713,90.670584,coordinates,https://www.openstreetmap.org/node/6021533952
+7187,mosque,Hospital Jame Mosjid,,,,Daulatkhan,দৌলতখান,,,22.605053,90.745773,coordinates,https://www.openstreetmap.org/node/2682304363
+7188,mosque,Hossen patowary house Jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563375,90.742956,coordinates,https://www.openstreetmap.org/node/6095950726
+7189,mosque,Howladar hat Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.577649,90.719073,coordinates,https://www.openstreetmap.org/node/6021533916
+7190,mosque,Howladar house Jame mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.563987,90.670584,coordinates,https://www.openstreetmap.org/node/6021533951
+7191,mosque,Islam Howlader house Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564281,90.721890,coordinates,https://www.openstreetmap.org/node/6095950731
+7192,mosque,Ismail Shikdar Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.787715,90.601874,coordinates,https://www.openstreetmap.org/node/6128225750
+7193,mosque,Jame Masjid Beside Farid Chairman,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.576592,90.691393,coordinates,https://www.openstreetmap.org/node/6106394871
+7194,mosque,Jame Masjid infront of 87 no. Maddo Joynagar Govt. Primary School,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.584610,90.662274,coordinates,https://www.openstreetmap.org/node/6106395190
+7195,mosque,Jame Masjid infront of Seju Bepari,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.578295,90.681243,coordinates,https://www.openstreetmap.org/node/6106394868
+7196,mosque,Jame masjid infront of Sofi Bepari House,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.589432,90.682343,coordinates,https://www.openstreetmap.org/node/6106394853
+7197,mosque,Jame Masjid of Ali Faraji House,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.581264,90.683958,coordinates,https://www.openstreetmap.org/node/6106394862
+7198,mosque,Jame masjid of Ramgaji house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.583776,90.682097,coordinates,https://www.openstreetmap.org/node/6106394856
+7199,mosque,Jame Masque of Mattbor house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.543246,90.726313,coordinates,https://www.openstreetmap.org/node/6105748313
+7200,mosque,Jame mosjid attached with Biplob Mia's brick field,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.573092,90.672390,coordinates,https://www.openstreetmap.org/node/6106395187
+7201,mosque,Jame mosjid in front of Khan bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.545773,90.672001,coordinates,https://www.openstreetmap.org/node/6109850690
+7202,mosque,Jame mosjid of Kamal Hujur,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.589766,90.693171,coordinates,https://www.openstreetmap.org/node/6106394860
+7203,mosque,Jame mosjid of Kasem kord bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.563816,90.647625,coordinates,https://www.openstreetmap.org/node/6109850565
+7204,mosque,Jame mosjid of Molla bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.560214,90.651275,coordinates,https://www.openstreetmap.org/node/6109850685
+7205,mosque,Jame Mosque in front of Bokshi House,,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.602868,90.738595,coordinates,https://www.openstreetmap.org/node/6281066160
+7206,mosque,Jame mosque in front of Chan kaji bari,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.574019,90.693221,coordinates,https://www.openstreetmap.org/node/6106394873
+7207,mosque,Jame Mosque in front of Dalal's bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.553653,90.669297,coordinates,https://www.openstreetmap.org/node/6109850557
+7208,mosque,Jame Mosque in front of Daroga Bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.574892,90.644731,coordinates,https://www.openstreetmap.org/node/6109850563
+7209,mosque,Jame Mosque in front of Fokir bari,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.433457,90.692654,coordinates,https://www.openstreetmap.org/node/6105055714
+7210,mosque,Jame Mosque in front of Hafijur member house,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.769598,90.575200,coordinates,https://www.openstreetmap.org/node/6128225772
+7211,mosque,Jame Mosque in front of Minister's house,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.554339,90.666113,coordinates,https://www.openstreetmap.org/node/6109850556
+7212,mosque,Jame mosque in front of Shampur school,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.766769,90.574730,coordinates,https://www.openstreetmap.org/node/6128225773
+7213,mosque,Jame Mosque in front of Solimuddin Howlader house,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.449910,90.693792,coordinates,https://www.openstreetmap.org/node/6105053680
+7214,mosque,Jame Mosque of Amanuallah Moulavi house,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.446607,90.691710,coordinates,https://www.openstreetmap.org/node/6105053681
+7215,mosque,Jame Mosque of Clozer Bazar More,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.767387,90.570002,coordinates,https://www.openstreetmap.org/node/6128225774
+7216,mosque,Jame Mosque of Gohar Ali Forazi house,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.587164,90.706070,coordinates,https://www.openstreetmap.org/node/6021533910
+7217,mosque,Jame Mosque of Goni Howladar house,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.574835,90.718151,coordinates,https://www.openstreetmap.org/node/6021533921
+7218,mosque,Jame mosque of Gulgulla bazar,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.779874,90.572208,coordinates,https://www.openstreetmap.org/node/6128225768
+7219,mosque,Jame mosque of Kader Gazi house,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.779169,90.568931,coordinates,https://www.openstreetmap.org/node/6128225769
+7220,mosque,Jame Mosque of Kobiraz bari,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.595720,90.661562,coordinates,https://www.openstreetmap.org/node/6106395195
+7221,mosque,Jame Mosque of Munshi Khan's house,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.574986,90.632819,coordinates,https://www.openstreetmap.org/node/6112243201
+7222,mosque,Jame Mosque of Obaidul Munshi house,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.579516,90.706821,coordinates,https://www.openstreetmap.org/node/6021533913
+7223,mosque,Jame Mosque of Ohab Matabber,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.578040,90.691149,coordinates,https://www.openstreetmap.org/node/6106394870
+7224,mosque,Jame Mosque of Rohimuddin howlader house,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.586634,90.704836,coordinates,https://www.openstreetmap.org/node/6021533911
+7225,mosque,Jame Mosque of Samsuddin Hawladar,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.571061,90.687429,coordinates,https://www.openstreetmap.org/node/6106394877
+7226,mosque,Jame Mosque of School bari,,,,Borhanuddin,বোরহান উদ্দিন,,,22.424815,90.680176,coordinates,https://www.openstreetmap.org/node/6105055717
+7227,mosque,Jame Mosque of Ummad Ali Mal house,,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.580393,90.716853,coordinates,https://www.openstreetmap.org/node/6021533914
+7228,mosque,Jame Mosque of Wahed Ali Mia house,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.441403,90.702921,coordinates,https://www.openstreetmap.org/node/6105053683
+7229,mosque,Jami Mosque in Patwari Houses,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.558516,90.739123,coordinates,https://www.openstreetmap.org/node/6105748335
+7230,mosque,Jami Mosque of Mage house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542525,90.724640,coordinates,https://www.openstreetmap.org/node/6105748312
+7231,mosque,Jami Mosque of Mizan house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.532118,90.723306,coordinates,https://www.openstreetmap.org/node/6105743467
+7232,mosque,Janata bazaar Masque and Madrassa,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.781962,90.599993,coordinates,https://www.openstreetmap.org/way/653937397
+7233,mosque,Jinnat Ali sorder bari jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.590984,90.637788,coordinates,https://www.openstreetmap.org/node/6100886689
+7234,mosque,Jinnat Ali sorder bari jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.589917,90.626194,coordinates,https://www.openstreetmap.org/node/6100886690
+7235,mosque,Joinpori Hasnin Ahmed Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.525954,90.750780,coordinates,https://www.openstreetmap.org/node/6105743438
+7236,mosque,Jomidar Hat Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.529959,90.716766,coordinates,https://www.openstreetmap.org/node/6105748293
+7237,mosque,Jomulla Forazi Bari Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.580175,90.690395,coordinates,https://www.openstreetmap.org/node/6106394866
+7238,mosque,Jonar Bapari bari Jame Mosquse,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.533168,90.743146,coordinates,https://www.openstreetmap.org/node/6105743455
+7239,mosque,Josim sordar house ar jame mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.750254,90.597014,coordinates,https://www.openstreetmap.org/node/6128225778
+7240,mosque,Jugi bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.524924,90.744061,coordinates,https://www.openstreetmap.org/node/6105743442
+7241,mosque,Kadar Khan Nurani Hafezi Madrasha & Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.571411,90.661341,coordinates,https://www.openstreetmap.org/node/6109850579
+7242,mosque,Kader chairman bari jame mosjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.570825,90.696948,coordinates,https://www.openstreetmap.org/node/6106394878
+7243,mosque,Kajal Miah Hat Jami Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.543562,90.737418,coordinates,https://www.openstreetmap.org/node/6105748308
+7244,mosque,Kaji bari mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.590049,90.647702,coordinates,https://www.openstreetmap.org/node/6100885969
+7245,mosque,kalam miya asar Mosjid,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.536653,90.743374,coordinates,https://www.openstreetmap.org/node/6105743456
+7246,mosque,Kanchon Miyer bari jame mosjid.,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.559960,90.686962,coordinates,https://www.openstreetmap.org/node/6106395185
+7247,mosque,Kasamiya Madrasa Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.549739,90.687498,coordinates,https://www.openstreetmap.org/node/6021533961
+7248,mosque,Keomadi Hawlader bari Jame mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.591071,90.653185,coordinates,https://www.openstreetmap.org/node/6100890143
+7249,mosque,Keramatgonj Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.520589,90.704816,coordinates,https://www.openstreetmap.org/node/6105748302
+7250,mosque,Keramot ali Bepari house Jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563795,90.735196,coordinates,https://www.openstreetmap.org/node/6095950728
+7251,mosque,Keramotiea jame mosque market,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.576170,90.741599,coordinates,https://www.openstreetmap.org/node/6095950695
+7252,mosque,Keramotiea jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.576133,90.741700,coordinates,https://www.openstreetmap.org/node/6095950694
+7253,mosque,Khaemul Insan Marassaye Kamal,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.607018,90.657581,coordinates,https://www.openstreetmap.org/node/6106395203
+7254,mosque,Khakon Patoary Barir Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.536656,90.713614,coordinates,https://www.openstreetmap.org/node/6105748291
+7255,mosque,Khalek jamadar masque,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.789666,90.614668,coordinates,https://www.openstreetmap.org/node/6128225746
+7256,mosque,"Khan bari Jame Mosque with a tube well, toilet and pacca madrassa",,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.564613,90.636164,coordinates,https://www.openstreetmap.org/node/6111493307
+7257,mosque,Khandaker nurani jame masque,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.775603,90.601410,coordinates,https://www.openstreetmap.org/node/6128225752
+7258,mosque,Khanka Bosiriya Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.527240,90.730398,coordinates,https://www.openstreetmap.org/node/6105743461
+7259,mosque,Khaser hat Jame Mosque,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.594605,90.658474,coordinates,https://www.openstreetmap.org/node/6106395194
+7260,mosque,Khayer hat Jame masque ( south ),,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.543447,90.673401,coordinates,https://www.openstreetmap.org/node/6021533964
+7261,mosque,Kholipa porti mosjid,,,"Sadar Road, Daulatkhan, Daulatkhan",Daulatkhan,দৌলতখান,,,22.601017,90.747046,coordinates,https://www.openstreetmap.org/node/2792080223
+7262,mosque,Khonkar bari Jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.553544,90.662889,coordinates,https://www.openstreetmap.org/node/6109850686
+7263,mosque,Khorshed haowlader jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.576509,90.745265,coordinates,https://www.openstreetmap.org/node/6095950693
+7264,mosque,Kobabbat Ali Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.543204,90.710946,coordinates,https://www.openstreetmap.org/node/6105748286
+7265,mosque,Kobair Member Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Pakshia,পক্ষিয়া,22.521847,90.745885,coordinates,https://www.openstreetmap.org/node/6105743450
+7266,mosque,Korar Hat Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.698200,90.677117,coordinates,https://www.openstreetmap.org/node/5818416883
+7267,mosque,Korban kha jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.595554,90.631725,coordinates,https://www.openstreetmap.org/node/6100886688
+7268,mosque,Kordo bari jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.563692,90.645200,coordinates,https://www.openstreetmap.org/node/6109850564
+7269,mosque,Lahari Janggal jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.586463,90.748653,coordinates,https://www.openstreetmap.org/node/6095950685
+7270,mosque,Liakot Mia house jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.575031,90.749992,coordinates,https://www.openstreetmap.org/node/6095950709
+7271,mosque,Mach Ghat Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579358,90.750604,coordinates,https://www.openstreetmap.org/node/6097835042
+7272,mosque,"Madrasa, Mosque & pond in front of Sharif bari",,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.588251,90.629080,coordinates,https://www.openstreetmap.org/node/6112243453
+7273,mosque,Madrasatul Islamiea Darul Ulum,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.574285,90.693187,coordinates,https://www.openstreetmap.org/node/6106394872
+7274,mosque,Mahajon bari Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.567126,90.730752,coordinates,https://www.openstreetmap.org/node/6095950705
+7275,mosque,Majhir Hat Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.427676,90.707054,coordinates,https://www.openstreetmap.org/node/6105055688
+7276,mosque,Maji bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.526981,90.740502,coordinates,https://www.openstreetmap.org/node/6105743445
+7277,mosque,Majirhat bazaar jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.570062,90.749688,coordinates,https://www.openstreetmap.org/node/6095950712
+7278,mosque,Mal House Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.548233,90.686527,coordinates,https://www.openstreetmap.org/node/6021533962
+7279,mosque,Mal house of Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.559860,90.667532,coordinates,https://www.openstreetmap.org/node/6021533954
+7280,mosque,Male Bari Panjekhana Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.532558,90.717327,coordinates,https://www.openstreetmap.org/node/6105748292
+7281,mosque,Manan Hawlader Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.529519,90.708602,coordinates,https://www.openstreetmap.org/node/6105743479
+7282,mosque,Manikar Hat Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.523842,90.700482,coordinates,https://www.openstreetmap.org/node/6105748300
+7283,mosque,Manohar Ali Rari Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,,,22.523318,90.718320,coordinates,https://www.openstreetmap.org/node/6105743476
+7284,mosque,Manpura Launch Terminal Jame Mosjid,,,,Monpura,মনপুরা,Monpura,মনপুরা,22.321873,90.979889,coordinates,https://www.openstreetmap.org/node/9152839415
+7285,mosque,Markaj Mosjid,,,"daulatkhan, bhola",Daulatkhan,দৌলতখান,,,22.603885,90.745789,coordinates,https://www.openstreetmap.org/node/2792081020
+7286,mosque,Masque of Hawlader house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542829,90.726990,coordinates,https://www.openstreetmap.org/node/6105748311
+7287,mosque,Masque of Mogib mia house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.534851,90.729148,coordinates,https://www.openstreetmap.org/node/6105743468
+7288,mosque,Masque of the Munshi House,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.532918,90.724593,coordinates,https://www.openstreetmap.org/node/6105743470
+7289,mosque,Masque of the Nazir Ahmad house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.534131,90.734174,coordinates,https://www.openstreetmap.org/node/6105743460
+7290,mosque,Masuma khanom madrassa mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.585481,90.657753,coordinates,https://www.openstreetmap.org/node/6098342072
+7291,mosque,Matabbar Bari Jame Mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.558513,90.659952,coordinates,https://www.openstreetmap.org/node/6109850583
+7292,mosque,Matabbor house jame mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.451711,90.704294,coordinates,https://www.openstreetmap.org/node/6105053679
+7293,mosque,Midda bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.536837,90.739096,coordinates,https://www.openstreetmap.org/node/6105743458
+7294,mosque,Midda bari Masque,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.789236,90.633512,coordinates,https://www.openstreetmap.org/way/653947437
+7295,mosque,Mieanuddin miea jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563987,90.737286,coordinates,https://www.openstreetmap.org/node/6095950727
+7296,mosque,Mijan khan masque,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.790089,90.609194,coordinates,https://www.openstreetmap.org/node/6128225747
+7297,mosque,Miji Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.509263,90.706949,coordinates,https://www.openstreetmap.org/node/6105748307
+7298,mosque,Miji house jama mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.571472,90.661057,coordinates,https://www.openstreetmap.org/node/6021533947
+7299,mosque,Mijirhat jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.565048,90.735572,coordinates,https://www.openstreetmap.org/node/6095950718
+7300,mosque,Milon Bazar Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.515130,90.707207,coordinates,https://www.openstreetmap.org/node/6105748304
+7301,mosque,Milon Bepari House Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.546524,90.733984,coordinates,https://www.openstreetmap.org/node/6105748317
+7302,mosque,Mir Bari Dorjay Panjegana Mosque,,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.731496,90.649199,coordinates,https://www.openstreetmap.org/node/5909300378
+7303,mosque,Mira bari jame mosjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.561416,90.693700,coordinates,https://www.openstreetmap.org/node/6106394883
+7304,mosque,Mira bari jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.558227,90.658240,coordinates,https://www.openstreetmap.org/node/6109850584
+7305,mosque,Mirada house Jame,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563798,90.729845,coordinates,https://www.openstreetmap.org/node/6095950733
+7306,mosque,Mirer jame mosjid,,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,22.764036,90.603972,coordinates,https://www.openstreetmap.org/node/6128225760
+7307,mosque,Moddi Howlader bari jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.575068,90.653053,coordinates,https://www.openstreetmap.org/node/6109850561
+7308,mosque,Modhyo Balia jame mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.594982,90.636850,coordinates,https://www.openstreetmap.org/node/6100885975
+7309,mosque,Mofajol Foraji Bari Jame mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.757731,90.589635,coordinates,https://www.openstreetmap.org/node/6128225776
+7310,mosque,Mofijul haque sardar bari masque,,,,Bhola Sadar,ভোলা সদর,Ilisha,ইলিশা,22.783069,90.634943,coordinates,https://www.openstreetmap.org/node/6128225744
+7311,mosque,Mohammodia Jame Mosque,,,ward 2,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.729275,90.643293,coordinates,https://www.openstreetmap.org/node/5909300384
+7312,mosque,Mokta of Kobabbat Ali Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.543411,90.711522,coordinates,https://www.openstreetmap.org/node/6105748287
+7313,mosque,Moktab in front of Fajle korim Kholifa House,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.541305,90.701265,coordinates,https://www.openstreetmap.org/node/6105748285
+7314,mosque,Moktob beside Deowanbari mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.585442,90.649159,coordinates,https://www.openstreetmap.org/node/6100885967
+7315,mosque,Moktob of Gol par jame mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.759571,90.577343,coordinates,https://www.openstreetmap.org/node/6128225766
+7316,mosque,Mollik bari mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.604889,90.628797,coordinates,https://www.openstreetmap.org/node/6100886694
+7317,mosque,Mongal house Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.567281,90.707395,coordinates,https://www.openstreetmap.org/node/6021533923
+7318,mosque,Montaz Bari Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.562149,90.668117,coordinates,https://www.openstreetmap.org/node/6021533953
+7319,mosque,Monu Matbor House jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579128,90.731857,coordinates,https://www.openstreetmap.org/node/6095950699
+7320,mosque,Mosjid infront of Dowan House,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.571974,90.693643,coordinates,https://www.openstreetmap.org/node/6106394876
+7321,mosque,Mosjid infront of Uttor Joynagar Dhali House,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.593620,90.684120,coordinates,https://www.openstreetmap.org/node/6106394855
+7322,mosque,Mosjidul Emam Jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.575930,90.740271,coordinates,https://www.openstreetmap.org/node/6095950696
+7323,mosque,Mosjidul Taqwa at Munsir hat.,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.583731,90.702095,coordinates,https://www.openstreetmap.org/node/6106394864
+7324,mosque,Mosque & Madrassa at Dofadar house,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.553712,90.700545,coordinates,https://www.openstreetmap.org/node/6021533936
+7325,mosque,Mosque Abdul Patwari house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.557903,90.741664,coordinates,https://www.openstreetmap.org/node/6105748336
+7326,mosque,Mosque And Maktab beside the of Fonar house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.551388,90.727819,coordinates,https://www.openstreetmap.org/node/6105748329
+7327,mosque,Mosque at Nobu Ullah Howlader house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.581978,90.703302,coordinates,https://www.openstreetmap.org/node/6021533912
+7328,mosque,Mosque attaching with Shahji bari madrasa,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.591502,90.672988,coordinates,https://www.openstreetmap.org/node/6106394812
+7329,mosque,Mosque Beside Kala Mia Mazi House,,,,Lalmohan,লালমোহন,Kalma,কালমা,22.419476,90.729108,coordinates,https://www.openstreetmap.org/node/6105053674
+7330,mosque,Mosque beside Tofazzol's house,,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.730558,90.648877,coordinates,https://www.openstreetmap.org/node/5983441460
+7331,mosque,Mosque in Front Of Adari House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.427517,90.717244,coordinates,https://www.openstreetmap.org/node/6105055691
+7332,mosque,Mosque in front of Akhon house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.627945,90.661886,coordinates,https://www.openstreetmap.org/node/6106395212
+7333,mosque,Mosque in front of Akram Uddin Hawlader house,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.555976,90.680804,coordinates,https://www.openstreetmap.org/node/6021533959
+7334,mosque,Mosque in front of Ali Miji house,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.765475,90.595145,coordinates,https://www.openstreetmap.org/node/6128225765
+7335,mosque,Mosque in front of Alom member house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.599642,90.662331,coordinates,https://www.openstreetmap.org/node/6106395197
+7336,mosque,Mosque in front of Babul's house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.579473,90.701871,coordinates,https://www.openstreetmap.org/node/6106394865
+7337,mosque,Mosque in front of Boyati bari,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.551373,90.718049,coordinates,https://www.openstreetmap.org/node/6105748323
+7338,mosque,Mosque in front of Dakkhin Paschim Balia Govt. Primary School,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.581339,90.633312,coordinates,https://www.openstreetmap.org/way/1013009604
+7339,mosque,Mosque in front of Ezab Matubbar bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.566305,90.641453,coordinates,https://www.openstreetmap.org/node/6111493329
+7340,mosque,Mosque in front of Fakir's house & Madrasah,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.575038,90.638795,coordinates,https://www.openstreetmap.org/node/6111493668
+7341,mosque,Mosque in front of Habi Chwokidar house,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.578773,90.653794,coordinates,https://www.openstreetmap.org/node/6021533945
+7342,mosque,Mosque In Front Of Haider Ali Munsi,,,,Lalmohan,লালমোহন,Kalma,কালমা,22.416102,90.727903,coordinates,https://www.openstreetmap.org/node/6105055702
+7343,mosque,Mosque in front of Haji Ali Ahammod bari,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.592679,90.690572,coordinates,https://www.openstreetmap.org/node/6106394858
+7344,mosque,Mosque in front of Haji Minhaj Uddin Khan Bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.578384,90.629002,coordinates,https://www.openstreetmap.org/node/6112243230
+7345,mosque,Mosque in front of Hawladar house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.635526,90.668146,coordinates,https://www.openstreetmap.org/node/6106395214
+7346,mosque,Mosque In Front Of Hawlader House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.420954,90.717228,coordinates,https://www.openstreetmap.org/node/6105055693
+7347,mosque,Mosque in front of Hawlader House,,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.729260,90.640753,coordinates,https://www.openstreetmap.org/node/5909300886
+7348,mosque,Mosque in front of Kala Mia Hawlader House,,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.724119,90.644074,coordinates,https://www.openstreetmap.org/node/6039692193
+7349,mosque,Mosque in front of Kamal Hawladar,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.430800,90.699015,coordinates,https://www.openstreetmap.org/node/6105055713
+7350,mosque,Mosque in front of Kort House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.430904,90.712389,coordinates,https://www.openstreetmap.org/node/6105055687
+7351,mosque,Mosque in front of Mahe Alam Patowari house,,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.589977,90.743181,coordinates,https://www.openstreetmap.org/node/6281066178
+7352,mosque,Mosque In Front Of Medan Haji House,,,,Lalmohan,লালমোহন,Kalma,কালমা,22.409112,90.722660,coordinates,https://www.openstreetmap.org/node/6105055708
+7353,mosque,Mosque in front of Miji house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.639447,90.664523,coordinates,https://www.openstreetmap.org/node/6106395216
+7354,mosque,Mosque in front of Mohammad Ali Master house,,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.606749,90.736425,coordinates,https://www.openstreetmap.org/node/6281066126
+7355,mosque,Mosque in front of Ponchom Ali,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.433991,90.713661,coordinates,https://www.openstreetmap.org/node/6105055686
+7356,mosque,Mosque in front of Rari bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.587894,90.636947,coordinates,https://www.openstreetmap.org/node/6111493975
+7357,mosque,Mosque in front of Sajahan member house,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.776508,90.574915,coordinates,https://www.openstreetmap.org/node/6128225770
+7358,mosque,Mosque in front of Siddiq Rari house,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.759641,90.591878,coordinates,https://www.openstreetmap.org/node/6128225775
+7359,mosque,Mosque in front of Sordar House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.418619,90.705166,coordinates,https://www.openstreetmap.org/node/6105055705
+7360,mosque,Mosque in front of the Boro Hawalladar house,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.569139,90.638481,coordinates,https://www.openstreetmap.org/node/6111493342
+7361,mosque,Mosque in front of the Jill Hawladar's house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.535402,90.726066,coordinates,https://www.openstreetmap.org/node/6105743463
+7362,mosque,Mosque in front of Tonni bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.587728,90.649679,coordinates,https://www.openstreetmap.org/node/6100885963
+7363,mosque,Mosque in front of Ujir Ali Boyati,,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.618059,90.662785,coordinates,https://www.openstreetmap.org/node/6106395206
+7364,mosque,Mosque in front of Ura Gazi Rari bari,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.584803,90.628463,coordinates,https://www.openstreetmap.org/node/6112243367
+7365,mosque,Mosque in the western side of Shantir Hat Market,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.570103,90.641900,coordinates,https://www.openstreetmap.org/node/6111493369
+7366,mosque,Mosque of Ali Mia Ponchayet house,,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.546727,90.698168,coordinates,https://www.openstreetmap.org/node/6021533940
+7367,mosque,Mosque Of Azher Mia Mal House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.417332,90.712676,coordinates,https://www.openstreetmap.org/node/6105055706
+7368,mosque,Mosque of Biswas bari,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.604355,90.661348,coordinates,https://www.openstreetmap.org/node/6106395204
+7369,mosque,Mosque of Boyte house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.546281,90.729539,coordinates,https://www.openstreetmap.org/node/6105748316
+7370,mosque,Mosque of Chan Gazi Hawladar house,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.447350,90.725610,coordinates,https://www.openstreetmap.org/node/6105055696
+7371,mosque,Mosque of Chan Hazi Howlader house,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.557061,90.707422,coordinates,https://www.openstreetmap.org/node/6021533932
+7372,mosque,Mosque of Chokidar bari,,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.593776,90.743422,coordinates,https://www.openstreetmap.org/node/6281066176
+7373,mosque,Mosque of Emam Uddin Hazi bari,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.561886,90.711333,coordinates,https://www.openstreetmap.org/node/6021533928
+7374,mosque,Mosque Of Goni Sikder,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.434392,90.731873,coordinates,https://www.openstreetmap.org/node/6105055700
+7375,mosque,Mosque of Ismail forazi house house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.630938,90.661285,coordinates,https://www.openstreetmap.org/node/6106395213
+7376,mosque,Mosque Of Jomir Uddin Haji House,,,,Lalmohan,লালমোহন,Badarpur,বদরপুর,22.410947,90.705633,coordinates,https://www.openstreetmap.org/node/6105055707
+7377,mosque,Mosque Of Kochor Uddin Sorder House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.438406,90.724838,coordinates,https://www.openstreetmap.org/node/6105055698
+7378,mosque,Mosque Of Komor Uddin Hawlader House,,,,Lalmohan,লালমোহন,Kalma,কালমা,22.406082,90.720436,coordinates,https://www.openstreetmap.org/node/6105055709
+7379,mosque,Mosque of Midda house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.592572,90.676692,coordinates,https://www.openstreetmap.org/node/6106394813
+7380,mosque,Mosque of Mijhi house,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.424219,90.706513,coordinates,https://www.openstreetmap.org/node/6105055689
+7381,mosque,Mosque Of Mohibullah House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.413300,90.711040,coordinates,https://www.openstreetmap.org/node/6105055710
+7382,mosque,Mosque of Mojom Bazar,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.422040,90.698742,coordinates,https://www.openstreetmap.org/node/6105055704
+7383,mosque,Mosque of Mollar Hat,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.530718,90.730907,coordinates,https://www.openstreetmap.org/node/6105743466
+7384,mosque,Mosque Of Monir Khan House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.437119,90.730992,coordinates,https://www.openstreetmap.org/node/6105055699
+7385,mosque,Mosque of Mosed Hawladar house,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.415963,90.699477,coordinates,https://www.openstreetmap.org/node/6105055711
+7386,mosque,Mosque of Nuru Bepari,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.447834,90.719084,coordinates,https://www.openstreetmap.org/node/6105055694
+7387,mosque,Mosque Of Polpan House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.424311,90.716045,coordinates,https://www.openstreetmap.org/node/6105055692
+7388,mosque,Mosque of Pondit house,,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.637298,90.670917,coordinates,https://www.openstreetmap.org/node/6106395215
+7389,mosque,Mosque Of Rari House,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.424522,90.700974,coordinates,https://www.openstreetmap.org/node/6105055712
+7390,mosque,Mosque of Samsal Haque Faraji House,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.558087,90.715982,coordinates,https://www.openstreetmap.org/node/6105748325
+7391,mosque,Mosque of Samsu Bepari,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.600090,90.663259,coordinates,https://www.openstreetmap.org/node/6106395198
+7392,mosque,Mosque of Shamim Howladar house,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.554158,90.707068,coordinates,https://www.openstreetmap.org/node/6021533933
+7393,mosque,Mosque of shorif house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.595442,90.674668,coordinates,https://www.openstreetmap.org/node/6106395199
+7394,mosque,Mosque of Sorkar house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.590373,90.669495,coordinates,https://www.openstreetmap.org/node/6106394810
+7395,mosque,Mosque of Uttar Joynogor School,,,,Bhola Sadar,ভোলা সদর,North Digholdi,উত্তর দিঘলদী,22.596862,90.656752,coordinates,https://www.openstreetmap.org/node/6106395196
+7396,mosque,Mostafijur Rahaman Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.547395,90.718025,coordinates,https://www.openstreetmap.org/node/6105748322
+7397,mosque,Munaf Bapari Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.587104,90.732892,coordinates,https://www.openstreetmap.org/node/6095950722
+7398,mosque,Munshi House jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.570517,90.732095,coordinates,https://www.openstreetmap.org/node/6095950704
+7399,mosque,Munsi house Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.555302,90.674828,coordinates,https://www.openstreetmap.org/node/6021533958
+7400,mosque,Munsir hat Jame Mosjid.,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.584912,90.699308,coordinates,https://www.openstreetmap.org/node/6106394863
+7401,mosque,Naju Doctor Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.523255,90.726204,coordinates,https://www.openstreetmap.org/node/6105743448
+7402,mosque,Nakri Male Bari Jame Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.710601,90.666221,coordinates,https://www.openstreetmap.org/node/5817748745
+7403,mosque,Napit Kopul Jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.606877,90.634793,coordinates,https://www.openstreetmap.org/node/6100886695
+7404,mosque,Nasir Majhi Bazar Jame Mosque Moqtob,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.691215,90.679045,coordinates,https://www.openstreetmap.org/node/5818469398
+7405,mosque,Nasir Majhi Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.691220,90.679093,coordinates,https://www.openstreetmap.org/node/5818469397
+7406,mosque,Natun Bazar Jame Masjid,,,,Monpura,মনপুরা,South Sakuchia,দক্ষিন সাকুচিয়া,22.164089,90.945614,coordinates,https://www.openstreetmap.org/node/9152839403
+7407,mosque,Naya house Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.546390,90.742995,coordinates,https://www.openstreetmap.org/node/6105748320
+7408,mosque,Nazimoddin Baperi jama mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.566047,90.720962,coordinates,https://www.openstreetmap.org/node/6095950732
+7409,mosque,Noni Shikdar house Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.541896,90.678577,coordinates,https://www.openstreetmap.org/node/6021533965
+7410,mosque,Notun hat Jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.598892,90.625208,coordinates,https://www.openstreetmap.org/node/6100886693
+7411,mosque,Nowa bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.531169,90.722694,coordinates,https://www.openstreetmap.org/node/6105743464
+7412,mosque,Noyon bari panjkhn Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.543291,90.742020,coordinates,https://www.openstreetmap.org/node/6105748319
+7413,mosque,Nur Mia hat Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563667,90.714671,coordinates,https://www.openstreetmap.org/node/6105748327
+7414,mosque,Nur Miar hat Mosque & Madrassa,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564274,90.714803,coordinates,https://www.openstreetmap.org/node/6021533926
+7415,mosque,Nurjahan jame mosjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.563112,90.699563,coordinates,https://www.openstreetmap.org/node/6106394881
+7416,mosque,Ocinuddin Hawladar Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.530152,90.713322,coordinates,https://www.openstreetmap.org/node/6105743477
+7417,mosque,Old bro Manik Unnion Porisod Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Pakshia,পক্ষিয়া,22.518502,90.723821,coordinates,https://www.openstreetmap.org/node/6105743474
+7418,mosque,Osman dapry House Masque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.536390,90.734263,coordinates,https://www.openstreetmap.org/node/6105743459
+7419,mosque,Osun Uddin Forije bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.534304,90.723834,coordinates,https://www.openstreetmap.org/node/6105743472
+7420,mosque,Otorowdi Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.571987,90.671979,coordinates,https://www.openstreetmap.org/node/6021533946
+7421,mosque,Panjegana mosjid of Ajahar Sikder bari.,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.574362,90.686310,coordinates,https://www.openstreetmap.org/node/6106394874
+7422,mosque,Panjegana mosque of Deula Hosainia Hafijee Madrassa,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.448478,90.691951,coordinates,https://www.openstreetmap.org/node/6104933845
+7423,mosque,Panjekana Mosjid in front of Belayet Mal house,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.756240,90.597985,coordinates,https://www.openstreetmap.org/node/6128225777
+7424,mosque,Panjekana mosque in front of Hawlader house,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.768700,90.576447,coordinates,https://www.openstreetmap.org/node/6128225771
+7425,mosque,Panjigana Mosque in front of the Haji Munshi house,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.554008,90.730603,coordinates,https://www.openstreetmap.org/node/6105748330
+7426,mosque,Patoary Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.535365,90.712878,coordinates,https://www.openstreetmap.org/node/6105743482
+7427,mosque,Patoary bari Jame mosque in the Southern side of Miyer hat bazar,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.559117,90.687244,coordinates,https://www.openstreetmap.org/node/6106395186
+7428,mosque,Patwary bari jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.570394,90.657466,coordinates,https://www.openstreetmap.org/node/6109850575
+7429,mosque,Pauro Khash Mahal Jame Masjid,পৌর খাশ মহল জামে মসজিদ,,"College Road, Charfasson",Charfasson,চরফ্যাশন,,,22.186141,90.758506,coordinates,https://www.openstreetmap.org/way/731843844
+7430,mosque,Polli bidyut jame mosjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.584171,90.659394,coordinates,https://www.openstreetmap.org/node/6100885965
+7431,mosque,Pondet house Masque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.545919,90.726389,coordinates,https://www.openstreetmap.org/node/6105748315
+7432,mosque,Pondit bari Mosque,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.785544,90.630469,coordinates,https://www.openstreetmap.org/node/6128225745
+7433,mosque,Ponsied bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.529261,90.732357,coordinates,https://www.openstreetmap.org/node/6105743443
+7434,mosque,Porangonj Bazar Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.725415,90.640415,coordinates,https://www.openstreetmap.org/node/5909300888
+7435,mosque,Porir Hat Jame masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.714865,90.665370,coordinates,https://www.openstreetmap.org/node/5817644525
+7436,mosque,Poshchim Daniya Baliyakhandi Jame Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.718635,90.662469,coordinates,https://www.openstreetmap.org/node/5817644521
+7437,mosque,Purba Chorkholifa Haque Jahan Baitul Aman Jame Mosque,,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.595737,90.740971,coordinates,https://www.openstreetmap.org/node/6281066173
+7438,mosque,Queti mosque of Chaltotola,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.594120,90.681796,coordinates,https://www.openstreetmap.org/node/6106394854
+7439,mosque,Queti mosque of Janata bazar,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.605028,90.666499,coordinates,https://www.openstreetmap.org/node/6106395205
+7440,mosque,Queti mosque of Moffazol Chairman house,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.600561,90.675115,coordinates,https://www.openstreetmap.org/node/6106395200
+7441,mosque,Rahman Haowlader Jame Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.707198,90.673347,coordinates,https://www.openstreetmap.org/node/5926353137
+7442,mosque,Rahmat Jange jame masque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.551805,90.698431,coordinates,https://www.openstreetmap.org/node/6021533938
+7443,mosque,Rahmat Nagar Mosque with tube well,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.580960,90.642392,coordinates,https://www.openstreetmap.org/node/6111494432
+7444,mosque,Rajapur Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Ilisha,ইলিশা,22.785762,90.638635,coordinates,https://www.openstreetmap.org/node/6128225743
+7445,mosque,Rari bari jame mosjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.561059,90.689414,coordinates,https://www.openstreetmap.org/node/6106394884
+7446,mosque,Rari bari Tero Kandi Jame Mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.586031,90.654169,coordinates,https://www.openstreetmap.org/node/6100885964
+7447,mosque,Rari house jame mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.450466,90.698949,coordinates,https://www.openstreetmap.org/node/6105053677
+7448,mosque,Rashid Foundation Jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.577245,90.735102,coordinates,https://www.openstreetmap.org/node/6095950697
+7449,mosque,Rashid Mia house jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.580972,90.747258,coordinates,https://www.openstreetmap.org/node/6095950708
+7450,mosque,Reshot Ali Bepari Jame masque,,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.545666,90.696258,coordinates,https://www.openstreetmap.org/node/6021533941
+7451,mosque,Rofik Member Jame Mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.568557,90.719269,coordinates,https://www.openstreetmap.org/node/6095950734
+7452,mosque,Ronju fokir bari jame mosjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.563969,90.695985,coordinates,https://www.openstreetmap.org/node/6106394880
+7453,mosque,Sahjahan Kerani house jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.566850,90.738224,coordinates,https://www.openstreetmap.org/node/6095950716
+7454,mosque,Saji Bari Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.555103,90.713726,coordinates,https://www.openstreetmap.org/node/6105748324
+7455,mosque,sampur tulatuli mosjid .madrasa,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.761476,90.584984,coordinates,https://www.openstreetmap.org/node/6128143821
+7456,mosque,Santir hat bazar ar mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.761329,90.598156,coordinates,https://www.openstreetmap.org/way/653947439
+7457,mosque,Santir hat bazar Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.569738,90.642496,coordinates,https://www.openstreetmap.org/node/6109850559
+7458,mosque,Sanu Mia Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.522054,90.704754,coordinates,https://www.openstreetmap.org/node/6105748301
+7459,mosque,Saraj Office Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.517804,90.705574,coordinates,https://www.openstreetmap.org/node/6105748303
+7460,mosque,Sattar Molla house masque,,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.535861,90.674039,coordinates,https://www.openstreetmap.org/node/6021533967
+7461,mosque,Shikder bari Jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.563462,90.652941,coordinates,https://www.openstreetmap.org/node/6109850578
+7462,mosque,Shohed Jomadar Jame mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.787708,90.571820,coordinates,https://www.openstreetmap.org/node/6128225759
+7463,mosque,shohel house Masque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.531798,90.723504,coordinates,https://www.openstreetmap.org/node/6105743465
+7464,mosque,Sikdar bari Jame mosjid,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.579254,90.648231,coordinates,https://www.openstreetmap.org/node/6109850558
+7465,mosque,Sisu & Ganosiksha Centre of Baklai Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.511630,90.709792,coordinates,https://www.openstreetmap.org/node/6105748305
+7466,mosque,Sluich gate Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.705868,90.674711,coordinates,https://www.openstreetmap.org/node/5817761903
+7467,mosque,Sohidulla master bari jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.594379,90.644562,coordinates,https://www.openstreetmap.org/node/6100885971
+7468,mosque,Sondi sikder bari Jame Mosque,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.591928,90.641929,coordinates,https://www.openstreetmap.org/node/6100885973
+7469,mosque,Sordar Hat Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.583169,90.678272,coordinates,https://www.openstreetmap.org/node/6106394816
+7470,mosque,Sorkari digir per jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563808,90.745855,coordinates,https://www.openstreetmap.org/node/6095950725
+7471,mosque,South Batamara Baytunnur Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Pakshia,পক্ষিয়া,22.517045,90.726456,coordinates,https://www.openstreetmap.org/node/6105743473
+7472,mosque,South kandrakpur school masque,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.777349,90.610583,coordinates,https://www.openstreetmap.org/node/6128225748
+7473,mosque,Soyad Ahmed Howladar bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.526358,90.751354,coordinates,https://www.openstreetmap.org/node/6105743439
+7474,mosque,Soyal house jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.581839,90.749535,coordinates,https://www.openstreetmap.org/node/6095950692
+7475,mosque,Soyol Bari Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.584511,90.671773,coordinates,https://www.openstreetmap.org/node/6106394814
+7476,mosque,Sristytola Jame Mosque,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.690300,90.678203,coordinates,https://www.openstreetmap.org/node/5818529232
+7477,mosque,Sultan Mia house Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.559013,90.703876,coordinates,https://www.openstreetmap.org/node/6021533931
+7478,mosque,Tajob Ali Munchi Bari Jame Masjid,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.578979,90.667222,coordinates,https://www.openstreetmap.org/node/6106395188
+7479,mosque,Talpata jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574599,90.743984,coordinates,https://www.openstreetmap.org/node/6095950688
+7480,mosque,Talpata jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.582503,90.748505,coordinates,https://www.openstreetmap.org/node/6095950706
+7481,mosque,Talpata jame mosque.,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.586852,90.743460,coordinates,https://www.openstreetmap.org/node/6095950720
+7482,mosque,Talukdar Bari Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.531113,90.706608,coordinates,https://www.openstreetmap.org/node/6105748296
+7483,mosque,Talukdar Hut Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.457943,90.716802,coordinates,https://www.openstreetmap.org/node/6105055695
+7484,mosque,Talukder Bari Jame Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.706661,90.666290,coordinates,https://www.openstreetmap.org/node/5817748742
+7485,mosque,Talukder para jame mosque,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561827,90.741987,coordinates,https://www.openstreetmap.org/node/6095950724
+7486,mosque,Tazal mamber house Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.565602,90.710131,coordinates,https://www.openstreetmap.org/node/6021533924
+7487,mosque,Tosildar pol ar pase mosjid,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.749153,90.594270,coordinates,https://www.openstreetmap.org/node/6128225779
+7488,mosque,Tulatli Jame Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.438654,90.700342,coordinates,https://www.openstreetmap.org/node/6105053682
+7489,mosque,Tulatuli Bazar Masjid,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.716096,90.676097,coordinates,https://www.openstreetmap.org/node/5817418293
+7490,mosque,Ummal Quran Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.550779,90.702985,coordinates,https://www.openstreetmap.org/node/6021533935
+7491,mosque,Upozila Jame Mosjid,,,"Upozila Road, Daulatkhan",Daulatkhan,দৌলতখান,,,22.598427,90.748626,coordinates,https://www.openstreetmap.org/node/2682172834
+7492,mosque,Uttor chor jotin Jame mashjid,,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.274604,90.971418,coordinates,https://www.openstreetmap.org/node/9152869025
+7493,mosque,West Joynagar Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.567058,90.662361,coordinates,https://www.openstreetmap.org/node/6021533948
+7494,mosque,Yasin Forazi house Jame Mosjid,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.549827,90.681485,coordinates,https://www.openstreetmap.org/node/6021533963
+7495,mosque,Yunus Mawlanar Barir Dorja Mosque,,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.250561,90.967391,coordinates,https://www.openstreetmap.org/node/9152869030
+7496,mosque,Zafor bari Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.556016,90.668482,coordinates,https://www.openstreetmap.org/node/6021533955
+7497,mosque,Zaker Mamber House Mosque,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.555543,90.729448,coordinates,https://www.openstreetmap.org/node/6105748332
+7498,mosque,Zakir Mamber Mosque beside Moktob,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.555845,90.729915,coordinates,https://www.openstreetmap.org/node/6105748333
+7499,mosque,Zonu Talukdar bari Jame Mosque,,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.564527,90.710233,coordinates,https://www.openstreetmap.org/node/6021533925
+7500,mosque,আলী হায়দর চৌধুরী জামে মসজিদ,আলী হায়দর চৌধুরী জামে মসজিদ,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.247431,90.972509,coordinates,https://www.openstreetmap.org/node/9152869029
+7501,mosque,চৌধুরী বাজাড় জামে মসজিদ,চৌধুরী বাজাড় জামে মসজিদ,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.287837,90.983676,coordinates,https://www.openstreetmap.org/node/9152869020
+7502,mosque,থানা জামে মসজিদ,থানা জামে মসজিদ,,,Borhanuddin,বোরহান উদ্দিন,,,22.498033,90.717731,coordinates,https://www.openstreetmap.org/node/14105329706
+7503,mosque,নিজাম হাসিনা ফাউন্ডেশন মসজিদ,নিজাম হাসিনা ফাউন্ডেশন মসজিদ,,এটি শহরের প্রাণকেন্দ্র উকিল পাড়ায় অবস্থিত,,,,,,,source,https://bhola.gov.bd/pages/tourist-spot/নিজাম-হাসিনা-ফাউন্ডেশন-মসজিদ-bea261-6978733435ce18e1c065e638
+7504,mosque,পূর্ব দহ্মিন সোনারচর জামে মসজিদ,পূর্ব দহ্মিন সোনারচর জামে মসজিদ,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.279930,90.986074,coordinates,https://www.openstreetmap.org/node/9152869022
+7505,mosque,পূর্ব সোনারচর আদর্শ পাড়া জামে মসজিদ,পূর্ব সোনারচর আদর্শ পাড়া জামে মসজিদ,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.288149,90.988824,coordinates,https://www.openstreetmap.org/node/9152869021
+7506,mosque,মাদ্রাসা মসজিদ,মাদ্রাসা মসজিদ,,,Monpura,মনপুরা,Monpura,মনপুরা,22.302392,90.982281,coordinates,https://www.openstreetmap.org/node/9152869019
+7507,mosque,সেকান্দর মেম্বার বাড়ি জামে মসজিদ,সেকান্দর মেম্বার বাড়ি জামে মসজিদ,,,Monpura,মনপুরা,North Sakuchia,উত্তর সাকুচিয়া,22.186327,90.940203,coordinates,https://www.openstreetmap.org/node/9152839406
+7508,mosque,হাজী আবুল খায়ের বাড়ির দরজা জামে মসজিদ,হাজী আবুল খায়ের বাড়ির দরজা জামে মসজিদ,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.218109,90.980153,coordinates,https://www.openstreetmap.org/node/9152839410
+7509,museum,Bangla bazar Museum,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.587273,90.651283,coordinates,https://www.openstreetmap.org/node/6019713990
+7510,other,Bhola Jela Eidgah,,,,Bhola Sadar,ভোলা সদর,Alinagor,আলীনগর,22.673920,90.653824,coordinates,https://www.openstreetmap.org/way/602219657
+7511,other,Bhola Jela Eidgah Mosjid,,,,Bhola Sadar,ভোলা সদর,Alinagor,আলীনগর,22.673791,90.654475,coordinates,https://www.openstreetmap.org/way/602219656
+7512,other,Eidgah mosque adjacent with Moulovi shako,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.603057,90.672540,coordinates,https://www.openstreetmap.org/node/6106395201
+7513,park,Char Kukri-Mukri Wildlife Sanctuary,চর কুকরি মুকরি বন্যপ্রাণী অভয়ারণ্য,,,Charfasson,চরফ্যাশন,Kukrimukri,কুকরীমূকরী,21.936066,90.655792,coordinates,https://www.openstreetmap.org/way/1012210644
+7514,park,Khamar Bari,,,"Sharek Khali, Anjurhat Aveneue, Bhola",Charfasson,চরফ্যাশন,Charkolmi,চরকলমী,22.093739,90.626772,coordinates,https://www.openstreetmap.org/way/1540522155
+7515,park,Sheikh Rasel Shishu O Binodon Park,শেখ রাসেল শিশু ও বিনোদন পার্ক,,"Sadar Road, Charfasson",Charfasson,চরফ্যাশন,,,22.187529,90.759407,coordinates,https://www.openstreetmap.org/way/731550724
+7516,stadium,Bhola Stadium,,,,Bhola Sadar,ভোলা সদর,,,22.690414,90.646620,coordinates,https://www.openstreetmap.org/way/601784169
+7517,stadium,"Gojnobi Stadium, Daulatkhan",,,,Daulatkhan,দৌলতখান,,,22.595575,90.746213,coordinates,https://www.openstreetmap.org/way/262814483
+7518,temple,"Kali Mandir, Ponchonondho Talukder house.",,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574313,90.745307,coordinates,https://www.openstreetmap.org/node/6095950687
+7519,temple,Kali temple beside Khaser hat bazar,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.591995,90.659606,coordinates,https://www.openstreetmap.org/node/6106395193
+7520,temple,padha Govinda Temple Chiping Pandit Home,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.558839,90.737964,coordinates,https://www.openstreetmap.org/node/6105748334
+7521,temple,Radha Gobinda Temple at Pal's house,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.584558,90.642357,coordinates,https://www.openstreetmap.org/node/6111494456
+7522,temple,Shree Shree Hari Takur Temple,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.590992,90.659826,coordinates,https://www.openstreetmap.org/node/6106395191
+7523,temple,Shri Shri Radha Gobinda Ziu Temple in front of Sandesh Master Home,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.582372,90.640933,coordinates,https://www.openstreetmap.org/node/6111494444
+7524,temple,Shri Sri Radha Govinda Temple,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.548991,90.736352,coordinates,https://www.openstreetmap.org/node/6103803569
+7525,temple,Sir Radha Govinda Mondir,,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.476269,90.717160,coordinates,https://www.openstreetmap.org/node/5718269926
+7526,temple,Sri Sri Anand Mohan Hari Mandir,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542888,90.736069,coordinates,https://www.openstreetmap.org/node/6105748309
+7527,temple,Temple of Nitai Gouroshanti,,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.619109,90.663898,coordinates,https://www.openstreetmap.org/node/6106395208
+7528,temple,Temple of Nitta Nondo,,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.618123,90.663694,coordinates,https://www.openstreetmap.org/node/6106395207
+7529,tourist_attraction,ইলিশ ফোয়ারা,ইলিশ ফোয়ারা,,ভোলা সরকারি স্কুল মাঠের পাশে,,,,,,,source,https://bhola.gov.bd/pages/tourist-spot/ইলিশ-ফোয়ারা-17c2a1-6978733535ce18e1c065e707
+7530,tourist_attraction,বক ফোয়ারা,বক ফোয়ারা,,নতুন বাজার স্থানে পৌরসভায় অবস্থিত,,,,,,,source,https://bhola.gov.bd/pages/tourist-spot/বক-ফোয়ারা-488da3-6978733435ce18e1c065e63a
+7531,tourist_attraction,মেঘনা-শাহবাজপুর পর্যটন কেন্দ্র ( তুলাতলি),মেঘনা-শাহবাজপুর পর্যটন কেন্দ্র ( তুলাতলি),,ভোলা পৌরসভা থেকে ০৮ কিলোমিটার দূরে গাজীপুর রোডে মেঘনা নদীর তীর ঘেঁষে,,,,,,,source,https://bhola.gov.bd/pages/tourist-spot/মেঘনা-শাহবাজপুর-পর্যটন-কেন্দ্র-তুলাতলি-88c232-6978733535ce18e1c065e71c

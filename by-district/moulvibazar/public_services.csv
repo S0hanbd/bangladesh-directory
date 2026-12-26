@@ -1,0 +1,119 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+4483,post_office,"Barlekha Post Office, Post office",,,,,,Baralekha,বড়লেখা,,,24.710644,92.193897,coordinates,https://www.openstreetmap.org/node/13192303593
+4486,post_office,"Continental Courier Service, Post office",,,,,,Baralekha,বড়লেখা,,,24.702640,92.189796,coordinates,https://www.openstreetmap.org/node/13176653403
+4487,post_office,"Dakshinbhag Post Office, Post office",,,,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.637745,92.160800,coordinates,https://www.openstreetmap.org/node/13192340299
+4488,post_office,Hajipur Post Office,,,,,"Hajipur Union, Kulaura",Kulaura,কুলাউড়া,Hazipur,হাজীপুর,24.410532,91.938615,coordinates,https://www.openstreetmap.org/node/11272293260
+4490,post_office,Kalighat Post Office,কালিঘাট ডাকঘর,,,,"Kalighat, Sreemangal, Moulvibazar",Sreemangal,শ্রীমঙ্গল,Kalighat,কালীঘাট,24.263979,91.735433,coordinates,https://www.openstreetmap.org/way/457601774
+4491,post_office,Kazirbazar Post Office,,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Akhailkura,আখাইলকুড়া,24.572072,91.722693,coordinates,https://www.openstreetmap.org/node/1934336695
+4492,post_office,Lamua Bazar Post Office,লামুয়া বাজার পোস্ট অফিস,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Khalilpur,খলিলপুর,24.581972,91.662194,coordinates,https://www.openstreetmap.org/node/5616653434
+4494,post_office,Moulvibazar Post Office,,,,,"M Saifur Rahman Road, Moulvibazar",Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.489996,91.769575,coordinates,https://www.openstreetmap.org/node/4596000351
+4495,post_office,"Post office, Sherpur Bazar",,,,,Sherpur,Moulvibazar Sadar,মৌলভীবাজার সদর,Khalilpur,খলিলপুর,24.626616,91.676407,coordinates,https://www.openstreetmap.org/node/5168468086
+4496,post_office,"Post-e Center Information and Service Center Goalta Bazar, Post office",,,,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,24.729456,92.160054,coordinates,https://www.openstreetmap.org/node/13200519516
+4497,post_office,Shahbandar Post Office,শাহবন্দর ডাকঘর,,,https://bangladeshpost.gov.bd/,,Moulvibazar Sadar,মৌলভীবাজার সদর,Konokpur,কনকপুর,24.498958,91.735352,coordinates,https://www.openstreetmap.org/node/4897701109
+4499,post_office,Sreemangal Upazila Post Office,শ্রীমঙ্গল উপজেলা ডাকঘর,,,,Sreemangal,Sreemangal,শ্রীমঙ্গল,,,24.307395,91.730736,coordinates,https://www.openstreetmap.org/node/5587498109
+4502,telecom_office,Bangladesh Telecommunications Company Limited (BTCL),বাংলাদেশ টেলিকমিউনিকেশন্স কোম্পানী লিমিটেড (বিটিসিএল),,,,Moulvibazar,Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.480095,91.764730,coordinates,https://www.openstreetmap.org/node/5211891145
+4505,digital_centre,Baralekha Union Digital Centre,বড়লেখা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baralekha,বড়লেখা,Baralekha,বড়লেখা,,,source,https://baralekhaup.moulvibazar.gov.bd/
+4506,digital_centre,Borni Union Digital Centre,বর্ণি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baralekha,বড়লেখা,Borni,বর্ণি,,,source,https://borniup.moulvibazar.gov.bd/
+4507,digital_centre,Dakkhin Shahbajpur Union Digital Centre,দক্ষিণ শাহবাজপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baralekha,বড়লেখা,Dakkhin Shahbajpur,দক্ষিণ শাহবাজপুর,,,source,https://shahbajpurdakshinup.moulvibazar.gov.bd/
+4508,digital_centre,Dakshinbhag Dakkhin Union Digital Centre,দক্ষিণভাগ (দক্ষিণ) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),,,source,https://dakshinbhagdakshinup.moulvibazar.gov.bd/
+4509,digital_centre,Dakshinbhag Uttar Union Digital Centre,দক্ষিণভাগ (উত্তর) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baralekha,বড়লেখা,Dakshinbhag Uttar,দক্ষিণভাগ (উত্তর),,,source,https://dakshinbhaguttarup.moulvibazar.gov.bd/
+4510,digital_centre,Dasherbazar Union Digital Centre,দাসেরবাজার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baralekha,বড়লেখা,Dasherbazar,দাসেরবাজার,,,source,https://dasherbazarup.moulvibazar.gov.bd/
+4511,digital_centre,Nizbahadurpur Union Digital Centre,নিজবাহাদুরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baralekha,বড়লেখা,Nizbahadurpur,নিজবাহাদুরপুর,,,source,https://nizbahadurpurup.moulvibazar.gov.bd/
+4512,digital_centre,Sujanagar Union Digital Centre,সুজানগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baralekha,বড়লেখা,Sujanagar,সুজানগর,,,source,https://sujanagarup.moulvibazar.gov.bd/
+4513,digital_centre,Uttar Shahbajpur Union Digital Centre,উত্তর শাহবাজপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baralekha,বড়লেখা,Uttar Shahbajpur,উত্তর শাহবাজপুর,,,source,https://shahbajpuruttarup.moulvibazar.gov.bd/
+4514,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.barlekha.moulvibazar.gov.bd/,,Baralekha,বড়লেখা,,,,,source,https://pbs.barlekha.moulvibazar.gov.bd/
+4515,post_office,Baralekha,,,,,,Baralekha,বড়লেখা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4516,post_office,Dhakkhinbag,,,,,,Baralekha,বড়লেখা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4517,post_office,Juri,,,,,,Baralekha,বড়লেখা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4518,post_office,Purbashahabajpur,,,,,,Baralekha,বড়লেখা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4519,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.barlekha.moulvibazar.gov.bd/,,Baralekha,বড়লেখা,,,,,source,https://dphe.barlekha.moulvibazar.gov.bd/
+4520,digital_centre,Adampur Union Digital Centre,আদমপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kamalganj,কমলগঞ্জ,Adampur,আদমপুর,,,source,https://adampurup.moulvibazar.gov.bd/
+4521,digital_centre,Alinagar Union Digital Centre,আলী নগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kamalganj,কমলগঞ্জ,Alinagar,আলী নগর,,,source,https://alinagarup.moulvibazar.gov.bd/
+4522,digital_centre,Islampur Union Digital Centre,ইসলামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kamalganj,কমলগঞ্জ,Islampur,ইসলামপুর,,,source,https://islampurup.moulvibazar.gov.bd/
+4523,digital_centre,Kamalgonj Union Digital Centre,কমলগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kamalganj,কমলগঞ্জ,Kamalgonj,কমলগঞ্জ,,,source,https://kamalgonjup.moulvibazar.gov.bd/
+4524,digital_centre,Madhabpur Union Digital Centre,মাধবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kamalganj,কমলগঞ্জ,Madhabpur,মাধবপুর,,,source,https://madhabpurup.moulvibazar.gov.bd/
+4525,digital_centre,Munshibazar Union Digital Centre,মুন্সিবাজার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kamalganj,কমলগঞ্জ,Munshibazar,মুন্সিবাজার,,,source,https://munshibazarup3.moulvibazar.gov.bd/
+4526,digital_centre,Patanushar Union Digital Centre,পতনঊষার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kamalganj,কমলগঞ্জ,Patanushar,পতনঊষার,,,source,https://patanusharup.moulvibazar.gov.bd/
+4527,digital_centre,Rahimpur Union Digital Centre,রহিমপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kamalganj,কমলগঞ্জ,Rahimpur,রহিমপুর,,,source,https://rahimpurup.moulvibazar.gov.bd/
+4528,digital_centre,Shamshernagar Union Digital Centre,শমশেরনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kamalganj,কমলগঞ্জ,Shamshernagar,শমশেরনগর,,,source,https://shamshernagarup.moulvibazar.gov.bd/
+4529,post_office,Kamalganj,,,,,,Kamalganj,কমলগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4530,post_office,Keramatnaga,,,,,,Kamalganj,কমলগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4531,post_office,Munshibazar,,,,,,Kamalganj,কমলগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4532,post_office,Patrakhola,,,,,,Kamalganj,কমলগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4533,post_office,Shamsher Nagar,,,,,,Kamalganj,কমলগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4534,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.kamolganj.moulvibazar.gov.bd/,,Kamalganj,কমলগঞ্জ,,,,,source,https://dphe.kamolganj.moulvibazar.gov.bd/
+4535,digital_centre,Baramchal Union Digital Centre,বরমচাল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Baramchal,বরমচাল,,,source,https://baramchalup.moulvibazar.gov.bd/
+4536,digital_centre,Bhatera Union Digital Centre,ভাটেরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Bhatera,ভাটেরা,,,source,https://bhateraup.moulvibazar.gov.bd/
+4537,digital_centre,Bhukshimail Union Digital Centre,ভূকশিমইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Bhukshimail,ভূকশিমইল,,,source,https://bhukshimailup.moulvibazar.gov.bd/
+4538,digital_centre,Brammanbazar Union Digital Centre,ব্রাহ্মণবাজার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Brammanbazar,ব্রাহ্মণবাজার,,,source,https://brammanbazarup.moulvibazar.gov.bd/
+4539,digital_centre,Hazipur Union Digital Centre,হাজীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Hazipur,হাজীপুর,,,source,https://hazipurup.moulvibazar.gov.bd/
+4540,digital_centre,Joychandi Union Digital Centre,জয়চন্ডি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Joychandi,জয়চন্ডি,,,source,https://joychandiup.moulvibazar.gov.bd/
+4541,digital_centre,Kadipur Union Digital Centre,কাদিপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Kadipur,কাদিপুর,,,source,https://kadipurup.moulvibazar.gov.bd/
+4542,digital_centre,Kormodha Union Digital Centre,কর্মধা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Kormodha,কর্মধা,,,source,https://kormodhaup.moulvibazar.gov.bd/
+4543,digital_centre,Prithimpassa Union Digital Centre,পৃথিমপাশা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Prithimpassa,পৃথিমপাশা,,,source,https://prithimpassaup.moulvibazar.gov.bd/
+4544,digital_centre,Rauthgaon Union Digital Centre,রাউৎগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Rauthgaon,রাউৎগাঁও,,,source,https://rauthgaonup.moulvibazar.gov.bd/
+4545,digital_centre,Sharifpur Union Digital Centre,শরীফপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Sharifpur,শরীফপুর,,,source,https://sharifpurup.moulvibazar.gov.bd/
+4546,digital_centre,Tilagaon Union Digital Centre,টিলাগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kulaura,কুলাউড়া,Tilagaon,টিলাগাঁও,,,source,https://tilagaonup.moulvibazar.gov.bd/
+4547,post_office,Baramchal,,,,,,Kulaura,কুলাউড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4548,post_office,Kajaldhara,,,,,,Kulaura,কুলাউড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4549,post_office,Karimpur,,,,,,Kulaura,কুলাউড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4550,post_office,Kulaura,,,,,,Kulaura,কুলাউড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4551,post_office,Langla,,,,,,Kulaura,কুলাউড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4552,post_office,Prithimpasha,,,,,,Kulaura,কুলাউড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4553,post_office,Tillagaon,,,,,,Kulaura,কুলাউড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4554,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.kulaura.moulvibazar.gov.bd/,,Kulaura,কুলাউড়া,,,,,source,https://dphe.kulaura.moulvibazar.gov.bd/
+4555,digital_centre,Akhailkura Union Digital Centre,আখাইলকুড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Akhailkura,আখাইলকুড়া,,,source,https://akhailkuraup.moulvibazar.gov.bd/
+4556,digital_centre,Amtail Union Digital Centre,আমতৈল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Amtail,আমতৈল,,,source,https://amtailup.moulvibazar.gov.bd/
+4557,digital_centre,Apar Kagabala Union Digital Centre,আপার কাগাবলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Apar Kagabala,আপার কাগাবলা,,,source,https://uparkagabalaup.moulvibazar.gov.bd/
+4558,digital_centre,Chadnighat Union Digital Centre,চাঁদনীঘাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Chadnighat,চাঁদনীঘাট,,,source,https://chadnighatup.moulvibazar.gov.bd/
+4559,digital_centre,Ekatuna Union Digital Centre,একাটুনা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Ekatuna,একাটুনা,,,source,https://ekatunaup.moulvibazar.gov.bd/
+4560,digital_centre,Giasnagar Union Digital Centre,গিয়াসনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Giasnagar,গিয়াসনগর,,,source,https://giasnagarup.moulvibazar.gov.bd/
+4561,digital_centre,Kamalpur Union Digital Centre,কামালপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Kamalpur,কামালপুর,,,source,https://kamalpurup.moulvibazar.gov.bd/
+4562,digital_centre,Khalilpur Union Digital Centre,খলিলপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Khalilpur,খলিলপুর,,,source,https://khalilpurup.moulvibazar.gov.bd/
+4563,digital_centre,Konokpur Union Digital Centre,কনকপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Konokpur,কনকপুর,,,source,https://konokpurup.moulvibazar.gov.bd/
+4564,digital_centre,Monumukh Union Digital Centre,মনুমুখ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Monumukh,মনুমুখ,,,source,https://monumukhup.moulvibazar.gov.bd/
+4565,digital_centre,Mostafapur Union Digital Centre,মোস্তফাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Mostafapur,মোস্তফাপুর,,,source,https://mostafapurup.moulvibazar.gov.bd/
+4566,digital_centre,Nazirabad Union Digital Centre,নাজিরাবাদ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Nazirabad,নাজিরাবাদ,,,source,https://nazirabadup.moulvibazar.gov.bd/
+4567,post_office,Afrozganj,,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4568,post_office,Barakapan,,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4569,post_office,Monumukh,,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4570,post_office,Moulvibazar Sadar,,,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4571,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.moulvibazarsadar.moulvibazar.gov.bd/,,Moulvibazar Sadar,মৌলভীবাজার সদর,,,,,source,https://dphe.moulvibazarsadar.moulvibazar.gov.bd/
+4572,digital_centre,Fotepur Union Digital Centre,ফতেপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajnagar,রাজনগর,Fotepur,ফতেপুর,,,source,https://fotepurup.moulvibazar.gov.bd/
+4573,digital_centre,Kamarchak Union Digital Centre,কামারচাক ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajnagar,রাজনগর,Kamarchak,কামারচাক,,,source,https://kamarchakup.moulvibazar.gov.bd/
+4574,digital_centre,Munsibazar Union Digital Centre,মুন্সিবাজার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajnagar,রাজনগর,Munsibazar,মুন্সিবাজার,,,source,https://munsibazarup.moulvibazar.gov.bd/
+4575,digital_centre,Munsurnagar Union Digital Centre,মনসুরনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajnagar,রাজনগর,Munsurnagar,মনসুরনগর,,,source,https://munsurnagarup.moulvibazar.gov.bd/
+4576,digital_centre,Panchgaon Union Digital Centre,পাঁচগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajnagar,রাজনগর,Panchgaon,পাঁচগাঁও,,,source,https://panchgaonup.moulvibazar.gov.bd/
+4577,digital_centre,Rajnagar Union Digital Centre,রাজনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajnagar,রাজনগর,Rajnagar,রাজনগর,,,source,https://rajnagarup.moulvibazar.gov.bd/
+4578,digital_centre,Tengra Union Digital Centre,টেংরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajnagar,রাজনগর,Tengra,টেংরা,,,source,https://tengraup.moulvibazar.gov.bd/
+4579,digital_centre,Uttorbhag Union Digital Centre,উত্তরভাগ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajnagar,রাজনগর,Uttorbhag,উত্তরভাগ,,,source,https://uttorbhagup.moulvibazar.gov.bd/
+4580,post_office,Rajnagar,,,,,,Rajnagar,রাজনগর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4581,digital_centre,Ashidron Union Digital Centre,আশিদ্রোন ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreemangal,শ্রীমঙ্গল,Ashidron,আশিদ্রোন,,,source,https://ashidronup.moulvibazar.gov.bd/
+4582,digital_centre,Bhunabir Union Digital Centre,ভূনবীর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreemangal,শ্রীমঙ্গল,Bhunabir,ভূনবীর,,,source,https://bhunabirup.moulvibazar.gov.bd/
+4583,digital_centre,Kalapur Union Digital Centre,কালাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreemangal,শ্রীমঙ্গল,Kalapur,কালাপুর,,,source,https://kalapurup.moulvibazar.gov.bd/
+4584,digital_centre,Kalighat Union Digital Centre,কালীঘাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreemangal,শ্রীমঙ্গল,Kalighat,কালীঘাট,,,source,https://kalighatup.moulvibazar.gov.bd/
+4585,digital_centre,Mirzapur Union Digital Centre,মির্জাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreemangal,শ্রীমঙ্গল,Mirzapur,মির্জাপুর,,,source,https://mirzapurup.moulvibazar.gov.bd/
+4586,digital_centre,Rajghat Union Digital Centre,রাজঘাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreemangal,শ্রীমঙ্গল,Rajghat,রাজঘাট,,,source,https://rajghatup.moulvibazar.gov.bd/
+4587,digital_centre,Satgaon Union Digital Centre,সাতগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreemangal,শ্রীমঙ্গল,Satgaon,সাতগাঁও,,,source,https://satgaonup.moulvibazar.gov.bd/
+4588,digital_centre,Sindurkhan Union Digital Centre,সিন্দুরখান ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreemangal,শ্রীমঙ্গল,Sindurkhan,সিন্দুরখান,,,source,https://sindurkhanup.moulvibazar.gov.bd/
+4589,digital_centre,Sreemangal Union Digital Centre,শ্রীমঙ্গল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sreemangal,শ্রীমঙ্গল,Sreemangal,শ্রীমঙ্গল,,,source,https://sreemangalup.moulvibazar.gov.bd/
+4590,post_office,Kalighat,,,,,,Sreemangal,শ্রীমঙ্গল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4591,post_office,Khejurichhara,,,,,,Sreemangal,শ্রীমঙ্গল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4592,post_office,Narain Chora,,,,,,Sreemangal,শ্রীমঙ্গল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4593,post_office,Satgaon,,,,,,Sreemangal,শ্রীমঙ্গল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4594,post_office,Srimangal,,,,,,Sreemangal,শ্রীমঙ্গল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4595,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.sreemangal.moulvibazar.gov.bd/,,Sreemangal,শ্রীমঙ্গল,,,,,source,https://post.sreemangal.moulvibazar.gov.bd/
+4596,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.sreemangal.moulvibazar.gov.bd/,,Sreemangal,শ্রীমঙ্গল,,,,,source,https://dphe.sreemangal.moulvibazar.gov.bd/
+4597,digital_centre,Eastjuri Union Digital Centre,পুর্ব জুড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Juri,জুড়ী,Eastjuri,পুর্ব জুড়ী,,,source,https://eastjuriup.moulvibazar.gov.bd/
+4598,digital_centre,Fultola Union Digital Centre,ফুলতলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Juri,জুড়ী,Fultola,ফুলতলা,,,source,https://fultolaup.moulvibazar.gov.bd/
+4599,digital_centre,Gualbari Union Digital Centre,গোয়ালবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Juri,জুড়ী,Gualbari,গোয়ালবাড়ী,,,source,https://gualbariup.moulvibazar.gov.bd/
+4600,digital_centre,Jafornagar Union Digital Centre,জায়ফরনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Juri,জুড়ী,Jafornagar,জায়ফরনগর,,,source,https://jafornagarup.moulvibazar.gov.bd/
+4601,digital_centre,Sagornal Union Digital Centre,সাগরনাল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Juri,জুড়ী,Sagornal,সাগরনাল,,,source,https://sagornalup.moulvibazar.gov.bd/
+4602,digital_centre,West Juri Union Digital Centre,পশ্চিম জুড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Juri,জুড়ী,West Juri,পশ্চিম জুড়ী,,,source,https://westjuriup.moulvibazar.gov.bd/
+4603,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.juri.moulvibazar.gov.bd/,,Juri,জুড়ী,,,,,source,https://post.juri.moulvibazar.gov.bd/
+4604,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.juri.moulvibazar.gov.bd/,,Juri,জুড়ী,,,,,source,https://dphe.juri.moulvibazar.gov.bd/
+4605,electricity_office,Moulvibazar PBS,মৌলভীবাজার পল্লী বিদ্যুৎ সমিতি,,,https://pbs.moulvibazar.gov.bd/,,,,,,,,source,https://pbs.moulvibazar.gov.bd/
+4606,electricity_office,"বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড, মৌলভীবাজার","বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড, মৌলভীবাজার",,,https://pdb.moulvibazar.gov.bd/,,,,,,,,source,https://pdb.moulvibazar.gov.bd/
+4607,post_office,জেলা ডাকঘর,জেলা ডাকঘর,02998818373,mhpostoffice99@gmail.com,https://post.moulvibazar.gov.bd/,,,,,,,,source,https://post.moulvibazar.gov.bd/pages/static-pages/696cb566c4774958d7ba5828
+4608,telecom_office,জেলা বিটিসিএল অফিস,জেলা বিটিসিএল অফিস,"0241110002, 02998818000",,https://btcl.moulvibazar.gov.bd/,,,,,,,,source,https://btcl.moulvibazar.gov.bd/pages/static-pages/696cb35dc4774958d7ba0481
+4609,water_office,জেলা জনস্বাস্থ্য প্রকৌশল অফিস,জেলা জনস্বাস্থ্য প্রকৌশল অফিস,02-41110279,ee.moulvibazar@dphe.gov.bd,https://dphe.moulvibazar.gov.bd/,,,,,,,,source,https://dphe.moulvibazar.gov.bd/pages/static-pages/696cb572c4774958d7ba5c75

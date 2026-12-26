@@ -1,0 +1,37 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+4194,canal,Ghagra Channel,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.632935,88.630715,coordinates,https://www.openstreetmap.org/way/391031286
+4195,nature_reserve,Birganj National Park,বীরগঞ্জ জাতীয় উদ্যান,,Birganj,বীরগঞ্জ,,,25.845922,88.660503,coordinates,https://www.openstreetmap.org/way/1012210564
+4196,nature_reserve,Nababganj National Park,নবাবগঞ্জ জাতীয় উদ্যান,,Nababganj,নবাবগঞ্জ,Golapgonj,গোলাপগঞ্জ,25.426429,89.049048,coordinates,https://www.openstreetmap.org/relation/13551525
+4197,nature_reserve,Ramsagar National Park,রামসাগর জাতীয় উদ্যান,,Dinajpur Sadar,দিনাজপুর সদর,Askorpur,আস্করপুর,25.554758,88.623786,coordinates,https://www.openstreetmap.org/relation/13551524
+4198,nature_reserve,Singra National Park,সিংড়া জাতীয় উদ্যান,,Birganj,বীরগঞ্জ,Bhognagar,ভোগনগর,25.891609,88.564792,coordinates,https://www.openstreetmap.org/relation/13604578
+4199,river,Atrai,,,Dinajpur Sadar,দিনাজপুর সদর,Uthrail,উথরাইল,25.559753,88.748253,coordinates,https://www.openstreetmap.org/way/390976143
+4200,river,Atrai,আত্রাই,,Chirirbandar,চিরিরবন্দর,Viail,ভিয়াইল,25.601077,88.717162,coordinates,https://www.openstreetmap.org/way/526238711
+4201,river,Atrai river,,,Chirirbandar,চিরিরবন্দর,Viail,ভিয়াইল,25.590292,88.710635,coordinates,https://www.openstreetmap.org/way/540364385
+4202,river,Daleshwari,,,Dinajpur Sadar,দিনাজপুর সদর,Shekpura,শেখপুরা,25.626577,88.683360,coordinates,https://www.openstreetmap.org/way/526797564
+4203,river,Dead River,,,Birganj,বীরগঞ্জ,Paltapur,পাল্টাপুর,25.839652,88.726664,coordinates,https://www.openstreetmap.org/way/524564304
+4204,river,Dhepa,,,Kaharole,কাহারোল,Sundarpur,সুন্দরপুর,25.767016,88.666624,coordinates,https://www.openstreetmap.org/way/301613376
+4205,river,Dhepa River,,,Birganj,বীরগঞ্জ,Mohonpur,মোহনপুর,25.903162,88.719280,coordinates,https://www.openstreetmap.org/way/524137703
+4206,river,Jamuna River,যমুনা নদী,,Fulbari,ফুলবাড়ী,Aladipur,আলাদিপুর,25.461535,88.918627,coordinates,https://www.openstreetmap.org/way/243667207
+4207,river,Punarbhaba,,,Birol,বিরল,Dharmapur,ধর্মপুর,25.526978,88.569769,coordinates,https://www.openstreetmap.org/way/133297833
+4208,river,Punarbhaba,পুনর্ভবা,,Birol,বিরল,Bijora,বিজোড়া,25.606854,88.613253,coordinates,https://www.openstreetmap.org/way/537057165
+4209,river,Tangon River,টাংগন নদী,,Bochaganj,বোচাগঞ্জ,Rongaon,রনগাঁও,25.776805,88.410289,coordinates,https://www.openstreetmap.org/way/530534397
+4210,water_body,Aga Khan Pukur,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.628825,88.648225,coordinates,https://www.openstreetmap.org/way/243547268
+4211,water_body,Barapukuria Coal Mine Lake,,,Parbatipur,পার্বতীপুর,Hamidpur,হামিদপুর,25.544818,88.969539,coordinates,https://www.openstreetmap.org/way/1201898023
+4212,water_body,C.M.B Pond,,,Birganj,বীরগঞ্জ,,,25.859635,88.654611,coordinates,https://www.openstreetmap.org/way/537096495
+4213,water_body,"Fulfaka Beel, Singra",,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.297988,89.209545,coordinates,https://www.openstreetmap.org/way/308702369
+4214,water_body,Julum Sagor,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.617846,88.630044,coordinates,https://www.openstreetmap.org/way/391031252
+4215,water_body,Kalitola Kali Mondir Pukur,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.636521,88.640504,coordinates,https://www.openstreetmap.org/way/526251177
+4216,water_body,Khanka Dighi,,,Ghoraghat,ঘোড়াঘাট,Singra,সিংড়া,25.304047,89.211422,coordinates,https://www.openstreetmap.org/way/308702454
+4217,water_body,Lake,,,Parbatipur,পার্বতীপুর,Polashbari,পলাশবাড়ী,25.614942,88.953847,coordinates,https://www.openstreetmap.org/way/1386595044
+4218,water_body,Mata Sagar,মাতা সাগর,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.635036,88.656555,coordinates,https://www.openstreetmap.org/way/243544997
+4219,water_body,Naria's pond,,,Fulbari,ফুলবাড়ী,,,25.497096,88.964556,coordinates,https://www.openstreetmap.org/way/539802901
+4220,water_body,old river bed,,,Chirirbandar,চিরিরবন্দর,Viail,ভিয়াইল,25.566137,88.770955,coordinates,https://www.openstreetmap.org/way/528058874
+4221,water_body,Police Line Pond,,,Dinajpur Sadar,দিনাজপুর সদর,,,25.619235,88.641591,coordinates,https://www.openstreetmap.org/way/526505116
+4222,water_body,Punner Doho,,,Nababganj,নবাবগঞ্জ,Daudpur,দাউদপুর,25.404036,89.107092,coordinates,https://www.openstreetmap.org/way/1013867973
+4223,water_body,Ramsagar Dighi,রামসাগর দিঘি,,Dinajpur Sadar,দিনাজপুর সদর,Askorpur,আস্করপুর,25.554529,88.623598,coordinates,https://www.openstreetmap.org/way/526322809
+4224,water_body,"Shukhan Pukhur, Akighotona",,,Fulbari,ফুলবাড়ী,Kagihal,কাজীহাল,25.393155,88.859890,coordinates,https://www.openstreetmap.org/way/526710182
+4225,water_body,Sukh Sagar,,,Dinajpur Sadar,দিনাজপুর সদর,Chealgazi,চেহেলগাজী,25.647178,88.659563,coordinates,https://www.openstreetmap.org/way/243547414
+4226,water_body,Upazila Pond,,,Birganj,বীরগঞ্জ,,,25.856327,88.654431,coordinates,https://www.openstreetmap.org/way/532239894
+4227,water_body,দ্যামার বিল,দ্যামার বিল,,Hakimpur,হাকিমপুর,Alihat,আলীহাট,25.290874,89.131036,coordinates,https://www.openstreetmap.org/way/524923892
+4228,water_body,বেড়ীকুড়ি বিল,বেড়ীকুড়ি বিল,,Hakimpur,হাকিমপুর,Alihat,আলীহাট,25.290292,89.129816,coordinates,https://www.openstreetmap.org/way/524923889
+4229,water_body,রিকাবী মজাপুকুর,রিকাবী মজাপুকুর,Dinajpur,Hakimpur,হাকিমপুর,Alihat,আলীহাট,25.291719,89.129508,coordinates,https://www.openstreetmap.org/way/524923878

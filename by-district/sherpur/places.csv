@@ -1,0 +1,263 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+14569,tourist_attraction,পানিহাটা-তারানি পাহাড়,পানিহাটা-তারানি পাহাড়,,,"নালিতাবাড়ী, শেরপুর",Nalitabari,নালিতাবাড়ী,,,,,source,https://sherpur.gov.bd/pages/tourist-spot/পানিহাটা-তারানি-পাহাড়-e08a2b-696f52aec4774958d7bb4053
+14570,tourist_attraction,মধুটিলা,মধুটিলা,,,"নালিতাবাড়ী, শেরপুর",Nalitabari,নালিতাবাড়ী,,,,,source,https://sherpur.gov.bd/pages/tourist-spot/মধুটিলা-0cd9d0-696f52abc4774958d7bb3dd8
+14571,tourist_attraction,নয়াবাড়ির টিলা,নয়াবাড়ির টিলা,,,"শ্রীবরদী, শেরপুর",Sreebardi,শ্রীবরদী,,,,,source,https://sherpur.gov.bd/pages/tourist-spot/নয়াবাড়ির-টিলা-63d201-696f52aec4774958d7bb4051
+14572,tourist_attraction,রাজার পাহাড় ও বাবেলাকোনা,রাজার পাহাড় ও বাবেলাকোনা,,,"শ্রীবরদী, শেরপুর",Sreebardi,শ্রীবরদী,,,,,source,https://sherpur.gov.bd/pages/tourist-spot/রাজার-পাহাড়-ও-বাবেলাকোনা-d24b16-696f52aec4774958d7bb404d
+14573,heritage_site,ঘাগরা খান বাড়ি জামে মসজিদ,ঘাগরা খান বাড়ি জামে মসজিদ,,,ঝিনাইগাতি,Jhenaigati,ঝিনাইগাতী,,,25.112639,90.036972,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/54ec555f102242b0a1e4a496bc82f162.pdf
+14574,tourist_attraction,গজনী অবকাশ কেন্দ্র,গজনী অবকাশ কেন্দ্র,,,"ঝিনাইগাতী, শেরপুর",Jhenaigati,ঝিনাইগাতী,,,,,source,https://sherpur.gov.bd/pages/tourist-spot/গজনী-অবকাশ-কেন্দ্র-7747c1-696f52abc4774958d7bb3dbb
+14575,church,"Baromari Mission, Church",,,,,Nalitabari,নালিতাবাড়ী,Puraga,পোড়াগাও,25.201411,90.186166,coordinates,https://www.openstreetmap.org/node/12809377915
+14576,church,Kalakuma Baptist Church,,,,,Nalitabari,নালিতাবাড়ী,Ramchondrokura,রামচন্দ্রকুড়া,25.188084,90.222543,coordinates,https://www.openstreetmap.org/node/12814104987
+14577,church,Katabari Adventist Church,,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.193506,90.209665,coordinates,https://www.openstreetmap.org/node/12794537251
+14578,church,"Sadhu Andiyar Mission, Shanti Dham, Church",,,,,Nalitabari,নালিতাবাড়ী,Ramchondrokura,রামচন্দ্রকুড়া,25.190760,90.257110,coordinates,https://www.openstreetmap.org/node/12811570931
+14579,heritage_site,"Hanif Moor, Historical landmark",,,,,Nalitabari,নালিতাবাড়ী,Puraga,পোড়াগাও,25.209297,90.147285,coordinates,https://www.openstreetmap.org/node/12809392986
+14580,heritage_site,"Kanashakhola Freedom Fighter Square, Memorial",,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,24.986639,90.037461,coordinates,https://www.openstreetmap.org/node/12762199782
+14581,heritage_site,"Pone Tin Ani Jomidar Bari, Historical landmark",,,,,Sherpur Sadar,শেরপুর সদর,,,25.020013,90.020650,coordinates,https://www.openstreetmap.org/node/12819291246
+14582,heritage_site,"Tempustant Island, Historical landmark",,,,,Nalitabari,নালিতাবাড়ী,,,25.087316,90.187388,coordinates,https://www.openstreetmap.org/node/12791424190
+14583,heritage_site,"Zero point Gorkanda, Historical landmark",,,,,Nalitabari,নালিতাবাড়ী,,,25.092964,90.188352,coordinates,https://www.openstreetmap.org/node/12757307438
+14584,library,"জেলা সরকারি গণগ্রন্থাগার, শেরপুর","জেলা সরকারি গণগ্রন্থাগার, শেরপুর",,http://publiclibrary.sherpur.gov.bd/,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922dece933eb65569e1d810
+14585,mosque,"Ahmed Nagar Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.167774,90.060451,coordinates,https://www.openstreetmap.org/node/12797754235
+14586,mosque,"Al Falah Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Losmonpur,লছমনপুর,24.985419,89.974189,coordinates,https://www.openstreetmap.org/node/12730737273
+14587,mosque,"Al-Aqsa Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Koloshpar,কলসপাড়,25.071679,90.125581,coordinates,https://www.openstreetmap.org/node/12833455749
+14588,mosque,"Alhaj Shafiuddin Degree College Mosque, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.182484,90.056342,coordinates,https://www.openstreetmap.org/node/12800209216
+14589,mosque,"Almamun computer, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.179275,90.066014,coordinates,https://www.openstreetmap.org/node/12809399260
+14590,mosque,"Ansar Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.096606,90.188428,coordinates,https://www.openstreetmap.org/node/12794504448
+14591,mosque,"Babar Ali Jama Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.018776,90.026297,coordinates,https://www.openstreetmap.org/node/12819283393
+14592,mosque,"Baggari Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.018594,90.028521,coordinates,https://www.openstreetmap.org/node/12814087971
+14593,mosque,"Bagraksha Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.021874,90.008302,coordinates,https://www.openstreetmap.org/node/12736476841
+14594,mosque,"Baitul Aman Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.183364,90.063440,coordinates,https://www.openstreetmap.org/node/12800172295
+14595,mosque,"Baitul Jannat Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Nolkura,নলকুড়া,25.215636,90.118435,coordinates,https://www.openstreetmap.org/node/12811562879
+14596,mosque,"Baitul Jannat Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.027183,90.010766,coordinates,https://www.openstreetmap.org/node/12730745758
+14597,mosque,"Baitul Mamur Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.090273,90.196561,coordinates,https://www.openstreetmap.org/node/12762136512
+14598,mosque,Baitul Mamur Jame Mosque,,,,,Sherpur Sadar,শেরপুর সদর,,,24.999212,90.008933,coordinates,https://www.openstreetmap.org/node/12732998929
+14599,mosque,"Baitus Salam Jame Masjid (Dhalukona), Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.194411,90.187313,coordinates,https://www.openstreetmap.org/node/12809381756
+14600,mosque,Baitus Salam Jame Mosque,,,,,Nalitabari,নালিতাবাড়ী,Rupnarayankura,রূপনারায়নকুড়া,25.098989,90.251838,coordinates,https://www.openstreetmap.org/node/12762101635
+14601,mosque,"Bajitkhila Bazar Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Bajitkhila,বাজিতখিলা,25.067829,90.030424,coordinates,https://www.openstreetmap.org/node/12744484627
+14602,mosque,"Bajitkhila Boro Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Bajitkhila,বাজিতখিলা,25.067028,90.032907,coordinates,https://www.openstreetmap.org/node/12741307599
+14603,mosque,"Bandbhat Para Crossroads Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.172267,90.058877,coordinates,https://www.openstreetmap.org/node/12797747413
+14604,mosque,"Bargharia Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Kamariya,কামারিয়া,24.982789,90.096769,coordinates,https://www.openstreetmap.org/node/12762149486
+14605,mosque,"Battala Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.163192,90.058785,coordinates,https://www.openstreetmap.org/node/12797725881
+14606,mosque,Belayet Noor Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,25.009202,90.020333,coordinates,https://www.openstreetmap.org/node/12762186389
+14607,mosque,BETKURI JAME MOSQUE,,,,,Nalitabari,নালিতাবাড়ী,Kakorkandhi,কাকরকান্দি,25.160022,90.259578,coordinates,https://www.openstreetmap.org/node/5226149282
+14608,mosque,BISGIRIPARA JAME MOSQUE,,,,,Nalitabari,নালিতাবাড়ী,Ramchondrokura,রামচন্দ্রকুড়া,25.166549,90.254718,coordinates,https://www.openstreetmap.org/way/540157765
+14609,mosque,"Bogernara mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Koloshpar,কলসপাড়,25.065815,90.158419,coordinates,https://www.openstreetmap.org/node/12833476892
+14610,mosque,"Boisakhi Bazar Jame Mosjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Ramchondrokura,রামচন্দ্রকুড়া,25.189135,90.238448,coordinates,https://www.openstreetmap.org/node/12811553221
+14611,mosque,Boyda Paranpur (Haruakanda) Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,24.995479,90.034520,coordinates,https://www.openstreetmap.org/node/12772009702
+14612,mosque,"Bridge Mor Jame mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Chorpokhimari,চর পক্ষীমারি,24.926302,89.967531,coordinates,https://www.openstreetmap.org/node/12730725276
+14613,mosque,"Chairman Bari Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,24.985660,90.062008,coordinates,https://www.openstreetmap.org/node/12775679346
+14614,mosque,Changuria kendrio Jame Masjid,,,,,Jhenaigati,ঝিনাইগাতী,Malijhikanda,মালিঝিকান্দা,25.092208,90.042207,coordinates,https://www.openstreetmap.org/node/12741308730
+14615,mosque,"Chatakiya Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.168032,90.193585,coordinates,https://www.openstreetmap.org/node/12794540873
+14616,mosque,Chayghari Para Baitun Noor Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Losmonpur,লছমনপুর,24.981348,89.980729,coordinates,https://www.openstreetmap.org/node/12732911997
+14617,mosque,"Chela-khali Rubber Dam Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Bagber,বাঘবেড়,25.106100,90.149703,coordinates,https://www.openstreetmap.org/node/12757220618
+14618,mosque,"College Road Baitul Falah Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.183017,90.060944,coordinates,https://www.openstreetmap.org/node/12800223736
+14619,mosque,"Dakpara Madhyapati 2nd floor Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Chorpokhimari,চর পক্ষীমারি,24.945636,89.956721,coordinates,https://www.openstreetmap.org/node/12730751805
+14620,mosque,"Dakshin Kalinagar Bijli Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Bagber,বাঘবেড়,25.086757,90.179003,coordinates,https://www.openstreetmap.org/node/12833471425
+14621,mosque,"Dhandhnia Nayabari Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.023040,90.008713,coordinates,https://www.openstreetmap.org/node/12736480357
+14622,mosque,"Dhukuria Jame Mosjid, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.984478,90.175465,coordinates,https://www.openstreetmap.org/node/12794483342
+14623,mosque,"Dikpara Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Gajir Khamar,গাজির খামার,25.044176,90.094404,coordinates,https://www.openstreetmap.org/node/12833449552
+14624,mosque,"Doaye Ma Baba Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.026886,90.041566,coordinates,https://www.openstreetmap.org/node/12819270100
+14625,mosque,"Dokkhin Nabinagar Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,25.003201,90.021351,coordinates,https://www.openstreetmap.org/node/12762206501
+14626,mosque,"East Bandabhatpara Jam-e Mosque, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.174958,90.063661,coordinates,https://www.openstreetmap.org/node/12797732615
+14627,mosque,Ferusha Jame Masjid,,,,Nakla,Nakla,নকলা,Gonopoddi,গণপদ্দী,24.977831,90.172231,coordinates,https://www.openstreetmap.org/way/540327205
+14628,mosque,"Food Godown Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.017930,90.013074,coordinates,https://www.openstreetmap.org/node/12738871042
+14629,mosque,"Furqania Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,25.006075,90.024273,coordinates,https://www.openstreetmap.org/node/12771921442
+14630,mosque,"Ganai Momina Kanda Old Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.029239,90.044240,coordinates,https://www.openstreetmap.org/node/12819237273
+14631,mosque,"Ganai Momina Kanda Purbapara Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.030272,90.047808,coordinates,https://www.openstreetmap.org/node/12819275123
+14632,mosque,"Gardkuna Bazaar Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Nolkura,নলকুড়া,25.212811,90.120744,coordinates,https://www.openstreetmap.org/node/12809389904
+14633,mosque,"Garuhati Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.186848,90.069333,coordinates,https://www.openstreetmap.org/node/12809389029
+14634,mosque,"Gauripur West-Para Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.028158,90.007080,coordinates,https://www.openstreetmap.org/node/12733002659
+14635,mosque,"Geramara Baitul Mamur Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Juganiya,যোগনীয়া,25.022000,90.173533,coordinates,https://www.openstreetmap.org/node/12791487549
+14636,mosque,Ghagra Government Primary School,,,,,Jhenaigati,ঝিনাইগাতী,,,25.120314,90.052691,coordinates,https://www.openstreetmap.org/node/12809385249
+14637,mosque,Ghagra Khan Bari Jami Mosque,,,,,Jhenaigati,ঝিনাইগাতী,,,25.112650,90.036990,coordinates,https://www.openstreetmap.org/node/8090722954
+14638,mosque,"Ghagra Mollapara Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,,,25.133096,90.054308,coordinates,https://www.openstreetmap.org/node/12797714688
+14639,mosque,Ghagra Paschim Mondal Para Fakir Bari Shahi Jame Masjid,,,,,Jhenaigati,ঝিনাইগাতী,,,25.121769,90.042632,coordinates,https://www.openstreetmap.org/node/12797753991
+14640,mosque,"Ghagra Sarkar Para Jame Mosque, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,,,25.120740,90.052663,coordinates,https://www.openstreetmap.org/node/12809377917
+14641,mosque,"Ghinapara Dalal Bari Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Losmonpur,লছমনপুর,24.988144,89.987100,coordinates,https://www.openstreetmap.org/node/12732909037
+14642,mosque,Ghinapara puraton jame Mosjid Kusumhaty Sherpur Mymenshing Bangladesh,,,,,Sherpur Sadar,শেরপুর সদর,Losmonpur,লছমনপুর,24.985809,89.990726,coordinates,https://www.openstreetmap.org/node/12732888380
+14643,mosque,"Ghonapara Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Koloshpar,কলসপাড়,25.079920,90.132082,coordinates,https://www.openstreetmap.org/node/12833478202
+14644,mosque,Giddapara - Baratia Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Gajir Khamar,গাজির খামার,25.042587,90.088773,coordinates,https://www.openstreetmap.org/node/12819305643
+14645,mosque,Gobindanagar Jame Masjid,,,,,Nalitabari,নালিতাবাড়ী,,,25.067293,90.204227,coordinates,https://www.openstreetmap.org/node/12811526178
+14646,mosque,"Golden Valley Park Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Bajitkhila,বাজিতখিলা,25.060262,90.028074,coordinates,https://www.openstreetmap.org/node/12741309004
+14647,mosque,"Gollarpar Jame Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Koloshpar,কলসপাড়,25.074491,90.152573,coordinates,https://www.openstreetmap.org/node/12833433470
+14648,mosque,"Gopalpur Baitul Aman Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Rupnarayankura,রূপনারায়নকুড়া,25.095384,90.260438,coordinates,https://www.openstreetmap.org/node/12762136493
+14649,mosque,Gorer Gau Jame Mosjid,,,,,Nakla,নকলা,,,24.979106,90.176407,coordinates,https://www.openstreetmap.org/way/540325134
+14650,mosque,"Gorer Gau Jame Mosjid, Mosque",,,,,Nakla,নকলা,,,24.979104,90.176405,coordinates,https://www.openstreetmap.org/node/12794502441
+14651,mosque,Gorkanda Jame Masjid গড়কান্দা জামে মসজিদ,Gorkanda Jame Masjid গড়কান্দা জামে মসজিদ,,,,Nalitabari,নালিতাবাড়ী,,,25.092766,90.188512,coordinates,https://www.openstreetmap.org/way/540158089
+14652,mosque,"Govt. Nazmul Smriti College Mashjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Bagber,বাঘবেড়,25.095950,90.183665,coordinates,https://www.openstreetmap.org/node/12757288812
+14653,mosque,"Griddanarayanpur, Baparipara Mosjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,25.007010,90.019741,coordinates,https://www.openstreetmap.org/node/12762176148
+14654,mosque,"Hafejia Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.030223,90.014119,coordinates,https://www.openstreetmap.org/node/12730706580
+14655,mosque,"Hajrat Ali (R) Masjid, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.965449,90.181476,coordinates,https://www.openstreetmap.org/node/12791470354
+14656,mosque,"Hatipagar Jame Mosque School Adjacent, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.170797,90.207859,coordinates,https://www.openstreetmap.org/node/12797701028
+14657,mosque,Hazrat Shahjalal (Rah.) Jame Mosque,,,,,Sherpur Sadar,শেরপুর সদর,,,25.012716,90.003839,coordinates,https://www.openstreetmap.org/node/12733002153
+14658,mosque,Hospital Jame Mosque,হাসপাতাল জামে মসজিদ,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.182428,90.066444,coordinates,https://www.openstreetmap.org/node/7819354136
+14659,mosque,"Idrisia Kamil Madrasa Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.019211,90.030680,coordinates,https://www.openstreetmap.org/node/12814107913
+14660,mosque,"Islamic Mission Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.194720,90.195851,coordinates,https://www.openstreetmap.org/node/12809389036
+14661,mosque,"Jahanara Amin Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Malijhikanda,মালিঝিকান্দা,25.105337,90.037126,coordinates,https://www.openstreetmap.org/node/12744482879
+14662,mosque,Jalalpur Bridge Mosjid,,,,,Nakla,নকলা,Gonopoddi,গণপদ্দী,24.971925,90.175711,coordinates,https://www.openstreetmap.org/way/540328413
+14663,mosque,Jalalpur Purba Para Ahle Hadis Jame Masjid,,,,,Nakla,নকলা,Gonopoddi,গণপদ্দী,24.972959,90.164906,coordinates,https://www.openstreetmap.org/node/12775727852
+14664,mosque,"Jame Masjid, Sherpur Sadar Tehsil Office Jame Masjid",,,,,Sherpur Sadar,শেরপুর সদর,Chorpokhimari,চর পক্ষীমারি,24.971843,89.964925,coordinates,https://www.openstreetmap.org/node/12730771781
+14665,mosque,"Jhenaigati Thana Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.186914,90.061488,coordinates,https://www.openstreetmap.org/node/12800217135
+14666,mosque,"Jhenaigati Upazila Hospital Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.182516,90.066689,coordinates,https://www.openstreetmap.org/node/12797730417
+14667,mosque,"Jhenaigati Upuzila complex jame mosjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.192016,90.069845,coordinates,https://www.openstreetmap.org/node/12800274210
+14668,mosque,"Jhinaigati High School Mosque, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.186552,90.066896,coordinates,https://www.openstreetmap.org/node/12800280273
+14669,mosque,"Jura Pump Haji Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,24.986014,90.053007,coordinates,https://www.openstreetmap.org/node/12762187440
+14670,mosque,"Kalakuma Jame Mosjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Ramchondrokura,রামচন্দ্রকুড়া,25.190163,90.219575,coordinates,https://www.openstreetmap.org/node/12811570925
+14671,mosque,"Kalapani Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Puraga,পোড়াগাও,25.206792,90.163331,coordinates,https://www.openstreetmap.org/node/12811513088
+14672,mosque,"Kali Nagar Baitul Jannat Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Bagber,বাঘবেড়,25.093552,90.182321,coordinates,https://www.openstreetmap.org/node/12752254507
+14673,mosque,"Kalobari Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Rajnogor,রাজনগর,25.115242,90.105495,coordinates,https://www.openstreetmap.org/node/12752226829
+14674,mosque,Kamaria Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.029082,90.038805,coordinates,https://www.openstreetmap.org/node/12819254160
+14675,mosque,"Kanda Para Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.041290,90.022188,coordinates,https://www.openstreetmap.org/node/12741205347
+14676,mosque,Kapashia purbo para jame mosjid,,,,,Nalitabari,নালিতাবাড়ী,Juganiya,যোগনীয়া,25.062883,90.182153,coordinates,https://www.openstreetmap.org/way/540323641
+14677,mosque,Kasba Shahi Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,,,25.013459,90.007204,coordinates,https://www.openstreetmap.org/node/12730406151
+14678,mosque,Kayda Cemetery Jame Masjid -Mosque,,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.964306,90.177293,coordinates,https://www.openstreetmap.org/node/12771999748
+14679,mosque,"Khandaker Bari Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.022207,90.032836,coordinates,https://www.openstreetmap.org/node/12819280611
+14680,mosque,Kharampur Jame Mosque,খরমপুর জামে মসজিদ,,,,Sherpur Sadar,শেরপুর সদর,,,25.014853,90.014050,coordinates,https://www.openstreetmap.org/node/10294806219
+14681,mosque,Khaspara Marakandi Jame Mosque,,,,,Sherpur Sadar,শেরপুর সদর,Chorpokhimari,চর পক্ষীমারি,24.960256,89.971450,coordinates,https://www.openstreetmap.org/node/12698193072
+14682,mosque,"Kolorchor jame masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Chorpokhimari,চর পক্ষীমারি,24.935071,89.962148,coordinates,https://www.openstreetmap.org/node/12730755196
+14683,mosque,"Krishnapur, Fakir bari markaz jame mosjid",,,,,Sherpur Sadar,শেরপুর সদর,Losmonpur,লছমনপুর,24.988498,89.975730,coordinates,https://www.openstreetmap.org/node/12730752433
+14684,mosque,"Kursha Baitul Falah Jame Masjid, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.961150,90.199283,coordinates,https://www.openstreetmap.org/node/12782554076
+14685,mosque,"Kursha Bilpar Jame Mosjid, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.958036,90.197576,coordinates,https://www.openstreetmap.org/node/12782539041
+14686,mosque,"Kusumhati Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Losmonpur,লছমনপুর,24.987558,90.000609,coordinates,https://www.openstreetmap.org/node/12732966891
+14687,mosque,"Lahiri Kachari Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.013600,90.016438,coordinates,https://www.openstreetmap.org/node/12762149484
+14688,mosque,Madhya Pratabnagar Medina Jame Mosque,,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.189838,90.047974,coordinates,https://www.openstreetmap.org/node/12800189086
+14689,mosque,"Mai Saheba Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.020229,90.012939,coordinates,https://www.openstreetmap.org/node/12736449556
+14690,mosque,"Mandakhali Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.025062,90.038790,coordinates,https://www.openstreetmap.org/node/12819260560
+14691,mosque,"Markaj Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.087801,90.195274,coordinates,https://www.openstreetmap.org/node/12762151740
+14692,mosque,Markaz Masjid,,,,,Nakla,নকলা,Gonopoddi,গণপদ্দী,24.969117,90.177116,coordinates,https://www.openstreetmap.org/node/2409444022
+14693,mosque,"Mayaghasi Bangla turn Jame Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Ramchondrokura,রামচন্দ্রকুড়া,25.184075,90.252227,coordinates,https://www.openstreetmap.org/node/12814113706
+14694,mosque,"Middle Kumari Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Bajitkhila,বাজিতখিলা,25.076336,90.038253,coordinates,https://www.openstreetmap.org/node/12741320157
+14695,mosque,"Mirzapur Jame Mosque (Big), Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Bajitkhila,বাজিতখিলা,25.056076,90.025258,coordinates,https://www.openstreetmap.org/node/12741304675
+14696,mosque,Moddho Alinapara Darus Salam Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Kamariya,কামারিয়া,24.983814,90.116071,coordinates,https://www.openstreetmap.org/node/12771988093
+14697,mosque,"Moddho Nowhata Shahi Jame Mosjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.038307,90.014495,coordinates,https://www.openstreetmap.org/node/12741323942
+14698,mosque,"Moddhosheri Mia Bari Jame Mosjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.006984,90.009999,coordinates,https://www.openstreetmap.org/node/12730409810
+14699,mosque,"Mosque in Monawara, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.087807,90.187551,coordinates,https://www.openstreetmap.org/node/12791524778
+14700,mosque,"Moyen Uddin Jame Mosjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.024633,90.015309,coordinates,https://www.openstreetmap.org/node/12741277920
+14701,mosque,Nakla Central Mosque,,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.970896,90.178244,coordinates,https://www.openstreetmap.org/node/12772015201
+14702,mosque,"Nakla Thana Mosque, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.969050,90.178736,coordinates,https://www.openstreetmap.org/node/12775701592
+14703,mosque,"Nakugaon Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.194013,90.215913,coordinates,https://www.openstreetmap.org/node/12794521651
+14704,mosque,"Nakugaon Uttorpara Jama Mosjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.198860,90.222350,coordinates,https://www.openstreetmap.org/node/12794616359
+14705,mosque,"Naljura Bazar Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Rajnogor,রাজনগর,25.112662,90.114747,coordinates,https://www.openstreetmap.org/node/12752242340
+14706,mosque,"Namasheri Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,24.997718,90.003919,coordinates,https://www.openstreetmap.org/node/12732967917
+14707,mosque,Nandir Bazar Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Chor Mochoriya,চর মোচারিয়া,24.976660,89.968004,coordinates,https://www.openstreetmap.org/node/12698198898
+14708,mosque,"Nandirjut puraton Jamhe mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Chorpokhimari,চর পক্ষীমারি,24.968898,89.971554,coordinates,https://www.openstreetmap.org/node/12698198951
+14709,mosque,"Naohata Municipal Cemetary Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.038226,90.019692,coordinates,https://www.openstreetmap.org/node/12741314534
+14710,mosque,"Nawabari Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Bajitkhila,বাজিতখিলা,25.083653,90.034743,coordinates,https://www.openstreetmap.org/node/12744439260
+14711,mosque,"Nayabil Bazar Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.150928,90.201758,coordinates,https://www.openstreetmap.org/node/12797701033
+14712,mosque,"Nayabil D. Jame Mosjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.147376,90.199403,coordinates,https://www.openstreetmap.org/node/12794521222
+14713,mosque,"Nayabil Daktargop Cemetery Jame Masjid (Nayabil), Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.158943,90.203608,coordinates,https://www.openstreetmap.org/node/12797708193
+14714,mosque,"Nazmul Smriti College Market Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.085539,90.191297,coordinates,https://www.openstreetmap.org/node/12791505932
+14715,mosque,"Noor Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.091460,90.192556,coordinates,https://www.openstreetmap.org/node/12757223573
+14716,mosque,"Noor Jame Mosque & Adarsh Forkaniya Madrasa, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Nalitabari,নালিতাবাড়ী,25.102469,90.261193,coordinates,https://www.openstreetmap.org/node/12757339831
+14717,mosque,"Noy Ani Bazar Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.017710,90.014694,coordinates,https://www.openstreetmap.org/node/12738902727
+14718,mosque,"Paiska Paschim Para Jame Masjid, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.964017,90.209375,coordinates,https://www.openstreetmap.org/node/12778321834
+14719,mosque,"Panchgaon Bazar Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Koloshpar,কলসপাড়,25.110613,90.131763,coordinates,https://www.openstreetmap.org/node/12752224354
+14720,mosque,"Panjegana Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.021716,90.017936,coordinates,https://www.openstreetmap.org/node/12830124762
+14721,mosque,"Poranbari jame mosjid, Mosque",,,,,Nakla,নকলা,Gonopoddi,গণপদ্দী,24.979958,90.137681,coordinates,https://www.openstreetmap.org/node/12775729703
+14722,mosque,Poschim Chinamara Puraton Jame Mosjid,,,,,Nalitabari,নালিতাবাড়ী,Nalitabari,নালিতাবাড়ী,25.119002,90.195798,coordinates,https://www.openstreetmap.org/node/12797676592
+14723,mosque,"Pratap Nagar mosque, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.189915,90.052140,coordinates,https://www.openstreetmap.org/node/12800196196
+14724,mosque,Ramkhila Haji Bari Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.028595,90.054537,coordinates,https://www.openstreetmap.org/node/12819304678
+14725,mosque,"Ramkhila Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.027321,90.058000,coordinates,https://www.openstreetmap.org/node/12819255090
+14726,mosque,"Rangtia Bazar Jame Mosque, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Nolkura,নলকুড়া,25.215552,90.083860,coordinates,https://www.openstreetmap.org/node/12800248116
+14727,mosque,"Razar Kachari Jame mosque (Old markaj), Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.024566,90.005227,coordinates,https://www.openstreetmap.org/node/12732982066
+14728,mosque,S.R. Office Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,,,25.016044,90.017362,coordinates,https://www.openstreetmap.org/node/12738909290
+14729,mosque,"Sadar Hospital Jame Mosjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.018579,90.024241,coordinates,https://www.openstreetmap.org/node/12814094507
+14730,mosque,"Sadek ali mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.026321,90.016952,coordinates,https://www.openstreetmap.org/node/12741276770
+14731,mosque,"Saifullah Jame Masjid Ranigaon, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Bagber,বাঘবেড়,25.102605,90.162200,coordinates,https://www.openstreetmap.org/node/12752263122
+14732,mosque,"Sajbarkhila Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.026314,90.014582,coordinates,https://www.openstreetmap.org/node/12736498388
+14733,mosque,"Samashchura Shahi Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Puraga,পোড়াগাও,25.211388,90.137859,coordinates,https://www.openstreetmap.org/node/12811458723
+14734,mosque,"Sanyasivita Bazaar Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Bagber,বাঘবেড়,25.105290,90.150816,coordinates,https://www.openstreetmap.org/node/12752260102
+14735,mosque,"Sarikali Nagar Chowrasta Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.167444,90.046410,coordinates,https://www.openstreetmap.org/node/12797722228
+14736,mosque,"Sarkarpara Panjakhana Mosque, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,,,25.120466,90.050842,coordinates,https://www.openstreetmap.org/node/12809389503
+14737,mosque,Shahi Jame Masjid শাহী জামে মসজিদ,Shahi Jame Masjid শাহী জামে মসজিদ,,,,Nalitabari,নালিতাবাড়ী,,,25.085360,90.189781,coordinates,https://www.openstreetmap.org/way/540317829
+14738,mosque,"Shailarpar Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Malijhikanda,মালিঝিকান্দা,25.096580,90.034814,coordinates,https://www.openstreetmap.org/node/12744482878
+14739,mosque,"Shalchura Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Nolkura,নলকুড়া,25.201383,90.075604,coordinates,https://www.openstreetmap.org/node/12800255011
+14740,mosque,"Shekhhati Bazar Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.021305,90.034288,coordinates,https://www.openstreetmap.org/node/12814107912
+14741,mosque,"Sherpur Gonopurto Bivag Jame Mosjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.030093,90.015351,coordinates,https://www.openstreetmap.org/node/12736497076
+14742,mosque,"Sherpur Government College Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.020982,90.012965,coordinates,https://www.openstreetmap.org/node/12736492099
+14743,mosque,"Sherpur Markaj Mosjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,24.992503,90.014899,coordinates,https://www.openstreetmap.org/node/12730375386
+14744,mosque,"Sherpur Model mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,25.001818,90.026743,coordinates,https://www.openstreetmap.org/node/12762176143
+14745,mosque,Sherpur Palli Bidyuth Samiti Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,24.987140,90.049503,coordinates,https://www.openstreetmap.org/node/12762180551
+14746,mosque,"Sherpur Shilpokala Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.011212,90.017257,coordinates,https://www.openstreetmap.org/node/12762144680
+14747,mosque,"Sherpur Thana Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.011644,90.018592,coordinates,https://www.openstreetmap.org/node/12762199783
+14748,mosque,"South Kawakuri Jame Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Koloshpar,কলসপাড়,25.070773,90.154457,coordinates,https://www.openstreetmap.org/node/12833446999
+14749,mosque,"Subhania Shahi Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.022216,90.015422,coordinates,https://www.openstreetmap.org/node/12741268327
+14750,mosque,"Sultanpur Boro Bari Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Bajitkhila,বাজিতখিলা,25.064847,90.025749,coordinates,https://www.openstreetmap.org/node/12744470988
+14751,mosque,"suluisgeit Bazar Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Bagber,বাঘবেড়,25.132968,90.191345,coordinates,https://www.openstreetmap.org/node/12794589820
+14752,mosque,"Surihara Boro Bari Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,,,25.139813,90.044566,coordinates,https://www.openstreetmap.org/node/12797718478
+14753,mosque,"Surihara Chairman Bari Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,,,25.139250,90.040116,coordinates,https://www.openstreetmap.org/node/12797734420
+14754,mosque,"Surihara Dariya Para Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,,,25.142539,90.049388,coordinates,https://www.openstreetmap.org/node/12797739534
+14755,mosque,"Talia Para Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Chor Mochoriya,চর মোচারিয়া,24.978488,89.962273,coordinates,https://www.openstreetmap.org/node/12730773932
+14756,mosque,"Taltala Bazar Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Juganiya,যোগনীয়া,25.023455,90.170465,coordinates,https://www.openstreetmap.org/node/12791485877
+14757,mosque,Talukdar Bari Baitul Falah Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Kamariya,কামারিয়া,24.985334,90.121430,coordinates,https://www.openstreetmap.org/node/12775741810
+14758,mosque,"Taragar Maijhpara New Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.042783,90.071261,coordinates,https://www.openstreetmap.org/node/12819317980
+14759,mosque,"Taragarh Gangpar Eid-Gah Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.033350,90.067805,coordinates,https://www.openstreetmap.org/node/12819316785
+14760,mosque,"Taragarh Namapara Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.038007,90.061453,coordinates,https://www.openstreetmap.org/node/12819234576
+14761,mosque,"Taragarh Old Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.041775,90.068207,coordinates,https://www.openstreetmap.org/node/12819233179
+14762,mosque,Taragong Modhya Bazar Mosque,,,,,Nalitabari,নালিতাবাড়ী,,,25.087976,90.191003,coordinates,https://www.openstreetmap.org/way/540313702
+14763,mosque,"Taragonj Modhyo Bazar Jame Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.088052,90.191272,coordinates,https://www.openstreetmap.org/node/12791476288
+14764,mosque,"Tatalpur Bazar Jame Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.047149,90.023279,coordinates,https://www.openstreetmap.org/node/12744465986
+14765,mosque,"Tatalpur Madhyapara Old Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.044563,90.028023,coordinates,https://www.openstreetmap.org/node/12741275345
+14766,mosque,"Teghari Jame Masjid, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.966346,90.237943,coordinates,https://www.openstreetmap.org/node/12782593434
+14767,mosque,Terabazar Jame Masjid,তেরাবাজার জামে মসজিদ,,,,Sherpur Sadar,শেরপুর সদর,,,25.016126,90.015740,coordinates,https://www.openstreetmap.org/node/10294806220
+14768,mosque,"Thana Markaz Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.074098,90.182100,coordinates,https://www.openstreetmap.org/node/12791519434
+14769,mosque,"Tin Rastarmur Jam-E Masjid, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Chor Mochoriya,চর মোচারিয়া,24.979362,89.968901,coordinates,https://www.openstreetmap.org/node/12730736885
+14770,mosque,"Tinani Bazar Jame Masjid, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Malijhikanda,মালিঝিকান্দা,25.115727,90.080213,coordinates,https://www.openstreetmap.org/node/12744504892
+14771,mosque,"Truck Stand Jame Mosque, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.024323,90.017614,coordinates,https://www.openstreetmap.org/node/12741284430
+14772,mosque,"Upazila Parishad Jame Mosque, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.966061,90.178257,coordinates,https://www.openstreetmap.org/node/12771989424
+14773,mosque,"Upzila Jame Masjid, Nalitabari, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.093254,90.190785,coordinates,https://www.openstreetmap.org/node/12757318943
+14774,mosque,"Uttar kapasia jamemosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,,,25.073191,90.170961,coordinates,https://www.openstreetmap.org/node/12833446242
+14775,mosque,West Dakpara Jame Masjid,,,,,Sherpur Sadar,শেরপুর সদর,Chorpokhimari,চর পক্ষীমারি,24.948953,89.954253,coordinates,https://www.openstreetmap.org/node/12730708788
+14776,mosque,"West Gaglajani New Madrasa Mosque, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Koloshpar,কলসপাড়,25.057319,90.108446,coordinates,https://www.openstreetmap.org/node/12833483661
+14777,mosque,"Yogania Kacharipara Jame Masjid, Mosque",,,,,Nalitabari,নালিতাবাড়ী,Juganiya,যোগনীয়া,25.055520,90.173044,coordinates,https://www.openstreetmap.org/node/12791488851
+14778,mosque,কাপাশিয়া পূর্বপাড়া জামে মসজিদ,কাপাশিয়া পূর্বপাড়া জামে মসজিদ,,,,Nalitabari,নালিতাবাড়ী,Juganiya,যোগনীয়া,25.063521,90.181607,coordinates,https://www.openstreetmap.org/way/540323192
+14779,mosque,গৌড়দ্বার মসজিদ,গৌড়দ্বার মসজিদ,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.967586,90.223535,coordinates,https://www.openstreetmap.org/way/540355911
+14780,other,10 No. Charpakshimari Emaj Uddin Central Eidgah Field,,,,,Sherpur Sadar,শেরপুর সদর,Chorpokhimari,চর পক্ষীমারি,24.953904,89.963142,coordinates,https://www.openstreetmap.org/node/12730756461
+14781,other,"Badagoir Eidgah Ground, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.968138,90.192142,coordinates,https://www.openstreetmap.org/node/12775697485
+14782,other,"Badagoir Taqwa Jame Masjid And Eidgah Ground, Mosque",,,,,Nakla,নকলা,Gourdwar,গৌড়দ্বার,24.962661,90.189989,coordinates,https://www.openstreetmap.org/node/12782553978
+14783,other,"Baratia Taragar Eidgah Math, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.044526,90.074046,coordinates,https://www.openstreetmap.org/node/12819213152
+14784,other,"Chithlia Eidgah Ground, Mosque",,,,,Nakla,নকলা,Gonopoddi,গণপদ্দী,24.981945,90.130438,coordinates,https://www.openstreetmap.org/node/12775727357
+14785,other,"Digharpar-Kandapara Eidgah Ground, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,,,25.036721,90.025015,coordinates,https://www.openstreetmap.org/node/12741314535
+14786,other,"Ghajir Khamar Central Eidgah Ground, Mosque",,,,,Sherpur Sadar,শেরপুর সদর,Gajir Khamar,গাজির খামার,25.051050,90.093730,coordinates,https://www.openstreetmap.org/node/12833486887
+14787,other,Hazrat Safar Chan Chishti (R.A) Mazar Sharif,,,,,Sherpur Sadar,শেরপুর সদর,Pakuriya,পাকুরিয়া,25.033035,90.046029,coordinates,https://www.openstreetmap.org/node/12819214178
+14788,other,Mazar Kendriya Masjid Mosque,,,,,Sreebardi,শ্রীবরদী,Garjaripa,গড়জরিপা,25.084188,90.043351,coordinates,https://www.openstreetmap.org/node/12741300243
+14789,other,Pathakata Kurerpar EID Gah Math,পাঠাকাটা কুঁড়ের পাড় ঈদ্গাহ মাঠ,+8801515233342,,"Pathakata, Nakla-Sherpur, Sherpur",Nakla,নকলা,Pathakata,পাঠাকাটা,24.921302,90.215907,coordinates,https://www.openstreetmap.org/way/804836981
+14790,other,Sherpur Pouro Eidgah,,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,25.009408,90.017358,coordinates,https://www.openstreetmap.org/node/2409461919
+14791,other,"Tamagaon Eidgah Maidan, Mosque",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.191846,90.073607,coordinates,https://www.openstreetmap.org/node/12800213748
+14792,other,"Tawhidi Pak Darbar Sharif, Religious destination",,,,,Nalitabari,নালিতাবাড়ী,,,25.089769,90.195388,coordinates,https://www.openstreetmap.org/node/12762100529
+14793,other,Zilla Parishad Jame Mosque Eidgah Ground (Chapatali Eidgah Ground),,,,,Sherpur Sadar,শেরপুর সদর,,,25.016104,90.005422,coordinates,https://www.openstreetmap.org/node/12730357917
+14794,park,"Barrangtia, Park",,,,,Jhenaigati,ঝিনাইগাতী,Nolkura,নলকুড়া,25.213253,90.098071,coordinates,https://www.openstreetmap.org/node/12811563962
+14795,park,"Chela-khali Rubber Dam Park, Park",,,,,Nalitabari,নালিতাবাড়ী,Bagber,বাঘবেড়,25.107089,90.150709,coordinates,https://www.openstreetmap.org/node/12757215281
+14796,park,Orchid Parjatan Kendra & Resort,,,,"Kandapara kolabagan, Sherpur - Jhinaigati Road, sherpur",Sherpur Sadar,শেরপুর সদর,,,25.040430,90.021848,coordinates,https://www.openstreetmap.org/way/971944911
+14797,park,sergeant Ahad park,,,,,Nalitabari,নালিতাবাড়ী,,,25.085178,90.195024,coordinates,https://www.openstreetmap.org/way/787224881
+14798,stadium,Sherpur Stadium,,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,25.007820,90.018188,coordinates,https://www.openstreetmap.org/relation/9171012
+14799,temple,"Bagbari Temple, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,,,25.019766,90.028563,coordinates,https://www.openstreetmap.org/node/12819261793
+14800,temple,"Bura Vastu Mandir, Hindu temple",,,,,Nalitabari,নালিতাবাড়ী,Puraga,পোড়াগাও,25.217682,90.139240,coordinates,https://www.openstreetmap.org/node/12811458724
+14801,temple,"Central Temple, Sherpur, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,,,25.019137,90.014981,coordinates,https://www.openstreetmap.org/node/12738895472
+14802,temple,"Dakshina Kali Mata Temple, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,,,25.022144,90.012573,coordinates,https://www.openstreetmap.org/node/12736476842
+14803,temple,"Durga Mandir, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,,,25.024297,90.006891,coordinates,https://www.openstreetmap.org/node/12730740724
+14804,temple,"GK Durga Ma Mandir, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,Gajir Khamar,গাজির খামার,25.050989,90.096689,coordinates,https://www.openstreetmap.org/node/12833447556
+14805,temple,Hindu Temple,,,,,Nakla,নকলা,Gonopoddi,গণপদ্দী,24.972148,90.177064,coordinates,https://www.openstreetmap.org/way/540328487
+14806,temple,"Hindu Temple, Temple",,,,,Sherpur Sadar,শেরপুর সদর,,,25.019380,90.013007,coordinates,https://www.openstreetmap.org/node/12738875006
+14807,temple,"Kali Mandir, Hindu temple",,,,,Nalitabari,নালিতাবাড়ী,Puraga,পোড়াগাও,25.217178,90.139170,coordinates,https://www.openstreetmap.org/node/12811530100
+14808,temple,"Karmakhar Potri Puja Mandap, Hindu temple",,,,,Nalitabari,নালিতাবাড়ী,,,25.086831,90.191113,coordinates,https://www.openstreetmap.org/node/12791505933
+14809,temple,"Khalisakura Durga Temple, Hindu temple",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.129058,90.184511,coordinates,https://www.openstreetmap.org/node/12794610908
+14810,temple,"Loknath Temple, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,,,25.017125,90.017550,coordinates,https://www.openstreetmap.org/node/12738911093
+14811,temple,"Mitali Songho Club, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,,,25.020692,90.021721,coordinates,https://www.openstreetmap.org/node/12819288226
+14812,temple,Mother Kali temple কালী মাতার মন্দির,Mother Kali temple কালী মাতার মন্দির,,,,Nalitabari,নালিতাবাড়ী,,,25.089570,90.191443,coordinates,https://www.openstreetmap.org/way/540311260
+14813,temple,"Radha Krishna Mandir, Hindu temple",,,,,Nalitabari,নালিতাবাড়ী,Nayabil,নয়াবীল,25.200642,90.223450,coordinates,https://www.openstreetmap.org/node/12794611392
+14814,temple,"Radha Krishna Temple, Hindu temple",,,,,Jhenaigati,ঝিনাইগাতী,Jhenaigati,ঝিনাইগাতী,25.188135,90.066660,coordinates,https://www.openstreetmap.org/node/12800193424
+14815,temple,Shree Shree Gopinath Onnopurna Temple,,,,,Sherpur Sadar,শেরপুর সদর,,,25.019997,90.020161,coordinates,https://www.openstreetmap.org/node/12819290008
+14816,temple,"Shri Shri Jagonnath dev Mondir, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,Vatshala,ভাতশালা,24.985243,90.080015,coordinates,https://www.openstreetmap.org/node/12775682913
+14817,temple,"Shri Sri Durga Mata Mandir, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,,,25.018734,90.015133,coordinates,https://www.openstreetmap.org/node/12738876439
+14818,temple,"Shri Sri Ganga Mata Temple, Hindu temple",,,,,Nalitabari,নালিতাবাড়ী,,,25.095494,90.191653,coordinates,https://www.openstreetmap.org/node/12797739808
+14819,temple,"Shri Sri Mahakal Temple, Hindu temple",,,,,Nakla,নকলা,Gonopoddi,গণপদ্দী,24.970835,90.151573,coordinates,https://www.openstreetmap.org/node/12772022427
+14820,temple,"Shri Sri Siddhidata Ganesh Temple, Hindu temple",,,,,Nakla,নকলা,Gonopoddi,গণপদ্দী,24.972556,90.150264,coordinates,https://www.openstreetmap.org/node/12772014733
+14821,temple,"Smasana Kali Matara Mandira, Hindu temple",,,,,Sherpur Sadar,শেরপুর সদর,,,24.999114,90.007299,coordinates,https://www.openstreetmap.org/node/12732980609
+14822,temple,"Sri Sri Radha Madon Gopal and Jagannath Temple, Hindu temple",,,,,Jhenaigati,ঝিনাইগাতী,,,25.116581,90.078032,coordinates,https://www.openstreetmap.org/node/12744488739
+14823,temple,গোপাল জিউর মন্দির,গোপাল জিউর মন্দির,,,,Nalitabari,নালিতাবাড়ী,,,25.089403,90.191343,coordinates,https://www.openstreetmap.org/node/5227426993
+14824,tourist_attraction,"Chel Akhali Kashbon, Tourist attraction",,,,,Nalitabari,নালিতাবাড়ী,Bagber,বাঘবেড়,25.105891,90.148278,coordinates,https://www.openstreetmap.org/node/12752237253
+14825,tourist_attraction,"Counselor Ghat, Tourist attraction",,,,,Nalitabari,নালিতাবাড়ী,,,25.089476,90.192729,coordinates,https://www.openstreetmap.org/node/12762156827
+14826,tourist_attraction,Gajni Obakask Kendro,,,,,Jhenaigati,ঝিনাইগাতী,Kansa,কাংশা,25.244860,90.043456,coordinates,https://www.openstreetmap.org/node/2622271415
+14827,tourist_attraction,"Pigeons Square, Tourist attraction",,,,,Sherpur Sadar,শেরপুর সদর,,,25.015638,90.017331,coordinates,https://www.openstreetmap.org/node/12738913990
+14828,tourist_attraction,কলা বাগান,কলা বাগান,,,"শেরপুর সদর, শেরপুরশেরপুর জেলা শহরের পৌরসভার ৯ নং ওয়ার্ডের শেরপুর-ঝিনাইগাতী ফিডার রোডর সংলগ্ন কান্দাপাড়া মহল্লার স্থানীয় মো: আজাহার আলীর ধানের খোলার পাশে কান্দাপাড়া",Sherpur Sadar,শেরপুর সদর,,,,,text,https://sherpur.gov.bd/pages/tourist-spot/কলা-বাগান-88fb23-696f52aec4774958d7bb4055
+14829,tourist_attraction,শেরপুর সম্পর্কিত গুরুত্বপূর্ন ভিডিও (ক্লিক) করুন,শেরপুর সম্পর্কিত গুরুত্বপূর্ন ভিডিও (ক্লিক) করুন,,,,,,,,,,source,https://sherpur.gov.bd/pages/tourist-spot/শেরপুর-সম্পর্কিত-গুরুত্বপূর্ন-ভিডিও-ক্লিক-করুন-515899-696f52afc4774958d7bb4172
+14830,tourist_attraction,শেরপুরের পর্যাটন স্পটসমূহ,শেরপুরের পর্যাটন স্পটসমূহ,,,,,,,,,,source,https://sherpur.gov.bd/pages/tourist-spot/শেরপুরের-পর্যাটন-1793e1-696f52afc4774958d7bb4145

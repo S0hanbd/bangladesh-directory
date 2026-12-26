@@ -1,0 +1,11 @@
+﻿source_id,category,name,bn_name,phone,email,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+239,thana,Singra Thana,সিংড়া থানা,01320124605,ocnat.sin@police.gov.bd,Singra,সিংড়া,,,24.506763,89.142775,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+240,thana,Baraigram Thana,বড়াইগ্রাম থানা,01320124709,ocnat.bur@police.gov.bd,Baraigram,বড়াইগ্রাম,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+241,thana,Bagatipara Thana,বাগাতিপাড়া থানা,01320124631,ocnat.bag@police.gov.bd,Bagatipara,বাগাতিপাড়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+242,thana,Lalpur Thana,লালপুর থানা,01320124683,ocnat.lal@police.gov.bd,Lalpur,লালপুর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+243,thana,Gurudaspur Thana,গুরুদাসপুর থানা,01320124657,ocnat.gur@police.gov.bd,Gurudaspur,গুরুদাসপুর,,,24.369131,89.233371,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+244,thana,Naldanga Thana,নলডাঙ্গা থানা,01320124735,ocnat.nol@police.gov.bd,Naldanga,নলডাঙ্গা,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+245,police_office,Natore District Police Control Room,,01320125498,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+246,police_outpost,Walia Police Faari,,,,Baraigram,বড়াইগ্রাম,Joari,জোয়াড়ী,24.248852,89.036940,coordinates,https://www.openstreetmap.org/way/1084034791
+247,police_outpost,উপরবাজার পুলিশ ফাঁড়ি,উপরবাজার পুলিশ ফাঁড়ি,,,Natore Sadar,নাটোর সদর,,,24.415769,88.987278,coordinates,https://www.openstreetmap.org/way/1493408877
+248,thana,Natore Thana,,01320124579,ocnat.nat@police.gov.bd,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx

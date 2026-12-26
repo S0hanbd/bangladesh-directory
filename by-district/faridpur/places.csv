@@ -1,0 +1,101 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+12813,tourist_attraction,পল্লী কবি জসীম উদ্দীনের বাড়ী এবং কবরস্থান,পল্লী কবি জসীম উদ্দীনের বাড়ী এবং কবরস্থান,,,ফরিদপুর সদর উপজেলার অম্বিকাপুর রেলষ্টশনের উত্তরে কুমার নদীর দক্ষিণে গোবিন্দপুর গ্রামে পল্লী কবি জসীম উদদীনের বাড়ী,Faridpur Sadar,ফরিদপুর সদর,,,,,source,https://faridpur.gov.bd/pages/tourist-spot/পল্লী-কবি-জসীম-উদ্দীনের-বাড়ী-এবং-কবরস্থান-f6d568-699563fa35ce18e1c0758dac
+12814,mosque,সাতৈর মসজিদ,সাতৈর মসজিদ,,,বোয়ালমারী সদর উপজেলাঅবস্থান,Boalmari,বোয়ালমারী,,,,,source,https://faridpur.gov.bd/pages/tourist-spot/সাতৈর-মসজিদ-6ba259-699563fa35ce18e1c0758db9
+12815,heritage_site,প্রাচীন মসজিদ (মজলিশ আব্দুল্লাহ খান মসজিদ),প্রাচীন মসজিদ (মজলিশ আব্দুল্লাহ খান মসজিদ),,,ভাঙ্গা গ্রাম: পাথরাইল,Bhanga,ভাঙ্গা,Azimnagor,আজিমনগর,23.341611,90.088972,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/6476b224dd1649678b6eaaa549dc85a5.pdf
+12816,mosque,পাতরাইল মসজিদ,পাতরাইল মসজিদ,,,"ফরিদপুরের, ভাঙ্গা উপজেলায় প্রাঙ্গনে আবাসন",Bhanga,ভাঙ্গা,,,,,source,https://faridpur.gov.bd/pages/tourist-spot/পাতরাইল-মসজিদ-958f2d-699563fa35ce18e1c0758dbf
+12817,heritage_site,মথুরাপুর দেউল,মথুরাপুর দেউল,,,মধুখালী,Madhukhali,মধুখালী,Gazna,গাজনা,23.561639,89.628056,coordinates,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-archaeology/2024/12/6476b224dd1649678b6eaaa549dc85a5.pdf
+12818,museum,বীরশ্রেষ্ঠ শহীদ ল্যান্স নায়েক মুন্সী আব্দুর রউফ গ্রন্থাগার ও স্মৃতি যাদুঘর,বীরশ্রেষ্ঠ শহীদ ল্যান্স নায়েক মুন্সী আব্দুর রউফ গ্রন্থাগার ও স্মৃতি যাদুঘর,,,"কামারখালী, মধুখালী.",Madhukhali,মধুখালী,,,,,source,https://faridpur.gov.bd/pages/tourist-spot/বীরশ্রেষ্ঠ-শহীদ-ল্যান্স-নায়েক-মুন্সী-আব্দুর-রউফ-গ্রন্থাগার-ও-c68163-699563fa35ce18e1c0758dc2
+12819,church,Faridpur Baptist Church,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.609328,89.845373,coordinates,https://www.openstreetmap.org/way/533977153
+12820,heritage_site,FEC Main Gate,,,,,Faridpur Sadar,ফরিদপুর সদর,Aliabad,আলিয়াবাদ,23.597270,89.854877,coordinates,https://www.openstreetmap.org/node/14415879030
+12821,library,west club library,,+8801715308080,,Dhaka - Faridpur Hwy,Faridpur Sadar,ফরিদপুর সদর,,,23.590438,89.812249,coordinates,https://www.openstreetmap.org/node/5735086721
+12822,library,"ময়েজউদ্দিন জেলা সরকারি গণগ্রন্থাগার, ফরিদপুর","ময়েজউদ্দিন জেলা সরকারি গণগ্রন্থাগার, ফরিদপুর",,http://publiclibrary.faridpur.gov.bd/,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922e00c933eb65569e25311
+12823,mosque,Alipur Gorsthan Jame Mosque আলীপুর গোরস্থান জামে মসজিদ কবি জসীমউদ্দীন সড়ক,Alipur Gorsthan Jame Mosque আলীপুর গোরস্থান জামে মসজিদ কবি জসীমউদ্দীন সড়ক,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604319,89.830480,coordinates,https://www.openstreetmap.org/way/533931341
+12824,mosque,BADC Jame Masjid,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.580410,89.793054,coordinates,https://www.openstreetmap.org/way/533541699
+12825,mosque,Bagat Bazar Jame Masjid,,,,,Madhukhali,মধুখালী,Bagat,বাগাট,23.527445,89.590820,coordinates,https://www.openstreetmap.org/way/533511059
+12826,mosque,Bagat Mistanno Vandar,,,,,Madhukhali,মধুখালী,Bagat,বাগাট,23.527478,89.589149,coordinates,https://www.openstreetmap.org/way/533510756
+12827,mosque,Bagat West Para Jame Mosjid,,,,,Madhukhali,মধুখালী,Bagat,বাগাট,23.529798,89.584778,coordinates,https://www.openstreetmap.org/way/533510662
+12828,mosque,Bagmara Jame Masjid,,,,,Bhanga,ভাঙ্গা,Gharua,ঘারুয়া,23.301452,90.006425,coordinates,https://www.openstreetmap.org/node/11917670978
+12829,mosque,"Baitul Mamur Jame Masjid, Jazeera Kandi, Charmanair, Sadarpur, Faridpur, Shibchar",,,,,Sadarpur,সদরপুর,Char Manair,চর মানাইর,23.409164,90.091956,coordinates,https://www.openstreetmap.org/node/11837379376
+12830,mosque,Baitun Nur Jame Masjid,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.595694,89.821150,coordinates,https://www.openstreetmap.org/way/533555551
+12831,mosque,Bakhunda Jame Masques Bakhunda east west mosque বাখুন্ডা পশ্চিম উত্তর পাড়া জামে মসজিদ,Bakhunda Jame Masques Bakhunda east west mosque বাখুন্ডা পশ্চিম উত্তর পাড়া জামে মসজিদ,,,,Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.548400,89.851393,coordinates,https://www.openstreetmap.org/way/534184800
+12832,mosque,"Beparibari Baitun Nur Jame Masjid, Shibchar",,,,,Sadarpur,সদরপুর,Char Manair,চর মানাইর,23.428584,90.093406,coordinates,https://www.openstreetmap.org/node/11837364554
+12833,mosque,Bhanga Bazar Court Mosque,,,,,Bhanga,ভাঙ্গা,,,23.387790,89.978971,coordinates,https://www.openstreetmap.org/node/11919646104
+12834,mosque,Bhanga Upazilla Jame Masjid,,,,,Bhanga,ভাঙ্গা,,,23.388702,89.980992,coordinates,https://www.openstreetmap.org/node/11919647641
+12835,mosque,Bhjondanga Koloni Jame Mosjid ভাজনডাঙ্গা কলোনী জামে মসজিদ,Bhjondanga Koloni Jame Mosjid ভাজনডাঙ্গা কলোনী জামে মসজিদ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.603166,89.865879,coordinates,https://www.openstreetmap.org/way/534181944
+12836,mosque,Bhuiyan Bari Jame Masjid,,,,,Bhanga,ভাঙ্গা,Chumurdi,চুমুরদী,23.357460,90.002151,coordinates,https://www.openstreetmap.org/node/11917686809
+12837,mosque,Bodorpur Mosque বদরপুর মসজিদ,Bodorpur Mosque বদরপুর মসজিদ,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.583957,89.801990,coordinates,https://www.openstreetmap.org/way/533542275
+12838,mosque,Buraich Jame Mosque,,,,Buraich Alfadanga,Alfadanga,আলফাডাঙ্গা,Buraich,বুড়াইচ,23.300351,89.695224,coordinates,https://www.openstreetmap.org/node/5217461962
+12839,mosque,Chumurdi Auramath Jamer Masjid,,,,,Bhanga,ভাঙ্গা,Chumurdi,চুমুরদী,23.343468,89.998979,coordinates,https://www.openstreetmap.org/node/11917710170
+12840,mosque,Chumurdi Bus Stand Jame Masjid,,,,,Bhanga,ভাঙ্গা,Chumurdi,চুমুরদী,23.350453,89.999253,coordinates,https://www.openstreetmap.org/node/11917702734
+12841,mosque,Chunari-Ghata Mosque,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.615314,89.843114,coordinates,https://www.openstreetmap.org/way/356042106
+12842,mosque,Dairy Farm Mosque ডেইরি ফার্ম মসজিদ,Dairy Farm Mosque ডেইরি ফার্ম মসজিদ,,,Mawa - Bhanga Hwy,Nagarkanda,নগরকান্দা,Dangi,ডাঙ্গী,23.502130,89.886092,coordinates,https://www.openstreetmap.org/way/534185808
+12843,mosque,East Sadradi Sheikhpara Jame Masjid,,,,,Bhanga,ভাঙ্গা,Chumurdi,চুমুরদী,23.361567,90.002832,coordinates,https://www.openstreetmap.org/node/11917692952
+12844,mosque,Fmc Masjid এফএমসি মসজিদ,Fmc Masjid এফএমসি মসজিদ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.608363,89.840960,coordinates,https://www.openstreetmap.org/way/533973870
+12845,mosque,FMCH Masjid,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.588471,89.834768,coordinates,https://www.openstreetmap.org/way/534183834
+12846,mosque,Food Warehouse Jame Masjid,,,,,Bhanga,ভাঙ্গা,,,23.385009,89.983825,coordinates,https://www.openstreetmap.org/node/11919643140
+12847,mosque,Goaldi Khondokar bari Jame Mosjid,,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.365774,90.035136,coordinates,https://www.openstreetmap.org/node/11919659570
+12848,mosque,HALIPORT MOSQUE,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.590537,89.813046,coordinates,https://www.openstreetmap.org/node/5176093641
+12849,mosque,Hamirdi Bus Stand Masjid,,,,Mawa - Bhanga Hwy,Bhanga,ভাঙ্গা,Hamirdi,হামিরদী,23.416570,89.962406,coordinates,https://www.openstreetmap.org/way/534186846
+12850,mosque,Hazrat Ibrahim Jame Masjid,,,,"Vajon Danga, TB Hospital more, Z8402, Faridpur",Faridpur Sadar,ফরিদপুর সদর,,,23.606081,89.866033,coordinates,https://www.openstreetmap.org/way/534181830
+12851,mosque,Hoglakandi Poschim Para Masjid,,,,,Faridpur Sadar,ফরিদপুর সদর,Kanaipur,কানাইপুর,23.546885,89.756376,coordinates,https://www.openstreetmap.org/way/533518399
+12852,mosque,Jail khana Mosque,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.606666,89.841014,coordinates,https://www.openstreetmap.org/way/533973357
+12853,mosque,Jodurdia Nura Jame Mosjid,,,,Mawa - Bhanga Hwy,Nagarkanda,নগরকান্দা,Dangi,ডাঙ্গী,23.435687,89.955185,coordinates,https://www.openstreetmap.org/way/534186476
+12854,mosque,Joyar Mor Jame Masjid জোয়াইড় মোড় জামে মসজিদ,Joyar Mor Jame Masjid জোয়াইড় মোড় জামে মসজিদ,,,,Nagarkanda,নগরকান্দা,Ramnagar,রামনগর,23.534046,89.868000,coordinates,https://www.openstreetmap.org/way/534185424
+12855,mosque,Kanaipur Mosque,,,,,Faridpur Sadar,ফরিদপুর সদর,Kanaipur,কানাইপুর,23.546432,89.775513,coordinates,https://www.openstreetmap.org/way/533519779
+12856,mosque,Khalasi Bari Jame Mosjid,,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.372057,90.040400,coordinates,https://www.openstreetmap.org/way/534188590
+12857,mosque,"Khorshad Khan Masjid, Chandra",,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.369666,90.088590,coordinates,https://www.openstreetmap.org/node/11841263467
+12858,mosque,Majhi Bari Bus Stand Jame Masjid মাঝি বারী বাসস্ট্যান্ড জামে মসজিদ,Majhi Bari Bus Stand Jame Masjid মাঝি বারী বাসস্ট্যান্ড জামে মসজিদ,,,,Madhukhali,মধুখালী,Kamarkhali,কামারখালী,23.530542,89.563958,coordinates,https://www.openstreetmap.org/way/533510570
+12859,mosque,Mia Para Jame Masjid মিয়া পাড়া জামে মসজিদ,Mia Para Jame Masjid মিয়া পাড়া জামে মসজিদ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.594433,89.828580,coordinates,https://www.openstreetmap.org/way/534184468
+12860,mosque,Minara mosjid,,,,Madaripur,Sadarpur,সদরপুর,Char Manair,চর মানাইর,23.411195,90.106098,coordinates,https://www.openstreetmap.org/way/404529634
+12861,mosque,Mohila Road Jame Masjid মহিলা রোড বাজার জামে মসজিদ,Mohila Road Jame Masjid মহিলা রোড বাজার জামে মসজিদ,,,,Nagarkanda,নগরকান্দা,Talma,তালমা,23.517125,89.868297,coordinates,https://www.openstreetmap.org/way/534185656
+12862,mosque,"Morhum Dengur Beparir Barir Jamer Mosjid, Unnamed Road, Shibchar",,,,,Sadarpur,সদরপুর,Char Manair,চর মানাইর,23.428646,90.097039,coordinates,https://www.openstreetmap.org/node/11837346544
+12863,mosque,Moshaujan Jame Mosque,,,,,Nagarkanda,নগরকান্দা,Dangi,ডাঙ্গী,23.494030,89.894368,coordinates,https://www.openstreetmap.org/way/534185813
+12864,mosque,Nagorkanda Mosque,,,,"Alfadanga, Faridpur, Bangladesh",Alfadanga,আলফাডাঙ্গা,Buraich,বুড়াইচ,23.296222,89.687849,coordinates,https://www.openstreetmap.org/node/5217431177
+12865,mosque,Old Bus Stand Jame Masjid,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.598609,89.827368,coordinates,https://www.openstreetmap.org/way/533929523
+12866,mosque,Patrail Shahi Mosque,,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.369009,90.070335,coordinates,https://www.openstreetmap.org/way/534190294
+12867,mosque,Police Line Masjid,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607905,89.847064,coordinates,https://www.openstreetmap.org/node/3615585701
+12868,mosque,Pukhuria Jame Mosjid,,,,,Bhanga,ভাঙ্গা,Manikdha,মানিকদহ,23.435079,89.956761,coordinates,https://www.openstreetmap.org/way/534186649
+12869,mosque,Rail Station Mosque,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.610561,89.842667,coordinates,https://www.openstreetmap.org/node/3615213652
+12870,mosque,Railway Colony Jame Masjid,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.612564,89.847885,coordinates,https://www.openstreetmap.org/node/3615220883
+12871,mosque,Sad Bin Mowaj Jame Masjid,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.606279,89.863046,coordinates,https://www.openstreetmap.org/way/534181796
+12872,mosque,Satoir Mosque,,,,,Boalmari,বোয়ালমারী,,,23.392772,89.683398,coordinates,https://www.openstreetmap.org/node/8088150156
+12873,mosque,Shah Farid Jame Masjid শাহ ফরিদ জামে মসজিদ,Shah Farid Jame Masjid শাহ ফরিদ জামে মসজিদ,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607699,89.843143,coordinates,https://www.openstreetmap.org/way/533974318
+12874,mosque,"Shikdar bari jame mosque shikdar bari jame mosjid, Shibchar",,,,,Sadarpur,সদরপুর,Char Manair,চর মানাইর,23.427211,90.088008,coordinates,https://www.openstreetmap.org/node/11837356833
+12875,mosque,Sikder Bari Jama Masjid শিকদার বাড়ী জামে মসজিদ,Sikder Bari Jama Masjid শিকদার বাড়ী জামে মসজিদ,,,"কেশব নগর, ফরিদপুর সদর, Faridpur - Bhanga Hwy",Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.523683,89.864945,coordinates,https://www.openstreetmap.org/way/534185640
+12876,mosque,Sontoshi JAMEI MOSJID,,,,,Nagarkanda,নগরকান্দা,Talma,তালমা,23.515353,89.876193,coordinates,https://www.openstreetmap.org/way/534185657
+12877,mosque,"South Brakshanpara Jame, Chandra",,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.360503,90.081607,coordinates,https://www.openstreetmap.org/node/11841275731
+12878,mosque,Tepakhola Mosque টেপাখোলা জামে মসজিদ.,Tepakhola Mosque টেপাখোলা জামে মসজিদ.,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.613128,89.854101,coordinates,https://www.openstreetmap.org/way/533979640
+12879,mosque,Upazila Parishad Jama Masjid উপজেলা পরিষদ জামে মসজিদ,Upazila Parishad Jama Masjid উপজেলা পরিষদ জামে মসজিদ,,,Dhaka - Faridpur Hwy,Faridpur Sadar,ফরিদপুর সদর,,,23.589385,89.809653,coordinates,https://www.openstreetmap.org/way/533543599
+12880,mosque,"Word no. 3, Jame Masjid",,,,,Bhanga,ভাঙ্গা,Chumurdi,চুমুরদী,23.353673,90.002299,coordinates,https://www.openstreetmap.org/node/11917710179
+12881,mosque,আটরশি দরবার শরীফ,আটরশি দরবার শরীফ,,,,Sadarpur,সদরপুর,Sadarpur,সদরপুর,23.456479,90.024969,coordinates,https://www.openstreetmap.org/way/689263104
+12882,mosque,গংজ্ঞাবর্দী মসজিদ (MJ),গংজ্ঞাবর্দী মসজিদ (MJ),,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.567117,89.791938,coordinates,https://www.openstreetmap.org/way/533522900
+12883,mosque,গোয়ালডাংগী জামে মসজিদ,গোয়ালডাংগী জামে মসজিদ,,,,Sadarpur,সদরপুর,Krishnapur,কৃষ্ণপুর,23.461788,89.938457,coordinates,https://www.openstreetmap.org/way/534186280
+12884,mosque,দিঘিরপাড় আউলিয়া মসজিদ,দিঘিরপাড় আউলিয়া মসজিদ,,,দিঘিরপাড়,Bhanga,ভাঙ্গা,Azimnagor,আজিমনগর,23.341625,90.089020,coordinates,https://www.openstreetmap.org/node/6453915959
+12885,mosque,নওপাড়া জামে মসজিদ,নওপাড়া জামে মসজিদ,,,,Bhanga,ভাঙ্গা,Hamirdi,হামিরদী,23.405921,89.970790,coordinates,https://www.openstreetmap.org/way/534187235
+12886,mosque,বাখুন্ডা বাজার জামে মসজিদ,বাখুন্ডা বাজার জামে মসজিদ,,,,Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.547250,89.854463,coordinates,https://www.openstreetmap.org/way/534184791
+12887,mosque,মধুখালী রেলগেট জামে মসজিদ,মধুখালী রেলগেট জামে মসজিদ,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.542376,89.631167,coordinates,https://www.openstreetmap.org/way/533515323
+12888,mosque,রাজকান্দা জামে মসজিদ,রাজকান্দা জামে মসজিদ,,,,Nagarkanda,নগরকান্দা,Dangi,ডাঙ্গী,23.460485,89.930178,coordinates,https://www.openstreetmap.org/way/534186119
+12889,mosque,রামচন্দ্রপুর দক্ষিনপাড়া জামে মসজিদ,রামচন্দ্রপুর দক্ষিনপাড়া জামে মসজিদ,,,,Sadarpur,সদরপুর,Krishnapur,কৃষ্ণপুর,23.465700,89.935428,coordinates,https://www.openstreetmap.org/way/534186283
+12890,mosque,রামচন্দ্রপুর মধ্যপাড়া জামে মসজিদ,রামচন্দ্রপুর মধ্যপাড়া জামে মসজিদ,,,,Sadarpur,সদরপুর,Krishnapur,কৃষ্ণপুর,23.470612,89.933249,coordinates,https://www.openstreetmap.org/way/534186292
+12891,mosque,সংকরপাসা জামে মসজিদ,সংকরপাসা জামে মসজিদ,,,,Nagarkanda,নগরকান্দা,Dangi,ডাঙ্গী,23.486685,89.900462,coordinates,https://www.openstreetmap.org/way/534185850
+12892,museum,Faridpur Museum,ফরিদপুর জাদুঘর,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.605226,89.842378,coordinates,https://www.openstreetmap.org/way/356025462
+12893,other,Bagat Bazar Eidgah,,,,,Madhukhali,মধুখালী,Bagat,বাগাট,23.527298,89.594648,coordinates,https://www.openstreetmap.org/way/533511214
+12894,other,Bhanga Eidgah Central Jame Masjid,,,,,Bhanga,ভাঙ্গা,,,23.384039,89.981554,coordinates,https://www.openstreetmap.org/node/11919609935
+12895,other,Bodorpur Mission CDSP-302,,,,,Faridpur Sadar,ফরিদপুর সদর,Kaijuri,কৈজুরী,23.583550,89.801933,coordinates,https://www.openstreetmap.org/node/5176046895
+12896,stadium,Sheikh Jamal Stadium,ফরিদপুর স্টেডিয়াম,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.604373,89.843194,coordinates,https://www.openstreetmap.org/way/612201008
+12897,temple,"Chander kandi, Hindu temple",,,,,Bhanga,ভাঙ্গা,Chumurdi,চুমুরদী,23.354753,89.995186,coordinates,https://www.openstreetmap.org/node/11917685920
+12898,temple,Chowdhury Bari Temple,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.596863,89.829436,coordinates,https://www.openstreetmap.org/node/5179275454
+12899,temple,Dignogor Bazaar Central Temple,,,,,Bhanga,ভাঙ্গা,Gharua,ঘারুয়া,23.302063,90.006211,coordinates,https://www.openstreetmap.org/node/11917669479
+12900,temple,Gariadaha Temple,,,,,Madhukhali,মধুখালী,Dumain,ডুমাইন,23.544386,89.533809,coordinates,https://www.openstreetmap.org/way/533509288
+12901,temple,Horisova Mondir হরিসভা মন্দির,Horisova Mondir হরিসভা মন্দির,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607724,89.860727,coordinates,https://www.openstreetmap.org/way/534181527
+12902,temple,Kalikhola Kali Mondir কালিখোলা কালি মন্দির,Kalikhola Kali Mondir কালিখোলা কালি মন্দির,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.607942,89.858906,coordinates,https://www.openstreetmap.org/node/5179696265
+12903,temple,Katia Kali Bari কাতিয়া কালি বারী,Katia Kali Bari কাতিয়া কালি বারী,,,,Nagarkanda,নগরকান্দা,Talma,তালমা,23.505521,89.883019,coordinates,https://www.openstreetmap.org/way/534185722
+12904,temple,Madhukhali Bazar kali temple মধুখালী বাজার কালী মন্দির,Madhukhali Bazar kali temple মধুখালী বাজার কালী মন্দির,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.543956,89.626331,coordinates,https://www.openstreetmap.org/way/533513660
+12905,temple,Puraton Kali Mondir,,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.605670,89.837586,coordinates,https://www.openstreetmap.org/way/533972349
+12906,temple,Shiladarchar Cremation Kali Mandir,,,,,Bhanga,ভাঙ্গা,,,23.381531,89.992334,coordinates,https://www.openstreetmap.org/node/11919651399
+12907,tourist_attraction,Aziz Pipe Mosque,,,,,Faridpur Sadar,ফরিদপুর সদর,Majchar,মাচ্চর,23.636411,89.753557,coordinates,https://www.openstreetmap.org/node/5786203159
+12908,tourist_attraction,Bangladesh Tropic of Cancer 90 deg,,,,,Sadarpur,সদরপুর,Sadarpur,সদরপুর,23.476953,90.024714,coordinates,https://www.openstreetmap.org/node/6592971185
+12909,tourist_attraction,"Rodela Nir, Raghunandanpur, Faridpur.",,,,,Faridpur Sadar,ফরিদপুর সদর,Ambikapur,অম্বিকাপুর,23.602206,89.813953,coordinates,https://www.openstreetmap.org/node/6247303885
+12910,tourist_attraction,Tropic of cancer 90 degree,,,,Bhanga-Sadarpur Rd,Sadarpur,সদরপুর,Sadarpur,সদরপুর,23.476759,90.024975,coordinates,https://www.openstreetmap.org/node/6592971285
+12911,tourist_attraction,জগদ্বন্ধু সুন্দর এর আশ্রম,জগদ্বন্ধু সুন্দর এর আশ্রম,,,"ফরিদপুর পুরাতন বাসষ্ট্যান্ড সংলগ্ন, ফরিদপুর-ঢাকা মহাসড়কের পাশে",,,,,,,source,https://faridpur.gov.bd/pages/tourist-spot/জগদ্বন্ধু-সুন্দর-এর-আশ্রম-bca098-699563fa35ce18e1c0758db6
+12912,tourist_attraction,নদী গবেষনা ইনষ্টিটিউট,নদী গবেষনা ইনষ্টিটিউট,,,ফরিদপুর জেলার বরিশাল-ঢাকা মহাসড়কের পাশে,,,,,,,source,https://faridpur.gov.bd/pages/tourist-spot/নদী-গবেষনা-ইনষ্টিটিউট-9ef81f-699563fa35ce18e1c0758daf

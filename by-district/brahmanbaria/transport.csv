@@ -1,0 +1,38 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+48,land_port,Akhaura Land Port,আখাউড়া স্থলবন্দর,,,"আখাউড়া, ব্রাহ্মণবাড়িয়া",Akhaura,আখাউড়া,,,,,source,https://blpa.gov.bd/pages/office-contents/6922d89d933eb65569df92ee
+49,bus_terminal,1st Gate Bus Station,,,,,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.053106,91.159718,coordinates,https://www.openstreetmap.org/node/262300419
+50,bus_terminal,2nd Gate Bus Station,,,,,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.049918,91.173711,coordinates,https://www.openstreetmap.org/node/2794206641
+51,bus_terminal,Bishwa Road,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.050262,91.114169,coordinates,https://www.openstreetmap.org/node/4767546154
+52,bus_terminal,Bishwa Road Bus Station বিশ্ব রোড বাস স্টেশন,Bishwa Road Bus Station বিশ্ব রোড বাস স্টেশন,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.050601,91.114700,coordinates,https://www.openstreetmap.org/node/5174104058
+53,bus_terminal,Brahmanbaria BRTA Bus Station,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.952855,91.116351,coordinates,https://www.openstreetmap.org/way/657521881
+54,bus_terminal,bus stand,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.050520,91.114324,coordinates,https://www.openstreetmap.org/node/5174104231
+55,bus_terminal,Gangerkot Gazirhat road,,,,3461,Nabinagar,নবীনগর,Laurfatehpur,লাউরফতেপুর,23.813703,91.006991,coordinates,https://www.openstreetmap.org/node/4405779392
+56,bus_terminal,Kaligong Bazar,,+8801819005403,,3461,Nabinagar,নবীনগর,Laurfatehpur,লাউরফতেপুর,23.818611,91.017663,coordinates,https://www.openstreetmap.org/node/4405871290
+57,bus_terminal,Kutta Para Bus Station,,,,"Dhaka-Sylhet Highway, Dhaka-Sylhet Highway, Brahmanbaria, 3400",Sarail,সরাইল,Sarail,সরাইল সদর,24.057443,91.115045,coordinates,https://www.openstreetmap.org/node/5174077184
+58,bus_terminal,Poirotola Bus Station,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.968961,91.101202,coordinates,https://www.openstreetmap.org/node/5764205679
+59,bus_terminal,বাহাদূরপুর লোকাল বাস স্টেশন,বাহাদূরপুর লোকাল বাস স্টেশন,,,,Banchharampur,বাঞ্ছারামপুর,,,23.807055,90.848622,coordinates,https://www.openstreetmap.org/node/5166959785
+60,bus_terminal,রূপসদী উত্তর বাজার বাস স্টেশন,রূপসদী উত্তর বাজার বাস স্টেশন,,,,Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.788724,90.856898,coordinates,https://www.openstreetmap.org/node/5163454282
+61,ferry_ghat,Ghat,,,,,Nasirnagar,নাসিরনগর,Nasirnagar,নাসিরনগর,24.200691,91.195566,coordinates,https://www.openstreetmap.org/node/4761671926
+62,ferry_ghat,Gokarnaghat Laungh ghat,,,,"Gokarnaghat, Brahmanbaria, 3400",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.953144,91.083030,coordinates,https://www.openstreetmap.org/node/6127970483
+63,ferry_ghat,Kautoli Ferry Terminal,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.956297,91.116504,coordinates,https://www.openstreetmap.org/node/6158222498
+64,ferry_ghat,Koroikandi Ferry Ghat,,,,,Banchharampur,বাঞ্ছারামপুর,,,23.763217,90.738782,coordinates,https://www.openstreetmap.org/node/5191571357
+65,ferry_ghat,আশুগঞ্জ বাজার নৌকা ঘাট,আশুগঞ্জ বাজার নৌকা ঘাট,,,Ashuganj,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.042552,91.000908,coordinates,https://www.openstreetmap.org/node/5174143466
+66,other,1st Gate Bus Stop ফাস্ট গেইট বাস স্ট্যান্ড,1st Gate Bus Stop ফাস্ট গেইট বাস স্ট্যান্ড,,,,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.052016,91.168721,coordinates,https://www.openstreetmap.org/node/5174065942
+67,other,Ashuganj - Dhaka BUS stop,আশুগঞ্জ - ঢাকা বাস স্টপ,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.038416,91.002794,coordinates,https://www.openstreetmap.org/node/5174137039
+68,other,Bertala Bazar Bus Stop,,,,,Ashuganj,আশুগঞ্জ,Durgapur,দুর্গাপুর,24.044179,91.061964,coordinates,https://www.openstreetmap.org/node/5174123250
+69,other,BRTC Brahmanbaria Bus Depot,বিআরটিসি ব্রাহ্মণবাড়িয়া বাস ডিপো,,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+70,other,Chandura Bus Stop,,,,,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.046307,91.231541,coordinates,https://www.openstreetmap.org/node/5174054549
+71,other,Islampur Bus Stop,,,,,Bijoynagar,বিজয়নগর,Bhudanty,বুধন্তি,24.074165,91.262458,coordinates,https://www.openstreetmap.org/node/5174048063
+72,other,Kamaura Bus Stop,,,,,Ashuganj,আশুগঞ্জ,Talshaharw,তালশহর(পঃ),24.042447,91.047557,coordinates,https://www.openstreetmap.org/node/5174127111
+73,other,রূপসদী বাস স্টপ,রূপসদী বাস স্টপ,,,,Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.784693,90.861600,coordinates,https://www.openstreetmap.org/node/5168326830
+74,railway_station,Akhaura,আখাউড়া,085156012,,,Akhaura,আখাউড়া,,,23.869232,91.206019,coordinates,
+75,railway_station,Ashuganj Railway Station,আশুগঞ্জ রেলওয়ে স্টেশন,085174221,,"Ashuganj Toll Plaza, Ashuganj",Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.038239,91.001643,coordinates,
+76,railway_station,Azampur,আজমপুর,,,,Akhaura,আখাউড়া,Akhauran,আখাউড়া (উঃ),23.893321,91.220797,coordinates,https://www.openstreetmap.org/node/399602854
+77,railway_station,Bhatshala,ভাতশালা,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Basudeb,বাসুদেব,23.891010,91.171846,coordinates,https://www.openstreetmap.org/node/399490803
+78,railway_station,Bramhonbaria Station,ব্রাহ্মনবাড়িয়া স্টেশন,085152006,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.966798,91.108620,coordinates,
+79,railway_station,Gangasagar,গঙ্গাসাগর,,,,Akhaura,আখাউড়া,Mogra,মোগড়া,23.826150,91.193755,coordinates,https://www.openstreetmap.org/node/2671658260
+80,railway_station,Imambari Railway Station,,,,,Akhaura,আখাউড়া,Monionda,মনিয়ন্দ,23.792060,91.172772,coordinates,https://www.openstreetmap.org/node/8753544766
+81,railway_station,Kasba,কসবা,,,,Kasba,কসবা,,,23.740270,91.155560,coordinates,https://www.openstreetmap.org/node/2571343421
+82,railway_station,Mondorbag Railway station,,,,,Kasba,কসবা,Bayek,বায়েক,23.687966,91.152350,coordinates,https://www.openstreetmap.org/node/9228599493
+83,railway_station,Mukundahpur,মুকুন্দপুর,,,,Bijoynagar,বিজয়নগর,Paharpur,পাহাড়পুর,23.963621,91.264593,coordinates,https://www.openstreetmap.org/node/399602851
+84,railway_station,Talrhahar,তাল শহর,,,,Ashuganj,আশুগঞ্জ,Talshaharw,তালশহর(পঃ),24.010419,91.038228,coordinates,https://www.openstreetmap.org/node/399602872

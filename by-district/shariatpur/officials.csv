@@ -1,0 +1,923 @@
+﻿source_id,category,name,bn_name,designation,office,phone,email,upazila,upazila_bn,union_name,union_bn,match_method,source_url
+43854,union_parishad,মোঃ সেলিম মিয়া,মোঃ সেলিম মিয়া,ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা,আংগারিয়া ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Angaria,আংগারিয়া,source,https://angariaup.shariatpur.gov.bd/pages/officers
+43855,union_parishad,আনোয়ার হোসেন হাওলাদার,আনোয়ার হোসেন হাওলাদার,ইউপি চেয়ারম্যান,আংগারিয়া ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Angaria,আংগারিয়া,source,https://angariaup.shariatpur.gov.bd/pages/leaders
+43856,food_office,মোঃ আমান উল্যাহ্,মোঃ আমান উল্যাহ্,খাদ্য পরিদর্শক ও ভারপ্রাপ্ত কর্মকর্তা,আঙ্গারিয়া খাদ্য গুদাম,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://food.sadar.shariatpur.gov.bd/pages/officers
+43857,engineering_office,মোঃ রেজাউল করিম,মোঃ রেজাউল করিম,উজেলা টেকনিশিয়ান,"উপ সহকারী প্রকৌশলী, শিক্ষা প্রকৌশল",,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://eed.sadar.shariatpur.gov.bd/pages/officers
+43858,engineering_office,আসাদুজ্জামান,আসাদুজ্জামান,নির্বাহী কর্মকর্তা,"উপ সহকারী প্রকৌশলী, শিক্ষা প্রকৌশল",,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://eed.sadar.shariatpur.gov.bd/pages/officers
+43859,engineering_office,মোঃ ফারুক মন্ডল,মোঃ ফারুক মন্ডল,উপ-সহকারী প্রকৌশলী,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dphe.sadar.shariatpur.gov.bd/pages/officers
+43860,election_office,মোঃ আনোয়ার হোসেন খান,মোঃ আনোয়ার হোসেন খান,সহকারী উপজেলা নির্বাচন অফিসার,"উপজেলা নির্বাচন অফিস শরিয়তপুর সদর, শরিয়তপুর",,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://ec.sadar.shariatpur.gov.bd/pages/officers
+43861,election_office,সাইফুল ইসলাম,সাইফুল ইসলাম,উপজেলা নির্বাচন অফিসার,"উপজেলা নির্বাচন অফিস শরিয়তপুর সদর, শরিয়তপুর",,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://ec.sadar.shariatpur.gov.bd/pages/officers
+43862,upazila_nirbahi_office,রওশনা জাহান,রওশনা জাহান,উপজেলা নির্বাহী অফিসার,"উপজেলা নির্বাহী অফিসারের কার্যালয়, সদর, শরীয়তপুর",+8802478815229,unoshariatpur@mopa.gov.bd,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://sadar.shariatpur.gov.bd/pages/officers
+43863,statistics_office,অমলেন্দু সূত্রধর,অমলেন্দু সূত্রধর,উপজেলা পরিসংখ্যান অফিসার (অঃদাঃ),উপজেলা পরিসংখ্যান অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://bbs.sadar.shariatpur.gov.bd/pages/officers
+43864,other_office,সত্যরঞ্চন হালদার,সত্যরঞ্চন হালদার,উপজেলা দারিদ্র বিমোচন কর্মকর্তা,উপজেলা পল্লী দারিদ্র বিমোচন ফাউন্ডেশন অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://pdbf.sadar.shariatpur.gov.bd/pages/officers
+43865,engineering_office,জনাব সেলিম হোসেন,জনাব সেলিম হোসেন,উপজেলা প্রকৌশলী,উপজেলা প্রকৌশলীর কার্যালয়,02478815236,ue.shariatpur-s@lged.gov.bd,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://lged.sadar.shariatpur.gov.bd/pages/officers
+43866,engineering_office,নজরুল ইসলাম,নজরুল ইসলাম,উপ- সহকারী প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, শরিয়তপুর সদর উপজেলা, শরীয়তপুর",02-478815236,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://lged.sadar.shariatpur.gov.bd/pages/officers
+43867,engineering_office,মোঃ কামরুল হাসান,মোঃ কামরুল হাসান,উপ-সহকারী প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, শরিয়তপুর সদর উপজেলা, শরীয়তপুর",0601-61549,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://lged.sadar.shariatpur.gov.bd/pages/officers
+43868,engineering_office,মোঃ ইমাম হোসাইন,মোঃ ইমাম হোসাইন,উপ-সহকারী প্রকৌশলী (IPCP-প্রকল্প),"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, শরিয়তপুর সদর উপজেলা, শরীয়তপুর",,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://lged.sadar.shariatpur.gov.bd/pages/officers
+43869,health_office,ডা: মোঃ আবু বকর সিদ্দিক,ডা: মোঃ আবু বকর সিদ্দিক,উপজেলা প্রাণিসম্পদ কর্মকর্তা (অঃদাঃ),"উপজেলা প্রাণিসম্পদ অফিস ও ভেটেরিনারি হাসপাতাল, শরীয়তপুর সদর",,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dls.sadar.shariatpur.gov.bd/pages/officers
+43870,health_office,ডাঃ মোঃ মেহেদী হাসান,ডাঃ মোঃ মেহেদী হাসান,ভেটেরিনারি সার্জন,"উপজেলা প্রাণিসম্পদ দপ্তর ও ভেটেরিনারি হাসপাতাল, শরীয়তপুর সদর",,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dls.sadar.shariatpur.gov.bd/pages/officers
+43871,land_office,সাজিদ তানভী শোভন,সাজিদ তানভী শোভন,"সহকারী কমিশনার (ভূমি), শরীয়তপুর সদর, শরীয়তপুর","উপজেলা ভূমি অফিস, শরীয়তপুর সদর, শরীয়তপুর",,aclshariatpur@mopa.gov.bd,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://acl.sadar.shariatpur.gov.bd/pages/officers
+43872,women_affairs_office,শিরিনা আক্তার,শিরিনা আক্তার,উপজেলা মহিলা বিষয়ক কর্মকর্তা,উপজেলা মহিলা বিষয়ক কর্মকর্তার কার্যালয়,0601-61554,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dwa.sadar.shariatpur.gov.bd/pages/officers
+43873,education_office,শিরীন সুলতানা,শিরীন সুলতানা,উপজেলা একাডেমিক সুপারভাইজার,উপজেলা মাধ্যমিক শিক্ষা অফিস,060161539,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://seo.sadar.shariatpur.gov.bd/pages/officers
+43874,education_office,মোঃ লিয়াকত হোসেন,মোঃ লিয়াকত হোসেন,উপজেলা মাধ্যমিক শিক্ষা অফিসার,উপজেলা মাধ্যমিক শিক্ষা অফিস,02478815362,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://seo.sadar.shariatpur.gov.bd/pages/officers
+43875,youth_office,মোঃ সামসুল হক,মোঃ সামসুল হক,উপজেলা যুব উন্নয়ন কর্মকর্তা,"উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়, সদর, শরীয়তপুর",,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://youth.sadar.shariatpur.gov.bd/pages/officers
+43876,other_office,মিজানুর রহমান,মিজানুর রহমান,ইন্সট্রাক্টর,উপজেলা রিসোর্স সেন্টার,060151263,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://urc.sadar.shariatpur.gov.bd/pages/officers
+43877,education_office,মোসাম্মৎ জাহানারা খানম,মোসাম্মৎ জাহানারা খানম,উপজেলা প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,02478815363,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://deo.sadar.shariatpur.gov.bd/pages/officers
+43878,education_office,মোহাম্মদ দেলোয়ার হোসেন,মোহাম্মদ দেলোয়ার হোসেন,উপজেলা প্রাথমিক সহকারী শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://deo.sadar.shariatpur.gov.bd/pages/officers
+43879,education_office,হামিদুল হক,হামিদুল হক,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://deo.sadar.shariatpur.gov.bd/pages/officers
+43880,education_office,খাদিজা ইয়াসমিন,খাদিজা ইয়াসমিন,সহকারি উপজেলা শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://deo.sadar.shariatpur.gov.bd/pages/officers
+43881,cooperative_office,কাজী নেছার আহমেদ,কাজী নেছার আহমেদ,উপজেলা সমবায় অফিসার,উপজেলা সমবায় কার্যালয়,02478815243,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://cooparative.sadar.shariatpur.gov.bd/pages/officers
+43882,social_services_office,সাব্বির হোসেন,সাব্বির হোসেন,উপজেলা সমাজসেবা অফিসার,"উপজেলা সমাজসেবা কার্যালয়, শরীয়তপুর সদর, শরীয়তপৃুর",02479957536,usso.shariatpursadar@dss.gov.bd,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dss.sadar.shariatpur.gov.bd/pages/officers
+43883,other_office,"এ, কে, এম রফিকুল ইসলাম","এ, কে, এম রফিকুল ইসলাম",সাব রেজিষ্ট্রার,উপজেলা সাব রেজিস্ট্রার অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://sr.sadar.shariatpur.gov.bd/pages/officers
+43884,land_office,মোঃ রেজাউল করিম,মোঃ রেজাউল করিম,উজেলা টেকনিশিয়ান,উপজেলা সেটেলমেন্ট অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://zso.sadar.shariatpur.gov.bd/pages/officers
+43885,land_office,আসাদুজ্জামান,আসাদুজ্জামান,নির্বাহী কর্মকর্তা,উপজেলা সেটেলমেন্ট অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://zso.sadar.shariatpur.gov.bd/pages/officers
+43886,health_office,ডা. আল বিধান মোহাম্মদ সানাউল্লাহ,ডা. আল বিধান মোহাম্মদ সানাউল্লাহ,উপজেলা স্বাস্থ্য ও পরিবার পরিকল্পনা কর্মকর্তা,উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43887,health_office,ডা. আবু বকর সিদ্দিক,ডা. আবু বকর সিদ্দিক,মেডিকেল অফিসার (আংগারিয়া ইউনিয়ন উপস্বাস্থ্য কেন্দ্র),উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43888,health_office,ডা. নুসরাত আসপিয়া এলিজা,ডা. নুসরাত আসপিয়া এলিজা,মেডিকেল অফিসার (আইসিটি ও স্টোর ),উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43889,health_office,ডা. কাওছার আহম্মেদ,ডা. কাওছার আহম্মেদ,মেডিকেল অফিসার (চিকন্দী ইউনিয়ন উপস্বাস্থ্য কেন্দ্র),উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43890,health_office,ডা. মোঃ তারিকুজ্জামান রিগার্ড,ডা. মোঃ তারিকুজ্জামান রিগার্ড,মেডিকেল অফিসার (ডোমসার কোয়ারপুর ইউনিয়ন উপস্বাস্থ্য কেন্দ্র),উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43891,health_office,ডা. মো: আবু রায়হান,ডা. মো: আবু রায়হান,মেডিকেল অফিসার (রোগ নিয়ন্ত্রণ ),উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43892,health_office,ডা. জেবা তাহসিন অনন্যা,ডা. জেবা তাহসিন অনন্যা,মেডিকেল অফিসার (সিভিল সার্জন অফিস) সংযুক্তি,উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43893,health_office,ডা. শরিফুল ইসলাম,ডা. শরিফুল ইসলাম,মেডিকেল অফিসার জেলা কারাগার শরীয়তপুর,উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43894,health_office,ডা. তানভীরুল ইসলাম,ডা. তানভীরুল ইসলাম,মেডিকেল অফিসার সিভিল সার্জন অফিস (সংযুক্তি),উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43895,health_office,ডা. মহসিনা আক্তার মৌ,ডা. মহসিনা আক্তার মৌ,সহকারী সার্জন (ডেপুটেশন এ সোহরাওয়ার্দী মেডিকেল কলেজ ),উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43896,health_office,ডা. তারিন সুলতানা মুন্নী,ডা. তারিন সুলতানা মুন্নী,সহকারী সার্জন(পালং উপস্বাস্থ্য কেন্দ্র),উপজেলা স্বাস্থ্য কমপ্লেক্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://health.sadar.shariatpur.gov.bd/pages/officers
+43897,other_office,মোঃ আব্দুর রাজ্জাক,মোঃ আব্দুর রাজ্জাক,উপজেলা হিসাব রক্ষন অফিসাদ,উপজেলা হিসাব রক্ষণ অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dao.sadar.shariatpur.gov.bd/pages/officers
+43898,other_office,মোঃ মহন আলী,মোঃ মহন আলী,উপজেলা ব্যবস্থাপক,"এসএফডিএফ, উপজেলা অফিস, শরিয়তপুর সদর শরিয়তপুর",,um.shariatpur@sfdf.gov.bd,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://sfdf.sadar.shariatpur.gov.bd/pages/officers
+43899,agriculture_office,মনির হোসেন খান,মনির হোসেন খান,উপ সহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43900,agriculture_office,রুহুল আমিন,রুহুল আমিন,উপজেলা কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43901,agriculture_office,সেতু বিস্বাস,সেতু বিস্বাস,উপসহকরী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43902,agriculture_office,রাকিবুল ইসলাম,রাকিবুল ইসলাম,উপসহকরী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43903,agriculture_office,লিপী আক্তার,লিপী আক্তার,উপসহকরী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43904,agriculture_office,আক্তার হোসেন ফরাজি,আক্তার হোসেন ফরাজি,উপসহকারী উদ্ভিদ সংরক্ষণ অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43905,agriculture_office,খন্দকার আমির হোসেন,খন্দকার আমির হোসেন,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43906,agriculture_office,রেখা রানী দাস,রেখা রানী দাস,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43907,agriculture_office,তন্ময় দেবনাথ,তন্ময় দেবনাথ,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43908,agriculture_office,মোঃ দেলোয়ার হোসেন,মোঃ দেলোয়ার হোসেন,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43909,agriculture_office,দ্বীন ইসলাম,দ্বীন ইসলাম,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43910,agriculture_office,মোসা: তানিয়া আক্তার,মোসা: তানিয়া আক্তার,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43911,agriculture_office,সাইফুল ইসলাম রুবেল,সাইফুল ইসলাম রুবেল,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43912,agriculture_office,কাজী ইমরান হোসেন,কাজী ইমরান হোসেন,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43913,agriculture_office,মোঃ ফরিদউদ্দিন,মোঃ ফরিদউদ্দিন,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,+8802478815232,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43914,agriculture_office,সুমন চন্দ্র দাস,সুমন চন্দ্র দাস,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,+8802478815232,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43915,agriculture_office,রুকাইয়া আক্তার,রুকাইয়া আক্তার,উপসহকারী কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,+8802478815232,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43916,agriculture_office,রীমা,রীমা,উপসহকারী কৃষি কর্মকর্তা,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43917,agriculture_office,ইশরাত মুনমুন এ্যানি,ইশরাত মুনমুন এ্যানি,কৃষি সম্প্রসারণ অফিসার,কৃষি কর্মকর্তার কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43918,agriculture_office,মুসলিমা জাহান রুনিয়া,মুসলিমা জাহান রুনিয়া,অতিরিক্ত কৃষি কর্মকর্তা,কৃষি সম্প্রসারণ অধিদপ্তর,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://dae.sadar.shariatpur.gov.bd/pages/officers
+43919,food_office,অশোক কুমার চৌধুরী,অশোক কুমার চৌধুরী,উপজেলা খাদ্য নিয়ন্ত্রক,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://food.sadar.shariatpur.gov.bd/pages/officers
+43920,union_parishad,আব্দুস সালাম খান,আব্দুস সালাম খান,ইউপি চেয়ারম্যান,চন্দ্রপুর ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Chandrapur,চন্দ্রপুর,source,https://chandrapurup.shariatpur.gov.bd/pages/leaders
+43921,union_parishad,মোঃ সেলিম মিয়া,মোঃ সেলিম মিয়া,ইউপি সচিব,চন্দ্রপুর ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Chandrapur,চন্দ্রপুর,source,https://chandrapurup.shariatpur.gov.bd/pages/officers
+43922,union_parishad,আঃ হাকিম মাদবর,আঃ হাকিম মাদবর,ইউপি চেয়ারম্যান,চিকন্দি ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Chikondi,চিকন্দি,source,https://chikondiup.shariatpur.gov.bd/pages/leaders
+43923,union_parishad,সুরঞ্জিত পোদ্দার,সুরঞ্জিত পোদ্দার,সচিব,চিকন্দি ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Chikondi,চিকন্দি,source,https://chikondiup.shariatpur.gov.bd/pages/officers
+43924,union_parishad,আলী আসগর,আলী আসগর,ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা,চিতলয়া ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Chitolia,চিতলয়া,source,https://chitoliaup.shariatpur.gov.bd/pages/officers
+43925,union_parishad,আব্দুস ছালাম হাওলাদার,আব্দুস ছালাম হাওলাদার,ইউপি চেয়ারম্যান,চিতলয়া ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Chitolia,চিতলয়া,source,https://chitoliaup.shariatpur.gov.bd/pages/leaders
+43926,union_parishad,মজিবুর রহমান খান,মজিবুর রহমান খান,ইউপি চেয়ারম্যান,ডোমসার ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Domshar,ডোমসার,source,https://domsharup.shariatpur.gov.bd/pages/leaders
+43927,union_parishad,মামুন সরদার,মামুন সরদার,ইউপি সচিব,ডোমসার ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Domshar,ডোমসার,source,https://domsharup.shariatpur.gov.bd/pages/officers
+43928,other_office,সৈয়দ জাকির হোসেন,সৈয়দ জাকির হোসেন,সহকারী প্রোগ্রামার,"তথ্য ও যোগাযোগ প্রযুক্তি অধিদপ্তর সদর, শরীয়তপুর",+8802479957525,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://doict.sadar.shariatpur.gov.bd/pages/officers
+43929,union_parishad,জামাল হোসাইন,জামাল হোসাইন,ইউপি চেয়ারম্যান,তুলাসার ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Tulasar,তুলাসার,source,https://tulasarup.shariatpur.gov.bd/pages/leaders
+43930,union_parishad,খন্দকার রাবেয়া সুলতানা,খন্দকার রাবেয়া সুলতানা,সচিব,তুলাসার ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Tulasar,তুলাসার,source,https://tulasarup.shariatpur.gov.bd/pages/officers
+43931,health_office,রেজাউল হক,রেজাউল হক,উপজেলা পরিবার পরিকল্পনা কর্মকর্তা,পরিবার পরিকল্পনা অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://fpo.sadar.shariatpur.gov.bd/pages/officers
+43932,health_office,মোঃ মঈনুল হক মঈন,মোঃ মঈনুল হক মঈন,মেডিকেল অফিসার (এমসিএইচ-এফপি),পরিবার পরিকল্পনা অফিস,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://fpo.sadar.shariatpur.gov.bd/pages/officers
+43933,union_parishad,কে. এম. আজাহার হোসেন,কে. এম. আজাহার হোসেন,ইউপি চেয়ারম্যান,পালং ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Palong,পালং,source,https://palongup.shariatpur.gov.bd/pages/leaders
+43934,other_office,মোঃ জিল্লুর রশিদ,মোঃ জিল্লুর রশিদ,উপ-সহকারী প্রকৌশলী,প্রকল্প বাস্তবায়ন কর্মকর্তার অফিস,2479957508,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://pio.sadar.shariatpur.gov.bd/pages/officers
+43935,other_office,মোঃ আহম্মেদ রেজা আল মামুন,মোঃ আহম্মেদ রেজা আল মামুন,উপজেলা প্রকল্প বাস্তবায়ন কর্মকর্তা,প্রকল্প বাস্তবায়ন কর্মকর্তার অফিস,2479957508,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://pio.sadar.shariatpur.gov.bd/pages/officers
+43936,fire_service_office,মো: মঞ্জিল হক,মো: মঞ্জিল হক,উপ-সহকারী পরিচালক,ফায়ার সার্ভিস ও সিভিল ডিফেন্স,,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://fireservice.sadar.shariatpur.gov.bd/pages/officers
+43937,rural_development_office,জলিল খান,জলিল খান,উপজেলা পল্লী উন্নয়ন অফিসার,"বিআরডিবি, সদর, শরীয়তপুর",+8802478815404,urdoshariatpursadar@brdb.gov.bd,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://brdb.sadar.shariatpur.gov.bd/pages/officers
+43938,rural_development_office,ইউনুস আলী ফকির,ইউনুস আলী ফকির,সহকারী পল্লী উন্নয়ন কর্মকর্তা (পিইপি,"বিআরডিবি, সদর, শরীয়তপুর",,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://brdb.sadar.shariatpur.gov.bd/pages/officers
+43939,union_parishad,আব্দুল হামিদ সাকিদার,আব্দুল হামিদ সাকিদার,ইউপি চেয়ারম্যান,বিনোদপুর ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Binodpur,বিনোদপুর,source,https://binodpurup.shariatpur.gov.bd/pages/leaders
+43940,union_parishad,লিয়াকত হোসেন,লিয়াকত হোসেন,ইউপি সচিব,বিনোদপুর ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Binodpur,বিনোদপুর,source,https://binodpurup.shariatpur.gov.bd/pages/officers
+43941,union_parishad,মোঃ সোহাগ মুন্সী,মোঃ সোহাগ মুন্সী,ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা,মাহমুদপুর ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Mahmudpur,মাহমুদপুর,source,https://mahmudpurup.shariatpur.gov.bd/pages/officers
+43942,union_parishad,শাজাহান ঢালী,শাজাহান ঢালী,ইউপি চেয়ারম্যান,মাহমুদপুর ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Mahmudpur,মাহমুদপুর,source,https://mahmudpurup.shariatpur.gov.bd/pages/leaders
+43943,fisheries_livestock_office,ফাতেমা তুজ জোহরা,ফাতেমা তুজ জোহরা,সিনিয়র উপজেলা মৎস্য অফিসার,মৎস্য কর্মকর্তার কার্যালয়,02478815238,,Shariatpur Sadar,শরিয়তপুর সদর,,,source,https://fisheries.sadar.shariatpur.gov.bd/pages/officers
+43944,union_parishad,সিরাজুল ইসলাম,সিরাজুল ইসলাম,ইউপি চেয়ারম্যান,রুদ্রকর ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Rudrakar,রুদ্রকর,source,https://rudrakarup.shariatpur.gov.bd/pages/leaders
+43945,union_parishad,রাকিব হোসেন,রাকিব হোসেন,ইউপি সচিব,রুদ্রকর ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Rudrakar,রুদ্রকর,source,https://rudrakarup.shariatpur.gov.bd/pages/officers
+43946,union_parishad,মোহাম্মদ আলমগীর হোসেন,মোহাম্মদ আলমগীর হোসেন,ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা,শৌলপাড়া ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Shulpara,শৌলপাড়া,source,https://shulparaup.shariatpur.gov.bd/pages/officers
+43947,union_parishad,মোঃ ভাষানী,মোঃ ভাষানী,ইউপি চেয়ারম্যান,শৌলপাড়া ইউনিয়ন পরিষদ,,,Shariatpur Sadar,শরিয়তপুর সদর,Shulpara,শৌলপাড়া,source,https://shulparaup.shariatpur.gov.bd/pages/leaders
+43948,rural_development_office,মো: হাফিজুর রহমান খান,মো: হাফিজুর রহমান খান,২ য় কর্মকর্তা (সাধারণ),উপজেলা একটি বাড়ি একটি খামার প্রকল্প অফিস,,,Naria,নড়িয়া,,,source,https://ebek.naria.shariatpur.gov.bd/pages/officers
+43949,agriculture_office,সুজন বয়াতী,সুজন বয়াতী,"উপসহকারী কৃষি অফিসার (ব্লকঃ তেলিপাড়া, চামটা ও দিনারা), পরামর্শ কেন্দ্রঃ চামটা ইউনিয়ন পরিষদ","উপজেলা কৃষি অফিসারের কার্যালয়, নড়িয়া, শরীয়তপুর",,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43950,engineering_office,মোঃ হাসান মিয়া,মোঃ হাসান মিয়া,উপ-সহকারী প্রকৌশলী (জনস্বাস্থ্য),উপজেলা জনস্বাস্থ্য প্রকৌশল,,,Naria,নড়িয়া,,,source,https://dphe.naria.shariatpur.gov.bd/pages/officers
+43951,election_office,জনাব সাইফুল ইসলাম,জনাব সাইফুল ইসলাম,উপজেলা নির্বাচন অফিসার,উপজেলা নির্বাচন অফিস,02-478816074,,Naria,নড়িয়া,,,source,https://ec.naria.shariatpur.gov.bd/pages/officers
+43952,election_office,জনাব অসীম কুমার রায়,জনাব অসীম কুমার রায়,সহকারী উপজেলা নির্বাচন অফিসার,উপজেলা নির্বাচন অফিস,02-478816074,,Naria,নড়িয়া,,,source,https://ec.naria.shariatpur.gov.bd/pages/officers
+43953,upazila_nirbahi_office,জনাব মোঃ আব্দুল কাইয়ুম খান,জনাব মোঃ আব্দুল কাইয়ুম খান,উপজেলা নির্বাহী অফিসার,"উপজেলা নির্বাহী অফিসারের কার্যালয়, নড়িয়া",02-478816065,unonaria@mopa.gov.bd,Naria,নড়িয়া,,,source,https://naria.shariatpur.gov.bd/pages/officers
+43954,upazila_nirbahi_office,মোঃ অহিদুল মিয়া,মোঃ অহিদুল মিয়া,পৌর নির্বাহী কর্মকর্তা,"উপজেলা নির্বাহী অফিসারের কার্যালয়, নড়িয়া",,,Naria,নড়িয়া,,,source,https://naria.shariatpur.gov.bd/pages/officers
+43955,upazila_nirbahi_office,জনাব মোঃ আব্দুল কাইয়ুম খান,জনাব মোঃ আব্দুল কাইয়ুম খান,"প্রশাসক, উপজেলা পরিষদ ও উপজেলা নির্বাহী অফিসার, নড়িয়া, শরীয়তপুর","উপজেলা নির্বাহী অফিসারের কার্যালয়, নড়িয়া",02-478816065,unonaria@mopa.gov.bd,Naria,নড়িয়া,,,source,https://naria.shariatpur.gov.bd/pages/officers
+43956,upazila_nirbahi_office,জনাব লাকী দাস,জনাব লাকী দাস,"প্রশাসক, নড়িয়া পৌরসভা","উপজেলা নির্বাহী অফিসারের কার্যালয়, নড়িয়া",,,Naria,নড়িয়া,,,source,https://naria.shariatpur.gov.bd/pages/officers
+43957,health_office,মফিজুল হক,মফিজুল হক,উপজেলা পরিবার পরিকল্পনা কর্মকর্তা (অ. দা.),"উপজেলা পরিবার পরিকল্পনা কার্যালয়, নড়িয়া, শরীয়তপুর",,,Naria,নড়িয়া,,,source,https://fpo.naria.shariatpur.gov.bd/pages/officers
+43958,health_office,ডা. মো: মঈনুল হক মঈন,ডা. মো: মঈনুল হক মঈন,মেডিকেল অফিসার (এমসিএইচ-এফপি (অ. দা.),"উপজেলা পরিবার পরিকল্পনা কার্যালয়, নড়িয়া, শরীয়তপুর",,,Naria,নড়িয়া,,,source,https://fpo.naria.shariatpur.gov.bd/pages/officers
+43959,statistics_office,অমলেন্দু সূত্রধর,অমলেন্দু সূত্রধর,পরিসংখ্যান কর্মকর্তা (অ.দা.),"উপজেলা পরিসংখ্যান কার্যালয় নড়িয়া, শরীয়তপুর",02479954038,,Naria,নড়িয়া,,,source,https://bbs.naria.shariatpur.gov.bd/pages/officers
+43960,other_office,মোঃ আমান উল্লাহ শেখ,মোঃ আমান উল্লাহ শেখ,উপজেলা দারিদ্র্য বিমোচন কর্মকর্তা,উপজেলা পল্লী দারিদ্র বিমোচন ফাউন্ডেশন অফিস,,,Naria,নড়িয়া,,,source,https://pdbf.naria.shariatpur.gov.bd/pages/officers
+43961,other_office,আব্দুল্লাহ আল ইসলাম,আব্দুল্লাহ আল ইসলাম,এজিএম(ওএন্ডএম),উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,Naria,নড়িয়া,,,source,https://pbs.naria.shariatpur.gov.bd/pages/officers
+43962,other_office,বারিন বাড়ৈ,বারিন বাড়ৈ,এনফোর্সমেন্ট কো-অর্ডিনেটর,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,Naria,নড়িয়া,,,source,https://pbs.naria.shariatpur.gov.bd/pages/officers
+43963,other_office,জনাব নাজমুল হাসান,জনাব নাজমুল হাসান,ডেপুটি জেনারেল ম্যানেজার (নড়িয়া জোনাল অফিস),উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,Naria,নড়িয়া,,,source,https://pbs.naria.shariatpur.gov.bd/pages/officers
+43964,post_office,মো: নুরুল ইসলাম,মো: নুরুল ইসলাম,পোস্টমাস্টার,উপজেলা পোস্ট অফিস,,,Naria,নড়িয়া,,,source,https://post.naria.shariatpur.gov.bd/pages/officers
+43965,engineering_office,মোঃ আতিয়ার রাহমান,মোঃ আতিয়ার রাহমান,উপ-সহকারী প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, নড়িয়া উপজেলা, শরীয়তপুর",,,Naria,নড়িয়া,,,source,https://lged.naria.shariatpur.gov.bd/pages/officers
+43966,engineering_office,মাসুদ রুমী,মাসুদ রুমী,উপ-সহকারী প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, নড়িয়া উপজেলা, শরীয়তপুর",,,Naria,নড়িয়া,,,source,https://lged.naria.shariatpur.gov.bd/pages/officers
+43967,engineering_office,তৌফিকুল ইসলাম,তৌফিকুল ইসলাম,উপ-সহকারী প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, নড়িয়া উপজেলা, শরীয়তপুর",,,Naria,নড়িয়া,,,source,https://lged.naria.shariatpur.gov.bd/pages/officers
+43968,engineering_office,মোঃ মেহেদী হাসান,মোঃ মেহেদী হাসান,উপজেলা প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, নড়িয়া উপজেলা, শরীয়তপুর",,ue.naria@lged.gov.bd,Naria,নড়িয়া,,,source,https://lged.naria.shariatpur.gov.bd/pages/officers
+43969,other_office,নজরুল ইসলাম,নজরুল ইসলাম,ইন্সট্রাক্টর,উপজেলা প্রাইমারি এডুকেশন ট্রেনিং সেন্টার,02478816062,,Naria,নড়িয়া,,,source,https://urc.naria.shariatpur.gov.bd/pages/officers
+43970,fisheries_livestock_office,ডা. ফারুক হোসেন,ডা. ফারুক হোসেন,উপজেলা প্রাণিসম্পদ কর্মকর্তা,উপজেলা প্রাণী সম্পদ অফিস,,ulonaria@dls.gov.bd,Naria,নড়িয়া,,,source,https://dls.naria.shariatpur.gov.bd/pages/officers
+43971,other_office,সালাহউদ্দিন আহমেদ,সালাহউদ্দিন আহমেদ,উপজেলা বন কর্মকর্তা(ভাঃ),উপজেলা বন অফিস,,,Naria,নড়িয়া,,,source,https://forest.naria.shariatpur.gov.bd/pages/officers
+43972,land_office,জনাব লাকী দাস,জনাব লাকী দাস,"সহকারী কমিশনার (ভূমি), নড়িয়া, শরীয়তপুর",উপজেলা ভূমি অফিস,,,Naria,নড়িয়া,,,source,https://acl.naria.shariatpur.gov.bd/pages/officers
+43973,women_affairs_office,ফাতিমা নাহিয়ান,ফাতিমা নাহিয়ান,উপজেলা মহিলা বিষয়ক কর্মকর্তা(অঃদাঃ),উপজেলা মহিলা বিষয়ক কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dwa.naria.shariatpur.gov.bd/pages/officers
+43974,education_office,মোঃ শফিকুল ইসলাম,মোঃ শফিকুল ইসলাম,উপজেলা একাডেমিক সুপারভাইজর,উপজেলা মাধ্যমিক শিক্ষা অফিস,060159280,,Naria,নড়িয়া,,,source,https://seo.naria.shariatpur.gov.bd/pages/officers
+43975,education_office,মোঃ ফজলুল হক,মোঃ ফজলুল হক,উপজেলা মাধ্যমিক শিক্ষা অফিসার,উপজেলা মাধ্যমিক শিক্ষা অফিস,,,Naria,নড়িয়া,,,source,https://seo.naria.shariatpur.gov.bd/pages/officers
+43976,other_office,মোঃ আল-আমীন মিয়া,মোঃ আল-আমীন মিয়া,উপজেলা মৎস্য কর্মকর্তা,"উপজেলা মৎস কর্মকর্তার কার্যালয়, নড়িয়া, শরীয়তপুর",02-478816094,ufonaria@fisheries.gov.bd,Naria,নড়িয়া,,,source,https://fisheries.naria.shariatpur.gov.bd/pages/officers
+43977,youth_office,মোঃ দাদন মিঞা,মোঃ দাদন মিঞা,উপজেলা যুব উন্নয়ন কর্মকতা,"উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়, নড়িয়া, শরীয়তপুর",060159266,,Naria,নড়িয়া,,,source,https://youth.naria.shariatpur.gov.bd/pages/officers
+43978,youth_office,মোঃ ফিরোজ মিঞা,মোঃ ফিরোজ মিঞা,সহকারী উপজেলা যুব উন্নয়ন কর্মকর্তা,"উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়, নড়িয়া, শরীয়তপুর",,,Naria,নড়িয়া,,,source,https://youth.naria.shariatpur.gov.bd/pages/officers
+43979,education_office,কাজী ছানোয়ার হোসেন,কাজী ছানোয়ার হোসেন,AUEO,উপজেলা শিক্ষা অফিস,,,Naria,নড়িয়া,,,source,https://deo.naria.shariatpur.gov.bd/pages/officers
+43980,education_office,শাহ মো. ইকবাল মনসুর,শাহ মো. ইকবাল মনসুর,উপজেলা শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Naria,নড়িয়া,,,source,https://deo.naria.shariatpur.gov.bd/pages/officers
+43981,education_office,জেসমিন আক্তার,জেসমিন আক্তার,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,060159187,,Naria,নড়িয়া,,,source,https://deo.naria.shariatpur.gov.bd/pages/officers
+43982,education_office,ফারুক আলম,ফারুক আলম,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,060159187,,Naria,নড়িয়া,,,source,https://deo.naria.shariatpur.gov.bd/pages/officers
+43983,social_services_office,মোঃ জাবেদ হোসেন,মোঃ জাবেদ হোসেন,উপজেলা সমাজসেবা অফিসার,"উপজেলা সমাজসেবা কার্যালয়, নড়িয়া, শরীয়তপুর",+8802478816126,usso.naria@dss.gov.bd,Naria,নড়িয়া,,,source,https://dss.naria.shariatpur.gov.bd/pages/officers
+43984,other_office,তামহিদ তিশাদ নিলয়,তামহিদ তিশাদ নিলয়,সাব রেজিস্ট্রার,উপজেলা সাব রেজিস্ট্রার অফিস,02-060159106,,Naria,নড়িয়া,,,source,https://sr.naria.shariatpur.gov.bd/pages/officers
+43985,other_office,আবু হেলাল,আবু হেলাল,উপজেলা হিসাবরক্ষণ কর্মকর্তা,"উপজেলা হিসাব রক্ষণ অফিস, নড়িয়া",,,Naria,নড়িয়া,,,source,https://dao.naria.shariatpur.gov.bd/pages/officers
+43986,other_office,মোহাম্মাদ ফরহাদ,মোহাম্মাদ ফরহাদ,সিনিয়র উপজেলা ব্যবস্থাপক,"এসএফডিএফ, উপজেলা অফিস, নড়িয়া শরিয়তপুর",,,Naria,নড়িয়া,,,source,https://sfdf.naria.shariatpur.gov.bd/pages/officers
+43987,agriculture_office,শান্তা ইসলাম,শান্তা ইসলাম,অতিরিক্ত কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,0247881607,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43988,agriculture_office,মোঃ সবুজ চৌধুরী,মোঃ সবুজ চৌধুরী,উপজেলা কৃষি অফিসার,কৃষি কর্মকর্তার কার্যালয়,+880601-59111,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43989,agriculture_office,মো: নাজমুল আহসান,মো: নাজমুল আহসান,"উপসহকারী কৃষি অফিসার (ব্লকঃ উপসী, দুলুখন্ড ও চান্দনী), পরামর্শ কেন্দ্রঃ ভোজেস্বর ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43990,agriculture_office,আব্দুল কাদের,আব্দুল কাদের,"উপসহকারী কৃষি অফিসার (ব্লকঃ কেদারপুর, সাহেবের চর ও পাচগাও), পরামর্শ কেন্দ্রঃ কেদারপুর ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43991,agriculture_office,অসীম কুমার বালা,অসীম কুমার বালা,"উপসহকারী কৃষি অফিসার (ব্লকঃ জপসা, ও একান্দল), পরামর্শ কেন্দ্রঃ জপসা ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43992,agriculture_office,নরেন্দ্রনাথ শিকদার,নরেন্দ্রনাথ শিকদার,"উপসহকারী কৃষি অফিসার (ব্লকঃ নওগাও ও কাঞ্চনপাড়া), পরামর্শ কেন্দ্রঃ বিঝারী ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43993,agriculture_office,মানস রায়,মানস রায়,"উপসহকারী কৃষি অফিসার (ব্লকঃ নন্দনসার ), পরামর্শ কেন্দ্রঃ ঘড়িষার ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43994,agriculture_office,অসিত দাস,অসিত দাস,"উপসহকারী কৃষি অফিসার (ব্লকঃ নলতা, ভূমখাড়া, ও চাকধ), পরামর্শ কেন্দ্রঃ ভূমখাড়া ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43995,agriculture_office,মোঃ শফিকুল ইসলাম,মোঃ শফিকুল ইসলাম,"উপসহকারী কৃষি অফিসার (ব্লকঃ পৌরসভা), পরামর্শ কেন্দ্রঃ নড়িয়া পৌরসভা",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43996,agriculture_office,নীলিমা বাড়ৈ,নীলিমা বাড়ৈ,"উপসহকারী কৃষি অফিসার (ব্লকঃ মূলপাড়া, মৃধাকান্দি ও মহিষখোলা), পরামর্শ কেন্দ্রঃ মোক্তারেরচর ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43997,agriculture_office,আঃ কাদের,আঃ কাদের,"উপসহকারী কৃষি অফিসার (ব্লকঃ শাওড়া, নশাসন ও মালতকান্দি), পরামর্শ কেন্দ্রঃ নশাসন ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43998,agriculture_office,মো: কাওছার খান,মো: কাওছার খান,"উপসহকারী কৃষি অফিসার (ব্লকঃ শিরঙ্গল, আকশা ও যোগপাট্টা), পরামর্শ কেন্দ্রঃ ফতেজঙ্গপুর ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+43999,agriculture_office,রমেন বিশ্বাস,রমেন বিশ্বাস,"উপসহকারী কৃষি অফিসার (ব্লকঃ সালধ, ডিংগামানিক ও থিরপাড়া), পরামর্শ কেন্দ্রঃ ডিংগামানিক ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+44000,agriculture_office,সুলতা দাস,সুলতা দাস,"উপসহকারী কৃষি অফিসার (ব্লকঃ সুরেশ্বর, নন্দনসার ও রাহাপাড়া), পরামর্শ কেন্দ্রঃ ঘড়িষার ইউনিয়ন পরিষদ",কৃষি কর্মকর্তার কার্যালয়,,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+44001,agriculture_office,মেহেদী হাসান,মেহেদী হাসান,কৃষি সম্প্রসারণ অফিসার,কৃষি কর্মকর্তার কার্যালয়,+880 601-59111,,Naria,নড়িয়া,,,source,https://dae.naria.shariatpur.gov.bd/pages/officers
+44002,union_parishad,মিহির চক্রবর্তী,মিহির চক্রবর্তী,ইউপি চেয়ারম্যান,কেদারপুর ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Kedarpur,কেদারপুর,source,https://kedarpurup.shariatpur.gov.bd/pages/leaders
+44003,union_parishad,সাহিনা আক্তার,সাহিনা আক্তার,ইউপি সচিব,কেদারপুর ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Kedarpur,কেদারপুর,source,https://kedarpurup.shariatpur.gov.bd/pages/officers
+44004,food_office,মোঃ সেলিম আহমদ,মোঃ সেলিম আহমদ,"উপজেলা খাদ্য নিয়ন্ত্রক, নড়িয়া, শরীয়তপুর",খাদ্য নিয়ন্ত্রকের কার্যালয়,02478816081,ucf.srp.naria@dgfood.gov.bd,Naria,নড়িয়া,,,source,https://food.naria.shariatpur.gov.bd/pages/officers
+44005,food_office,হাবিবুর রহমান,হাবিবুর রহমান,খাদ্য পরিদর্শক,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Naria,নড়িয়া,,,source,https://food.naria.shariatpur.gov.bd/pages/officers
+44006,union_parishad,আঃ রব খাঁন,আঃ রব খাঁন,ইউপি চেয়ারম্যান,ঘড়িষার ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Garishar,ঘড়িষার,source,https://garisharup.shariatpur.gov.bd/pages/leaders
+44007,union_parishad,আহসান হাবিব,আহসান হাবিব,ইউপি প্রশাসনিক কর্মকর্তা,ঘড়িষার ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Garishar,ঘড়িষার,source,https://garisharup.shariatpur.gov.bd/pages/officers
+44008,union_parishad,মোঃ এনায়েত উল্লাহ,মোঃ এনায়েত উল্লাহ,ইউপি চেয়ারম্যান,চরআত্রা ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Charatra,চরআত্রা,source,https://charatraup.shariatpur.gov.bd/pages/leaders
+44009,union_parishad,মুহাম্মদ আবুল কাশেম,মুহাম্মদ আবুল কাশেম,ইউপি সচিব,চরআত্রা ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Charatra,চরআত্রা,source,https://charatraup.shariatpur.gov.bd/pages/officers
+44010,union_parishad,আনোয়ার হোসেন মাদবর,আনোয়ার হোসেন মাদবর,ইউপি চেয়ারম্যান,জপসা ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Japsa,জপসা,source,https://japsaup.shariatpur.gov.bd/pages/leaders
+44011,union_parishad,আলহাজ্ব আব্দুল আজিজ সরদার,আলহাজ্ব আব্দুল আজিজ সরদার,ইউপি চেয়ারম্যান,ডিংগামানিক ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Dingamanik,ডিংগামানিক,source,https://dingamanikup.shariatpur.gov.bd/pages/leaders
+44012,union_parishad,রিপন সাধু,রিপন সাধু,ইউপি সচিব,ডিংগামানিক ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Dingamanik,ডিংগামানিক,source,https://dingamanikup.shariatpur.gov.bd/pages/officers
+44013,other_office,মোঃ রমজান আলী,মোঃ রমজান আলী,উপজেলা আইসিটি অফিসার,"তথ্য ও যোগাযোগ প্রযুক্তি অধিদপ্তর, নড়িয়া উপজেলা",,,Naria,নড়িয়া,,,source,https://doict.naria.shariatpur.gov.bd/pages/officers
+44014,union_parishad,মোঃ জাকির হোসেন,মোঃ জাকির হোসেন,ইউপি চেয়ারম্যান,নওপাড়া ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Nowpara,নওপাড়া,source,https://nowparaup.shariatpur.gov.bd/pages/leaders
+44015,municipality,মোঃ আলআমিন,মোঃ আলআমিন,অফিস সহায়ক,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44016,municipality,মেহেদী হাসান,মেহেদী হাসান,আদায়কারী,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44017,municipality,মাহবুব রহমান,মাহবুব রহমান,উচ্চমান সহকারী,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44018,municipality,মোহাম্মদ আতাউর রহমান,মোহাম্মদ আতাউর রহমান,"কর আদায়কারী, ক",নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44019,municipality,সোহাগ ছৈয়াল,সোহাগ ছৈয়াল,নিম্নমান সহকারী কাম মুদ্রাক্ষরিক,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44020,municipality,মোঃ অহিদুল মিয়া,মোঃ অহিদুল মিয়া,পৌর নির্বাহী কর্মকর্তা,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44021,municipality,হযরত আলী মিয়া মাহফুজ,হযরত আলী মিয়া মাহফুজ,প্রধান সহকারী,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44022,municipality,কাওসার আহমেদ,কাওসার আহমেদ,বিল ক্লার্ক,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44023,municipality,মোঃ ফরহাদ হোসেন,মোঃ ফরহাদ হোসেন,সহকারী কর আদায়কারী,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44024,municipality,খন্দকার ফিরোজ আহমেদ,খন্দকার ফিরোজ আহমেদ,সহকারী প্রকৌশলী (সিভিল),নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44025,municipality,মোঃ লুৎফর রহমান,মোঃ লুৎফর রহমান,সহকারী লাইসেন্স পরিদর্শক,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44026,municipality,অমারেশ কুমার,অমারেশ কুমার,হিসাবরক্ষক,নড়িয়া পৌরসভা,,,Naria,নড়িয়া,,,source,https://nariamunicipality.gov.bd/pages/officers
+44027,union_parishad,মাস্টার দেলোয়ার হোসেন তালুকদার,মাস্টার দেলোয়ার হোসেন তালুকদার,ইউপি চেয়ারম্যান,নশাসন ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Nashason,নশাসন,source,https://nashasonup.shariatpur.gov.bd/pages/leaders
+44028,union_parishad,আবু মুছা আল আশারা,আবু মুছা আল আশারা,ইউপি সচিব,নশাসন ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Nashason,নশাসন,source,https://nashasonup.shariatpur.gov.bd/pages/officers
+44029,other_office,সমীর,সমীর,শাখা ব্যবস্থাপক,পল্লী সঞ্চয় ব্যাংক,,bmnaria@pallisanchaybank.gov.bd,Naria,নড়িয়া,,,source,https://ebek.naria.shariatpur.gov.bd/pages/officers
+44030,other_office,মোঃ আহম্মেদ রেজা আল মামুন,মোঃ আহম্মেদ রেজা আল মামুন,উপজেলা প্রকল্প বাস্তবায়ন কর্মকর্তা(অঃ দঃ),প্রকল্প বাস্তবায়ন কর্মকর্তার অফিস,,,Naria,নড়িয়া,,,source,https://pio.naria.shariatpur.gov.bd/pages/officers
+44031,other_office,অপূর্ব ভক্ত,অপূর্ব ভক্ত,উপসহকারী প্রকৌশলী,প্রকল্প বাস্তবায়ন কর্মকর্তার অফিস,,,Naria,নড়িয়া,,,source,https://pio.naria.shariatpur.gov.bd/pages/officers
+44032,union_parishad,শওকত হোসেন জুয়েল,শওকত হোসেন জুয়েল,ইউপি চেয়ারম্যান,ফতেজংপুর ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Fategongpur,ফতেজংপুর,source,https://fategongpurup.shariatpur.gov.bd/pages/leaders
+44033,rural_development_office,শরীফ মোঃ ফয়সল,শরীফ মোঃ ফয়সল,উপজেলা পল্লী উন্নয়ন অফিসার,বিআরডিবি,02478816105,,Naria,নড়িয়া,,,source,https://brdb.naria.shariatpur.gov.bd/pages/officers
+44034,rural_development_office,অনন্ত হালদার,অনন্ত হালদার,সহকারী পল্লী উন্নয়ন কর্মকর্তা,বিআরডিবি,+8802478816105,,Naria,নড়িয়া,,,source,https://brdb.naria.shariatpur.gov.bd/pages/officers
+44035,rural_development_office,শেখ মিজানুর রহমান,শেখ মিজানুর রহমান,সহকারী পল্লী উন্নয়ন কর্মকর্তা,বিআরডিবি,02478816105,,Naria,নড়িয়া,,,source,https://brdb.naria.shariatpur.gov.bd/pages/officers
+44036,union_parishad,মলিনা নাসরিন,মলিনা নাসরিন,Secretary,বিঝারি ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Bijari,বিঝারি,source,https://bijariup.shariatpur.gov.bd/pages/officers
+44037,union_parishad,আলী আহাম্মেদ কাজী,আলী আহাম্মেদ কাজী,ইউপি চেয়ারম্যান,বিঝারি ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Bijari,বিঝারি,source,https://bijariup.shariatpur.gov.bd/pages/leaders
+44038,union_parishad,মোঃ আলমগীর হোসেন,মোঃ আলমগীর হোসেন,ইউপি চেয়ারম্যান,ভূমখাড়া ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Vumkhara,ভূমখাড়া,source,https://vumkharaup.shariatpur.gov.bd/pages/leaders
+44039,union_parishad,জুলহাস উদ্দিন,জুলহাস উদ্দিন,ইউপি সচিব,ভূমখাড়া ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Vumkhara,ভূমখাড়া,source,https://vumkharaup.shariatpur.gov.bd/pages/officers
+44040,union_parishad,শহিদুল ইসলাম শিকদার,শহিদুল ইসলাম শিকদার,ইউপি চেয়ারম্যান,ভোজেশ্বর ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Vojeshwar,ভোজেশ্বর,source,https://vojeshwarup.shariatpur.gov.bd/pages/leaders
+44041,union_parishad,সুরেন চক্রবর্তী,সুরেন চক্রবর্তী,সচিব,ভোজেশ্বর ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Vojeshwar,ভোজেশ্বর,source,https://vojeshwarup.shariatpur.gov.bd/pages/officers
+44042,union_parishad,মোঃ বাদশা শেখ,মোঃ বাদশা শেখ,ইউপি চেয়ারম্যান,মোত্তারেরচর ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Moktererchar,মোত্তারেরচর,source,https://mokterercharup.shariatpur.gov.bd/pages/leaders
+44043,union_parishad,আল আমিন ছৈয়াল,আল আমিন ছৈয়াল,ইউপি সচিব,মোত্তারেরচর ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Moktererchar,মোত্তারেরচর,source,https://mokterercharup.shariatpur.gov.bd/pages/officers
+44044,union_parishad,আসিবুর রহমান সুমন,আসিবুর রহমান সুমন,ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা,রাজনগর ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Rajnagar,রাজনগর,source,https://rajnagarup.shariatpur.gov.bd/pages/officers
+44045,union_parishad,মোঃ আবু আলেম মাদবর,মোঃ আবু আলেম মাদবর,ইউপি চেয়ারম্যান,রাজনগর ইউনিয়ন পরিষদ,,,Naria,নড়িয়া,Rajnagar,রাজনগর,source,https://rajnagarup.shariatpur.gov.bd/pages/leaders
+44046,cooperative_office,আফজাল হোসেন,আফজাল হোসেন,উপজেলা সমবায় অফিসার,সমবায় অফিস,060159125,,Naria,নড়িয়া,,,source,https://cooparative.naria.shariatpur.gov.bd/pages/officers
+44047,health_office,ডাঃ বি এম রাইসুল সাইফ,ডাঃ বি এম রাইসুল সাইফ,আবাসিক মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44048,health_office,ড. কামরুল জমাদ্দার,ড. কামরুল জমাদ্দার,"উপজেলা স্বাস্থ্য ও পঃ পঃ কর্মকর্তা, নড়িয়া, শরীয়তপুর",স্বাস্থ্য কমপ্লেক্স,,naria@uhfpo.dghs.gov.bd,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44049,health_office,মোঃ আনিসুল ইসলাম নাবেদ,মোঃ আনিসুল ইসলাম নাবেদ,মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44050,health_office,সোয়াদ মোঃ ইকরামুল হক,সোয়াদ মোঃ ইকরামুল হক,মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44051,health_office,মুবিনা বিনতে মান্নান,মুবিনা বিনতে মান্নান,মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44052,health_office,কামরুল হাসান,কামরুল হাসান,মেডিকেল অফিসার (ভেষজ ),স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44053,health_office,"এইচ, এম তানভীর আহমেদ","এইচ, এম তানভীর আহমেদ",সহকারী ডেন্টাল সার্জস,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44054,health_office,মাহমুদা নাজনীন,মাহমুদা নাজনীন,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44055,health_office,ডা. হাজেরা আক্তার,ডা. হাজেরা আক্তার,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44056,health_office,মানছুরা ইসলাম,মানছুরা ইসলাম,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44057,health_office,মেহেরাজ মজুমদার,মেহেরাজ মজুমদার,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44058,health_office,ইসরাত রিজওয়ানা,ইসরাত রিজওয়ানা,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44059,health_office,স্বর্ণা সায়ন্তী সাহা,স্বর্ণা সায়ন্তী সাহা,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44060,health_office,আদৃতা আবেদীন,আদৃতা আবেদীন,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44061,health_office,প্রজ্ঞা পারমিতা অঙ্কুর,প্রজ্ঞা পারমিতা অঙ্কুর,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44062,health_office,সুলতানা রাজিয়া,সুলতানা রাজিয়া,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44063,health_office,কাওসার হোসেন,কাওসার হোসেন,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44064,health_office,শফিকুল ইসলাম,শফিকুল ইসলাম,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44065,health_office,রেহানা,রেহানা,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44066,health_office,রুনা,রুনা,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44067,health_office,লাইজু আক্তার,লাইজু আক্তার,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44068,health_office,খনা সরকার,খনা সরকার,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Naria,নড়িয়া,,,source,https://hfwc.naria.shariatpur.gov.bd/pages/officers
+44069,other_office,মনজুরুল আলম,মনজুরুল আলম,উপজেলা নির্বাচন অফিসার,ec.zajira.shariatpur,0602756026,,Zajira,জাজিরা,,,source,https://ec.zajira.shariatpur.gov.bd/pages/officers
+44070,rural_development_office,Sabuj Sheikh,,SECOND OFFICER (GENARAL),উপজেলা একটি বাড়ি একটি খামার প্রকল্প অফিস,,,Zajira,জাজিরা,,,source,https://ebek.zajira.shariatpur.gov.bd/pages/officers
+44071,other_office,খায়রুল ইসলাম,খায়রুল ইসলাম,উপজেলা একাডেমিক সুপারভাইজার,উপজেলা একাডেমিক সুপারভাইজারের কার্যালয়,,,Zajira,জাজিরা,,,source,https://asu.zajira.shariatpur.gov.bd/pages/officers
+44072,agriculture_office,ইসমাইল হোসেন,ইসমাইল হোসেন,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44073,agriculture_office,নজরুল ইসলাম,নজরুল ইসলাম,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44074,agriculture_office,মোহাম্মাদ নিজামউদ্দিন শিকদার,মোহাম্মাদ নিজামউদ্দিন শিকদার,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44075,agriculture_office,এম সাইফুল হক,এম সাইফুল হক,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44076,agriculture_office,মোহাম্মদ আজহারুল ইসলাম,মোহাম্মদ আজহারুল ইসলাম,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44077,agriculture_office,"এস, এম, রাহাত সনজীব","এস, এম, রাহাত সনজীব",উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44078,agriculture_office,অজয় পুন্ডরী,অজয় পুন্ডরী,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44079,agriculture_office,কাজী আবু বকর,কাজী আবু বকর,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44080,agriculture_office,রুবেল মিয়া,রুবেল মিয়া,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44081,agriculture_office,নাসির উদ্দিন হাওলাদার,নাসির উদ্দিন হাওলাদার,উপসহকারী কৃষি কর্মকর্তা,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44082,agriculture_office,জিয়াসমিন আক্তার,জিয়াসমিন আক্তার,উপসহকারী কৃষি কর্মকর্তা,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44083,agriculture_office,হাসান হাফিজুর রহমান,হাসান হাফিজুর রহমান,উপসহকারী কৃষি কর্মকর্তা,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44084,agriculture_office,মো: দেলোয়ার হোসেন,মো: দেলোয়ার হোসেন,উপসহকারী কৃষি কর্মকর্তা,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44085,agriculture_office,জাকির হোসেন,জাকির হোসেন,উপসহকারী কৃষি কর্মকর্তা,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44086,agriculture_office,মো: মাহাবুবুর রহমান,মো: মাহাবুবুর রহমান,উপসহকারী কৃষি কর্মকর্তা,উপজেলা কৃষি অফিস,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44087,agriculture_office,মোহাম্মাদ সোহেল,মোহাম্মাদ সোহেল,অতিরিক্ত কৃষি অফিসার,উপজেলা কৃষি অফিসারের কার্যালয়,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44088,agriculture_office,মোঃ আরিফুর রহমান,মোঃ আরিফুর রহমান,উপজেলা কৃষি অফিসার,উপজেলা কৃষি অফিসারের কার্যালয়,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44089,agriculture_office,মোঃ রফিকুল ইসলাম,মোঃ রফিকুল ইসলাম,উপসহকারী উদ্ভিদ সংরক্ষণ অফিসার,উপজেলা কৃষি অফিসারের কার্যালয়,0602756012,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44090,agriculture_office,মোঃ সাজেদুল ইসলাম,মোঃ সাজেদুল ইসলাম,কৃষি সম্প্রসারণ অফিসার,উপজেলা কৃষি অফিসারের কার্যালয়,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44091,engineering_office,সুমন চৌধুরী,সুমন চৌধুরী,উপ-সহকারী প্রকৌশলী,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,Zajira,জাজিরা,,,source,https://dphe.zajira.shariatpur.gov.bd/pages/officers
+44092,upazila_nirbahi_office,মোঃ আল ইমরান,মোঃ আল ইমরান,উপজেলা নির্বাহী অফিসার,"উপজেলা নির্বাহী অফিসারের কার্যালয়, জাজিরা",+880602756001,unozajira@mopa.gov.bd,Zajira,জাজিরা,,,source,https://zajira.shariatpur.gov.bd/pages/officers
+44093,health_office,মফিজুল হক,মফিজুল হক,উপজেলা পরিবার পরিকল্পনা কর্মকর্তা,উপজেলা পরিবার পরিকল্পনা কার্যালয়,06027-56057,ufpojajira@dgfp.gov.bd,Zajira,জাজিরা,,,source,https://fpo.zajira.shariatpur.gov.bd/pages/officers
+44094,health_office,ডা. শেখ জাকির হোসেন,ডা. শেখ জাকির হোসেন,মেডিকেল অফিসার (এমসিএইচ-এফপি),উপজেলা পরিবার পরিকল্পনা কার্যালয়,,,Zajira,জাজিরা,,,source,https://fpo.zajira.shariatpur.gov.bd/pages/officers
+44095,health_office,মফিজুল হক,মফিজুল হক,মেডিকেল অফিসার (এমসিএইচ-এফপি) (অ. দা.),উপজেলা পরিবার পরিকল্পনা কার্যালয়,,ufpojajira@dgfp.gov.bd,Zajira,জাজিরা,,,source,https://fpo.zajira.shariatpur.gov.bd/pages/officers
+44096,statistics_office,অমলেন্দু সূত্রধর,অমলেন্দু সূত্রধর,পরিসংখ্যান কর্মকর্তা (অ.দা.),"উপজেলা পরিসংখ্যান কার্যালয়, জাজিরা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://bbs.zajira.shariatpur.gov.bd/pages/officers
+44097,other_office,জনাব আশরাফুল আলম খান,জনাব আশরাফুল আলম খান,ডেপুটি জেনারেল ম্যানেজার (জাজিরা জোনাল অফিস),উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,Zajira,জাজিরা,,,source,https://pbs.zajira.shariatpur.gov.bd/pages/officers
+44098,other_office,মোঃ আলামগীর হোসেন,মোঃ আলামগীর হোসেন,সহকারী উপজেলা পাট কর্মকর্তা,উপজেলা পাট উন্নয়ন অফিস,,,Zajira,জাজিরা,,,source,https://doj.zajira.shariatpur.gov.bd/pages/officers
+44099,post_office,আঃ কাদের মিয়া,আঃ কাদের মিয়া,পোস্ট মাস্টার,উপজেলা পোস্ট অফিস,,,Zajira,জাজিরা,,,source,https://post.zajira.shariatpur.gov.bd/pages/officers
+44100,engineering_office,মো: জাহিদ হোসেন,মো: জাহিদ হোসেন,উপ-সহকারী প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, জাজিরা উপজেলা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://aolged.zajira.shariatpur.gov.bd/pages/officers
+44101,engineering_office,আহমেদ কায়সার তুষার,আহমেদ কায়সার তুষার,উপ-সহকারী প্রকৌশলী( এমএসআরডিপি),"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, জাজিরা উপজেলা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://lged.zajira.shariatpur.gov.bd/pages/officers
+44102,engineering_office,মোঃ আব্দুর রহমান,মোঃ আব্দুর রহমান,উপজেলা প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, জাজিরা উপজেলা, শরীয়তপুর",,ue.janjira@lged.gov.bd,Zajira,জাজিরা,,,source,https://lged.zajira.shariatpur.gov.bd/pages/officers
+44103,engineering_office,মনির হোসেন,মনির হোসেন,উপসহকারী প্রকৌশলী (চ:দা:),"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, জাজিরা উপজেলা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://lged.zajira.shariatpur.gov.bd/pages/officers
+44104,health_office,ডা. মো. নূরে - আলম,ডা. মো. নূরে - আলম,উপজেলা প্রাণিসম্পদ কর্মকর্তা,উপজেলা প্রাণিসম্পদ দপ্তর ও ভেটেরিনারি হাসপাতাল,,,Zajira,জাজিরা,,,source,https://dls.zajira.shariatpur.gov.bd/pages/officers
+44105,fisheries_livestock_office,ডা: মো: সোহাগ,ডা: মো: সোহাগ,ভেটেরিনারি সার্জন,উপজেলা প্রাণী সম্পদ অফিস,,,Zajira,জাজিরা,,,source,https://dls.zajira.shariatpur.gov.bd/pages/officers
+44106,education_office,মিরাজুল ইসলাম,মিরাজুল ইসলাম,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,উপজেলা প্রাথমিক শিক্ষা অফিস,,,Zajira,জাজিরা,,,source,https://deo.zajira.shariatpur.gov.bd/pages/officers
+44107,education_office,মোহাম্মদ বজলুর রহমান,মোহাম্মদ বজলুর রহমান,উপজেলা প্রাথমিক শিক্ষা কর্মকর্তা,"উপজেলা প্রাথমিক শিক্ষা অফিস, জাজিরা",,,Zajira,জাজিরা,,,source,https://deo.zajira.shariatpur.gov.bd/pages/officers
+44108,education_office,মো. মিনহাজুর রহমান,মো. মিনহাজুর রহমান,উপজেলা সহকারী প্রাথমিক শিক্ষা কর্মকর্তা,"উপজেলা প্রাথমিক শিক্ষা অফিস, জাজিরা",,,Zajira,জাজিরা,,,source,https://deo.zajira.shariatpur.gov.bd/pages/officers
+44109,education_office,গোলাম মোস্তফা মিয়া,গোলাম মোস্তফা মিয়া,উপজেলা সহকারী প্রাথমিক শিক্ষা কর্মকর্তা,"উপজেলা প্রাথমিক শিক্ষা অফিস, জাজিরা",,,Zajira,জাজিরা,,,source,https://deo.zajira.shariatpur.gov.bd/pages/officers
+44110,other_office,মোঃ এনামুল হক,মোঃ এনামুল হক,ফরেস্টার,উপজেলা বন অফিস,,,Zajira,জাজিরা,,,source,https://forest.zajira.shariatpur.gov.bd/pages/officers
+44111,other_office,মোঃ সাজজাদ হোসেন,মোঃ সাজজাদ হোসেন,"সহকারী কমিশনার (ভূমি), জাজিরা, শরীয়তপুর",উপজেলা ভুমি অফিস,,,Zajira,জাজিরা,,,source,https://acl.zajira.shariatpur.gov.bd/pages/officers
+44112,women_affairs_office,মুক্তি রানী রায়,মুক্তি রানী রায়,উপজেলা মহিলা বিষয়ক কর্মকর্তা,উপজেলা মহিলা বিষয়ক কর্মকর্তার কার্যালয় জাজিরা শরীয়তপুর,,,Zajira,জাজিরা,,,source,https://dwa.zajira.shariatpur.gov.bd/pages/officers
+44113,education_office,খায়রুল ইসলাম,খায়রুল ইসলাম,উপজেলা একাডেমিক সুপারভাইজার,উপজেলা মাধ্যমিক শিক্ষা অফিস,,,Zajira,জাজিরা,,,source,https://seo.zajira.shariatpur.gov.bd/pages/officers
+44114,education_office,মোঃ মোজাম্মেল হক,মোঃ মোজাম্মেল হক,উপজেলা মাধ্যমিক শিক্ষা অফিসার,উপজেলা মাধ্যমিক শিক্ষা অফিস,06027-56054,,Zajira,জাজিরা,,,source,https://seo.zajira.shariatpur.gov.bd/pages/officers
+44115,youth_office,বি এম আইয়ুব আলী,বি এম আইয়ুব আলী,অফিস সহকারী কাম কম্পিউটার অপারেটর,"উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়, জাজিরা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://youth.zajira.shariatpur.gov.bd/pages/officers
+44116,youth_office,নারগীস আক্তার,নারগীস আক্তার,অফিস সহায়ক,"উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়, জাজিরা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://youth.zajira.shariatpur.gov.bd/pages/officers
+44117,youth_office,মোঃ জাহিদুল ইসলাম,মোঃ জাহিদুল ইসলাম,উপজেলা যুব উন্নয়ন কর্মকর্তা,"উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়, জাজিরা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://youth.zajira.shariatpur.gov.bd/pages/officers
+44118,youth_office,মোঃ নাসির উদ্দিন,মোঃ নাসির উদ্দিন,ক্যাশিয়ার,"উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়, জাজিরা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://youth.zajira.shariatpur.gov.bd/pages/officers
+44119,youth_office,মোঃ মোক্তার হোসেন,মোঃ মোক্তার হোসেন,সহকারী উপজেলা যুব উন্নয়ন কর্মকর্তা,"উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়, জাজিরা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://youth.zajira.shariatpur.gov.bd/pages/officers
+44120,youth_office,মোঃ রুহুল আমিন,মোঃ রুহুল আমিন,সহকারী উপজেলা যুব উন্নয়ন কর্মকর্তা,"উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়, জাজিরা, শরীয়তপুর",,,Zajira,জাজিরা,,,source,https://youth.zajira.shariatpur.gov.bd/pages/officers
+44121,cooperative_office,নাজমা আক্তার,নাজমা আক্তার,উপজেলা সমবায় অফিসার,উপজেলা সমবায় কার্যালয়,,,Zajira,জাজিরা,,,source,https://cooparative.zajira.shariatpur.gov.bd/pages/officers
+44122,social_services_office,শাহ্ আলম,শাহ্ আলম,উপজেলা সমাজসেবা অফিসার,"উপজেলা সমাজসেবা কার্যালয়, জাজিরা, শরীয়তপুর",,usso.zajira@dss.gov.bd,Zajira,জাজিরা,,,source,https://dss.zajira.shariatpur.gov.bd/pages/officers
+44123,other_office,রাশিদা ইয়াছমিন মিলি,রাশিদা ইয়াছমিন মিলি,সাব -রেজিস্ট্রার,উপজেলা সাব রেজিস্ট্রার অফিস,,,Zajira,জাজিরা,,,source,https://sr.zajira.shariatpur.gov.bd/pages/officers
+44124,other_office,মোঃ আব্দুল খালেক,মোঃ আব্দুল খালেক,উপজেলা হিসাবরক্ষণ কর্মকর্তা,উপজেলা হিসাব রক্ষণ অফিস,,,Zajira,জাজিরা,,,source,https://dao.zajira.shariatpur.gov.bd/pages/officers
+44125,agriculture_office,নিশিত বিশ্বাস,নিশিত বিশ্বাস,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিসারের কার্যালয়,,,Zajira,জাজিরা,,,source,https://dae.zajira.shariatpur.gov.bd/pages/officers
+44126,union_parishad,আক্তার হোসেন বেপারী,আক্তার হোসেন বেপারী,ইউপি চেয়ারম্যান,কুন্ডেরচর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Kundarchar,কুন্ডেরচর,source,https://kundarcharup.shariatpur.gov.bd/pages/leaders
+44127,union_parishad,হাবিবুর রহমান,হাবিবুর রহমান,ইউপি সচিব,কুন্ডেরচর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Kundarchar,কুন্ডেরচর,source,https://kundarcharup.shariatpur.gov.bd/pages/officers
+44128,food_office,মোহাম্মদ রাশেদ উজ্জামান খান,মোহাম্মদ রাশেদ উজ্জামান খান,উপজেলা খাদ্য নিয়ন্ত্রক,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Zajira,জাজিরা,,,source,https://food.zajira.shariatpur.gov.bd/pages/officers
+44129,food_office,তাসলিমা আখতার,তাসলিমা আখতার,খাদ্য পরিদর্শক,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Zajira,জাজিরা,,,source,https://food.zajira.shariatpur.gov.bd/pages/officers
+44130,food_office,খাদিজা খাতুন,খাদিজা খাতুন,খাদ্য পরিদর্শক,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Zajira,জাজিরা,,,source,https://food.zajira.shariatpur.gov.bd/pages/officers
+44131,food_office,মোঃ রায়হান আল জামান খান,মোঃ রায়হান আল জামান খান,খাদ্য পরিদর্শক,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Zajira,জাজিরা,,,source,https://food.zajira.shariatpur.gov.bd/pages/officers
+44132,food_office,নাইমা,নাইমা,সহকারী উপ-খাদ্য পরিদর্শক,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Zajira,জাজিরা,,,source,https://food.zajira.shariatpur.gov.bd/pages/officers
+44133,union_parishad,কাজী আমিনুল ইসলাম,কাজী আমিনুল ইসলাম,ইউপি চেয়ারম্যান,জয়নগর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Jaynagor,জয়নগর,source,https://jaynagorup.shariatpur.gov.bd/pages/leaders
+44134,union_parishad,অজয় কুমার ভাওয়াল,অজয় কুমার ভাওয়াল,ইউপি সচিব,জয়নগর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Jaynagor,জয়নগর,source,https://jaynagorup.shariatpur.gov.bd/pages/officers
+44135,municipality,শাহাজাদুল ইসলাম,শাহাজাদুল ইসলাম,সহকারী প্রকৌশলী,জাজিরা পৌরসভা,,,Zajira,জাজিরা,,,source,https://pourashava.zajira.shariatpur.gov.bd/pages/officers
+44136,union_parishad,আব্দুর রহমান হাওলাদার,আব্দুর রহমান হাওলাদার,ইউপি চেয়ারম্যান,জাজিরা সদর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Zajira Sadar,জাজিরা সদর,source,https://zajirasadarup.shariatpur.gov.bd/pages/leaders
+44137,union_parishad,জনাব গোলাম মোস্তফা,জনাব গোলাম মোস্তফা,ইউপি সচিব,জাজিরা সদর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Zajira Sadar,জাজিরা সদর,source,https://zajirasadarup.shariatpur.gov.bd/pages/officers
+44138,other_office,মোহাম্মদ মনিরুজ্জামান,মোহাম্মদ মনিরুজ্জামান,সহকারী প্রোগ্রামার(উপজেলা আইসিটি অফিসার),"তথ্য ও যোগাযোগ প্রযুক্তি অধিদপ্তর, জাজিরা উপজেলা",+880602756015,mohammad.maniruzzaman@doict.gov.bd,Zajira,জাজিরা,,,source,https://doict.zajira.shariatpur.gov.bd/pages/officers
+44139,union_parishad,মোহাম্মদ আলমগীর হোসেন,মোহাম্মদ আলমগীর হোসেন,ইউপি চেয়ারম্যান,নাওডোবা ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Nawdoba,নাওডোবা,source,https://nawdobaup.shariatpur.gov.bd/pages/leaders
+44140,union_parishad,মোহাম্মদ এমরান হোসেন,মোহাম্মদ এমরান হোসেন,প্রশাসনিক কর্মকর্তা,নাওডোবা ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Nawdoba,নাওডোবা,source,https://nawdobaup.shariatpur.gov.bd/pages/officers
+44141,other_office,মো: আশরাফুজ্জামান,মো: আশরাফুজ্জামান,দারিদ্র্য বিমোচন কর্মকর্তা,"পল্লী দারিদ্র্য বিমোচন ফাউন্ডেশন (পিডিবিএফ), জাজিরা",,,Zajira,জাজিরা,,,source,https://pdbf.zajira.shariatpur.gov.bd/pages/officers
+44142,union_parishad,জনাব আবুল হোসেন ফরাজী,জনাব আবুল হোসেন ফরাজী,ইউপি চেয়ারম্যান,পালেরচর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Palerchar,পালেরচর,source,https://palercharup.shariatpur.gov.bd/pages/leaders
+44143,union_parishad,লুৎফর রহমান,লুৎফর রহমান,ইউপি সচিব,পালেরচর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Palerchar,পালেরচর,source,https://palercharup.shariatpur.gov.bd/pages/officers
+44144,union_parishad,মোঃ এমরান হোসেন,মোঃ এমরান হোসেন,ইউ.পি প্রশাসনিক কর্মকর্তা,পুর্ব নাওডোবা ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Purba Nawdoba,পুর্ব নাওডোবা,source,https://purbanawdobaup.shariatpur.gov.bd/pages/officers
+44145,union_parishad,মোঃ আলতাফ হোসেন খান,মোঃ আলতাফ হোসেন খান,ইউপি চেয়ারম্যান,পুর্ব নাওডোবা ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Purba Nawdoba,পুর্ব নাওডোবা,source,https://purbanawdobaup.shariatpur.gov.bd/pages/leaders
+44146,other_office,মোঃ সোহাগ,মোঃ সোহাগ,উপ-সহকারী প্রকৌশলী,প্রকল্প বাস্তবায়ন কর্মকর্তার অফিস,,,Zajira,জাজিরা,,,source,https://pio.zajira.shariatpur.gov.bd/pages/officers
+44147,other_office,মোঃ ইস্রাফিল হোসেন,মোঃ ইস্রাফিল হোসেন,উপজেলা প্রকল্প বাস্তবায়ন কর্মকর্তা,প্রকল্প বাস্তবায়ন কর্মকর্তার অফিস,,,Zajira,জাজিরা,,,source,https://pio.zajira.shariatpur.gov.bd/pages/officers
+44148,union_parishad,মোঃ লুৎফর রহমান,মোঃ লুৎফর রহমান,ইউপি চেয়ারম্যান,বড়কান্দি ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Barokandi,বড়কান্দি,source,https://barokandiup.shariatpur.gov.bd/pages/leaders
+44149,union_parishad,মোঃ দেলোয়ার হোসেন,মোঃ দেলোয়ার হোসেন,ইউপি সচিব,বড়কান্দি ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Barokandi,বড়কান্দি,source,https://barokandiup.shariatpur.gov.bd/pages/officers
+44150,union_parishad,মোহাম্মদ আলমগীর হোসেন,মোহাম্মদ আলমগীর হোসেন,ইউনিয়ন প্রশাসনিক কর্মকর্তা,বড়গোপালপুর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Barogopalpur,বড়গোপালপুর,source,https://barogopalpurup.shariatpur.gov.bd/pages/officers
+44151,union_parishad,মাহবুবুর রহমান,মাহবুবুর রহমান,ইউপি চেয়ারম্যান,বড়গোপালপুর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Barogopalpur,বড়গোপালপুর,source,https://barogopalpurup.shariatpur.gov.bd/pages/leaders
+44152,rural_development_office,রিপন খন্দকার,রিপন খন্দকার,ইউআরডিও,বাংলাদেশ পল্লী উন্নয়ন বোর্ড,,,Zajira,জাজিরা,,,source,https://brdb.zajira.shariatpur.gov.bd/pages/officers
+44153,rural_development_office,অজয় মালো,অজয় মালো,সহকারী পল্লী উন্নয়ন কর্মকর্তা,বাংলাদেশ পল্লী উন্নয়ন বোর্ড,,,Zajira,জাজিরা,,,source,https://brdb.zajira.shariatpur.gov.bd/pages/officers
+44154,union_parishad,এসকান্দার আলী,এসকান্দার আলী,ইউপি চেয়ারম্যান,বি. কে. নগর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Bknagar,বি. কে. নগর,source,https://bknagarup.shariatpur.gov.bd/pages/leaders
+44155,union_parishad,রহমত উল্লাহ তুষার,রহমত উল্লাহ তুষার,সচিব(অতিরিক্ত),বি. কে. নগর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Bknagar,বি. কে. নগর,source,https://bknagarup.shariatpur.gov.bd/pages/officers
+44156,union_parishad,মোঃ কুদ্দুস বেপারী,মোঃ কুদ্দুস বেপারী,ইউপি চেয়ারম্যান,বিলাসপুর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Bilaspur,বিলাসপুর,source,https://bilaspurup.shariatpur.gov.bd/pages/leaders
+44157,union_parishad,মোহাম্মদ আনসার আলী,মোহাম্মদ আনসার আলী,ইউপি প্রশাসনিক কর্মকর্তা,বিলাসপুর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Bilaspur,বিলাসপুর,source,https://bilaspurup.shariatpur.gov.bd/pages/officers
+44158,union_parishad,আঃ জলিল মাদবর,আঃ জলিল মাদবর,ইউপি চেয়ারম্যান,মূলনা ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Mulna,মূলনা,source,https://mulnaup.shariatpur.gov.bd/pages/leaders
+44159,union_parishad,মোঃ সোহাগ মুন্সী,মোঃ সোহাগ মুন্সী,ইউপি প্রশাসনিক কর্মকর্তা,মূলনা ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Mulna,মূলনা,source,https://mulnaup.shariatpur.gov.bd/pages/officers
+44160,fisheries_livestock_office,মোঃ রমজানুল ইসলাম,মোঃ রমজানুল ইসলাম,উপজেলা মৎস্য অফিসার,মৎস্য কর্মকর্তার কার্যালয়,,ufozanjira@fisheries.gov.bd,Zajira,জাজিরা,,,source,https://fisheries.zajira.shariatpur.gov.bd/pages/officers
+44161,union_parishad,আবু ছাইম,আবু ছাইম,ইউনিয়ন পরিষদ সচিব,সেনেরচর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Shenerchar,সেনেরচর,source,https://shenercharup.shariatpur.gov.bd/pages/officers
+44162,union_parishad,জালাল জমাদার,জালাল জমাদার,ইউপি চেয়ারম্যান,সেনেরচর ইউনিয়ন পরিষদ,,,Zajira,জাজিরা,Shenerchar,সেনেরচর,source,https://shenercharup.shariatpur.gov.bd/pages/leaders
+44163,health_office,ডা: মোঃ রোমান বাদশা,ডা: মোঃ রোমান বাদশা,আবাসিক মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,jajira@uhfpo.dgsh.gov.bd,Zajira,জাজিরা,,,source,https://health.zajira.shariatpur.gov.bd/pages/officers
+44164,health_office,ডাঃ মাহমুদুল হাসান,ডাঃ মাহমুদুল হাসান,উপজেলা স্বাস্থ্য ও পঃ পঃ কর্মকর্তা,স্বাস্থ্য কমপ্লেক্স,,zajira@uhfpo.dghs.gov.bd,Zajira,জাজিরা,,,source,https://health.zajira.shariatpur.gov.bd/pages/officers
+44165,health_office,নাফি মোহাম্মদ,নাফি মোহাম্মদ,মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,,Zajira,জাজিরা,,,source,https://health.zajira.shariatpur.gov.bd/pages/officers
+44166,health_office,রেখা রাণী বিশ্বাস,রেখা রাণী বিশ্বাস,সিনিযর ষ্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,zajira@uhfpo.dghs.gov.bd,Zajira,জাজিরা,,,source,https://health.zajira.shariatpur.gov.bd/pages/officers
+44167,health_office,নমিতা রাণী নন্দী,নমিতা রাণী নন্দী,সিনিয়র ষ্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,zajira@uhfpo.dghs.gov.bd,Zajira,জাজিরা,,,source,https://health.zajira.shariatpur.gov.bd/pages/officers
+44168,health_office,রুথ শাহা,রুথ শাহা,সিনিয়র ষ্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,zajira@uhfpo.dghs.gov.bd,Zajira,জাজিরা,,,source,https://health.zajira.shariatpur.gov.bd/pages/officers
+44169,health_office,শিউলি বেগম,শিউলি বেগম,িসনিয়র ষ্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,zajira@uhfpo.dghs.gov.bd,Zajira,জাজিরা,,,source,https://health.zajira.shariatpur.gov.bd/pages/officers
+44170,union_parishad,মোঃ কবির হোসেন,মোঃ কবির হোসেন,Union Administrative Officer,আলাওলপুর ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Alaolpur,আলাওলপুর,source,https://alaolpurup.shariatpur.gov.bd/pages/officers
+44171,union_parishad,মোঃ উসমান গনি বেপারী,মোঃ উসমান গনি বেপারী,ইউপি চেয়ারম্যান,আলাওলপুর ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Alaolpur,আলাওলপুর,source,https://alaolpurup.shariatpur.gov.bd/pages/leaders
+44172,union_parishad,আশরাফুল ইসলাম,আশরাফুল ইসলাম,ইউপি সচিব,ইদিলপুর ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Edilpur,ইদিলপুর,source,https://edilpurup.shariatpur.gov.bd/pages/officers
+44173,union_parishad,সানিয়া বিনতে আফজল,সানিয়া বিনতে আফজল,প্রশাসক,ইদিলপুর ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Edilpur,ইদিলপুর,source,https://edilpurup.shariatpur.gov.bd/pages/officers
+44174,rural_development_office,সমীর,সমীর,Branch Manager,উপজেলা একটি বাড়ি একটি খামার প্রকল্প অফিস,,bmgosairhat@pallisanchaybank.gov.bd,Gosairhat,গোসাইরহাট,,,source,https://ebek.gosairhat.shariatpur.gov.bd/pages/officers
+44175,other_office,মোঃ আরিফুর রহমান,মোঃ আরিফুর রহমান,একাডেমিক সুপারভাইসার,উপজেলা একাডেমিক সুপারভাইজার,,,Gosairhat,গোসাইরহাট,,,source,https://asu.gosairhat.shariatpur.gov.bd/pages/officers
+44176,food_office,মো: তরিকুল ইসলাম,মো: তরিকুল ইসলাম,উপজেলা খাদ্য নিয়ন্ত্রক,উপজেলা খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Gosairhat,গোসাইরহাট,,,source,https://food.gosairhat.shariatpur.gov.bd/pages/officers
+44177,engineering_office,মোঃ আতাউল গনি,মোঃ আতাউল গনি,উপ-সহকারী প্রকৌশলী,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,Gosairhat,গোসাইরহাট,,,source,https://dphe.gosairhat.shariatpur.gov.bd/pages/officers
+44178,upazila_nirbahi_office,অমিত দত্ত,অমিত দত্ত,উপজেলা নির্বাহী অফিসার,"উপজেলা নির্বাহী অফিসারের কার্যালয়, গোসাইরহাট",06024-75001,unogoshairhat@mopa.gov.bd,Gosairhat,গোসাইরহাট,,,source,https://gosairhat.shariatpur.gov.bd/pages/officers
+44179,statistics_office,অমলেন্দু সূত্রধর,অমলেন্দু সূত্রধর,পরিসংখ্যান কর্মকর্তা(অ. দা.),উপজেলা পরিসংখ্যান অফিস,060151336,,Gosairhat,গোসাইরহাট,,,source,https://bbs.gosairhat.shariatpur.gov.bd/pages/officers
+44180,other_office,মোহাম্মদ শহীদুল ইসলাম,মোহাম্মদ শহীদুল ইসলাম,উপজেলা দারিদ্র‌্য বিমোচন কর্মকর্তা,উপজেলা পল্লী দারিদ্র বিমোচন ফাউন্ডেশন অফিস,,,Gosairhat,গোসাইরহাট,,,source,https://pdbf.gosairhat.shariatpur.gov.bd/pages/officers
+44181,engineering_office,মোঃ মাসুদ আলম,মোঃ মাসুদ আলম,উপ-সহকারী প্রকৌশলী,উপজেলা প্রকৌশলীর কার্যালয়,,,Gosairhat,গোসাইরহাট,,,source,https://lged.gosairhat.shariatpur.gov.bd/pages/officers
+44182,engineering_office,মোঃ জাকির হোসেন,মোঃ জাকির হোসেন,উপ-সহকারী প্রকৌশলী,"উপজেলা প্রকৌশলীর দপ্তর, এলজিইডি, গোসাইরহাট, শরীয়তপুর",,,Gosairhat,গোসাইরহাট,,,source,https://lged.gosairhat.shariatpur.gov.bd/pages/officers
+44183,engineering_office,মোঃ আবুল কালাম আজাদ,মোঃ আবুল কালাম আজাদ,উপজেলা প্রকৌশলী,"উপজেলা প্রকৌশলীর দপ্তর, এলজিইডি, গোসাইরহাট, শরীয়তপুর",,ue.goshairhat@lged.gov.bd,Gosairhat,গোসাইরহাট,,,source,https://lged.gosairhat.shariatpur.gov.bd/pages/officers
+44184,health_office,ডাঃ তুহিন-আল-ফেরদৌস,ডাঃ তুহিন-আল-ফেরদৌস,উপজেলা প্রাণিসম্পদ কর্মকর্তা,"উপজেলা প্রাণিসম্পদ দপ্তর ও ভেটেরিনারি হাসপাতাল, গোসাইরহাট, শরীয়তপুর",,,Gosairhat,গোসাইরহাট,,,source,https://dls.gosairhat.shariatpur.gov.bd/pages/officers
+44185,health_office,ডাঃ মোঃ তৌহিদুল ইসলাম,ডাঃ মোঃ তৌহিদুল ইসলাম,ভেটেরিনারি সার্জন,"উপজেলা প্রাণিসম্পদ দপ্তর ও ভেটেরিনারি হাসপাতাল, গোসাইরহাট, শরীয়তপুর",,,Gosairhat,গোসাইরহাট,,,source,https://dls.gosairhat.shariatpur.gov.bd/pages/officers
+44186,education_office,মোঃ মনির উজ্জামান খান,মোঃ মনির উজ্জামান খান,উপজেলা প্রাথমিক শিক্ষা অফিসার,"উপজেলা প্রাথমিক শিক্ষা অফিস, গোসাইরহাট, শরীয়তপুর",,,Gosairhat,গোসাইরহাট,,,source,https://deo.gosairhat.shariatpur.gov.bd/pages/officers
+44187,education_office,মোহাম্মদ নজরুল ইসলাম,মোহাম্মদ নজরুল ইসলাম,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,"উপজেলা প্রাথমিক শিক্ষা অফিস, গোসাইরহাট, শরীয়তপুর",,,Gosairhat,গোসাইরহাট,,,source,https://deo.gosairhat.shariatpur.gov.bd/pages/officers
+44188,education_office,সাকিল আহমেদ,সাকিল আহমেদ,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,"উপজেলা প্রাথমিক শিক্ষা অফিস, গোসাইরহাট, শরীয়তপুর",,,Gosairhat,গোসাইরহাট,,,source,https://deo.gosairhat.shariatpur.gov.bd/pages/officers
+44189,other_office,শেখ হুমায়ুন কবির,শেখ হুমায়ুন কবির,ভার প্রাপ্ত কর্মকর্তা,উপজেলা বন অফিস,,,Gosairhat,গোসাইরহাট,,,source,https://forest.gosairhat.shariatpur.gov.bd/pages/officers
+44190,land_office,শেখ নওশাদ হাসান,শেখ নওশাদ হাসান,"সহকারী কমিশনার (ভূমি), গোসাইরহাট, শরীয়তপুর",উপজেলা ভূমি অফিস,,,Gosairhat,গোসাইরহাট,,,source,https://acl.gosairhat.shariatpur.gov.bd/pages/officers
+44191,women_affairs_office,ফাতিমা নাহিয়ান,ফাতিমা নাহিয়ান,উপজেলা মহিলা বিষয়ক কর্মকর্তা,উপজেলা মহিলা বিষয়ক কর্মকর্তার কার্যালয়,,,Gosairhat,গোসাইরহাট,,,source,https://dwa.gosairhat.shariatpur.gov.bd/pages/officers
+44192,education_office,মোফাজ্জেল হোসেন,মোফাজ্জেল হোসেন,উপজেলা মাাধ্যমিক শিক্ষা অফিসার,উপজেলা মাধ্যমিক শিক্ষা অফিস,,,Gosairhat,গোসাইরহাট,,,source,https://seo.gosairhat.shariatpur.gov.bd/pages/officers
+44193,youth_office,মো: আক্তারুজ্জামান,মো: আক্তারুজ্জামান,উপজেলা যুব উন্নয়ন কর্মকর্তা,উপজেলা যুব উন্নয়ন অফিস,,,Gosairhat,গোসাইরহাট,,,source,https://youth.gosairhat.shariatpur.gov.bd/pages/officers
+44194,other_office,এস. এম. ছিদ্দিকুর রহমান,এস. এম. ছিদ্দিকুর রহমান,ইন্সট্রাক্টর,উপজেলা রিসোর্স সেন্টার,0602475109,,Gosairhat,গোসাইরহাট,,,source,https://urc.gosairhat.shariatpur.gov.bd/pages/officers
+44195,cooperative_office,মোহাঃ ইকবাল,মোহাঃ ইকবাল,উপজেলা সমবায় অফিসার,"উপজেলা সমবায় কার্যালয়, গোসাইরহাট, শরীয়তপুর",0602475176,,Gosairhat,গোসাইরহাট,,,source,https://cooparative.gosairhat.shariatpur.gov.bd/pages/officers
+44196,social_services_office,মোঃ জিল্লুর রহমান,মোঃ জিল্লুর রহমান,উপজেলা সমাজসেবা অফিসার,উপজেলা সমাজসেবা কার্যালয়,,usso.gosairhat@dss.gov.bd,Gosairhat,গোসাইরহাট,,,source,https://dss.gosairhat.shariatpur.gov.bd/pages/officers
+44197,other_office,মোহাম্মদ তানভীর আলম,মোহাম্মদ তানভীর আলম,সাব-রেজিস্ট্রার,উপজেলা সাব রেজিস্ট্রার অফিস,0602475143,,Gosairhat,গোসাইরহাট,,,source,https://sr.gosairhat.shariatpur.gov.bd/pages/officers
+44198,land_office,মোঃ আল-আমিন সিকদার,মোঃ আল-আমিন সিকদার,সহকারী সেটেলমেন্ট অফিসার,উপজেলা সেটেলমেন্ট অফিস,,,Gosairhat,গোসাইরহাট,,,source,https://zso.gosairhat.shariatpur.gov.bd/pages/officers
+44199,land_office,মোঃ আল-আমিন সিকদার,মোঃ আল-আমিন সিকদার,সহকারী সেটেলসমন্ট অফিসার,উপজেলা সেটেলমেন্ট অফিস,,,Gosairhat,গোসাইরহাট,,,source,https://zso.gosairhat.shariatpur.gov.bd/pages/officers
+44200,health_office,ডা. সিকদার আফ্রিদী রিজভী,ডা. সিকদার আফ্রিদী রিজভী,আর এম ও,"উপজেলা স্বাস্থ্য কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",0602475008,,Gosairhat,গোসাইরহাট,,,source,https://health.gosairhat.shariatpur.gov.bd/pages/officers
+44201,health_office,ডা: মো: হাফিজুর রহমান মিয়া,ডা: মো: হাফিজুর রহমান মিয়া,উপজেলা স্বাস্থ্য ও পরিবার পরিকলন্পনা কর্মকর্তা,"উপজেলা স্বাস্থ্য কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",06024-75008,,Gosairhat,গোসাইরহাট,,,source,https://health.gosairhat.shariatpur.gov.bd/pages/officers
+44202,health_office,"ডা. জি, এম, ফজলে রাব্বি","ডা. জি, এম, ফজলে রাব্বি",ডেন্টাল সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",0602475008,,Gosairhat,গোসাইরহাট,,,source,https://health.gosairhat.shariatpur.gov.bd/pages/officers
+44203,health_office,ডা. মোঃ আল - আমিন,ডা. মোঃ আল - আমিন,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",06024-75008,,Gosairhat,গোসাইরহাট,,,source,https://health.gosairhat.shariatpur.gov.bd/pages/officers
+44204,health_office,ডা. বদরুন নাহার,ডা. বদরুন নাহার,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",06024-75008,,Gosairhat,গোসাইরহাট,,,source,https://health.gosairhat.shariatpur.gov.bd/pages/officers
+44205,health_office,ডা. মোঃ ইসমাইল হোসেন সরকার,ডা. মোঃ ইসমাইল হোসেন সরকার,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",06024-75008,,Gosairhat,গোসাইরহাট,,,source,https://health.gosairhat.shariatpur.gov.bd/pages/officers
+44206,health_office,ডা. সিফাত তাসনীম,ডা. সিফাত তাসনীম,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",0602475008,,Gosairhat,গোসাইরহাট,,,source,https://health.gosairhat.shariatpur.gov.bd/pages/officers
+44207,health_office,আকলিমা আক্তার,আকলিমা আক্তার,সিনিয়র স্টাফ নার্স,"উপজেলা স্বাস্থ্য কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",06024-75008,,Gosairhat,গোসাইরহাট,,,source,https://health.gosairhat.shariatpur.gov.bd/pages/officers
+44208,health_office,নারায়ন চক্রবর্তী,নারায়ন চক্রবর্তী,সিনিয়র স্টাফ নার্স,"উপজেলা স্বাস্থ্য কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",06024-75008,,Gosairhat,গোসাইরহাট,,,source,https://health.gosairhat.shariatpur.gov.bd/pages/officers
+44209,other_office,মিসবাউল ইসলাম,মিসবাউল ইসলাম,উপজেলা হিসাব রক্ষণ কর্মকর্তা,উপজেলা হিসাব রক্ষণ অফিস,,,Gosairhat,গোসাইরহাট,,,source,https://dao.gosairhat.shariatpur.gov.bd/pages/officers
+44210,other_office,মোঃ হাসিবুল হক,মোঃ হাসিবুল হক,খামার ব্যবস্থাপক (অঃদাঃ),"কার্প হ্যাচারি কমপ্লেক্স, গোসাইরহাট, শরীয়তপুর",,,Gosairhat,গোসাইরহাট,,,source,https://chc.gosairhat.shariatpur.gov.bd/pages/officers
+44211,union_parishad,মো: নাছির উদ্দিন স্বপন - বিএ,মো: নাছির উদ্দিন স্বপন - বিএ,ইউপি চেয়ারম্যান,কুচাইপট্টি ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Kuchipatti,কুচাইপট্টি,source,https://kuchipattiup.shariatpur.gov.bd/pages/leaders
+44212,union_parishad,কমল চন্দ্র দাস,কমল চন্দ্র দাস,ইউপি সচিব,কুচাইপট্টি ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Kuchipatti,কুচাইপট্টি,source,https://kuchipattiup.shariatpur.gov.bd/pages/officers
+44213,agriculture_office,তানবীন হাসান শুভ,তানবীন হাসান শুভ,অতিরিক্ত কৃষি অফিসার,কৃষি সম্প্রসারণ অধিদপ্তর,,,Gosairhat,গোসাইরহাট,,,source,https://dae.gosairhat.shariatpur.gov.bd/pages/officers
+44214,agriculture_office,মোতালেব হোসেন,মোতালেব হোসেন,উপজেলা কৃষি অফিসার,কৃষি সম্প্রসারণ অধিদপ্তর,0602475004,,Gosairhat,গোসাইরহাট,,,source,https://dae.gosairhat.shariatpur.gov.bd/pages/officers
+44215,agriculture_office,মোঃ রহমত আলী,মোঃ রহমত আলী,কৃষি সম্প্রসারণ অফিসার,কৃষি সম্প্রসারণ অধিদপ্তর,,,Gosairhat,গোসাইরহাট,,,source,https://dae.gosairhat.shariatpur.gov.bd/pages/officers
+44216,union_parishad,আম্মানুর রহমান,আম্মানুর রহমান,ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা,কোদালপুর ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Kodalpur,কোদালপুর,source,https://kodalpurup.shariatpur.gov.bd/pages/officers
+44217,union_parishad,এস.এম মিজানুর রহমান,এস.এম মিজানুর রহমান,ইউপি চেয়ারম্যান,কোদালপুর ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Kodalpur,কোদালপুর,source,https://kodalpurup.shariatpur.gov.bd/pages/leaders
+44218,food_office,আতিকুর রহমান,আতিকুর রহমান,ভারপ্রাপ্ত কর্মকর্তা (খাদ্য পরিদর্শক),খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Gosairhat,গোসাইরহাট,,,source,https://food.gosairhat.shariatpur.gov.bd/pages/officers
+44219,union_parishad,মোঃ শহিদুল ইসলাম,মোঃ শহিদুল ইসলাম,ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা,গোসাইরহাট ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Goshairhat,গোসাইরহাট,source,https://goshairhatup.shariatpur.gov.bd/pages/officers
+44220,union_parishad,মোফাজ্জেল হোসেন,মোফাজ্জেল হোসেন,প্রশাসক,গোসাইরহাট ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Goshairhat,গোসাইরহাট,source,https://goshairhatup.shariatpur.gov.bd/pages/leaders
+44221,municipality,আবদুল জব্বার খান,আবদুল জব্বার খান,উপ-সহকারী প্রকৌশলী,গোসাইরহাট পৌরসভা,,,Gosairhat,গোসাইরহাট,,,source,https://paurashava.gosairhat.shariatpur.gov.bd/pages/officers
+44222,municipality,আব্দুল আলিম মোল্লা,আব্দুল আলিম মোল্লা,পৌর নির্বাহী কর্মকর্তা,গোসাইরহাট পৌরসভা,,,Gosairhat,গোসাইরহাট,,,source,https://paurashava.gosairhat.shariatpur.gov.bd/pages/officers
+44223,other_office,মোহাম্মদ জাহিদুল ইসলাম মনির,মোহাম্মদ জাহিদুল ইসলাম মনির,সহকারী প্রোগ্রামার ( অঃ দাঃ),"তথ্য ও যোগাযোগ প্রযুক্তি অধিদপ্তর, গোসাইরহাট উপজেলা",,,Gosairhat,গোসাইরহাট,,,source,https://doict.gosairhat.shariatpur.gov.bd/pages/officers
+44224,union_parishad,মাহ্ফুজুল হক মিঞা,মাহ্ফুজুল হক মিঞা,ইউপি চেয়ারম্যান,নলমুড়ি ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Nalmuri,নলমুড়ি,source,https://nalmuriup.shariatpur.gov.bd/pages/leaders
+44225,union_parishad,আকমল হোসেন,আকমল হোসেন,ইউপি সচিব,নলমুড়ি ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Nalmuri,নলমুড়ি,source,https://nalmuriup.shariatpur.gov.bd/pages/officers
+44226,union_parishad,মোজাম্মেল হক,মোজাম্মেল হক,ইউপি চেয়ারম্যান,নাগের পাড়া ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Nager Para,নাগের পাড়া,source,https://nagerparaup.shariatpur.gov.bd/pages/leaders
+44227,union_parishad,মোঃ কামরুজ্জামান,মোঃ কামরুজ্জামান,ইউপি প্রশাসনিক কর্মকর্তা,নাগের পাড়া ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Nager Para,নাগের পাড়া,source,https://nagerparaup.shariatpur.gov.bd/pages/officers
+44228,election_office,মোঃ আবু দাউদ,মোঃ আবু দাউদ,উপজেলা নির্বাচন অফিসার,নির্বাচন অফিস,,,Gosairhat,গোসাইরহাট,,,source,https://ec.gosairhat.shariatpur.gov.bd/pages/officers
+44229,health_office,ফাহিম আহমেদ,ফাহিম আহমেদ,সহকারী পরিচালক (পরিবার পরিকল্পনা) ও উপজেলা পরিবার পরিকল্পনা কর্মকর্তা (অঃদাঃ),পরিবার পরিকল্পনা অফিস,0602475167,,Gosairhat,গোসাইরহাট,,,source,https://fpo.gosairhat.shariatpur.gov.bd/pages/officers
+44230,other_office,মোঃ ইকবাল কবির,মোঃ ইকবাল কবির,উপজেলা প্রকল্প বাস্তবায়ন কর্মকর্তা,প্রকল্প বাস্তবায়ন কর্মকর্তার অফিস,,piogosairhat@ddm.gov.bd,Gosairhat,গোসাইরহাট,,,source,https://pio.gosairhat.shariatpur.gov.bd/pages/officers
+44231,fire_service_office,মোঃ নুরুল ইসলাম,মোঃ নুরুল ইসলাম,ষ্টেশন অফিসার,ফায়ার সার্ভিস ও সিভিল ডিফেন্স,,,Gosairhat,গোসাইরহাট,,,source,https://fireservice.gosairhat.shariatpur.gov.bd/pages/officers
+44232,rural_development_office,মোঃ শরিফুল ইসলাম,মোঃ শরিফুল ইসলাম,উপজেলা পল্লী উন্নয়ন কর্মকর্তা,বিআরডিবি,,,Gosairhat,গোসাইরহাট,,,source,https://brdb.gosairhat.shariatpur.gov.bd/pages/officers
+44233,rural_development_office,আকতার হোসেন,আকতার হোসেন,সহকারী পল্লী উন্নয়ন কর্মকর্তা,বিআরডিবি,,,Gosairhat,গোসাইরহাট,,,source,https://brdb.gosairhat.shariatpur.gov.bd/pages/officers
+44234,union_parishad,আব্দুর রব মিয়া,আব্দুর রব মিয়া,ইউপি চেয়ারম্যান,সামন্তসার ইউনিয়ন পরিষদ,,,Gosairhat,গোসাইরহাট,Samontasar,সামন্তসার,source,https://samontasarup.shariatpur.gov.bd/pages/leaders
+44235,fisheries_livestock_office,মোঃ আবুল কাশেম,মোঃ আবুল কাশেম,সিনিয়র উপজেলা মৎস্য কর্মকর্তা,"সিনিয়র উপজেলা মৎস্য কর্মকর্তার কার্যালয়, গোসাইরহাট, শরীয়তপুর",+8806024-75177,,Gosairhat,গোসাইরহাট,,,source,https://fisheries.gosairhat.shariatpur.gov.bd/pages/officers
+44236,union_parishad,মোঃ মাহাবুবুল আলম,মোঃ মাহাবুবুল আলম,ইউপি চেয়ারম্যান,আরশিনগর ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Arsinagar,আরশিনগর,source,https://arsinagarup.shariatpur.gov.bd/pages/leaders/6995648d35ce18e1c07604d5
+44237,union_parishad,মো. আবুল হোসেন,মো. আবুল হোসেন,ইউপি প্রশাসনিক কর্মকর্তা,আরশিনগর ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Arsinagar,আরশিনগর,source,https://arsinagarup.shariatpur.gov.bd/pages/officers
+44238,health_office,ডাঃ জেরিন শিকদার,ডাঃ জেরিন শিকদার,সহকারী সার্জন,আরশীনগর ইউনিয়ন স্বাস্থ্যকেন্দ্র,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44239,union_parishad,হাজী মোঃ ইউনুছ আলী মোল্যা,হাজী মোঃ ইউনুছ আলী মোল্যা,ইউপি চেয়ারম্যান,উত্তর তারাবুনিয়া ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,North Tarabunia,উত্তর তারাবুনিয়া,source,https://northtarabuniaup.shariatpur.gov.bd/pages/leaders
+44240,union_parishad,আবু মুছা আল আশারা,আবু মুছা আল আশারা,ইউপি প্রশাসনিক কর্মকর্তা,উত্তর তারাবুনিয়া ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,North Tarabunia,উত্তর তারাবুনিয়া,source,https://northtarabuniaup.shariatpur.gov.bd/pages/officers
+44241,rural_development_office,আনিছুজ্জামান,আনিছুজ্জামান,ব্যাবস্থাপক,উপজেলা একটি বাড়ি একটি খামার প্রকল্প অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://ebek.bhedarganj.shariatpur.gov.bd/pages/officers
+44242,agriculture_office,হাবিবুর রহমান,হাবিবুর রহমান,অতিরিক্ত কৃষি অফিসার,উপজেলা কৃষি অফিসারের কার্যালয়,0602256123,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44243,agriculture_office,আসিফ আহম্মেদ,আসিফ আহম্মেদ,কৃষি সম্প্রসারণ অফিসার,উপজেলা কৃষি অফিসারের কার্যালয়,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44244,agriculture_office,আবু হানিফ,আবু হানিফ,উপ-সহকারী উদ্ভিদ সংরক্ষণ অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44245,agriculture_office,তাহমিনা আক্তার,তাহমিনা আক্তার,উপজেলা কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",0602256123,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44246,agriculture_office,মো: কায়সার আহম্মেদ,মো: কায়সার আহম্মেদ,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44247,agriculture_office,মো: মনিরুজ্জামান,মো: মনিরুজ্জামান,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44248,agriculture_office,জাহিদুর রহমান সরকার,জাহিদুর রহমান সরকার,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44249,agriculture_office,মো: মামুনুর রশিদ,মো: মামুনুর রশিদ,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44250,agriculture_office,মো: শাহ্জাহান শিমু,মো: শাহ্জাহান শিমু,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44251,agriculture_office,মো: আল আমিন,মো: আল আমিন,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44252,agriculture_office,মুনতাসির মামুন,মুনতাসির মামুন,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44253,agriculture_office,মো: হযরত আলী,মো: হযরত আলী,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44254,agriculture_office,মো : রুবেল হোসেন,মো : রুবেল হোসেন,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44255,agriculture_office,সুব্রত ওঝা,সুব্রত ওঝা,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44256,agriculture_office,জয় কুন্ডু,জয় কুন্ডু,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44257,agriculture_office,রাজু মন্ডল,রাজু মন্ডল,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dae.bhedarganj.shariatpur.gov.bd/pages/officers
+44258,engineering_office,মোহাঃ সমেশ আলী,মোহাঃ সমেশ আলী,সহকারী প্রকৌশলী,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dphe.bhedarganj.shariatpur.gov.bd/pages/officers
+44259,other_office,তুরাবা,তুরাবা,তথ্যসেবা কর্মকর্তা অ: দা,উপজেলা তথ্য কেন্দ্র,,tsk.bhedarganj@totthoapa.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://totthoapa.bhedarganj.shariatpur.gov.bd/pages/officers
+44260,election_office,জনাব মুহাম্মদ বদর-উদ-দোজা ভূঁইয়া,জনাব মুহাম্মদ বদর-উদ-দোজা ভূঁইয়া,উপজেলা নির্বাচন অফিসার,উপজেলা নির্বাচন অফিস,02478816283,,Bhedarganj,ভেদরগঞ্জ,,,source,https://ec.bhedarganj.shariatpur.gov.bd/pages/officers
+44261,upazila_nirbahi_office,তাহমিনা আক্তার,তাহমিনা আক্তার,উপজেলা কৃষি অফিসার,"উপজেলা নির্বাহী অফিসারের কার্যালয়, ভেদরগঞ্জ",0602256123,,Bhedarganj,ভেদরগঞ্জ,,,source,https://bhedarganj.shariatpur.gov.bd/pages/officers
+44262,upazila_nirbahi_office,কোহিনুর আক্তার,কোহিনুর আক্তার,উপজেলা পরিবার পরিকল্পনা কর্মকর্তা,"উপজেলা নির্বাহী অফিসারের কার্যালয়, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://bhedarganj.shariatpur.gov.bd/pages/officers
+44263,upazila_nirbahi_office,মোঃ আব্দুল্লাহ আল ইমরান,মোঃ আব্দুল্লাহ আল ইমরান,উপজেলা মৎস্য কর্মকর্তা,"উপজেলা নির্বাহী অফিসারের কার্যালয়, ভেদরগঞ্জ",,sufobhedarganj@fisheries.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://bhedarganj.shariatpur.gov.bd/pages/officers
+44264,upazila_nirbahi_office,মোহাম্মদ মোফাজ্জল হোসেন,মোহাম্মদ মোফাজ্জল হোসেন,উপজেলা সমবায় অফিসার,"উপজেলা নির্বাহী অফিসারের কার্যালয়, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://bhedarganj.shariatpur.gov.bd/pages/officers
+44265,upazila_nirbahi_office,ডাঃ আবু নাঈম মো: ইফতেখারুল ইসলাম,ডাঃ আবু নাঈম মো: ইফতেখারুল ইসলাম,উপজেলা স্বাস্থ্য ও পবিরাব পরিকল্পনা কর্মকর্তা,"উপজেলা নির্বাহী অফিসারের কার্যালয়, ভেদরগঞ্জ",,bhedarganj@uhfpo.dghs.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://bhedarganj.shariatpur.gov.bd/pages/officers
+44266,upazila_nirbahi_office,মো: আবুবকর সিদ্দিক,মো: আবুবকর সিদ্দিক,উপজেলা নির্বাহী অফিসার,"উপজেলা নির্বাহী অফিসারের কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",+8802478816264,unobhedarganj@mopa.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://bhedarganj.shariatpur.gov.bd/pages/officers
+44267,other_office,উত্তরা রানী শীল,উত্তরা রানী শীল,উপজেলা দারিদ্র‍্য বিমোচন কর্মকর্তা,উপজেলা পল্লী দারিদ্র বিমোচন ফাউন্ডেশন অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://pdbf.bhedarganj.shariatpur.gov.bd/pages/officers
+44268,health_office,ডাঃ মোঃ হাদী মমিন,ডাঃ মোঃ হাদী মমিন,মেডিকেল অফিসার (এমসিএইচ-এফপি),"উপজেলা পিরিবার পরিকল্পনা কার্যালয, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://fpo.bhedarganj.shariatpur.gov.bd/pages/officers
+44269,post_office,মেহেদী হাসান,মেহেদী হাসান,পোস্টাল ইনস্পেক্টর,উপজেলা পোস্ট অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://post.bhedarganj.shariatpur.gov.bd/pages/officers
+44270,other_office,ফয়জুল কবির,ফয়জুল কবির,ইন্সট্রাক্টর,উপজেলা প্রাইমারি এডুকেশন ট্রেনিং সেন্টার,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://urc.bhedarganj.shariatpur.gov.bd/pages/officers
+44271,health_office,ডাঃ মোঃ আনিছুর রহমান,ডাঃ মোঃ আনিছুর রহমান,উপজেলা প্রাণিসম্পদ কর্মকর্তা,"উপজেলা প্রাণিসম্পদ দপ্তর ও ভেটেরিনারি হাসপাতাল, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dls.bhedarganj.shariatpur.gov.bd/pages/officers
+44272,upazila_nirbahi_office,মো: আবুবকর সিদ্দিক,মো: আবুবকর সিদ্দিক,সহকারী কমিশনার ভূমি (অ:দা:),"উপজেলা ভূমি অফিস, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://bhedarganj.shariatpur.gov.bd/pages/officers
+44273,land_office,স্বর্ণা সুলতানা জেনী,স্বর্ণা সুলতানা জেনী,সহকারী কমিশনার (ভূমি),"উপজেলা ভূমি অফিস, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://acl.bhedarganj.shariatpur.gov.bd/pages/officers
+44274,women_affairs_office,তাছলিমা আক্তার,তাছলিমা আক্তার,উপজেলা মহিলা বিষয়ক কর্মকর্তা,উপজেলা মহিলা বিষয়ক কর্মকর্তার কার্যালয়,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dwa.bhedarganj.shariatpur.gov.bd/pages/officers
+44275,education_office,মোহাম্মদ মস্তফা কামাল,মোহাম্মদ মস্তফা কামাল,উপজেলা একাডেমিক সুপারভাইজার,উপজেলা মাধ্যমিক শিক্ষা অফিস,06022-56230,,Bhedarganj,ভেদরগঞ্জ,,,source,https://seo.bhedarganj.shariatpur.gov.bd/pages/officers
+44276,education_office,এস.এম গিয়াস উদ্দীন,এস.এম গিয়াস উদ্দীন,উপজেলা মাধ্যমিক শিক্ষা অফিসার ( অ. দা.),উপজেলা মাধ্যমিক শিক্ষা অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://seo.bhedarganj.shariatpur.gov.bd/pages/officers
+44277,education_office,আঃ ছোবহান মুন্সী,আঃ ছোবহান মুন্সী,উপজেলা প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dpe.bhedarganj.shariatpur.gov.bd/pages/officers
+44278,education_office,মোঃ তোফায়েল হোসেন,মোঃ তোফায়েল হোসেন,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dpe.bhedarganj.shariatpur.gov.bd/pages/officers
+44279,education_office,মোঃ রিপন মিঞা,মোঃ রিপন মিঞা,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dpe.bhedarganj.shariatpur.gov.bd/pages/officers
+44280,education_office,আল মুজাহিদ দিপু,আল মুজাহিদ দিপু,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dpe.bhedarganj.shariatpur.gov.bd/pages/officers
+44281,cooperative_office,মোহাম্মদ মোফাজ্জল হোসেন,মোহাম্মদ মোফাজ্জল হোসেন,উপজেলা সমবায় কর্মকর্তা,"উপজেলা সমবায় কার্যালয়, ভেদরগঞ্জ, শরীয়তপুর",0602256227,uco.bhedarganj.shariatpur@coop.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://cooparative.bhedarganj.shariatpur.gov.bd/pages/officers
+44282,social_services_office,মো: সুজা উদ্দীন,মো: সুজা উদ্দীন,উপজেলা সমাজসেবা কর্মকর্তা,উপজেলা সমাজসেবা কার্যালয়,02478816294,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dss.bhedarganj.shariatpur.gov.bd/pages/officers
+44283,other_office,পারভেজ খান,পারভেজ খান,নকল নবীস,উপজেলা সাব রেজিস্ট্রার অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://sr.bhedarganj.shariatpur.gov.bd/pages/officers
+44284,land_office,মোঃ শাহাদৎ হোসেন,মোঃ শাহাদৎ হোসেন,উপ-সহকারী সেটেলমেন্ট অফিসার,উপজেলা সেটেলমেন্ট অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://zso.bhedarganj.shariatpur.gov.bd/pages/officers
+44285,land_office,মোঃ আল আমিন সিকদার,মোঃ আল আমিন সিকদার,সহকারী সেটেলম্যন্ট অফিসার,উপজেলা সেটেলমেন্ট অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://zso.bhedarganj.shariatpur.gov.bd/pages/officers
+44286,health_office,ডাঃ আবু নাঈম মোঃ ইফতেখারুল ইসলাম,ডাঃ আবু নাঈম মোঃ ইফতেখারুল ইসলাম,উপজেলা স্বাস্থ্য ও পরিবার পরিকল্পনা কর্মকর্তা,উপজেলা স্বাস্থ্য ও পরিবার পরিকল্পনা কর্মকর্তার কার্যালয়,,bhedarganj@uhfpo.dghs.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44287,health_office,ডাঃ মোঃ মেহেদী হাসান শাওন,ডাঃ মোঃ মেহেদী হাসান শাওন,ইমারজেন্সি মেডিকেল অফিসার,"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44288,health_office,ডাঃ শেখ মোঃ এহসানুল ইসলাম,ডাঃ শেখ মোঃ এহসানুল ইসলাম,জুনিয়র কনসাল্টেন্ট (অর্থোপেডিক্স),"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44289,health_office,ডাঃ মোহাম্মদ আবু সায়েদ সায়েম,ডাঃ মোহাম্মদ আবু সায়েদ সায়েম,জুনিয়র কনসাল্টেন্ট (চর্ম ও যৌনবাহিত রোগ),"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44290,health_office,ডাঃ মোঃ মিজানুর রহমান,ডাঃ মোঃ মিজানুর রহমান,জুনিয়র কনসাল্টেন্ট (মেডিসিন),"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44291,health_office,ডাঃ মোহাম্মদ জহিরুল ইসলাম খান,ডাঃ মোহাম্মদ জহিরুল ইসলাম খান,জুনিয়র কনসাল্টেন্ট (শিশু মেডিসিন),"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44292,health_office,ডাঃ মুশরাত জাহান,ডাঃ মুশরাত জাহান,ডেন্টাল সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44293,health_office,ডাঃ মোঃ মাসুম বিল্লাহ,ডাঃ মোঃ মাসুম বিল্লাহ,মেডিকেল অফিসার (ইউনানী),"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44294,health_office,ডাঃ মোহাম্মদ তৌহিদুজ্জামান,ডাঃ মোহাম্মদ তৌহিদুজ্জামান,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44295,health_office,ডাঃ মোঃ বেলায়েত হোসেন রাজু,ডাঃ মোঃ বেলায়েত হোসেন রাজু,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44296,health_office,ডাঃ ইসফাত আরা হক প্রান্তি,ডাঃ ইসফাত আরা হক প্রান্তি,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44297,health_office,ডাঃ সাইফুল ইসলাম সৌরভ,ডাঃ সাইফুল ইসলাম সৌরভ,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44298,health_office,ডাঃ মো: শরীফুল ইসলাম,ডাঃ মো: শরীফুল ইসলাম,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44299,health_office,ডাঃ ফাতিমা যোহরা তন্বী,ডাঃ ফাতিমা যোহরা তন্বী,সহকারী সার্জন,"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44300,health_office,ডাঃ মোঃ নাছির উদ্দিন,ডাঃ মোঃ নাছির উদ্দিন,আবাসিক মেডিকেল অফিসার,"উপজেলা স্বাস্থ্য কমপ্লেক্স, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44301,other_office,বিশ্বজিৎ রায়,বিশ্বজিৎ রায়,উপজেলা হিসাব রক্ষণ কর্মকর্তা,"উপজেলা হিসাব রক্ষণ অফিস, ভেদরগঞ্জ, শরীয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://dao.bhedarganj.shariatpur.gov.bd/pages/officers
+44302,other_office,মোঃ লিয়াকত আলী,মোঃ লিয়াকত আলী,সিনিয়র উপজেলা ব্যবস্থাপক,"এসএফডিএফ, উপজেলা অফিস, ভেদরগঞ্জশরিয়তপুর",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://sfdf.bhedarganj.shariatpur.gov.bd/pages/officers
+44303,union_parishad,নুরুল আমীন,নুরুল আমীন,ইউপি চেয়ারম্যান,কাচিকাঁটা ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Kachikata,কাচিকাঁটা,source,https://kachikataup.shariatpur.gov.bd/pages/leaders
+44304,health_office,ডাঃ খাদিজা আক্তার সালমা,ডাঃ খাদিজা আক্তার সালমা,সহকারী সার্জন,"কাচিকাটা ইউনিয়ন স্বাস্থ্য কেন্দ্র, ভেদরগঞ্জ",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44305,food_office,আবদুর রাজ্জাক,আবদুর রাজ্জাক,উপজেলা খাদ্য নিয়ন্ত্রক,খাদ্য নিয়ন্ত্রকের কার্যালয়,0602256127,,Bhedarganj,ভেদরগঞ্জ,,,source,https://food.bhedarganj.shariatpur.gov.bd/pages/officers
+44306,food_office,মোঃ নুরুল হক,মোঃ নুরুল হক,উপজেলা খাদ্য নিয়ন্ত্রক(প্রাক্তন),খাদ্য নিয়ন্ত্রকের কার্যালয়,06022-56127,,Bhedarganj,ভেদরগঞ্জ,,,source,https://food.bhedarganj.shariatpur.gov.bd/pages/officers
+44307,food_office,মোঃ আবু সাঈদ মোল্লা,মোঃ আবু সাঈদ মোল্লা,খাদ্য পরিদর্শক,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://food.bhedarganj.shariatpur.gov.bd/pages/officers
+44308,food_office,মিনার বৈদ্য,মিনার বৈদ্য,খাদ্য পরিদর্শক,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://food.bhedarganj.shariatpur.gov.bd/pages/officers
+44309,food_office,মোঃ আলমগীর কবীর,মোঃ আলমগীর কবীর,খাদ্য পরিদর্শক ও ভারপ্রাপ্ত কর্মকর্তা,খাদ্য নিয়ন্ত্রকের কার্যালয়,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://food.bhedarganj.shariatpur.gov.bd/pages/officers
+44310,union_parishad,মোজাম্মেল হক,মোজাম্মেল হক,ইউপি চেয়ারম্যান,চরকুমারিয়া ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Charkumaria,চরকুমারিয়া,source,https://charkumariaup.shariatpur.gov.bd/pages/leaders
+44311,union_parishad,মোঃ জাকির হোসেন,মোঃ জাকির হোসেন,ইউপি প্রশাসনিক কর্মকর্তা,চরকুমারিয়া ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Charkumaria,চরকুমারিয়া,source,https://charkumariaup.shariatpur.gov.bd/pages/officers
+44312,union_parishad,আহসান হাবিব,আহসান হাবিব,ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা,চরভাগা ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Charvaga,চরভাগা,source,https://charvagaup.shariatpur.gov.bd/pages/officers
+44313,union_parishad,বীর মুক্তিযোদ্ধা হাবিবুর রহমান সিকদার,বীর মুক্তিযোদ্ধা হাবিবুর রহমান সিকদার,ইউপি চেয়ারম্যান,চরভাগা ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Charvaga,চরভাগা,source,https://charvagaup.shariatpur.gov.bd/pages/leaders
+44314,union_parishad,রাবেয়া আক্তার,রাবেয়া আক্তার,ইউনিয়ন পরিষদ সচিব,চরসেনসাস ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Charsensas,চরসেনসাস,source,https://charsensasup.shariatpur.gov.bd/pages/officers
+44315,union_parishad,বি এম আনোয়ার হোসেন,বি এম আনোয়ার হোসেন,ইউপি চেয়ারম্যান,চরসেনসাস ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Charsensas,চরসেনসাস,source,https://charsensasup.shariatpur.gov.bd/pages/leaders
+44316,union_parishad,মোঃ কামরুজ্জামান,মোঃ কামরুজ্জামান,ইউপি চেয়ারম্যান,ছয়গাঁও ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Saygaon,ছয়গাঁও,source,https://saygaonup.shariatpur.gov.bd/pages/leaders
+44317,union_parishad,লুৎফর রহমান,লুৎফর রহমান,প্রশাসনিক কর্মকর্তা,ছয়গাঁও ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Saygaon,ছয়গাঁও,source,https://saygaonup.shariatpur.gov.bd/pages/officers
+44318,statistics_office,অমলেন্দু সূত্রধর,অমলেন্দু সূত্রধর,উপপরিচালক(ভারপ্রাপ্ত),"জেলা পরিসংখ্যান অফিস, শরীয়তপুর",02479954038,,Bhedarganj,ভেদরগঞ্জ,,,source,https://bbs.bhedarganj.shariatpur.gov.bd/pages/officers
+44319,union_parishad,মহসিন হক আবু বেপারী,মহসিন হক আবু বেপারী,ইউপি চেয়ারম্যান,ডি.এম খালি ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,D.M Khali,ডি.এম খালি,source,https://dmkhaliup.shariatpur.gov.bd/pages/leaders
+44320,union_parishad,মোঃ ফরিদ উদ্দিন,মোঃ ফরিদ উদ্দিন,ইউপি প্রশাসনিক কর্মকর্তা,ডি.এম খালি ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,D.M Khali,ডি.এম খালি,source,https://dmkhaliup.shariatpur.gov.bd/pages/officers
+44321,other_office,মোঃ রমজান আলী,মোঃ রমজান আলী,উপজেলা আইসিটি অফিসার (অ দা),"তথ্য ও যোগাযোগ প্রযুক্তি অধিদপ্তর, ভেদরগঞ্জ উপজেলা",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://doict.bhedarganj.shariatpur.gov.bd/pages/officers
+44322,union_parishad,শাহজালাল মাল,শাহজালাল মাল,ইউপি চেয়ারম্যান,দক্ষিন তারাবুনিয়া ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,South Tarabunia,দক্ষিন তারাবুনিয়া,source,https://southtarabuniaup.shariatpur.gov.bd/pages/leaders
+44323,union_parishad,মোঃ আনিছুর রহমান,মোঃ আনিছুর রহমান,ইউপি প্রশাসনিক কর্মকর্তা দক্ষিণ তারাবুনিয়া ইউনিয়ন পরিষদ,দক্ষিন তারাবুনিয়া ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,South Tarabunia,দক্ষিন তারাবুনিয়া,source,https://southtarabuniaup.shariatpur.gov.bd/pages/officers
+44324,union_parishad,মোঃ সালাহ উদ্দিন মাতাব্বর,মোঃ সালাহ উদ্দিন মাতাব্বর,ইউপি চেয়ারম্যান,নারায়নপুর ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Narayanpur,নারায়নপুর,source,https://narayanpurup.shariatpur.gov.bd/pages/leaders
+44326,other_office,উজ্জল মন্ডল,উজ্জল মন্ডল,উপ-সহকারী প্রকৌশলী,প্রকল্প বাস্তবায়ন কর্মকর্তার অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://pio.bhedarganj.shariatpur.gov.bd/pages/officers
+44327,other_office,মোঃ শফিকুল ইসলাম,মোঃ শফিকুল ইসলাম,উপজেলা প্রকল্প বাস্তবায়ন কর্মকর্তা (অ.দা),প্রকল্প বাস্তবায়ন কর্মকর্তার অফিস,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://pio.bhedarganj.shariatpur.gov.bd/pages/officers
+44328,rural_development_office,মিন্টু বৈরাগী,মিন্টু বৈরাগী,উপজেলা পল্লী উন্নয়ন কর্মকর্তা,বিআরডিবি,,urdobhedarganj@brdb.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://brdb.bhedarganj.shariatpur.gov.bd/pages/officers
+44329,rural_development_office,অরুন কান্তি ভূইয়া,অরুন কান্তি ভূইয়া,সহকারী পল্লী উন্নয়ন কর্মকর্তা,বিআরডিবি,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://brdb.bhedarganj.shariatpur.gov.bd/pages/officers
+44330,rural_development_office,মোঃ মজিবুর রহমান,মোঃ মজিবুর রহমান,"সহকারী পল্লী উন্নয়ন কর্মকর্তা, পিইপি কর্মসূচী.",বিআরডিবি,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://brdb.bhedarganj.shariatpur.gov.bd/pages/officers
+44331,municipality,অনিন্দ্য মন্ডল,অনিন্দ্য মন্ডল,"উপজেলা নির্বাহী অফিসার, ভেদরগঞ্জ, শরীয়তপুর ও প্রশাসক (অঃদাঃ) ভেদরগঞ্জ পৌরসভা, শরীয়তপুর","ভেদরগঞ্জ পৌরসভা, শরীয়তপুর",,unobhedarganj@mopa.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://pourashava.bhedarganj.shariatpur.gov.bd/pages/officers
+44332,union_parishad,হাওলাদার অরুন,হাওলাদার অরুন,ইউপি চেয়ারম্যান,মহিষার ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Mahisar,মহিষার,source,https://mahisarup.shariatpur.gov.bd/pages/leaders
+44333,union_parishad,মোহাম্মদ আনসার আলী,মোহাম্মদ আনসার আলী,ইউপি সচিব,মহিষার ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Mahisar,মহিষার,source,https://mahisarup.shariatpur.gov.bd/pages/officers
+44334,fisheries_livestock_office,মোঃ আব্দুল্লাহ আল ইমরান,মোঃ আব্দুল্লাহ আল ইমরান,সিনিয়র উপজেলা মৎস্য কর্মকর্তা,মৎস্য কর্মকর্তার কার্যালয়,,sufobhedargang@fisheries.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://fisheries.bhedarganj.shariatpur.gov.bd/pages/officers
+44335,youth_office,মো: সহিদুল ইসলাম,মো: সহিদুল ইসলাম,সহকারি উপজেলা যুব উন্নয়ন কর্মকর্তা,যুব উন্নয়ন অধিদপ্তর,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://youth.bhedarganj.shariatpur.gov.bd/pages/officers
+44336,youth_office,মোসা: নুরুন নাহার বেগম,মোসা: নুরুন নাহার বেগম,উপজেলা যুব উন্নয়ন কর্মকর্তা,"যুব উন্নয়ন অধিদপ্তর, যুব ও ক্রীড়া মন্ত্রণালয়",,,Bhedarganj,ভেদরগঞ্জ,,,source,https://youth.bhedarganj.shariatpur.gov.bd/pages/officers
+44337,youth_office,আমিরুল ইসলাম,আমিরুল ইসলাম,সহকারী উপজেলা যুব উন্নয়ন কর্মকর্তা,যুব উন্নয়ন কর্মকর্তার কার্যালয়,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://youth.bhedarganj.shariatpur.gov.bd/pages/officers
+44338,union_parishad,বিপ্লব সিকদার,বিপ্লব সিকদার,ইউপি চেয়ারম্যান,রামভদ্রপুর ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Ramvadrapur,রামভদ্রপুর,source,https://ramvadrapurup.shariatpur.gov.bd/pages/leaders
+44339,union_parishad,আবদুছ ছোবহান,আবদুছ ছোবহান,ইউপি সচিব,রামভদ্রপুর ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Ramvadrapur,রামভদ্রপুর,source,https://ramvadrapurup.shariatpur.gov.bd/pages/officers
+44340,union_parishad,কামরুজ্জামান মানিক সরদার,কামরুজ্জামান মানিক সরদার,ইউপি চেয়ারম্যান,সখিপুর ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Sakhipur,সখিপুর,source,https://sakhipurup.shariatpur.gov.bd/pages/leaders
+44341,union_parishad,কবির হোসেন,কবির হোসেন,ইউপি সচিব,সখিপুর ইউনিয়ন পরিষদ,,,Bhedarganj,ভেদরগঞ্জ,Sakhipur,সখিপুর,source,https://sakhipurup.shariatpur.gov.bd/pages/officers
+44342,other_office,মোঃ আব্দুল হালিম,মোঃ আব্দুল হালিম,এস আই,সখিপুরথানা,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://shakhipurpolice.bhedarganj.shariatpur.gov.bd/pages/officers
+44343,other_office,মোঃ ওবায়দুল হক,মোঃ ওবায়দুল হক,ওসি তদন্ত,সখিপুরথানা,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://shakhipurpolice.bhedarganj.shariatpur.gov.bd/pages/officers
+44344,other_office,মোঃ আসাদুজ্জামান হাওলাদার,মোঃ আসাদুজ্জামান হাওলাদার,ভারপ্রাপ্ত কর্মকর্তা,সখিপুরথানা,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://shakhipurpolice.bhedarganj.shariatpur.gov.bd/pages/officers
+44345,engineering_office,মোঃ ইব্রাহীম খলিল,মোঃ ইব্রাহীম খলিল,উপ-সহকারী প্রকৌশলী,স্থানীয় সরকার প্রকৌশল অধিদপ্তর,,ue.bhedarganj@lged.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://lged.bhedarganj.shariatpur.gov.bd/pages/officers
+44346,engineering_office,মো: অহেদুজ্জামান দুলাল,মো: অহেদুজ্জামান দুলাল,উপ-সহকারী প্রকৌশলী,স্থানীয় সরকার প্রকৌশল অধিদপ্তর,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://lged.bhedarganj.shariatpur.gov.bd/pages/officers
+44347,engineering_office,অনুপম চক্রবর্তী,অনুপম চক্রবর্তী,উপজেলা প্রকৌশলী,স্থানীয় সরকার প্রকৌশল অধিদপ্তর,,ue.bhedarganj@lged.gov.bd,Bhedarganj,ভেদরগঞ্জ,,,source,https://lged.bhedarganj.shariatpur.gov.bd/pages/officers
+44348,health_office,জরুরী বিভাগ,জরুরী বিভাগ,ইমারজেন্সি মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,,Bhedarganj,ভেদরগঞ্জ,,,source,https://health.bhedarganj.shariatpur.gov.bd/pages/officers
+44349,union_parishad,মোঃ সেলিম মিয়া,মোঃ সেলিম মিয়া,ইউ'পি প্রশাসনিক কর্মকর্তা ),ইসলামপুর ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Islampur,ইসলামপুর,source,https://islampurup.shariatpur.gov.bd/pages/officers/69954d1935ce18e1c07538cf
+44350,union_parishad,মোঃ আবুল হোসেন,মোঃ আবুল হোসেন,ইউপি চেয়ারম্যান,ইসলামপুর ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Islampur,ইসলামপুর,source,https://islampurup.shariatpur.gov.bd/pages/leaders
+44351,rural_development_office,মিরন সরদার,মিরন সরদার,সিনিয়র অফিসার,উপজেলা একটি বাড়ি একটি খামার প্রকল্প অফিস,,,Damudya,ডামুড্যা,,,source,https://ebek.damudya.shariatpur.gov.bd/pages/officers
+44352,other_office,ফরহাদ হোসেন,ফরহাদ হোসেন,উপজেলা একাডেমিক সুপারভাইজার,উপজেলা একাডেমিক সুপারভাইজার,,,Damudya,ডামুড্যা,,,source,https://asu.damudya.shariatpur.gov.bd/pages/officers
+44353,agriculture_office,রুবেল সরদার,রুবেল সরদার,উপসহকারী কৃষি অফিসার,উপজেলা কৃষি অফিস,,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44354,agriculture_office,মাফরোজা আক্তার,মাফরোজা আক্তার,উপজেলা কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44355,agriculture_office,মোহাম্মদ নেছার উদ্দিন,মোহাম্মদ নেছার উদ্দিন,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44356,agriculture_office,মোক্তার হোসেন ফরাজী,মোক্তার হোসেন ফরাজী,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44357,agriculture_office,দেলোয়ার হোসেন,দেলোয়ার হোসেন,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44358,agriculture_office,আনিসুর রহমান,আনিসুর রহমান,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44359,agriculture_office,মোঃ মিজানুর রহমান,মোঃ মিজানুর রহমান,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44360,agriculture_office,রাশেদুল ইসলাম,রাশেদুল ইসলাম,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44361,agriculture_office,মোঃ জাহাঙ্গীর আলম,মোঃ জাহাঙ্গীর আলম,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44362,agriculture_office,মোঃ মনির হোসেন,মোঃ মনির হোসেন,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44363,agriculture_office,শাহাদাত,শাহাদাত,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44364,agriculture_office,মোঃ আলআমিন,মোঃ আলআমিন,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44365,agriculture_office,আল আমিন,আল আমিন,উপসহকারী কৃষি অফিসার,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44366,agriculture_office,মিঠুন চন্দ্র শীল,মিঠুন চন্দ্র শীল,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44367,agriculture_office,মোঃ সজিব হোসেন,মোঃ সজিব হোসেন,উপসহকারী কৃষি কর্মকর্তা,"উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44368,agriculture_office,অলি হালদার,অলি হালদার,"অতিরিক্ত কৃষি অফিসার, ডামুড্যা, শরীয়তপুর","উপজেলা কৃষি অফিসারের কার্যালয়, ডামুড্যা, শরীয়তপুর (সংযুক্তু এটিআই ফরিদপুর)",,,Damudya,ডামুড্যা,,,source,https://dae.damudya.shariatpur.gov.bd/pages/officers
+44369,food_office,ছানোয়ার হোসেন,ছানোয়ার হোসেন,"অফিসার ইন চার্জ (ডামুড্যা, এলএসডি)",উপজেলা খাদ্য অফিস,,,Damudya,ডামুড্যা,,,source,https://food.damudya.shariatpur.gov.bd/pages/officers
+44370,food_office,সামছুন নাহার,সামছুন নাহার,উপজেলা খাদ্য নিয়ন্ত্রক (চঃদাঃ),উপজেলা খাদ্য অফিস,,,Damudya,ডামুড্যা,,,source,https://food.damudya.shariatpur.gov.bd/pages/officers
+44371,engineering_office,মোঃ জাহিদ হাসান,মোঃ জাহিদ হাসান,উপ সহকারী প্রকৌশলী,"উপজেলা জনস্বাস্থ্য প্রকৌশল, ডামুড্যা",,,Damudya,ডামুড্যা,,,source,https://dphe.damudya.shariatpur.gov.bd/pages/officers
+44372,post_office,মোঃ নরুল হক মিয়া,মোঃ নরুল হক মিয়া,উপজেলা পোষ্টমাস্টার,উপজেলা ডাকঘর,,,Damudya,ডামুড্যা,,,source,https://post.damudya.shariatpur.gov.bd/pages/officers
+44373,election_office,"এ, এস, এম রোকন উজ্জামান খান","এ, এস, এম রোকন উজ্জামান খান",উপজেলা নির্বাচন অফিসার,উপজেলা নির্বাচন অফিস,,,Damudya,ডামুড্যা,,,source,https://ec.damudya.shariatpur.gov.bd/pages/officers
+44374,upazila_nirbahi_office,মো: সালাহউদ্দিন আইয়ূবী,মো: সালাহউদ্দিন আইয়ূবী,উপজেলা নির্বাহী অফিসার,"উপজেলা নির্বাহী অফিসারের কার্যালয়, ডামুড্যা",,unodamudya@mopa.gov.bd,Damudya,ডামুড্যা,,,source,https://damudya.shariatpur.gov.bd/pages/officers
+44375,upazila_nirbahi_office,মোঃ আবদুর রশিদ,মোঃ আবদুর রশিদ,প্রশাসনিক কর্মকর্তা,"উপজেলা নির্বাহী অফিসারের কার্যালয়, ডামুড্যা",,,Damudya,ডামুড্যা,,,source,https://damudya.shariatpur.gov.bd/pages/officers
+44376,health_office,মোঃ ইকবাল হোসেন,মোঃ ইকবাল হোসেন,উপজেলা পরিবার পরিকল্পনা কর্মকর্তা,"উপজেলা পরিবার পরিকল্পনা কার্যালয়, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://fpo.damudya.shariatpur.gov.bd/pages/officers
+44377,statistics_office,অমেলন্দু সূত্রধর,অমেলন্দু সূত্রধর,"উপপরিচালক ( ভারপ্রাপ্ত ) ও উপজেলা পরিসংখ্যান কর্মকর্তা, ( আঃ দাঃ )","উপজেলা পরিসংখ্যান অফিস ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://bbs.damudya.shariatpur.gov.bd/pages/officers
+44378,other_office,মোঃ মাহাতাব উদ্দিন,মোঃ মাহাতাব উদ্দিন,উপজেলা দারিদ্র্য বিমোচন অফিসার,উপজেলা পল্লী দারিদ্র বিমোচন ফাউন্ডেশন অফিস,,,Damudya,ডামুড্যা,,,source,https://pdbf.damudya.shariatpur.gov.bd/pages/officers
+44379,other_office,মোঃ আনিচুর রহমান,মোঃ আনিচুর রহমান,উপজেলা প্রকল্প বাস্তবায়ন কর্মকর্তা,উপজেলা প্রকল্প বাস্তবায়ন অফিস,,,Damudya,ডামুড্যা,,,source,https://pio.damudya.shariatpur.gov.bd/pages/officers
+44380,engineering_office,মো : ফিরোজ হোসেন,মো : ফিরোজ হোসেন,উপ-সহকারী প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, ডামুড্যা উপজেলা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://lged.damudya.shariatpur.gov.bd/pages/officers
+44381,engineering_office,আবু নাঈম নাবিল,আবু নাঈম নাবিল,উপজেলা প্রকৌশলী,"উপজেলা প্রকৌশলীর কার্যালয়, এলজিইডি, ডামুড্যা উপজেলা, শরীয়তপুর",06023-56157,ue.damuddya@lged.gov.bd,Damudya,ডামুড্যা,,,source,https://lged.damudya.shariatpur.gov.bd/pages/officers
+44382,other_office,মোহাম্মদ হেমায়েত হোসেন,মোহাম্মদ হেমায়েত হোসেন,ইন্সট্রাক্টর,"উপজেলা প্রাইমারি এডুকেশন ট্রেইনিং সেন্টার, ডামুড্যা, শরিয়তপুর",,,Damudya,ডামুড্যা,,,source,https://urc.damudya.shariatpur.gov.bd/pages/officers
+44383,health_office,ডাঃ মোঃ মানসুরুল হক,ডাঃ মোঃ মানসুরুল হক,উপজেলা প্রাণিসম্পদ কর্মকর্তা,"উপজেলা প্রাণিসম্পদ দপ্তর ও ভেটেরিনারি হাসপাতাল, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dls.damudya.shariatpur.gov.bd/pages/officers
+44384,health_office,ডাঃ মোঃ আশরাফুল ইসলাম,ডাঃ মোঃ আশরাফুল ইসলাম,ভেটেরিনারি সার্জন,"উপজেলা প্রাণিসম্পদ দপ্তর ও ভেটেরিনারি হাসপাতাল, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dls.damudya.shariatpur.gov.bd/pages/officers
+44385,land_office,মো: সালাহউদ্দিন আইয়ূবী,মো: সালাহউদ্দিন আইয়ূবী,"উপজেলা নির্বাহী অফিসার ও সহকারী কমিশনার (ভূমি) (অ:দা:), ডামুড্যা, শরীয়তপুর","উপজেলা ভূমি অফিস, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://acl.damudya.shariatpur.gov.bd/pages/officers
+44386,women_affairs_office,ফাতিমা নাহিয়ান,ফাতিমা নাহিয়ান,উপজেলা মহিলা বিষয়ক কর্মকর্তা,উপজেলা মহিলা বিষয়ক কর্মকর্তার কার্যালয়,,,Damudya,ডামুড্যা,,,source,https://dwa.damudya.shariatpur.gov.bd/pages/officers
+44387,education_office,ফরহাদ হোসেন,ফরহাদ হোসেন,উপজেলা একাডেমিক সুপারভাইজার,উপজেলা মাধ্যমিক শিক্ষা অফিস,,,Damudya,ডামুড্যা,,,source,https://dshe.damudya.shariatpur.gov.bd/pages/officers
+44388,education_office,"এস, এম, গিয়াস উদ্দীন","এস, এম, গিয়াস উদ্দীন",উপজেলা মাধ্যমিক শিক্ষা অফিসা (অ. দা.)র,"উপজেলা মাধ্যমিক শিক্ষা অফিস, ডামুড্যা, শরীয়তপুর।, শ",,,Damudya,ডামুড্যা,,,source,https://dshe.damudya.shariatpur.gov.bd/pages/officers
+44389,fisheries_livestock_office,মোঃ আবুল কাশেম,মোঃ আবুল কাশেম,উপজেলা মৎস্য কর্মকর্তা (অ.দা.),উপজেলা মৎস্য অফিস,,ufodamudya@fisheries.gov.bd,Damudya,ডামুড্যা,,,source,https://fisheries.damudya.shariatpur.gov.bd/pages/officers
+44390,youth_office,শেখ মোঃ নওশের আলী,শেখ মোঃ নওশের আলী,উপজেলা যুব উন্নয়ন কর্মকর্তা,উপজেলা যুব উন্নয়ন কর্মকর্তার কার্যালয়,,,Damudya,ডামুড্যা,,,source,https://youth.damudya.shariatpur.gov.bd/pages/officers
+44391,education_office,সুকন্ঠ ভক্ত,সুকন্ঠ ভক্ত,উপজেলা শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Damudya,ডামুড্যা,,,source,https://dpe.damudya.shariatpur.gov.bd/pages/officers
+44392,education_office,মোহাম্মদ মিজানুর রহমান,মোহাম্মদ মিজানুর রহমান,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Damudya,ডামুড্যা,,,source,https://dpe.damudya.shariatpur.gov.bd/pages/officers
+44393,education_office,মোহাম্মদ নজরুল ইসলাম,মোহাম্মদ নজরুল ইসলাম,উপজেলা সহকারী প্রাথমিক শিক্ষা অফিসার,উপজেলা শিক্ষা অফিস,,,Damudya,ডামুড্যা,,,source,https://dpe.damudya.shariatpur.gov.bd/pages/officers
+44394,cooperative_office,আবদুর রহমান মিয়া,আবদুর রহমান মিয়া,উপজেলা সমবায় অফিসার,উপজেলা সমবায় অফিস,0602356202,,Damudya,ডামুড্যা,,,source,https://cooparative.damudya.shariatpur.gov.bd/pages/officers
+44395,social_services_office,মোঃ আবুল কালাম আজাদ,মোঃ আবুল কালাম আজাদ,উপজেলা সমাজসেবা অফিসার,উপজেলা সমাজসেবা কার্যালয়,,,Damudya,ডামুড্যা,,,source,https://dss.damudya.shariatpur.gov.bd/pages/officers
+44396,other_office,মোঃ শাখাওয়াত হোসাইন,মোঃ শাখাওয়াত হোসাইন,উপজেলা হিসাবরক্ষণ কর্মকর্তা,"উপজেলা হিসাবরক্ষণ অফিস, ডামুড্যা, শরীয়তপুর",,,Damudya,ডামুড্যা,,,source,https://dao.damudya.shariatpur.gov.bd/pages/officers
+44397,union_parishad,মো আনিছুর রহমান বাচ্চু,মো আনিছুর রহমান বাচ্চু,ইউপি চেয়ারম্যান,কনেস্বর ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Kaneshar,কনেস্বর,source,https://kanesharup.shariatpur.gov.bd/pages/leaders
+44398,municipality,মোহাম্মদ মোকলেছুর রহমান,মোহাম্মদ মোকলেছুর রহমান,পৌর নির্বাহী কর্মকর্তা,ডামুড্যা পৌরসভা,,,Damudya,ডামুড্যা,,,source,https://pourashava.damudya.shariatpur.gov.bd/pages/officers
+44399,municipality,মোঃ সালাহউদ্দিন আইয়ূবী,মোঃ সালাহউদ্দিন আইয়ূবী,প্রশাসক,ডামুড্যা পৌরসভা কার্যালয়,,,Damudya,ডামুড্যা,,,source,https://pourashava.damudya.shariatpur.gov.bd/pages/officers
+44400,municipality,"এস, এম, লুৎফর রানা","এস, এম, লুৎফর রানা",উপ-সহকারী প্রকৌশলী,"ডামুড্যা পৌরসভা কার্যালয়, ডামুড্যা, শরীয়তপুর",06023-56203,,Damudya,ডামুড্যা,,,source,https://pourashava.damudya.shariatpur.gov.bd/pages/officers
+44401,municipality,মোঃ ইদ্রিস আলী,মোঃ ইদ্রিস আলী,হিসাব রক্ষন কর্মকর্তা,"ডামুড্যা পৌরসভা কার্যালয়, ডামুড্যা, শরীয়তপুর",0623-5623,,Damudya,ডামুড্যা,,,source,https://pourashava.damudya.shariatpur.gov.bd/pages/officers
+44402,other_office,মোহাম্মদ জাহিদুল ইসলাম মনির,মোহাম্মদ জাহিদুল ইসলাম মনির,উপজেলা আইসিটি অফিসার,"তথ্য ও যোগাযোগ প্রযুক্তি অধিদপ্তর, ডামুড্যা উপজেলা",,,Damudya,ডামুড্যা,,,source,https://doict.damudya.shariatpur.gov.bd/pages/officers
+44403,union_parishad,মোঃ মুমিনুল হক সিকদার,মোঃ মুমিনুল হক সিকদার,ইউপি চেয়ারম্যান,দারুল আমান ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Darulaman,দারুল আমান,source,https://darulamanup.shariatpur.gov.bd/pages/leaders
+44404,union_parishad,মো.লোকমান হোসেন,মো.লোকমান হোসেন,ইউপি সচিব,দারুল আমান ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Darulaman,দারুল আমান,source,https://darulamanup.shariatpur.gov.bd/pages/officers/69954cdc35ce18e1c0752968
+44405,union_parishad,আশরাফুল ইসলাম,আশরাফুল ইসলাম,ইউ.পি. প্রশাসনিক কর্মকর্তা,ধানকাটি ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Dankati,ধানকাটি,source,https://dankatiup.shariatpur.gov.bd/pages/officers
+44406,union_parishad,গোলাম মাওলা (রতন),গোলাম মাওলা (রতন),ইউপি চেয়ারম্যান,ধানকাটি ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Dankati,ধানকাটি,source,https://dankatiup.shariatpur.gov.bd/pages/leaders
+44407,union_parishad,মোঃ সফিকুল হক,মোঃ সফিকুল হক,ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা,পুর্ব ডামুড্যা ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Purba Damudya,পুর্ব ডামুড্যা,source,https://purbadamudyaup.shariatpur.gov.bd/pages/officers/69954d1235ce18e1c07535b1
+44408,union_parishad,মাসুদ পারভেজ লিটন,মাসুদ পারভেজ লিটন,ইউপি চেয়ারম্যান,পুর্ব ডামুড্যা ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Purba Damudya,পুর্ব ডামুড্যা,source,https://purbadamudyaup.shariatpur.gov.bd/pages/leaders
+44409,rural_development_office,তপন চন্দ্র বাড়ৈ,তপন চন্দ্র বাড়ৈ,উপজেলা পল্লী উন্নয়ন অফিসার,বিআরডিবি,,,Damudya,ডামুড্যা,,,source,https://brdb.damudya.shariatpur.gov.bd/pages/officers
+44410,rural_development_office,খুকুমনি,খুকুমনি,জুনিয়র অফিসার হিঃ,বিআরডিবি,,,Damudya,ডামুড্যা,,,source,https://brdb.damudya.shariatpur.gov.bd/pages/officers
+44411,rural_development_office,তপন চন্দ্র বাড়ৈ,তপন চন্দ্র বাড়ৈ,সহকারী পল্লী উন্নয়ন কর্মকর্তা,বিআরডিবি,,,Damudya,ডামুড্যা,,,source,https://brdb.damudya.shariatpur.gov.bd/pages/officers
+44412,union_parishad,শেখ মোঃ মাসুদুল ইসলাম বাবুল,শেখ মোঃ মাসুদুল ইসলাম বাবুল,ইউপি চেয়ারম্যান,শিধলকুড়া ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Shidulkura,শিধলকুড়া,source,https://shidulkuraup.shariatpur.gov.bd/pages/leaders
+44413,union_parishad,আম্মানুর রহমান,আম্মানুর রহমান,ইউপি সচিব,শিধলকুড়া ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Shidulkura,শিধলকুড়া,source,https://shidulkuraup.shariatpur.gov.bd/pages/officers
+44414,other_office,আবুল বসার,আবুল বসার,সাবরেজিস্ট্রার,সাব রেজিষ্ট্রার অফিস,,,Damudya,ডামুড্যা,,,source,https://sr.damudya.shariatpur.gov.bd/pages/officers
+44415,union_parishad,সৈয়দ আব্দুল হাদী জিল্লু,সৈয়দ আব্দুল হাদী জিল্লু,ইউপি চেয়ারম্যান,সিড্যা ইউনিয়ন পরিষদ,,,Damudya,ডামুড্যা,Sidya,সিড্যা,source,https://sidyaup.shariatpur.gov.bd/pages/leaders
+44416,health_office,ডাঃ শাহ্ আলম সিদ্দিকী,ডাঃ শাহ্ আলম সিদ্দিকী,উপজেলা স্বাস্থ্য ও পরিবার পরিকল্পনা কর্মকর্তা,স্বাস্থ্য কমপ্লেক্স,,sasiddiqi@mis.dghs.gov.bd,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44417,health_office,ডাঃ ফারহানা ইসলাম,ডাঃ ফারহানা ইসলাম,জুনিয়র কনসালটেন্ট (গাইনী),স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44418,health_office,মোসাম্মৎ নাছিমা,মোসাম্মৎ নাছিমা,নার্সিং সুপারভাইজার,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44419,health_office,ডাঃ রাফিউল আহমেদ ধ্রুব,ডাঃ রাফিউল আহমেদ ধ্রুব,মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44420,health_office,ডাঃ মোঃ মামুন রানা,ডাঃ মোঃ মামুন রানা,মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44421,health_office,ডাঃ শান্তনা আক্তার,ডাঃ শান্তনা আক্তার,সহঃ ডেন্টাল সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44422,health_office,ডাঃ সোনিয়া আক্তার,ডাঃ সোনিয়া আক্তার,সহঃ সার্জন/ মেডিকেল অফিসার,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44423,health_office,ডাঃ অভিজিৎ নাগ অভি,ডাঃ অভিজিৎ নাগ অভি,সহকারী সার্জন,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44424,health_office,সৈয়দ রুহুল আমিন,সৈয়দ রুহুল আমিন,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44425,health_office,আফরোজা আক্তার,আফরোজা আক্তার,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44426,health_office,মুক্তি মিত্র,মুক্তি মিত্র,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44427,health_office,সুবর্না বিশ্বাস,সুবর্না বিশ্বাস,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44428,health_office,আছিয়া খাতুন,আছিয়া খাতুন,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44429,health_office,মোসাঃ ফারজানা সুইটি,মোসাঃ ফারজানা সুইটি,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44430,health_office,যুথী সিকদার,যুথী সিকদার,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44431,health_office,লাকি খানম,লাকি খানম,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44432,health_office,তানিয়া আক্তার,তানিয়া আক্তার,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44433,health_office,জেনিভী গোলদার,জেনিভী গোলদার,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44434,health_office,নিপা বাড়ৈ,নিপা বাড়ৈ,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44435,health_office,শ্রাবনী সরকার,শ্রাবনী সরকার,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44436,health_office,মনোয়ারা বেগম,মনোয়ারা বেগম,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44437,health_office,ইতি বাড়ৈ,ইতি বাড়ৈ,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44438,health_office,শরিফা খাতুন,শরিফা খাতুন,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44439,health_office,বিথী রানী ঘোষ,বিথী রানী ঘোষ,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44440,health_office,রুপালী মন্ডল,রুপালী মন্ডল,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44441,health_office,নুপুর রনিী,নুপুর রনিী,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44442,health_office,আকলিমা,আকলিমা,সিনিয়র স্টাফ নার্স,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44443,health_office,কানিজ ফাতেমা লিজা,কানিজ ফাতেমা লিজা,সিনিয়র স্টাফ নাস,স্বাস্থ্য কমপ্লেক্স,,,Damudya,ডামুড্যা,,,source,https://health.damudya.shariatpur.gov.bd/pages/officers
+44444,other_office,অসীম পাল,অসীম পাল,মোটরযান পরিদর্শক,District BRTA Office,,ad_shariatpur@brta.gov.bd,,,,,source,https://brta.shariatpur.gov.bd/pages/officers
+44445,other_office,মোঃ নাজমুল হাসান,মোঃ নাজমুল হাসান,সহকারী পরিচালক(ইঞ্জিঃ) (অ:দা:),District BRTA Office,,ad_shariatpur@brta.gov.bd,,,,,source,https://brta.shariatpur.gov.bd/pages/officers
+44446,other_office,মোঃ শাহাজালাল ভুঁঞা,মোঃ শাহাজালাল ভুঁঞা,পরিদর্শক,District Narcotics Control Office,,,,,,,source,https://dnc.shariatpur.gov.bd/pages/officers
+44447,other_office,মোঃ ওয়াহিদুজ্জামান,মোঃ ওয়াহিদুজ্জামান,উপ-বিভাগীয় প্রকৌশলী,rhd.shariatpur,0601-61551,sdesar1@rhd.gov.bd,,,,,source,https://rhd.shariatpur.gov.bd/pages/officers
+44448,other_office,ইখতিয়ার মাহমুদ,ইখতিয়ার মাহমুদ,উপ-সহকারী প্রকৌশলী,rhd.shariatpur,0601-61551,,,,,,source,https://rhd.shariatpur.gov.bd/pages/officers
+44449,other_office,মোঃ জাহাঙ্গীর আলম,মোঃ জাহাঙ্গীর আলম,উপ-সহকারী প্রকৌশলী,rhd.shariatpur,,,,,,,source,https://rhd.shariatpur.gov.bd/pages/officers
+44450,other_office,মোঃ শওকত আকবর,মোঃ শওকত আকবর,উপ-সহকারী প্রকৌশলী (প্রাক্কলনিক),rhd.shariatpur,0601-61406,eesar@rhd.gov.bd,,,,,source,https://rhd.shariatpur.gov.bd/pages/officers
+44451,other_office,শেখ নাবিল হোসেন,শেখ নাবিল হোসেন,নির্বাহী প্রকৌশলী,rhd.shariatpur,0601-61406,eesar@rhd.gov.bd,,,,,source,https://rhd.shariatpur.gov.bd/pages/officers
+44452,other_office,জান্নাতুল ফেরদাউস,জান্নাতুল ফেরদাউস,বিভাগীয় হিসাব রক্ষক,rhd.shariatpur,0601-61406,,,,,,source,https://rhd.shariatpur.gov.bd/pages/officers
+44453,other_office,আরিফুল ইসলাম,আরিফুল ইসলাম,উপপরিচালক,ইসলামিক ফাউন্ডেশন বাংলাদেশ,02479957552,,,,,,source,https://islamicfoundation.shariatpur.gov.bd/pages/officers
+44454,other_office,মীর মুহাম্মদ নেয়ামত উল্লাহ,মীর মুহাম্মদ নেয়ামত উল্লাহ,সহকারী পরিচালক,ইসলামিক ফাউন্ডেশন বাংলাদেশ,,,,,,,source,https://islamicfoundation.shariatpur.gov.bd/pages/officers
+44455,deputy_commissioner_office,মো: আবু রাসেল,মো: আবু রাসেল,অতিরিক্ত জেলা প্রশাসক,উন্নয়ন ও মানবসম্পদ ব্যবস্থাপনা,,adcdhrmshariatpur@mopa.gov.bd,,,,,source,https://shariatpur.gov.bd/pages/officers
+44456,youth_office,মোঃ মনিরুজ্জামান,মোঃ মনিরুজ্জামান,ইন্সট্রাকটর (ইলেকট্রনিক্স),"উপপরিচালকের কার্যালয়, যুব উন্নয়ন অধিদপ্তর, শরীয়তপুর",060151356,,,,,,source,https://youth.shariatpur.gov.bd/pages/officers
+44457,youth_office,মোঃ গোলাম মোস্তফা,মোঃ গোলাম মোস্তফা,প্রশিক্ষক (রেফ্রিজারেশন এন্ড এয়ারকন্ডিশনিং ),"উপরিচালকের কার্যালয়, যুব উন্নয়ন অধিদপ্তর, শরীয়তপুর",,,,,,,source,https://youth.shariatpur.gov.bd/pages/officers
+44458,other_office,মো: নূরুল ইসলাম,মো: নূরুল ইসলাম,উপসহকারী পরিচালক,"উপসহকারী পরিচালকের কার্যালয়, শরীয়তপুর",02479957575,dadstr@fireservice.gov.bd,,,,,source,https://fireservice.shariatpur.gov.bd/pages/officers
+44459,deputy_commissioner_office,সাদিয়া ইসলাম সীমা,সাদিয়া ইসলাম সীমা,অতিরিক্ত জেলা ম্যাজিস্ট্রেট,এডিএম,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44460,deputy_commissioner_office,তুষার সাহা,তুষার সাহা,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,এলএ শাখা ও আরএম শাখা,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44461,other_office,শাহনাজ আক্তার,শাহনাজ আক্তার,রাজস্ব কর্মকর্তা (সার্কেল -০১),কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,+8802479956867,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44462,other_office,মোঃ মাহমুদুল হাসান মুন্সি,মোঃ মাহমুদুল হাসান মুন্সি,সহকারি রাজস্ব কর্মকর্তা (বিভাগ),কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,+8802479956871,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44463,other_office,মোসলেহ উদ্দিন ইফরান,মোসলেহ উদ্দিন ইফরান,সহকারি রাজস্ব কর্মকর্তা (বিভাগ),কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,+8802479956871,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44464,other_office,মোঃ আনওয়ারুল ইসলাম প্রামাণিক,মোঃ আনওয়ারুল ইসলাম প্রামাণিক,সহকারি রাজস্ব কর্মকর্তা (সার্কেল -০১/জাজিরা),কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,+8802479956867,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44465,other_office,মো; জনাব আলী,মো; জনাব আলী,সহকারি রাজস্ব কর্মকর্তা (সার্কেল -০১/নড়িয়া),কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,+8802479956867,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44466,other_office,মোঃ রাশিদুল হাসান ইকবাল,মোঃ রাশিদুল হাসান ইকবাল,সহকারি রাজস্ব কর্মকর্তা (সার্কেল-০২/গোসাইরহাট),কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44467,other_office,আশিস সরকার,আশিস সরকার,সহকারি রাজস্ব কর্মকর্তা (সার্কেল-০২/ডামুড্যা),কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44468,other_office,ইদ্রিস আলী,ইদ্রিস আলী,সহকারি রাজস্ব কর্মকর্তা (সার্কেল-০২/ভেদরগঞ্জ),কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44469,other_office,মোঃ ফরহাদ হাছান,মোঃ ফরহাদ হাছান,সহকারি রাজস্ব কর্মকর্তা [সার্কেল -০১/সদর (পশ্চিম)],কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,+8802479956867,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44470,other_office,মো; মাহবুবার রহমান,মো; মাহবুবার রহমান,সহকারি রাজস্ব কর্মকর্তা [সার্কেল -০১/সদর (পূর্ব)],কাস্টমস এক্সাইজ ও ভ্যাট বিভাগ,+8802479956867,,,,,,source,https://customs.shariatpur.gov.bd/pages/officers
+44471,other_office,মো: বাবুল হোসেন,মো: বাবুল হোসেন,কৃষি বিপণন কর্মকর্তা(দায়িত্বপ্রাপ্ত),"কৃষি বিপণন কর্মকর্তার কার্যালয়, শরিয়তপুর",02478815217,,,,,,source,https://dam.shariatpur.gov.bd/pages/officers
+44472,agriculture_office,মাসুমা জান্নাত,মাসুমা জান্নাত,অতিরিক্ত উপপরিচালক ( উদ্ভিদ সংরক্ষণ),"কৃষি সম্প্রসারণ অধিদপ্তর, খামারবাড়ি, শরীয়তপুর",,,,,,,source,https://dae.shariatpur.gov.bd/pages/officers
+44473,agriculture_office,মোঃ রফিকুল ইসলাম,মোঃ রফিকুল ইসলাম,অতিরিক্ত উপপরিচালক(শস্য),"কৃষি সম্প্রসারণ অধিদপ্তর, খামারবাড়ি, শরীয়তপুর",,,,,,,source,https://dae.shariatpur.gov.bd/pages/officers
+44474,agriculture_office,মোঃ খোকন উজ্জামান,মোঃ খোকন উজ্জামান,"অতিরিক্ত উপরিচালক (উদ্যান), সংযুক্ত: কৃষি প্রশিক্ষণ ইনস্টিটিউট, ফারদপুর","কৃষি সম্প্রসারণ অধিদপ্তর, খামারবাড়ি, শরীয়তপুর",,,,,,,source,https://dae.shariatpur.gov.bd/pages/officers
+44475,agriculture_office,মো: জাহীদুল আলম,মো: জাহীদুল আলম,উপপরিচালক,"কৃষি সম্প্রসারণ অধিদপ্তর, খামারবাড়ি, শরীয়তপুর",02479956874,,,,,,source,https://dae.shariatpur.gov.bd/pages/officers
+44476,agriculture_office,বিষ্ণুপদ বিশ্বাস,বিষ্ণুপদ বিশ্বাস,উপসহকারী কৃষি অফিসার,"কৃষি সম্প্রসারণ অধিদপ্তর, খামারবাড়ি, শরীয়তপুর",02479956875,,,,,,source,https://dae.shariatpur.gov.bd/pages/officers
+44477,agriculture_office,জয় কুন্ডু,জয় কুন্ডু,উপসহকারী কৃষি অফিসার,"কৃষি সম্প্রসারণ অধিদপ্তর, খামারবাড়ি, শরীয়তপুর",02479956875,,,,,,source,https://dae.shariatpur.gov.bd/pages/officers
+44478,agriculture_office,মোক্তার হোসেন,মোক্তার হোসেন,কৃষি প্রকৌশলী,"কৃষি সম্প্রসারণ অধিদপ্তর, খামারবাড়ি, শরীয়তপুর",,,,,,,source,https://dae.shariatpur.gov.bd/pages/officers
+44479,other_office,মোহাম্মদ মোশাররফ হোসেন সরকার,মোহাম্মদ মোশাররফ হোসেন সরকার,Assistant Engineer,"গণপূর্ত বিভাগ, শরীয়তপুর",,ae1_shtpr@pwd.gov.bd,,,,,source,https://pwd.shariatpur.gov.bd/pages/officers
+44480,other_office,আসাদ-উজ-জামান টিপু,আসাদ-উজ-জামান টিপু,উপ-সহকারী প্রকৌশলী (ই/এম),"গণপূর্ত বিভাগ, শরীয়তপুর",,,,,,,source,https://pwd.shariatpur.gov.bd/pages/officers
+44481,other_office,আব্দুল্লাহ-আল-মামুন,আব্দুল্লাহ-আল-মামুন,নির্বাহী প্রকৌশলী,"গণপূর্ত বিভাগ, শরীয়তপুর",+8802479957517,ee_shtpr@pwd.gov.bd,,,,,source,https://pwd.shariatpur.gov.bd/pages/officers
+44482,other_office,মোঃ মনিরুল ইসলাম,মোঃ মনিরুল ইসলাম,উপ-সহকারী প্রকৌশলী (ই/এম),"গণপূর্ত বিভাগ, শরীয়তপুর",02-478815312,,,,,,source,https://pwd.shariatpur.gov.bd/pages/officers
+44483,other_office,মোঃ খালেকুজ্জামান মোল্লা,মোঃ খালেকুজ্জামান মোল্লা,উপ-বিভাগীয় প্রকৌশলী (সিভিল),"গণপূর্ত সিভিল উপ-বিভাগ, শরীয়তপুর",,,,,,,source,https://pwd.shariatpur.gov.bd/pages/officers
+44484,other_office,আশরাফ হোসেন,আশরাফ হোসেন,উপ-সহকারী প্রকৌশলী,"গণপূর্ত সিভিল উপ-বিভাগ, শরীয়তপুর",,,,,,,source,https://pwd.shariatpur.gov.bd/pages/officers
+44485,other_office,রুহুল আমিন,রুহুল আমিন,উপ-সহকারী প্রকৌশলী,"গণপূর্ত সিভিল উপ-বিভাগ, শরীয়তপুর",,,,,,,source,https://pwd.shariatpur.gov.bd/pages/officers
+44486,other_office,মোহাম্মদ ফজলুল বারী সলিমুল্লাহ,মোহাম্মদ ফজলুল বারী সলিমুল্লাহ,উপ-সহকারী প্রকৌশলী (সিভিল),"গণপূর্ত সিভিল উপ-বিভাগ, শরীয়তপুর",,,,,,,source,https://pwd.shariatpur.gov.bd/pages/officers
+44487,deputy_commissioner_office,"এস, এম, আশেক উল্লাহ সোপান","এস, এম, আশেক উল্লাহ সোপান",সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,গোপনীয় শাখা ও আইসিটি শাখা,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44488,other_office,জনাব এবিএম দেলোয়ার হোসেন,জনাব এবিএম দেলোয়ার হোসেন,এজিএম (ওএন্ডএম),গোসাইরহাইট জোনাল অফিস,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44489,other_office,জনাব মোঃ আব্দুল মতিন,জনাব মোঃ আব্দুল মতিন,ডেপুটি জেনারেল ম্যানেজার,গোসাইরহাট জোনাল অফিস,,,Gosairhat,গোসাইরহাট,,,text,https://pbs.shariatpur.gov.bd/pages/officers
+44490,engineering_office,মোঃ আতাউল গনি,মোঃ আতাউল গনি,উপ-সহকারী প্রকেৌশলী (প্রাক্কলনিক),জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,,,,,source,https://dphe.shariatpur.gov.bd/pages/officers
+44491,engineering_office,মোঃ ফজলুল হক,মোঃ ফজলুল হক,নির্বাহী প্রকৌশলী,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,060161514,ee.shariatpur@dphe.gov.bd,,,,,source,https://dphe.shariatpur.gov.bd/pages/officers
+44492,engineering_office,রেজাউল হক,রেজাউল হক,সহকারী প্রকৌশলী,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,,,,,source,https://dphe.shariatpur.gov.bd/pages/officers
+44493,other_office,জনাব মোঃ নাজমুল হাসান,জনাব মোঃ নাজমুল হাসান,এজিএম (ওএন্ডএম),জাজিরা জোনাল অফিস,,,Zajira,জাজিরা,,,text,https://pbs.shariatpur.gov.bd/pages/officers
+44494,other_office,জনাব গোবিন্দ চন্দ্র দাস,জনাব গোবিন্দ চন্দ্র দাস,ডেপুটি জেনারেল ম্যানেজার,জাজিরা জোনাল অফিস,060161605,,Zajira,জাজিরা,,,text,https://pbs.shariatpur.gov.bd/pages/officers
+44495,other_office,জান্নাতুল ফেরদাউস,জান্নাতুল ফেরদাউস,সহকারী পরিচালক,"জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তর, শরীয়তপুর জেলা",+8802478815244,ad-shariatpur@dncrp.gov.bd,,,,,source,https://dncrp.shariatpur.gov.bd/pages/officers
+44496,women_affairs_office,তাহসিনা বেগম,তাহসিনা বেগম,"চেয়ারম্যান, জাতীয় মহিলা সংস্থা জেলাপ্রশাসক ও বিজ্ঞ জেলা ম্যাজিস্ট্রেট","জাতীয় মহিলা সংস্থা, জেলা অফিস, শরিয়তপুর",02478815141,dcshariatpur@mopa.gov.bd,,,,,source,https://jms.shariatpur.gov.bd/pages/officers
+44497,women_affairs_office,পরিমল চন্দ্র অধিকারী,পরিমল চন্দ্র অধিকারী,জেলা কর্মকর্তা,"জাতীয় মহিলা সংস্থা, জেলা অফিস, শরিয়তপুর",02479954031,,,,,,source,https://jms.shariatpur.gov.bd/pages/officers
+44498,other_office,"মোঃ জিল্লুর রহমান, উন্নয়ন","মোঃ জিল্লুর রহমান, উন্নয়ন",উন্নয়ন ম্যানেজার,জীবন বীমা কর্পোরেশন,0602356414,,,,,,source,https://kda.shariatpur.gov.bd/pages/officers
+44499,other_office,এস এম কামাল হোসেন,এস এম কামাল হোসেন,জুনিয়র অফিসার,জীবন বীমা কর্পোরেশন,060161625,,,,,,source,https://kda.shariatpur.gov.bd/pages/officers
+44500,other_office,মোঃ আজহারুল হক,মোঃ আজহারুল হক,ম্যানেজার,জীবন বীমা কর্পোরেশন,060161625,,,,,,source,https://kda.shariatpur.gov.bd/pages/officers
+44501,deputy_commissioner_office,শাহিন আহমেদ,শাহিন আহমেদ,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,জেএম শাখা ও জেনারেল সার্টিফিকেট শাখা,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44502,statistics_office,মো: নুরুজ্জামান,মো: নুরুজ্জামান,সহকারী পরিসংখ্যান কর্মকর্তা,জেলা আঞ্চলিক পরিসংখ্যান অফিস,+8802479954038,,,,,,source,https://bbs.shariatpur.gov.bd/pages/officers
+44503,other_office,মোঃ শহীদুল ইসলাম,মোঃ শহীদুল ইসলাম,সহকারি পরিচালক (অ: দা:) ও সহকারী জেলা প্রাথমিক শিক্ষা অফিসার,"জেলা উপানুষ্ঠানিক শিক্ষা ব্যুরো, শরীয়তপুর",02478815364,adshariatpur@bnfe.gov.bd,,,,,source,https://bnfe.shariatpur.gov.bd/pages/officers
+44504,other_office,রাজিব দাস,রাজিব দাস,ঔষধ তত্ত্বাবধায়ক,"জেলা কার্যালয়, ঔষধ প্রশাসন, শরীয়তপুর",+8802479957531,,,,,,source,https://dgda.shariatpur.gov.bd/pages/officers
+44505,other_office,সমীর বাইন,সমীর বাইন,জেলা ক্রীড়া কর্মকর্তা,"জেলা ক্রীড়া অফিস, শরীয়তপুর",02478815193,,,,,,source,https://sports.shariatpur.gov.bd/pages/officers
+44506,food_office,মোহাম্মদ মস্তোফা কামাল,মোহাম্মদ মস্তোফা কামাল,কারিগরী খাদ্য পরিদর্শক,"জেলা খাদ্য নিয়ন্ত্রকের কার্যালয়, শরীয়তপুর",,,,,,,source,https://food.shariatpur.gov.bd/pages/officers
+44507,food_office,হুমায়ুন কবির,হুমায়ুন কবির,জেলা খাদ্য নিয়ন্ত্রক (ভারপ্রাপ্ত),"জেলা খাদ্য নিয়ন্ত্রকের কার্যালয়, শরীয়তপুর",02479954019,,,,,,source,https://food.shariatpur.gov.bd/pages/officers
+44508,other_office,শাহিন মিয়া,শাহিন মিয়া,জেলা তথ্য অফিসার,"জেলা তথ্য অফিস, শরীয়তপুর",02-47995677,,,,,,source,https://info.shariatpur.gov.bd/pages/officers
+44509,other_office,জনাব নাজনীন শামীমা,জনাব নাজনীন শামীমা,জেলা ত্রাণ ও পুনর্বাসন কর্মকর্তা,জেলা ত্রাণ ও পুনর্বাসন অফিস,02478-815183,,,,,,source,https://drro.shariatpur.gov.bd/pages/officers
+44510,election_office,শেখ জাহিদুর রহমান,শেখ জাহিদুর রহমান,অতিরিক্ত জেলা নির্বাচন অফিসার,জেলা নির্বাচন অফিস,,,,,,,source,https://ec.shariatpur.gov.bd/pages/officers
+44511,election_office,মোঃ মিজানুর রহমান,মোঃ মিজানুর রহমান,জেলা নির্বাচন অফিসার,জেলা নির্বাচন অফিস,02-478815191,,,,,,source,https://ec.shariatpur.gov.bd/pages/officers
+44512,election_office,মোঃ জাকারিয়া,মোঃ জাকারিয়া,নির্বাচন কর্মকর্তা,"জেলা নির্বাচন অফিস, শরীয়তপুর",,,,,,,source,https://ec.shariatpur.gov.bd/pages/officers
+44513,health_office,মোঃ মাসুদ মামুন,মোঃ মাসুদ মামুন,উপপরিচালক,"জেলা পরিবার পরিকল্পনা কার্যালয়, শরীয়তপুর",02479954043,,,,,,source,https://fpo.shariatpur.gov.bd/pages/officers
+44514,health_office,ফাহিম আহমেদ,ফাহিম আহমেদ,সহকারী পরিচালক (পরিবার পরিকল্পনা),"জেলা পরিবার পরিকল্পনা কার্যালয়, শরীয়তপুর",02479954043,,,,,,source,https://fpo.shariatpur.gov.bd/pages/officers
+44515,other_office,জনাব মোঃ নিজাম উদ্দিন,জনাব মোঃ নিজাম উদ্দিন,নির্বাহী কর্মকর্তা,"জেলা পরিষদ, শরীয়তপুর",02-478815173,zpshariatpur@lgd.gov.bd,,,,,source,https://zp.shariatpur.gov.bd/pages/officers
+44516,other_office,জনাব ভাস্কর দেবনাথ বাপ্পি,জনাব ভাস্কর দেবনাথ বাপ্পি,প্রধান নির্বাহী কর্মকর্তা,"জেলা পরিষদ, শরীয়তপুর",02-478815173,zpshariatpur@lgd.gov.bd,,,,,source,https://zp.shariatpur.gov.bd/pages/officers
+44517,other_office,"সরদার এ, কে, এম নাসির উদ্দীন","সরদার এ, কে, এম নাসির উদ্দীন",প্রশাসক,"জেলা পরিষদ, শরীয়তপুর",,zpshariatpur@lgd.gov.bd,,,,,source,https://zp.shariatpur.gov.bd/pages/officers
+44518,other_office,জনাব মোঃ সাহেদ মিয়া,জনাব মোঃ সাহেদ মিয়া,সহকারী প্রকৌশলী,"জেলা পরিষদ, শরীয়তপুর",02478815140,zpshariatpur@lgd.gov.bd,,,,,source,https://zp.shariatpur.gov.bd/pages/officers
+44519,other_office,জনাব মোঃ নূর হোসেন,জনাব মোঃ নূর হোসেন,প্রশাসনিক অফিসার,"জেলা পরিষদ, শরীয়তপুর",0601-61615,zpshariatpur@lgd.gov.bd,,,,,source,https://zp.shariatpur.gov.bd/pages/officers
+44520,statistics_office,অমলেন্দু সূত্রধর,অমলেন্দু সূত্রধর,উপপরিচালক(ভারপ্রাপ্ত),"জেলা পরিসংখ্যান অফিস, শরীয়তপুর",02479954038,,,,,,source,https://bbs.shariatpur.gov.bd/pages/officers
+44521,other_office,উম্মে কুলসুম,উম্মে কুলসুম,সহকারী পরিচালক,জেলা পাসপোর্ট অফিস,02478815008,rposhariatpur@passport.gov.bd,,,,,source,https://passport.shariatpur.gov.bd/pages/officers
+44522,deputy_commissioner_office,নাজনীন শামীমা,নাজনীন শামীমা,জেলা ত্রাণ ও পুনর্বাসন কর্মকর্তা( জেলা ত্রান ও পুনর্বাসন শাখা ),"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",02478-815183,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44523,deputy_commissioner_office,মোঃ বশীর আহমেদ লস্কর,মোঃ বশীর আহমেদ লস্কর,প্রশাসনিক কর্মকর্তা,"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44524,deputy_commissioner_office,তাহসিনা বেগম,তাহসিনা বেগম,জেলা প্রশাসক ও বিজ্ঞ জেলা ম্যাজিস্ট্রেট (যুগ্ম সচিব),"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর","+02479957505, +02479957506",dcshariatpur@mopa.gov.bd,,,,,source,https://shariatpur.gov.bd/pages/officers
+44525,deputy_commissioner_office,শেখ মারুফ হাসান,শেখ মারুফ হাসান,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44526,deputy_commissioner_office,মোঃ তৌহিদুর রহমান,মোঃ তৌহিদুর রহমান,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44527,deputy_commissioner_office,মো: মেহেদী হাসান পলাশ,মো: মেহেদী হাসান পলাশ,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44528,deputy_commissioner_office,বদরুন নাহার,বদরুন নাহার,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44529,deputy_commissioner_office,ইমাম হোসেন কাওসার,ইমাম হোসেন কাওসার,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44530,deputy_commissioner_office,মোহাম্মদ ফররুখ আহমেদ,মোহাম্মদ ফররুখ আহমেদ,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44531,deputy_commissioner_office,মোহাম্মদ ডালিম,মোহাম্মদ ডালিম,সহকারী প্রোগ্রামার ( আইসিটি শাখা ),"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",,apshariatpur@mopa.gov.bd,,,,,source,https://shariatpur.gov.bd/pages/officers
+44532,deputy_commissioner_office,মুঃ আব্দুর রহিম,মুঃ আব্দুর রহিম,সিনিয়র সহকারী কমিশনার,"জেলা প্রশাসকের কার্যালয়, শরীয়তপুর",,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44533,fisheries_livestock_office,ডা: শাহরিন জাহান,ডা: শাহরিন জাহান,অতিরিক্ত জেলা প্রাণিসম্পদ কর্মকর্তা,জেলা প্রাণিসম্পদ অফিস,,,,,,,source,https://dls.shariatpur.gov.bd/pages/officers
+44534,fisheries_livestock_office,ডা: মো: হযরত আলী,ডা: মো: হযরত আলী,"জেলা ট্রেনিং অফিসার, শরীয়তপুর",জেলা প্রাণিসম্পদ অফিস,,,,,,,source,https://dls.shariatpur.gov.bd/pages/officers
+44535,fisheries_livestock_office,ডা: মো: আবু বকর সিদ্দিক,ডা: মো: আবু বকর সিদ্দিক,জেলা প্রাণিসম্পদ কর্মকর্তা,জেলা প্রাণিসম্পদ অফিস,,dloshariatpur@dls.gov.bd,,,,,source,https://dls.shariatpur.gov.bd/pages/officers
+44536,education_office,মোঃ শহীদুল ইসলাম,মোঃ শহীদুল ইসলাম,জেলা প্রাথমিক শিক্ষা অফিসার (ভারপ্রাপ্ত),"জেলা প্রাথমিক শিক্ষা অফিস, শরীয়তপুর",02479957519,,,,,,source,https://dpe.shariatpur.gov.bd/pages/officers
+44537,education_office,মোহাম্মদ তসলিম হোসেন,মোহাম্মদ তসলিম হোসেন,জেলা প্রাথমিক শিক্ষা অফিসার (সংযুক্তিতে শিক্ষা ভবন),"জেলা প্রাথমিক শিক্ষা অফিস, শরীয়তপুর",02479957520,,,,,,source,https://dpe.shariatpur.gov.bd/pages/officers
+44538,education_office,শাহ মোঃ ইকবাল মনসুর,শাহ মোঃ ইকবাল মনসুর,সহকারী জেলা প্রাথমিক শিক্ষা অফিসার,"জেলা প্রাথমিক শিক্ষা অফিস, শরীয়তপুর",02479957519,,,,,,source,https://dpe.shariatpur.gov.bd/pages/officers
+44539,other_office,রিপা ইয়াসমিন,রিপা ইয়াসমিন,সিনিয়র সহকারী পরিচালক,জেলা বিএডিসি(বীজ) অফিস,,,,,,,source,https://badc.shariatpur.gov.bd/pages/officers
+44540,other_office,মেহেদী হাসান,মেহেদী হাসান,উপ-সহকারী প্রকৌশলী,জেলা বিএডিসি(সেচ) অফিস,,,,,,,source,https://irbadc.shariatpur.gov.bd/pages/officers
+44541,other_office,দীপক চন্দ্র রায়,দীপক চন্দ্র রায়,সহকারী প্রকৌশলী,জেলা বিএডিসি(সেচ) অফিস,,,,,,,source,https://irbadc.shariatpur.gov.bd/pages/officers
+44542,fisheries_livestock_office,মাহফুজা বেগম,মাহফুজা বেগম,"সহকারী পরিচালক, সংযুক্ত প্রধান কার্যালয়, চিংড়ি শাখা, মূল কর্মস্থল :জেলা মৎস্য কর্মকর্তার দপ্তর, শরীয়তপুর",জেলা মৎস্য অফিস,02478815185,adshrimp@fisheries.gov.bd,,,,,source,https://fisheries.shariatpur.gov.bd/pages/officers
+44543,fisheries_livestock_office,বিশ্বজিৎ কুমার দেব,বিশ্বজিৎ কুমার দেব,জেলা মৎস্য কর্মকর্তা,"জেলা মৎস্য কর্মকর্তার কার্যালয়, শরীয়তপুর",,dfoshariatpur@fisheries.gov.bd,,,,,source,https://fisheries.shariatpur.gov.bd/pages/officers
+44544,fisheries_livestock_office,জয়দেব পাল,জয়দেব পাল,সিনিয়র সহকারি পরিচালক,"জেলা মৎস্য কর্মকর্তার কার্যালয়, শরীয়তপুর",,dfoshariatpur@fisheries.gov.bd,,,,,source,https://fisheries.shariatpur.gov.bd/pages/officers
+44545,other_office,হেলেনা পারভিন,হেলেনা পারভিন,জেলা রেজিস্ট্রার,জেলা রেজিস্ট্রারের কার্যালয়,060161612,,,,,,source,https://dr.shariatpur.gov.bd/pages/officers
+44546,education_office,এ এস এম মিরাজ সিদ্দিকি,এ এস এম মিরাজ সিদ্দিকি,গবেষণা কর্মকর্তা,"জেলা শিক্ষা অফিস, শরীয়তপুর",,,,,,,source,https://deo.shariatpur.gov.bd/pages/officers
+44547,education_office,মোঃ আলী আকবর মিয়া,মোঃ আলী আকবর মিয়া,জেলা শিক্ষা অফিসার (অ.দা),"জেলা শিক্ষা অফিস, শরীয়তপুর",,,,,,,source,https://deo.shariatpur.gov.bd/pages/officers
+44548,education_office,ফারজানা ইয়াসমিন নিপা,ফারজানা ইয়াসমিন নিপা,ডিস্ট্রিক্ট ট্রেনিং কো-অর্ডিনেটর,"জেলা শিক্ষা অফিস, শরীয়তপুর",,,,,,,source,https://deo.shariatpur.gov.bd/pages/officers
+44549,education_office,মোঃ আবু সুফিয়ান,মোঃ আবু সুফিয়ান,সহকারী পরিদর্শক,"জেলা শিক্ষা অফিস, শরীয়তপুর",,,,,,,source,https://deo.shariatpur.gov.bd/pages/officers
+44550,education_office,মো: ইসাহাক আলী,মো: ইসাহাক আলী,সহকারী পরিদর্শক,"জেলা শিক্ষা অফিস, শরীয়তপুর",,,,,,,source,https://deo.shariatpur.gov.bd/pages/officers
+44551,education_office,সমীর কান্তি রায়,সমীর কান্তি রায়,সহকারী পরিদর্শক,"জেলা শিক্ষা অফিস, শরীয়তপুর",,,,,,,source,https://deo.shariatpur.gov.bd/pages/officers
+44552,education_office,বি. এম. আসাদুল ইসলাম,বি. এম. আসাদুল ইসলাম,সহকারী পরিদর্শক,"জেলা শিক্ষা অফিস, শরীয়তপুর",,,,,,,source,https://deo.shariatpur.gov.bd/pages/officers
+44553,education_office,মাসুদ রানা,মাসুদ রানা,সহকারী প্রোগ্রামার,"জেলা শিক্ষা অফিস, শরীয়তপুর",,,,,,,source,https://deo.shariatpur.gov.bd/pages/officers
+44554,other_office,মো: আল মামুন,মো: আল মামুন,জেলা কালচারাল অফিসার,জেলা শিল্পকলা একাডেমী,,,,,,,source,https://shilpakala.shariatpur.gov.bd/pages/officers
+44555,other_office,নাছরিন আক্তার,নাছরিন আক্তার,সহকারী পরিচালক,"জেলা সঞ্চয় অফিস, শরীয়তপুর",02478815213,,,,,,source,https://savings.shariatpur.gov.bd/pages/officers
+44556,cooperative_office,পারভীন আশরাফী,পারভীন আশরাফী,উপ সহকারী নিবন্ধক,জেলা সমবায় অফিস,,,,,,,source,https://coop.shariatpur.gov.bd/pages/officers
+44557,cooperative_office,মো: আমিনুল ইসলাম,মো: আমিনুল ইসলাম,"জেলা সমবায় অফিসার, শরীয়তপুর",জেলা সমবায় অফিস,,,,,,,source,https://coop.shariatpur.gov.bd/pages/officers
+44558,social_services_office,মোঃ আব্দুর রশিদ,মোঃ আব্দুর রশিদ,উপপরিচালক,"জেলা সমাজসেবা কার্যালয়, শরীয়তপুর",,,,,,,source,https://dss.shariatpur.gov.bd/pages/officers
+44559,social_services_office,মোঃ আব্দুল হাকিম,মোঃ আব্দুল হাকিম,এডমিনিস্ট্রিটিভ কাম জুনিয়র একাউন্টস অফিসার,"জেলা সমাজসেবা কার্যালয়, শরীয়তপুর",,,,,,,source,https://dss.shariatpur.gov.bd/pages/officers
+44560,social_services_office,মোঃ মজিবুর রহমান,মোঃ মজিবুর রহমান,"সমাজসেবা অফিসার (রেজি:) বর্তমানে সংযুক্তিতে ন্যাশন্যাল ইনস্টিটিউট অব নিউরোসান্সে এন্ড হাসপাতাল, শেরে বাংলা নগর, ঢাকায় কর্মরত)","জেলা সমাজসেবা কার্যালয়, শরীয়তপুর",,,,,,,source,https://dss.shariatpur.gov.bd/pages/officers
+44561,social_services_office,আঃ মান্নান,আঃ মান্নান,সহকারী পরিচালক,"জেলা সমাজসেবা কার্যালয়, শরীয়তপুর",,,,,,,source,https://dss.shariatpur.gov.bd/pages/officers
+44562,health_office,মো: মোজাম্মেল হক,মো: মোজাম্মেল হক,জেলা ইপিআই তত্ত্বাবধায়ক,জেলা সিভিল সার্জনের কার্যালয়,,shariatpur@cs.dghs.gov.bd,,,,,source,https://cs.shariatpur.gov.bd/pages/officers
+44563,health_office,ডাঃ মোঃ মশিউর রহমান,ডাঃ মোঃ মশিউর রহমান,মেডিকেল অফিসার,জেলা সিভিল সার্জনের কার্যালয়,,,,,,,source,https://cs.shariatpur.gov.bd/pages/officers
+44564,health_office,ডাঃ মোঃ রেহান উদ্দিন,ডাঃ মোঃ রেহান উদ্দিন,সিভিল সার্জন,জেলা সিভিল সার্জনের কার্যালয়,,shariatpur@cs.dghs.gov.bd,,,,,source,https://cs.shariatpur.gov.bd/pages/officers
+44565,other_office,মোঃ নুরুল ইসলাম,মোঃ নুরুল ইসলাম,সহকারী পরিচালক,জেলা হিন্দু ধর্মীয় কল্যাণ ট্রাস্ট অফিস,02478815249,,,,,,source,https://hrwt.shariatpur.gov.bd/pages/officers
+44566,other_office,শহিদুল ইসলাম,শহিদুল ইসলাম,এস এ এস সুপারিন্টেনডেন্ট,জেলা হিসাব রক্ষণ অফিস,,,,,,,source,https://dao.shariatpur.gov.bd/pages/officers
+44567,other_office,মশিউর রহমান ইমন,মশিউর রহমান ইমন,এস এ এস সুপারিন্টেনডেন্ট,জেলা হিসাব রক্ষণ অফিস,,,,,,,source,https://dao.shariatpur.gov.bd/pages/officers
+44568,other_office,মো: মোক্তার হোসেন ছৈয়াল,মো: মোক্তার হোসেন ছৈয়াল,ডিস্ট্রিক্ট একাউন্টস্ এন্ড ফিন্যান্স অফিসার,জেলা হিসাব রক্ষণ অফিস,02478815190,shariatpurdfao@cga.gov.bd,,,,,source,https://dao.shariatpur.gov.bd/pages/officers
+44569,other_office,জনাব মোঃ সানজিদ সাহাদ দ্বীপ,জনাব মোঃ সানজিদ সাহাদ দ্বীপ,এজিএম (ওএন্ডএম),ডামুড্যা জোনাল অফিস,,,Damudya,ডামুড্যা,,,text,https://pbs.shariatpur.gov.bd/pages/officers
+44570,other_office,জনাব সুবীর কুমার দত্ত,জনাব সুবীর কুমার দত্ত,ডেপুটি জেনারেল ম্যানেজার,ডামুড্যা জোনাল অফিস,,,Damudya,ডামুড্যা,,,text,https://pbs.shariatpur.gov.bd/pages/officers
+44571,other_office,জনাব সৈয়দ জাকির হোসেন,জনাব সৈয়দ জাকির হোসেন,প্রোগ্রামার (অ.দা),"তথ্য ও যোগাযোগ প্রযুক্তি অধিদপ্তর, শরীয়তপুর",02479957525,,,,,,source,https://doict.shariatpur.gov.bd/pages/officers
+44572,other_office,জনাব মোঃ হারুন অর রশিদ,জনাব মোঃ হারুন অর রশিদ,এজিএম(ওএন্ডএম),নড়িয়া জোনাল অফিস,,,Naria,নড়িয়া,,,text,https://pbs.shariatpur.gov.bd/pages/officers
+44573,other_office,জনাব এস. এম. আব্দুল খালেক,জনাব এস. এম. আব্দুল খালেক,ডেপুটি জেনারেল ম্যানেজার,নড়িয়া জোনাল অফিস,,,Naria,নড়িয়া,,,text,https://pbs.shariatpur.gov.bd/pages/officers
+44574,other_office,জনাব মো: আহসান কবীর,জনাব মো: আহসান কবীর,এজিএম (ওএন্ডএম),নাওডোবা সাব-জোনাল অফিস,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44575,engineering_office,রিয়াজুল ইসলাম,রিয়াজুল ইসলাম,উপ-সহকারী প্রকৌশলী (বিদ্যুৎ),"নির্বাহী প্রকৌশলীর কার্যালয়, শিক্ষা প্রকৌশল অধিদপ্তর, শরীয়তপুর",,,,,,,source,https://eed.shariatpur.gov.bd/pages/officers
+44576,engineering_office,মোঃ শাকিল হাওলাদার,মোঃ শাকিল হাওলাদার,উপ-সহকারী প্রকৌশলী (সিভিল),"নির্বাহী প্রকৌশলীর কার্যালয়, শিক্ষা প্রকৌশল অধিদপ্তর, শরীয়তপুর",,,,,,,source,https://eed.shariatpur.gov.bd/pages/officers
+44577,engineering_office,মোহাম্মদ আলমগীর হোসেন,মোহাম্মদ আলমগীর হোসেন,নির্বাহী প্রকৌশলী,"নির্বাহী প্রকৌশলীর কার্যালয়, শিক্ষা প্রকৌশল অধিদপ্তর, শরীয়তপুর",,,,,,,source,https://eed.shariatpur.gov.bd/pages/officers
+44578,engineering_office,মোঃ এনামুল হক,মোঃ এনামুল হক,সহকারী প্রকৌশলী (পুরকৌশল),"নির্বাহী প্রকৌশলীর কার্যালয়, শিক্ষা প্রকৌশল অধিদপ্তর, শরীয়তপুর",,,,,,,source,https://eed.shariatpur.gov.bd/pages/officers
+44579,engineering_office,এ.টি.এম জাহিদ,এ.টি.এম জাহিদ,সহকারী প্রকৌশলী (সিভিল),"নির্বাহী প্রকৌশলীর কার্যালয়, শিক্ষা প্রকৌশল অধিদপ্তর, শরীয়তপুর",,,,,,,source,https://eed.shariatpur.gov.bd/pages/officers
+44580,deputy_commissioner_office,প্লাবন কুমার সাহা,প্লাবন কুমার সাহা,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,"নেজারত শাখা, ট্রেজারি শাখা ও ফরমস এন্ড স্টেশনারি শাখা",,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44581,other_office,মোঃ রাসেল নোমান,মোঃ রাসেল নোমান,সহকারী পরিচালক,"পরিবেশ অধিদপ্তর, শরীয়তপুর জেলা কার্যালয়",,,,,,,source,https://doe.shariatpur.gov.bd/pages/officers
+44582,other_office,শেখ শাহ আলম,শেখ শাহ আলম,উপপরিচালক,পল্লী দারিদ্র্য বিমোচন ফাউন্ডেশন(পিডিবিএফ),,,,,,,source,https://pdbf.shariatpur.gov.bd/pages/officers
+44583,other_office,মো: মুজিবুর রহমান মৃধা,মো: মুজিবুর রহমান মৃধা,সহকারী পরিচালক (হিসাব),পল্লী দারিদ্র্য বিমোচন ফাউন্ডেশন(পিডিবিএফ),,,,,,,source,https://pdbf.shariatpur.gov.bd/pages/officers
+44584,other_office,শংকর রঞ্জন সরকার,শংকর রঞ্জন সরকার,পাট উন্নয়ন কর্মকর্তা,"পাট উন্নয়ন কর্মকর্তার কার্যালয়, শরীয়তপুর",,,,,,,source,https://jdojute.shariatpur.gov.bd/pages/officers
+44585,other_office,ডা. এম. এম. ইয়াছিন মোহাম্মদ,ডা. এম. এম. ইয়াছিন মোহাম্মদ,কনসালটেন্ট (ফিজিওথেরাপি),"প্রতিবন্ধী সেবা ও সাহায্য কেন্দ্র, শরীয়তপুর",,,,,,,source,https://psosk.shariatpur.gov.bd/pages/officers
+44586,other_office,হাবিবা ইয়াছমিন,হাবিবা ইয়াছমিন,প্রতিবন্ধী বিষয়ক কর্মকর্তা,"প্রতিবন্ধী সেবা ও সাহায্য কেন্দ্র, শরীয়তপুর",,,,,,,source,https://psosk.shariatpur.gov.bd/pages/officers
+44587,post_office,Shaymol Kanti Ghosh,,POST MASTER,"প্রধান ডাকঘর, শরীয়তপুর-৮০০০",,,,,,,source,https://post.shariatpur.gov.bd/pages/officers
+44588,post_office,Mehedi Hasan,,POSTAL INSPECTOR,"প্রধান ডাকঘর, শরীয়তপুর-৮০০০",,,,,,,source,https://post.shariatpur.gov.bd/pages/officers
+44589,post_office,মোঃ নুরুল হক মিয়া,মোঃ নুরুল হক মিয়া,সহকারী পোস্টমাস্টার.,"প্রধান ডাকঘর, শরীয়তপুর-৮০০০",060161637,,,,,,source,https://post.shariatpur.gov.bd/pages/officers
+44590,deputy_commissioner_office,মোঃ সেলিম সরদার,মোঃ সেলিম সরদার,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,প্রবাসী কল্যাণ শাখা,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44591,other_office,জনাব মোছাঃ শিরিনা আক্তার,জনাব মোছাঃ শিরিনা আক্তার,ইন্সট্রাক্টর (সাধারণ),প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44592,other_office,তানজিল আল নাহিদ,তানজিল আল নাহিদ,ইন্সট্রাক্টর (সাধারণ),প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44593,other_office,জনাব মোঃ মারুফ হোসাইন,জনাব মোঃ মারুফ হোসাইন,ইন্সট্রাক্টর (সাধারণ),প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44594,other_office,জনাব উজ্জ্বল কুমার দেব,জনাব উজ্জ্বল কুমার দেব,ইন্সট্রাক্টর (সাধারণ) পিআরএল-এ গমনকৃত,প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44595,other_office,জনাব নাবিল আলম,জনাব নাবিল আলম,ইন্সট্রাক্টর (সাধারণ) প্রাথমিক শিক্ষা অধিদপ্তর সংযুক্তিকৃত,প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44596,other_office,জনাব মাহমুদা রহমান,জনাব মাহমুদা রহমান,ইন্সট্রাক্টর( সাধারণ),প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44597,other_office,জনাব মোঃ জাকির হোসেন,জনাব মোঃ জাকির হোসেন,ইন্সট্রাক্টর(সাধারণ),প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44598,other_office,জনাব মোঃ হেলাল উদ্দিন,জনাব মোঃ হেলাল উদ্দিন,পরীক্ষণ বিদ্যালয় শিক্ষক,প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44599,other_office,জনাব মৌসুমী আক্তার,জনাব মৌসুমী আক্তার,পরীক্ষণ বিদ্যালয় শিক্ষক,প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44600,other_office,জনাব মোঃ রিয়াদ আহমেদ,জনাব মোঃ রিয়াদ আহমেদ,পরীক্ষণ বিদ্যালয়ের শিক্ষক,প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44601,other_office,জনাব মৌসুমী দাস,জনাব মৌসুমী দাস,পরীক্ষণ বিদ্যালয়ের শিক্ষক,প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44602,other_office,জনাব ফারিয়া সুলতানা চৈতী,জনাব ফারিয়া সুলতানা চৈতী,পরীক্ষণ বিদ্যালয়ের শিক্ষক,প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44603,other_office,জনাব মোহাম্মদ আবু বকর ছিদ্দিক,জনাব মোহাম্মদ আবু বকর ছিদ্দিক,সহকারী সুপারিনটেনডেন্ট,প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44604,other_office,জনাব আফরোজা ইসলাম শশী,জনাব আফরোজা ইসলাম শশী,সহকারী সুপারিনটেনডেন্ট (প্রাথমিক শিক্ষা অধিদপ্তর সংযুক্তিকৃত),প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44605,other_office,জনাব মোঃ সেলিম,জনাব মোঃ সেলিম,সুপারিনটেনডেন্ট,প্রাথমিক শিক্ষক প্রশিক্ষণ কেন্দ্র,02479954003,,,,,,source,https://pttc.shariatpur.gov.bd/pages/officers
+44606,food_office,মোহাম্মদ বশির আহম্মেদ,মোহাম্মদ বশির আহম্মেদ,নিরাপদ খাদ্য অফিসার,বাংলাদেশ নিরাপদ খাদ্য কর্তৃপক্ষ,02478815498,,,,,,source,https://bfsa.shariatpur.gov.bd/pages/officers
+44607,rural_development_office,সুপ্রিয়া বর,সুপ্রিয়া বর,উপপরিচালক,বাংলাদেশ পল্লী উন্নয়ন বোর্ড,02479957537,ddshariatpur@brdb.gov.bd,,,,,source,https://brdb.shariatpur.gov.bd/pages/officers
+44608,rural_development_office,সেখ মিজানুর রহমান,সেখ মিজানুর রহমান,সহকারী পরিচালক,বাংলাদেশ পল্লী উন্নয়ন বোর্ড,,,,,,,source,https://brdb.shariatpur.gov.bd/pages/officers
+44609,other_office,সেলিম মোল্যা,সেলিম মোল্যা,"উপ-বিভাগীয় প্রকৌশলী, ডামুড্যা পানি উন্নয়ন উপ-বিভাগ, বাপাউবো, শরীয়তপুর",বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44610,other_office,সজল পারভেজ,সজল পারভেজ,"উপ-বিভাগীয় প্রকৌশলী, নড়িয়া পানি উন্নয়ন উপ-বিভাগ, বাপাউবো, নড়িয়া, শরীয়তপুর",বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44611,other_office,এম এ শামীম,এম এ শামীম,"উপ-বিভাগীয় প্রকৌশলী, শরীয়তপুর পানি উন্নয়ন উপ-বিভাগ, বাপাউবো, শরীয়তপুর",বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44612,other_office,মোঃ ইকবাল আক্তার,মোঃ ইকবাল আক্তার,উপ-সহকারী প্রকৌশলী,বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44613,other_office,মোঃ জসীম উদ্দীন,মোঃ জসীম উদ্দীন,উপ-সহকারী প্রকৌশলী,বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44614,other_office,নজরুল ইসলাম,নজরুল ইসলাম,উপ-সহকারী প্রকৌশলী,বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44615,other_office,মোহাম্মদ মকিম হোসাইন,মোহাম্মদ মকিম হোসাইন,উপ-সহকারী প্রকৌশলী,বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44616,other_office,আহম্মদ আলী,আহম্মদ আলী,উপ-সহকারী প্রকৌশলী,বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44617,other_office,মো. মোস্তাফিজার রহমান,মো. মোস্তাফিজার রহমান,উপ-সহকারী প্রকৌশলী,বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44618,other_office,মোঃ শামীম মিয়া,মোঃ শামীম মিয়া,উপ-সহকারী প্রকৌশলী,বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44619,other_office,মোহাম্মদ মকিম হোসাইন,মোহাম্মদ মকিম হোসাইন,উপ-সহকারী প্রকৌশলী/প্রাক্কলনিক(অতিরিক্ত),বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44620,other_office,মোঃ মিলটন হোসেন,মোঃ মিলটন হোসেন,"নির্বাহী প্রকৌশলী, শরীয়তপুর পানি উন্নয়ন বিভাগ, বাপাউবো, শরীয়তপুর",বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44621,other_office,মোঃ ফায়সাল ইসলাম,মোঃ ফায়সাল ইসলাম,সহকারী প্রকৌশলী (পুর),বাংলাদেশ পানি উন্নয়ন বোর্ড,,,,,,,source,https://bwdb.shariatpur.gov.bd/pages/officers
+44622,other_office,খন্দকার নিপুণ হোসাইন,খন্দকার নিপুণ হোসাইন,জেলা শিশু বিষয়ক কর্মকর্তা,"বাংলাদেশ শিশু একাডেমি, শরীয়তপুর",02479954009,,,,,,source,https://shishuacademy.shariatpur.gov.bd/pages/officers
+44623,other_office,মো রাফিউল ইসলাম,মো রাফিউল ইসলাম,টেকনিক্যাল অ্যাসিস্ট্যান্ট,"বিটিসিএল, শরিয়তপুর",,,,,,,source,https://btcl.shariatpur.gov.bd/pages/officers
+44624,other_office,মোঃ শামীম রেজা,মোঃ শামীম রেজা,সহকারী ব্যবস্থাপক (টেলিকম),"বিটিসিএল, শরিয়তপুর",02478815137,,,,,,source,https://btcl.shariatpur.gov.bd/pages/officers
+44625,other_office,মোঃ রাজা খোরশেদ ইসলাম,মোঃ রাজা খোরশেদ ইসলাম,কনিষ্ঠ সহকারী ব্যবস্থাপক (বহিঃ),"বিটিসিএল, শরীয়তপুর",02479954444,,,,,,source,https://btcl.shariatpur.gov.bd/pages/officers
+44626,other_office,প্রতাপাদিত্য শর্ম্মা,প্রতাপাদিত্য শর্ম্মা,কনিষ্ঠ সহকারী ব্যবস্থাপক (রাজস্ব),"বিটিসিএল, শরীয়তপুর",02478815137,,,,,,source,https://btcl.shariatpur.gov.bd/pages/officers
+44627,other_office,মোঃ নজরুল ইসলাম,মোঃ নজরুল ইসলাম,উপব্যবস্থাপক,"বিসিক জেলা কার্যালয়, শরীয়তপুর",,,,,,,source,https://bscic.shariatpur.gov.bd/pages/officers
+44628,other_office,জনাব মো: ফাইরুজ আল মোস্তাকিম,জনাব মো: ফাইরুজ আল মোস্তাকিম,প্রমোশন কর্মকর্তা,"বিসিক জেলা কার্যালয়, শরীয়তপুর",,iscshariatpur@bscic.gov.bd,,,,,source,https://bscic.shariatpur.gov.bd/pages/officers
+44629,other_office,জনাব রিয়াজ রহমান,জনাব রিয়াজ রহমান,প্রমোশন কর্মকর্তা,"বিসিক জেলা কার্যালয়, শরীয়তপুর",02479956810,iscshariatpur@bscic.gov.bd,,,,,source,https://bscic.shariatpur.gov.bd/pages/officers
+44630,other_office,জনাব মোঃ আতিকুর রহমান,জনাব মোঃ আতিকুর রহমান,"প্রমোশন কর্মকর্তা, শিল্পনগরী কর্মকর্তা (অ.দা.)","বিসিক জেলা কার্যালয়, শরীয়তপুর",02479956810,iscshariatpur@bscic.gov.bd,,,,,source,https://bscic.shariatpur.gov.bd/pages/officers
+44631,other_office,মোহাম্মদ মারুফ,মোহাম্মদ মারুফ,জেলা বীজ প্রত্যয়ন অফিসার,"বীজ প্রত্যয়ন এজেন্সি, শরীয়তপুর",,dsco.shariatpur@sca.gov.bd,,,,,source,https://sca.shariatpur.gov.bd/pages/officers
+44632,other_office,মোঃ ইকবাল হোসেন,মোঃ ইকবাল হোসেন,বীজ প্রত্যয়ন অফিসার,"বীজ প্রত্যয়ন এজেন্সি, শরীয়তপুর",,,,,,,source,https://sca.shariatpur.gov.bd/pages/officers
+44633,other_office,জনাব মো: মতিউর রহমান,জনাব মো: মতিউর রহমান,এজিএম (ওএন্ডএম),ভেদরগঞ্জ সাব-জোনাল অফিস,060161605,,Bhedarganj,ভেদরগঞ্জ,,,text,https://pbs.shariatpur.gov.bd/pages/officers
+44634,women_affairs_office,রাফিয়া ইকবাল,রাফিয়া ইকবাল,উপপরিচালক,"মহিলা বিষয়ক অধিদপ্তর, শরীয়তপুর",060161554,,,,,,source,https://dwa.shariatpur.gov.bd/pages/officers
+44635,other_office,মোঃ তানভীর হোসেন,মোঃ তানভীর হোসেন,সহকারী পরিচালক,মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তর,,,,,,,source,https://dnc.shariatpur.gov.bd/pages/officers
+44636,youth_office,উম্মে হাবিবা,উম্মে হাবিবা,উপপরিচালক,"যুব উন্নয়ন অধিদপ্তর, শরীয়তপুর",02-4799-54004,,,,,,source,https://youth.shariatpur.gov.bd/pages/officers
+44637,youth_office,মোঃ মনির হোসেন,মোঃ মনির হোসেন,প্রশিক্ষক (কম্পিউটার) প্রেসনে প্রধান কার্যালয়ে কর্মরত,"যুব উন্নয়ন অধিদপ্তর, শরীয়তপুর",0601-51356,,,,,,source,https://youth.shariatpur.gov.bd/pages/officers
+44638,youth_office,আসাদুজ্জামান খান,আসাদুজ্জামান খান,সহকারী পরিচালক,"যুব উন্নয়ন অধিদপ্তর, শরীয়তপুর",02479954007,,,,,,source,https://youth.shariatpur.gov.bd/pages/officers
+44639,deputy_commissioner_office,মোঃ মাসুদুল আলম,মোঃ মাসুদুল আলম,অতিরিক্ত জেলা প্রশাসক,রাজস্ব,,adcrshariatpur@mopa.gov.bd,,,,,source,https://shariatpur.gov.bd/pages/officers
+44640,deputy_commissioner_office,আবিদা সুলতানা,আবিদা সুলতানা,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,রাজস্ব শাখা,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44641,other_office,এ জি মাহমুদ,এ জি মাহমুদ,জেল সুপার,শরিয়তপুর জেলা কারাগার,,,,,,,source,https://prison.shariatpur.gov.bd/pages/officers
+44642,other_office,মোঃ রেজাউল কারিম,মোঃ রেজাউল কারিম,জেলার,শরীয়তপুর জেলা কারাগার,,,,,,,source,https://prison.shariatpur.gov.bd/pages/officers
+44643,other_office,দিপু বাড়ৈ,দিপু বাড়ৈ,ফার্মাসিস্ট,শরীয়তপুর জেলা কারাগার,,,,,,,source,https://prison.shariatpur.gov.bd/pages/officers
+44644,other_office,আম্বিয়া বেগম,আম্বিয়া বেগম,মেডিকেল অফিসার,শরীয়তপুর জেলা কারাগার,,,,,,,source,https://prison.shariatpur.gov.bd/pages/officers
+44645,health_office,ডাঃ মিতু আক্তার,ডাঃ মিতু আক্তার,আবাসিক মেডিকেল অফিসার,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44646,health_office,ডাঃ মোঃ আকরাম এলাহী,ডাঃ মোঃ আকরাম এলাহী,আর্থপেডিক কনসালটেন্ট ইন চার্জ,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44647,health_office,ডঃ মোঃ মফিজুল ইসলাম,ডঃ মোঃ মফিজুল ইসলাম,জুনিয়র কনসালটেন্ট (অর্থোপেডিক সার্জরী),শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44648,health_office,ডাঃ রাজেশ মজুমদার,ডাঃ রাজেশ মজুমদার,জুনিয়র কনসালটেন্ট শিশু,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44649,health_office,ডাঃ রফিকুল ইসলাম,ডাঃ রফিকুল ইসলাম,"জুনিয়র কনসালটেন্ট, এনেস্থিসিয়া",শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44650,health_office,ডাঃ রফিকুল ইসলাম মামুন,ডাঃ রফিকুল ইসলাম মামুন,জুনিয়ার কনসালটেন্ট,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44651,health_office,ডাঃ ইউসুফ মুন্সী,ডাঃ ইউসুফ মুন্সী,ডেন্টাল সার্জন,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44652,health_office,ডাঃ কাওসার জাহানারা আক্তার,ডাঃ কাওসার জাহানারা আক্তার,ডেন্টাল সার্জন,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44653,health_office,শিউলি আক্তার,শিউলি আক্তার,নার্সিং সুপার ভাইজার,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44654,health_office,হালিমা আক্তার,হালিমা আক্তার,নার্সিং সুপারভাইজার,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44655,health_office,ফাহিমা বেগম,ফাহিমা বেগম,নার্সিং সুপারভাজার,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44656,health_office,ডাঃ মনিরুল ইসলাম,ডাঃ মনিরুল ইসলাম,প্যাথলজিস্ট,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44657,health_office,ডাঃ রোখসানা বিনতে আকবর,ডাঃ রোখসানা বিনতে আকবর,মেডিকেল অফিসার,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44658,health_office,ডা. মুহাম্মদ মাহফুজুর রহমান,ডা. মুহাম্মদ মাহফুজুর রহমান,মেডিকেল অফিসার,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44659,health_office,ডাঃ মানসুরা ইসলাম,ডাঃ মানসুরা ইসলাম,মেডিকেল অফিসার,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44660,health_office,ডাঃ তোফায়েল আহমেদ,ডাঃ তোফায়েল আহমেদ,মেডিকেল অফিসার,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44661,health_office,জান্নাত আক্তার,জান্নাত আক্তার,ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44662,health_office,জেসমিন,জেসমিন,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44663,health_office,মনি আক্তার,মনি আক্তার,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44664,health_office,পুতুল দাস,পুতুল দাস,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44665,health_office,বিলকিচ আক্তার,বিলকিচ আক্তার,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44666,health_office,রুম্পা শ্বিাস,রুম্পা শ্বিাস,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44667,health_office,শিরিন ঝিনু,শিরিন ঝিনু,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44668,health_office,শারমিন,শারমিন,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44669,health_office,রিমা আক্তার,রিমা আক্তার,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44670,health_office,মাহমুদা আফরোজ,মাহমুদা আফরোজ,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44671,health_office,নাসিমা,নাসিমা,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44672,health_office,অর্চনা ডি কস্তা,অর্চনা ডি কস্তা,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44673,health_office,ডেলা বৈদ্য,ডেলা বৈদ্য,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44674,health_office,বন্দনা বিশ্বাস,বন্দনা বিশ্বাস,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44675,health_office,লিজা,লিজা,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44676,health_office,শিপু বাড়ৈ,শিপু বাড়ৈ,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44677,health_office,আখি বিশ্বাস,আখি বিশ্বাস,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44678,health_office,স্মৃতি বিশ্বাস,স্মৃতি বিশ্বাস,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44679,health_office,নিপা,নিপা,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44680,health_office,অর্চনা দাস,অর্চনা দাস,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44681,health_office,মোসাঃ লিমা আক্তার,মোসাঃ লিমা আক্তার,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44682,health_office,শিমুল আক্তার,শিমুল আক্তার,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44683,health_office,শান্তা,শান্তা,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44684,health_office,বনলতা বল্লভ,বনলতা বল্লভ,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44685,health_office,মনিষা বালা,মনিষা বালা,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161625,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44686,health_office,পিয়ারা,পিয়ারা,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44687,health_office,গোলাপী রানী বিশ্বাস,গোলাপী রানী বিশ্বাস,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44688,health_office,সীমা বৈদ্য,সীমা বৈদ্য,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44689,health_office,মোসাঃ লিজা,মোসাঃ লিজা,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44690,health_office,খাদিজা বেগম,খাদিজা বেগম,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44691,health_office,মোসা: খাদিজ আক্তার,মোসা: খাদিজ আক্তার,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44692,health_office,সীমা মৃধা,সীমা মৃধা,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44693,health_office,মুহাম্মদ রেজাউল করিম,মুহাম্মদ রেজাউল করিম,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44694,health_office,সাবিনা ইয়াস মিন,সাবিনা ইয়াস মিন,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44695,health_office,চম্পা বিশ্বাস,চম্পা বিশ্বাস,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44696,health_office,আবদুল কাদের,আবদুল কাদের,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44697,health_office,নাছিমা আক্তার,নাছিমা আক্তার,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44698,health_office,কাজল লতা দাস,কাজল লতা দাস,সিনিয়র ষ্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44699,health_office,বনলতা বল্লভ,বনলতা বল্লভ,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44700,health_office,তুলসী রানী মন্ডল,তুলসী রানী মন্ডল,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44701,health_office,গুল ই জান্নাত,গুল ই জান্নাত,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44702,health_office,দিপালী রানী বাছার,দিপালী রানী বাছার,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44703,health_office,শামীমা আক্তার,শামীমা আক্তার,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44704,health_office,পুতুল দাস,পুতুল দাস,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,0601652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44705,health_office,পলকি কনা,পলকি কনা,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44706,health_office,অজুফা আক্তার,অজুফা আক্তার,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44707,health_office,আব্দুল কাদের,আব্দুল কাদের,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44708,health_office,গোলাপী রানী বিশ্বাস,গোলাপী রানী বিশ্বাস,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44709,health_office,মুহাম্মদ রেজাউল করিম,মুহাম্মদ রেজাউল করিম,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44710,health_office,তাজনাহার,তাজনাহার,সিনিয়র স্টাফ নার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44711,health_office,নাহিদা আক্তার,নাহিদা আক্তার,সিনিয়র স্টাফনার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44712,health_office,ফাতেমা আক্তার,ফাতেমা আক্তার,সিনিয়র স্টাফনার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44713,health_office,শাপলা খাতুন,শাপলা খাতুন,সিনিয়র স্টাফনার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44714,health_office,মনিমালা বিশ্বাস,মনিমালা বিশ্বাস,সিনিয়র স্টাফনার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44715,health_office,ইয়াছমিন,ইয়াছমিন,সিনিয়র স্টাফনার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44716,health_office,ইসরাত জাহান সুমা,ইসরাত জাহান সুমা,সিনিয়র স্টাফনার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44717,health_office,মোসাঃ রাবেয়া বসরী,মোসাঃ রাবেয়া বসরী,সিনিয়র স্টাফনার্স,শরীয়তপুর সদর হাসপাতাল,060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44718,other_office,জনাব এইচ. এম. কাওসার হামিদ,জনাব এইচ. এম. কাওসার হামিদ,উপতত্ত্বাবধায়ক,শরীয়তপুর সরকারী শিশু পরিবার,02478815246,,,,,,source,https://gcf.shariatpur.gov.bd/pages/officers
+44719,deputy_commissioner_office,মো: নাজমুল ইসলাম,মো: নাজমুল ইসলাম,অতিরিক্ত জেলা প্রশাসক,শিক্ষা ও আইসিটি,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44720,deputy_commissioner_office,মো: আব্দুল্লাহ আল মামুন,মো: আব্দুল্লাহ আল মামুন,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,শিক্ষা ও কল্যাণ শাখা,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44721,engineering_office,আরমান মাতুব্বর,আরমান মাতুব্বর,"উপ-সহকারী প্রকৌশলী (সিভিল), নড়িয়া উপজেলা","শিক্ষা প্রকৌশল অধিদপ্তর, শরীয়তপুর",,,,,,,source,https://eed.shariatpur.gov.bd/pages/officers
+44722,engineering_office,মোঃ নাজমুল হাসান,মোঃ নাজমুল হাসান,"উপ-সহকারী প্রকৌশলী (সিভিল), ভেদরগঞ্জ উপজেলা","শিক্ষা প্রকৌশল অধিদপ্তর, শরীয়তপুর",,,,,,,source,https://eed.shariatpur.gov.bd/pages/officers
+44723,deputy_commissioner_office,মো: মিজানুল ইসলাম,মো: মিজানুল ইসলাম,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,সংস্থাপন শাখা ও রেকর্ডরুম শাখা,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44724,other_office,জনাব মোঃ শাহাবুদ্দিন,জনাব মোঃ শাহাবুদ্দিন,এজিএম (ওএন্ডএম),সখিপুর জোনাল অফিস,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44725,other_office,জনাব মিঠুন রায়,জনাব মিঠুন রায়,ডেপুটি জেনারেল ম্যানেজার,সখিপুর জোনাল অফিস,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44726,other_office,জনাব আফজাল হোসেন,জনাব আফজাল হোসেন,এজিএম (অর্থ ),সদর দপ্তর,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44727,other_office,জনাব মোঃ নাদিম হোসেন,জনাব মোঃ নাদিম হোসেন,এজিএম (ইএন্ডসি),সদর দপ্তর,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44728,other_office,মোঃ মফিজুর রহমান খান,মোঃ মফিজুর রহমান খান,এজিএম (প্রশাসন),সদর দপ্তর,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44729,other_office,জনাব মাহাবুব হাসান দোলন,জনাব মাহাবুব হাসান দোলন,এজিএম (মানবসম্পদ),সদর দপ্তর,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44730,other_office,জনাব শাওন আহামেদ,জনাব শাওন আহামেদ,এজিএম (সদস্য সেবা),সদর দপ্তর,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44731,other_office,জনাব সুজন বড়ুয়া,জনাব সুজন বড়ুয়া,এজিএম(আইটি),সদর দপ্তর,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44732,other_office,জনাব আকাশ মোদক,জনাব আকাশ মোদক,এজিএম(ওএন্ডএম),সদর দপ্তর,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44733,other_office,জনাব নাজমুল হাসান,জনাব নাজমুল হাসান,ডেপুটি জেনারেল ম্যানেজার (সদর দপ্তর-কারিগরী),সদর দপ্তর,,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44734,other_office,জনাব খন্দকার শামীম আলম,জনাব খন্দকার শামীম আলম,সিনিয়র জেনারেল ম্যানেজার,সদর দপ্তর,0601-61605,,,,,,source,https://pbs.shariatpur.gov.bd/pages/officers
+44735,deputy_commissioner_office,মেহেরা আফরোজ সুবর্ণা,মেহেরা আফরোজ সুবর্ণা,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,সাধারন শাখা ও ফ্রন্টডেস্ক শাখা (সার্বজনীন পেনশন স্কিম মনিটরিং কর্মকর্তা ),,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44736,deputy_commissioner_office,মো: আবু রাসেল,মো: আবু রাসেল,অতিরিক্ত জেলা প্রশাসক,সার্বিক,,adcgshariatpur@mopa.gov.bd,,,,,source,https://shariatpur.gov.bd/pages/officers
+44737,health_office,ডা কাওছার আহম্মেদ,ডা কাওছার আহম্মেদ,মেডিকেল অফিসার,সিভিল সার্জন অফিস,,,,,,,source,https://cs.shariatpur.gov.bd/pages/officers
+44738,health_office,মোঃ আবদুস সালাম হাওলাদার,মোঃ আবদুস সালাম হাওলাদার,মেডিকেল অফিসার,"সিভিল সার্জন অফিস, শরীয়তপুর",,,,,,,source,https://cs.shariatpur.gov.bd/pages/officers
+44739,deputy_commissioner_office,মোঃ ওয়াহিদ হোসেন,মোঃ ওয়াহিদ হোসেন,উপ-পরিচালক (উপসচিব),স্থানীয় সরকার,02-479957540,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44740,engineering_office,মোঃ দেলোয়ার হোসেন,মোঃ দেলোয়ার হোসেন,উপ সহকারী প্রকৌশলী,"স্থানীয় সরকার প্রকৌশল অধিদপ্তর, শরীয়তপুর",,,,,,,source,https://lged.shariatpur.gov.bd/pages/officers
+44741,engineering_office,ওয়াহিদুজ্জামান,ওয়াহিদুজ্জামান,নির্বাহী প্রকৌশলী,"স্থানীয় সরকার প্রকৌশল অধিদপ্তর, শরীয়তপুর",02478815310,xen.shariatpur@lged.gov.bd,,,,,source,https://lged.shariatpur.gov.bd/pages/officers
+44742,engineering_office,খোয়াজুর রহমান,খোয়াজুর রহমান,সিনিয়র সহকারী প্রকৌশলী,"স্থানীয় সরকার প্রকৌশল অধিদপ্তর, শরীয়তপুর",02478815310,sr.ae.shariatpur@lged.gov.bd,,,,,source,https://lged.shariatpur.gov.bd/pages/officers
+44743,deputy_commissioner_office,মোসাঃ সাবিহা খানম,মোসাঃ সাবিহা খানম,সহকারী কমিশনার ও বিজ্ঞ এক্সিকিউটিভ ম্যাজিস্ট্রেট,স্থানীয় সরকার শাখা ও লাইব্রেরী শাখা,,,,,,,source,https://shariatpur.gov.bd/pages/officers
+44744,engineering_office,মো সাইফুল ইসলাম,মো সাইফুল ইসলাম,উপ-সহকারী প্রকৌশলী,"স্বাস্থ্য প্রকৌশল অধিদপ্তর (এইচইডি), শরীয়তপুর",,,,,,,source,https://hed.shariatpur.gov.bd/pages/officers
+44745,engineering_office,দেবব্রত হালদার,দেবব্রত হালদার,উপ-সহকারী প্রকৌশলী,"স্বাস্থ্য প্রকৌশল অধিদপ্তর (এইচইডি), শরীয়তপুর",,,,,,,source,https://hed.shariatpur.gov.bd/pages/officers
+44746,engineering_office,মোঃ রাজিব সরদার,মোঃ রাজিব সরদার,সহকারী প্রকৌশলী,"স্বাস্থ্য প্রকৌশল অধিদপ্তর (এইচইডি), শরীয়তপুর",,,,,,,source,https://hed.shariatpur.gov.bd/pages/officers
+44747,health_office,মোঃ দেলোয়ার হোসেন,মোঃ দেলোয়ার হোসেন,Administrative Officer,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44748,health_office,মানছুরা ইসলাম,মানছুরা ইসলাম,Asstt. Surgeon/Equivalent,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44749,health_office,ফাহমিদা নাজনিন,ফাহমিদা নাজনিন,Asstt. Surgeon/Equivalent,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44750,health_office,ডা: লিজা সামাদ,ডা: লিজা সামাদ,Asstt. Surgeon/Equivalent,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44751,health_office,ডাঃ খন্দকার রাশেদ আহমেদ,ডাঃ খন্দকার রাশেদ আহমেদ,Asstt. Surgeon/Equivalent,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44752,health_office,মোহাম্মদ জাহিদুল ইসলাম,মোহাম্মদ জাহিদুল ইসলাম,Asstt. Surgeon/Equivalent,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44753,health_office,মোঃ নজরুল ইসলাম,মোঃ নজরুল ইসলাম,Asstt. Surgeon/Equivalent,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44754,health_office,মোঃ আব্দুল কাইয়ূম,মোঃ আব্দুল কাইয়ূম,Asstt. Surgeon/Equivalent,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44755,health_office,সুস্মিতা শারমিন,সুস্মিতা শারমিন,Asstt. Surgeon/Equivalent,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44756,health_office,ডা: মো: আবদুর রশিদ,ডা: মো: আবদুর রশিদ,Asstt. Surgeon/Medical Officer,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44757,health_office,ফাহমিদা ইসলাম,ফাহমিদা ইসলাম,Dental Surgeon,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44758,health_office,ডা; ইউসুফ মুন্সী,ডা; ইউসুফ মুন্সী,Dental Surgeon,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44759,health_office,অমিত সেন গুপ্ত,অমিত সেন গুপ্ত,Emergency Medical Officer,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44760,health_office,রোকসানা বিনতে আকবর,রোকসানা বিনতে আকবর,Medical Officer,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44761,health_office,মোহাম্মদ রেজাউল করিম,মোহাম্মদ রেজাউল করিম,Medical Officer (Homeopathic),"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44762,health_office,রেজাউল কবির,রেজাউল কবির,Jr. Consultant (Dental),"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44763,health_office,কনক জ্যোতি মন্ডল,কনক জ্যোতি মন্ডল,Jr. Consultant (Medicine),"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44764,health_office,মোহাম্মদ আকরাম এলাহী,মোহাম্মদ আকরাম এলাহী,Jr. Consultant (Orthopaedics),"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44765,health_office,মিজানুর রহমান,মিজানুর রহমান,Sr. Consultant (Paediatrics),"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44766,health_office,জান্নাতি রহমান,জান্নাতি রহমান,Sr. Staff Nurse,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44767,health_office,নাজিয়া রহমান,নাজিয়া রহমান,Sr. Staff Nurse,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44768,health_office,সূবর্না আক্তার রিনা,সূবর্না আক্তার রিনা,Sr. Staff Nurse,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44769,health_office,মোসাঃ লিজা,মোসাঃ লিজা,Sr. Staff Nurse,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44770,health_office,পিংকু মল্লিক,পিংকু মল্লিক,Sr. Staff Nurse,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44771,health_office,মলিনা,মলিনা,Sr. Staff Nurse,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44772,health_office,মোসাঃ রাবেয়া বসরী,মোসাঃ রাবেয়া বসরী,Sr. Staff Nurse,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44773,health_office,ইসরাত জাহান,ইসরাত জাহান,Sr. Staff Nurse,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44774,health_office,মোহাম্মদ আকরাম এলাহী,মোহাম্মদ আকরাম এলাহী,Superintendent,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44775,health_office,ছবি মিত্র,ছবি মিত্র,নাসিং সুপারভাইজার,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",060161652,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers
+44776,health_office,ডাঃ হোসনে আরা বেগম,ডাঃ হোসনে আরা বেগম,সিনিয়র কনসালটেন্ট (গাইনি এন্ড অবস,"২৫০ শয্যা জেলা সদর হাসপাতাল, শরীয়তপুর",,,,,,,source,https://hospital.shariatpur.gov.bd/pages/officers

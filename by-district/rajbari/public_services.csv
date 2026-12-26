@@ -1,0 +1,84 @@
+﻿source_id,category,name,bn_name,phone,email,website,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+6368,digital_centre,Alipur Union Digital Centre,আলীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Alipur,আলীপুর,,,source,https://alipurup.rajbari.gov.bd/
+6369,digital_centre,Banibaha Union Digital Centre,বানীবহ ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Banibaha,বানীবহ,,,source,https://banibahaup.rajbari.gov.bd/
+6370,digital_centre,Basantapur Union Digital Centre,বসন্তপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Basantapur,বসন্তপুর,,,source,https://basantapurup.rajbari.gov.bd/
+6371,digital_centre,Borat Union Digital Centre,বরাট ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Borat,বরাট,,,source,https://boratup.rajbari.gov.bd/
+6372,digital_centre,Chandoni Union Digital Centre,চন্দনী ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Chandoni,চন্দনী,,,source,https://chandoniup.rajbari.gov.bd/
+6373,digital_centre,Dadshee Union Digital Centre,দাদশী ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Dadshee,দাদশী,,,source,https://dadsheeup.rajbari.gov.bd/
+6374,digital_centre,Khangonj Union Digital Centre,খানগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Khangonj,খানগঞ্জ,,,source,https://khangonjup.rajbari.gov.bd/
+6375,digital_centre,Khankhanapur Union Digital Centre,খানখানাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Khankhanapur,খানখানাপুর,,,source,https://khankhanapurup.rajbari.gov.bd/
+6376,digital_centre,Mijanpur Union Digital Centre,মিজানপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Mijanpur,মিজানপুর,,,source,https://mijanpurup.rajbari.gov.bd/
+6377,digital_centre,Mulghar Union Digital Centre,মুলঘর ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Mulghar,মুলঘর,,,source,https://mulgharup.rajbari.gov.bd/
+6378,digital_centre,Panchuria Union Digital Centre,পাঁচুরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Panchuria,পাঁচুরিয়া,,,source,https://panchuriaup.rajbari.gov.bd/
+6379,digital_centre,Ramkantapur Union Digital Centre,রামকান্তপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Ramkantapur,রামকান্তপুর,,,source,https://ramkantapurup.rajbari.gov.bd/
+6380,digital_centre,Shahidwahabpur Union Digital Centre,শহীদওহাবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Shahidwahabpur,শহীদওহাবপুর,,,source,https://shahidwahabpurup.rajbari.gov.bd/
+6381,digital_centre,Sultanpur Union Digital Centre,সুলতানপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Rajbari Sadar,রাজবাড়ী সদর,Sultanpur,সুলতানপুর,,,source,https://sultanpurup.rajbari.gov.bd/
+6382,post_office,Goalanda,,,,,Rajbari Sadar,রাজবাড়ী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6383,post_office,Khankhanapur Post Office,,,,,Rajbari Sadar,রাজবাড়ী সদর,Khankhanapur,খানখানাপুর,23.700429,89.712315,coordinates,https://www.openstreetmap.org/way/944410759
+6384,post_office,Rajbari Sadar,,,,,Rajbari Sadar,রাজবাড়ী সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6385,water_office,"উপ-সহকারী প্রকৌশলী, জনস্বাস্থ্য প্রকৌশল এর কার্যালয়","উপ-সহকারী প্রকৌশলী, জনস্বাস্থ্য প্রকৌশল এর কার্যালয়",,,https://dphe.sadar.rajbari.gov.bd/,Rajbari Sadar,রাজবাড়ী সদর,,,,,source,https://dphe.sadar.rajbari.gov.bd/
+6386,digital_centre,Chotovakla Union Digital Centre,ছোটভাকলা ইউনিয়ন ডিজিটাল সেন্টার,,,,Goalanda,গোয়ালন্দ,Chotovakla,ছোটভাকলা,,,source,https://chotovaklaup.rajbari.gov.bd/
+6387,digital_centre,Debugram Union Digital Centre,দেবগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,Goalanda,গোয়ালন্দ,Debugram,দেবগ্রাম,,,source,https://debugramup.rajbari.gov.bd/
+6388,digital_centre,Doulatdia Union Digital Centre,দৌলতদিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Goalanda,গোয়ালন্দ,Doulatdia,দৌলতদিয়া,,,source,https://doulatdiaup.rajbari.gov.bd/
+6389,digital_centre,Uzancar Union Digital Centre,উজানচর ইউনিয়ন ডিজিটাল সেন্টার,,,,Goalanda,গোয়ালন্দ,Uzancar,উজানচর,,,source,https://uzancarup.rajbari.gov.bd/
+6390,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - গোয়ালন্দ বিদ্যুৎ সরবরাহ, রাজবাড়ী অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - গোয়ালন্দ বিদ্যুৎ সরবরাহ, রাজবাড়ী অফিস","01700709938, +880-247-880-8807",re.goalonda@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,Goalanda,গোয়ালন্দ,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+6391,electricity_office,"গোয়ালন্দ বিদ্যুৎ সরবরাহ, ওজোপাডিকো, গোয়ালন্দ, রাজবাড়ী","গোয়ালন্দ বিদ্যুৎ সরবরাহ, ওজোপাডিকো, গোয়ালন্দ, রাজবাড়ী",,re.goalanda@wzpdcl.gov,https://wzpdcl.goalanda.rajbari.gov.bd/,Goalanda,গোয়ালন্দ,,,,,source,https://wzpdcl.goalanda.rajbari.gov.bd/pages/static-pages/6995dfbd35ce18e1c07b1921
+6392,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - গোয়ালন্দ সাব জোনাল অফিস,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - গোয়ালন্দ সাব জোনাল অফিস,01769-402186,,https://pbs.rajbari.gov.bd/,Goalanda,গোয়ালন্দ,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6393,electricity_office,৫) উপজেলা পল্লীবিদ্যুৎ সমিতি অফিস,৫) উপজেলা পল্লীবিদ্যুৎ সমিতি অফিস,,,https://pbs.goalanda.rajbari.gov.bd/,Goalanda,গোয়ালন্দ,,,,,source,https://pbs.goalanda.rajbari.gov.bd/
+6394,post_office,গোয়ালন্দ উপজেলা পোস্ট অফিস,গোয়ালন্দ উপজেলা পোস্ট অফিস,06423-56128,posto.goalanda@gmail.com,https://post.goalanda.rajbari.gov.bd/,Goalanda,গোয়ালন্দ,,,,,source,https://post.goalanda.rajbari.gov.bd/pages/static-pages/6995a28235ce18e1c078d8a8
+6395,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,kamalrock2015@gmail.com,https://dphe.goalanda.rajbari.gov.bd/,Goalanda,গোয়ালন্দ,,,,,source,https://dphe.goalanda.rajbari.gov.bd/pages/static-pages/6995a28335ce18e1c078d8cc
+6396,digital_centre,Babupara Union Digital Centre,বাবুপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Pangsha,পাংশা,Babupara,বাবুপাড়া,,,source,https://babuparaup.rajbari.gov.bd/
+6397,digital_centre,Bahadurpur Union Digital Centre,বাহাদুরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Pangsha,পাংশা,Bahadurpur,বাহাদুরপুর,,,source,https://bahadurpurup.rajbari.gov.bd/
+6398,digital_centre,Jashai Union Digital Centre,যশাই ইউনিয়ন ডিজিটাল সেন্টার,,,,Pangsha,পাংশা,Jashai,যশাই,,,source,https://jashaiup.rajbari.gov.bd/
+6399,digital_centre,Kalimahar Union Digital Centre,কলিমহর ইউনিয়ন ডিজিটাল সেন্টার,,,,Pangsha,পাংশা,Kalimahar,কলিমহর,,,source,https://kalimaharup.rajbari.gov.bd/
+6400,digital_centre,Kasbamajhail Union Digital Centre,কসবামাজাইল ইউনিয়ন ডিজিটাল সেন্টার,,,,Pangsha,পাংশা,Kasbamajhail,কসবামাজাইল,,,source,https://kasbamajhailup.rajbari.gov.bd/
+6401,digital_centre,Machhpara Union Digital Centre,মাছপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Pangsha,পাংশা,Machhpara,মাছপাড়া,,,source,https://machhparaup.rajbari.gov.bd/
+6402,digital_centre,Mourat Union Digital Centre,মৌরাট ইউনিয়ন ডিজিটাল সেন্টার,,,,Pangsha,পাংশা,Mourat,মৌরাট,,,source,https://mouratup.rajbari.gov.bd/
+6403,digital_centre,Patta Union Digital Centre,পাট্টা ইউনিয়ন ডিজিটাল সেন্টার,,,,Pangsha,পাংশা,Patta,পাট্টা,,,source,https://pattaup.rajbari.gov.bd/
+6404,digital_centre,Sarisha Union Digital Centre,সরিষা ইউনিয়ন ডিজিটাল সেন্টার,,,,Pangsha,পাংশা,Sarisha,সরিষা,,,source,https://sarishaup.rajbari.gov.bd/
+6405,electricity_office,উপজেলা পল্লিবিদ্যুৎ সমতি অফিস,উপজেলা পল্লিবিদ্যুৎ সমতি অফিস,,,https://pbs.pangsa.rajbari.gov.bd/,Pangsha,পাংশা,,,,,source,https://pbs.pangsa.rajbari.gov.bd/
+6406,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - পাংশা বিদ্যুৎ সরবরাহ, রাজবাড়ী অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - পাংশা বিদ্যুৎ সরবরাহ, রাজবাড়ী অফিস","01700709936, +880-642-475004",re.pangsha@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,Pangsha,পাংশা,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+6407,electricity_office,"পাংশা বিদ্যুৎ সরবরাহ, ওজোপাডিকো, পাংশা, রাজবাড়ী","পাংশা বিদ্যুৎ সরবরাহ, ওজোপাডিকো, পাংশা, রাজবাড়ী",,re.pangsha@wzpdcl.gov.bd,https://wzpdcl.pangsa.rajbari.gov.bd/,Pangsha,পাংশা,,,,,source,https://wzpdcl.pangsa.rajbari.gov.bd/pages/static-pages/6995b36c35ce18e1c0798beb
+6408,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - পাংশা জোনাল অফিস,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - পাংশা জোনাল অফিস,01769-401763,,https://pbs.rajbari.gov.bd/,Pangsha,পাংশা,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6409,post_office,Mrigibazar,,,,,Pangsha,পাংশা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6410,post_office,Pangsha,,,,,Pangsha,পাংশা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6411,post_office,Ramkol,,,,,Pangsha,পাংশা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6412,post_office,Ratandia,,,,,Pangsha,পাংশা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6413,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.pangsa.rajbari.gov.bd/,Pangsha,পাংশা,,,,,source,https://dphe.pangsa.rajbari.gov.bd/
+6414,digital_centre,Baharpur Union Digital Centre,বহরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliakandi,বালিয়াকান্দি,Baharpur,বহরপুর,,,source,https://baharpurup.rajbari.gov.bd/
+6415,digital_centre,Baliakandi Union Digital Centre,বালিয়াকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliakandi,বালিয়াকান্দি,Baliakandi,বালিয়াকান্দি,,,source,https://baliakandiup.rajbari.gov.bd/
+6416,digital_centre,Islampur Union Digital Centre,ইসলামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliakandi,বালিয়াকান্দি,Islampur,ইসলামপুর,,,source,https://islampurup.rajbari.gov.bd/
+6417,digital_centre,Jamalpur Union Digital Centre,জামালপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliakandi,বালিয়াকান্দি,Jamalpur,জামালপুর,,,source,https://jamalpurup.rajbari.gov.bd/
+6418,digital_centre,Janjal Union Digital Centre,জঙ্গল ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliakandi,বালিয়াকান্দি,Janjal,জঙ্গল,,,source,https://janjalup.rajbari.gov.bd/
+6419,digital_centre,Narua Union Digital Centre,নারুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliakandi,বালিয়াকান্দি,Narua,নারুয়া,,,source,https://naruaup.rajbari.gov.bd/
+6420,digital_centre,Nawabpur Union Digital Centre,নবাবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Baliakandi,বালিয়াকান্দি,Nawabpur,নবাবপুর,,,source,https://nawabpurup.rajbari.gov.bd/
+6421,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.baliakandi.rajbari.gov.bd/,Baliakandi,বালিয়াকান্দি,,,,,source,https://pbs.baliakandi.rajbari.gov.bd/
+6422,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - বালিয়াকান্দি সাব জোনাল অফিস,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - বালিয়াকান্দি সাব জোনাল অফিস,01769-401761,,https://pbs.rajbari.gov.bd/,Baliakandi,বালিয়াকান্দি,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6423,post_office,Baliakandi,,,,,Baliakandi,বালিয়াকান্দি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6424,post_office,Nalia,,,,,Baliakandi,বালিয়াকান্দি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6425,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.baliakandi.rajbari.gov.bd/,Baliakandi,বালিয়াকান্দি,,,,,source,https://post.baliakandi.rajbari.gov.bd/
+6426,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.baliakandi.rajbari.gov.bd/,Baliakandi,বালিয়াকান্দি,,,,,source,https://dphe.baliakandi.rajbari.gov.bd/
+6427,digital_centre,Boalia Union Digital Centre,বোয়ালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Kalukhali,কালুখালী,Boalia,বোয়ালিয়া,,,source,https://boaliaup.rajbari.gov.bd/
+6428,digital_centre,Kalikapur Union Digital Centre,কালিকাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Kalukhali,কালুখালী,Kalikapur,কালিকাপুর,,,source,https://kalikapurup.rajbari.gov.bd/
+6429,digital_centre,Madapur Union Digital Centre,মদাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Kalukhali,কালুখালী,Madapur,মদাপুর,,,source,https://madapurup.rajbari.gov.bd/
+6430,digital_centre,Majbari Union Digital Centre,মাজবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Kalukhali,কালুখালী,Majbari,মাজবাড়ী,,,source,https://majbariup.rajbari.gov.bd/
+6431,digital_centre,Mrigi Union Digital Centre,মৃগী ইউনিয়ন ডিজিটাল সেন্টার,,,,Kalukhali,কালুখালী,Mrigi,মৃগী,,,source,https://mrigiup.rajbari.gov.bd/
+6432,digital_centre,Ratandia Union Digital Centre,রতনদিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Kalukhali,কালুখালী,Ratandia,রতনদিয়া,,,source,https://ratandiaup.rajbari.gov.bd/
+6433,electricity_office,উপজেলা পল্লীবিদ্যুৎ সমিতি অফিস,উপজেলা পল্লীবিদ্যুৎ সমিতি অফিস,,,https://pbs.kalukhali.rajbari.gov.bd/,Kalukhali,কালুখালী,,,,,source,https://pbs.kalukhali.rajbari.gov.bd/
+6434,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - কালুখালী সাব জোনাল অফিস,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - কালুখালী সাব জোনাল অফিস,01769-402187,,https://pbs.rajbari.gov.bd/,Kalukhali,কালুখালী,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6435,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.kalukhali.rajbari.gov.bd/,Kalukhali,কালুখালী,,,,,source,https://post.kalukhali.rajbari.gov.bd/
+6436,electricity_office,Rajbari PBS,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি,02479926177,rajbaripbs@gmail.com,https://pbs.rajbari.gov.bd/,,,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/6995a28335ce18e1c078d8f6
+6437,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - বিক্রয় ও বিতরণ বিভাগ - ১, রাজবাড়ী","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - বিক্রয় ও বিতরণ বিভাগ - ১, রাজবাড়ী","01700709906, +880-247-880-7500",xen.rajbari@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+6438,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - বিক্রয় ও বিতরণ বিভাগ- ২, রাজবাড়ী","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - বিক্রয় ও বিতরণ বিভাগ- ২, রাজবাড়ী",01796474917,xen.rajbari2@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+6439,electricity_office,"বিক্রয় ও বিতরণ বিভাগ-১, ওজোপাডিকো, রাজবাড়ী","বিক্রয় ও বিতরণ বিভাগ-১, ওজোপাডিকো, রাজবাড়ী","0641-65352, 01315655630",wz.rajbari@gmail.com,https://wzpdcl.rajbari.gov.bd/,,,,,,,source,https://wzpdcl.rajbari.gov.bd/pages/static-pages/6995a27d35ce18e1c078d61a
+6440,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - কসবামাজাই অভিযোগ কেন্দ্র,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - কসবামাজাই অভিযোগ কেন্দ্র,01769-407904,,https://pbs.rajbari.gov.bd/,,,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6441,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - নিমতলা অভিযোগ কেন্দ্র,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - নিমতলা অভিযোগ কেন্দ্র,01769-401759,,https://pbs.rajbari.gov.bd/,,,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6442,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - বহরপুর অভিযোগ কেন্দ্র,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - বহরপুর অভিযোগ কেন্দ্র,01769-407404,,https://pbs.rajbari.gov.bd/,,,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6443,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - ভান্ডারিয়া অভিযোগ কেন্দ্র,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - ভান্ডারিয়া অভিযোগ কেন্দ্র,01769-403079,,https://pbs.rajbari.gov.bd/,,,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6444,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - মৃগী অভিযোগ কেন্দ্র,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - মৃগী অভিযোগ কেন্দ্র,01769-401762,,https://pbs.rajbari.gov.bd/,,,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6445,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - সদর দপ্তর অভিযোগ কেন্দ্র,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - সদর দপ্তর অভিযোগ কেন্দ্র,"01769-401760, 02477798200",,https://pbs.rajbari.gov.bd/,,,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6446,electricity_office,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - হাবাসপুর অভিযোগ কেন্দ্র,রাজবাড়ী পল্লী বিদ্যুৎ সমিতি - হাবাসপুর অভিযোগ কেন্দ্র,01769-402113,,https://pbs.rajbari.gov.bd/,,,,,,,source,https://pbs.rajbari.gov.bd/pages/static-pages/69959ca535ce18e1c078ab3c
+6447,post_office,Main Post Office Rajbari,,,,,Rajbari Sadar,রাজবাড়ী সদর,,,23.758650,89.645382,coordinates,https://www.openstreetmap.org/node/12085929751
+6448,post_office,জেলা প্রধান ডাকঘর,জেলা প্রধান ডাকঘর,"03333333333, 022222222222",aaaaaaaaaaaaaa@asdgfjhg.com,https://post.rajbari.gov.bd/,,,,,,,source,https://post.rajbari.gov.bd/pages/static-pages/6995e2f835ce18e1c07b20c1
+6449,telecom_office,"বিটিসিএল, রাজবাড়ী","বিটিসিএল, রাজবাড়ী",02478807457,,https://btcl.rajbari.gov.bd/,,,,,,,source,https://btcl.rajbari.gov.bd/pages/static-pages/6995e2f735ce18e1c07b206c
+6450,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, রাজবাড়ী","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, রাজবাড়ী",02478807009,ee.rajbari@dphe.gov.bd,https://dphe.rajbari.gov.bd/,,,,,,,source,https://dphe.rajbari.gov.bd/pages/static-pages/6995a27d35ce18e1c078d614

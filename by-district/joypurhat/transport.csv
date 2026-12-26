@@ -1,0 +1,10 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+367,bus_terminal,"Akkelpur Bus Stand, Kanupur, Joypurhat",,,,Akkelpur,আক্কেলপুর,,,24.974286,89.014242,coordinates,https://www.openstreetmap.org/way/1148799371
+368,bus_terminal,Jaypurhat Central Track Stand,,,,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,25.092091,89.055290,coordinates,https://www.openstreetmap.org/way/531380450
+369,bus_terminal,Oypurhat Bus Terminal,জয়পুরহাট বাস টার্মিনাল,,,Joypurhat Sadar,জয়পুরহাট সদর,,,25.093691,89.046701,coordinates,https://www.openstreetmap.org/way/531381531
+370,bus_terminal,Tuk To Paharpur,,,,Joypurhat Sadar,জয়পুরহাট সদর,,,25.105612,89.000312,coordinates,https://www.openstreetmap.org/node/6655018785
+371,railway_station,Akkelpur,আক্কেলপুর রেলওয়ে স্টেশন,,,Akkelpur,আক্কেলপুর,,,24.964594,89.015757,coordinates,https://www.openstreetmap.org/node/1472108317
+372,railway_station,Jamalganj Railway Station,জামালগঞ্জ,,,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,25.030523,89.021950,coordinates,https://www.openstreetmap.org/node/4000866140
+373,railway_station,Joypurhat Railway Station,জয়পুরহাট,62304,Joypurhat,Joypurhat Sadar,জয়পুরহাট সদর,,,25.098996,89.026036,coordinates,
+374,railway_station,Panchbibi,পাঁচবিবি,,,Panchbibi,পাঁচবিবি,,,25.188518,89.021565,coordinates,https://www.openstreetmap.org/node/1472108343
+375,railway_station,Tilakpur Station,তিলকপুর ষ্টেশন,,,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,24.876827,89.001805,coordinates,https://www.openstreetmap.org/node/9896917380

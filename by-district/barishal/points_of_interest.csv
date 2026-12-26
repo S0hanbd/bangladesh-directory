@@ -1,0 +1,389 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+17173,atm,Al-Arafah Islami Bank Limited ATM,আল-আরাফাহ ইসলামী ব্যাংক লিমিটেড এটিএম,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charmonai,চরমোনাই,22.723567,90.439475,coordinates,https://www.openstreetmap.org/node/5999710128
+17174,atm,Dutch Bangla Bank Limited Fast Trac,,,,,,,,,,22.685102,90.360251,coordinates,https://www.openstreetmap.org/node/5721975119
+17175,atm,Exim,Exim,,,,,,,,,22.700572,90.369845,coordinates,https://www.openstreetmap.org/node/3580530093
+17176,atm,Islami Bank Bangladesh Omnibus ATM,ইসলামী ব্যাংক বাংলাদেশ অমনিবাস এটিএম,,,,,,,,,22.719324,90.380605,coordinates,https://www.openstreetmap.org/node/5677431077
+17177,atm,South East Bank Atm,সাউথইস্ট ব্যাংক এটিএম,,,,,,,,,22.697917,90.369798,coordinates,https://www.openstreetmap.org/node/5901156704
+17178,bureau_de_change,Barishal Bikash Centre,,,,,,,,,,22.701502,90.364960,coordinates,https://www.openstreetmap.org/node/5913089354
+17179,bureau_de_change,Bkash,,,,,,,,,,22.678694,90.346459,coordinates,https://www.openstreetmap.org/node/13540137602
+17180,cafe,Cafe Jibananda,ক্যাফে জীবনানন্দ,,,,,,,,,22.711848,90.355019,coordinates,https://www.openstreetmap.org/way/592398826
+17181,cafe,Coffee House,,,,,,,,,,22.689033,90.356478,coordinates,https://www.openstreetmap.org/node/10137514718
+17182,cafe,Kettle,কেটলি,,,,কলেজ এভিনিউ,,,,,22.707887,90.351732,coordinates,https://www.openstreetmap.org/node/13525573403
+17183,cafe,Mokter Mira's tea shop,,,,,,Gaurnadi,গৌরনদী,Barthi,বার্থী,23.024517,90.221184,coordinates,https://www.openstreetmap.org/node/5118664573
+17184,cafe,Salam's tea stall,,,,,,Gaurnadi,গৌরনদী,Barthi,বার্থী,23.024520,90.221579,coordinates,https://www.openstreetmap.org/node/5118669437
+17185,cafe,The River Cafe,,,,,,,,,,22.696362,90.367102,coordinates,https://www.openstreetmap.org/node/5314633021
+17187,cafe,গোলপাতা রসনা বিলাস (বারবিকিউ এবং কফি শপ),গোলপাতা রসনা বিলাস (বারবিকিউ এবং কফি শপ),,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.698481,90.353631,coordinates,https://www.openstreetmap.org/node/5142328804
+17188,cafe,সুমন টি স্টোর,সুমন টি স্টোর,,,,"সাহেবগঞ্জ রোড, Bakergonj",Bakerganj,বাকেরগঞ্জ,Bharpasha,ভরপাশা,22.537652,90.346272,coordinates,https://www.openstreetmap.org/node/5153122202
+17189,cinema,Nahar Cinema Hall,,,,,,Gaurnadi,গৌরনদী,,,22.971021,90.218705,coordinates,https://www.openstreetmap.org/node/5124576121
+17190,cinema,Nahar Cinema Hall,,,,,,Gaurnadi,গৌরনদী,,,22.970902,90.218765,coordinates,https://www.openstreetmap.org/way/527409603
+17191,cinema,Oviruchi Cinema Hall,অভিরুচি সিনেমা হল,,,,,,,,,22.705130,90.370918,coordinates,https://www.openstreetmap.org/node/3700856694
+17192,cinema,Wave Cineplex,,,,,,Gaurnadi,গৌরনদী,,,22.970812,90.218708,coordinates,https://www.openstreetmap.org/node/5124580328
+17193,cinema,সংগীতা সিনেমা হল,সংগীতা সিনেমা হল,,,,,Bakerganj,বাকেরগঞ্জ,Bharpasha,ভরপাশা,22.533236,90.339328,coordinates,https://www.openstreetmap.org/way/534740560
+17194,community_centre,Layla Convention Hall,লায়লা কনভেনশন হল,,,,,,,,,22.689058,90.356988,coordinates,https://www.openstreetmap.org/way/1107941640
+17195,factory,effluent treatment plant,,,,,,,,,,22.657053,90.341669,coordinates,https://www.openstreetmap.org/node/3804751500
+17196,fast_food,100 mile Juice & bar,,,,,,,,,,22.695752,90.366256,coordinates,https://www.openstreetmap.org/node/5901149590
+17197,fast_food,BFC,,,,,,,,,,22.697264,90.368670,coordinates,https://www.openstreetmap.org/node/5901156710
+17198,fast_food,Food Shop/Hotel,,,,,,Muladi,মুলাদী,,,22.913817,90.408604,coordinates,https://www.openstreetmap.org/node/4384880878
+17199,fast_food,Low foods,,,,,,,,,,22.678070,90.343518,coordinates,https://www.openstreetmap.org/node/13540137802
+17200,fast_food,Low Quality foods,,,,,,,,,,22.678057,90.343514,coordinates,https://www.openstreetmap.org/node/13531761052
+17201,fast_food,University of Barishal Cafeteria,বরিশাল বিশ্ববিদ্যালয় ক্যাফেটেরিয়া,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.658856,90.363623,coordinates,https://www.openstreetmap.org/node/10749435061
+17202,fitness_centre,7 Star Gym,,,,,,,,,,22.679714,90.348432,coordinates,https://www.openstreetmap.org/node/13540138901
+17203,fitness_centre,Barisal Gymnasium,বরিশাল ব্যায়ামাগার,,,,,,,,,22.702342,90.369890,coordinates,https://www.openstreetmap.org/node/3666322785
+17204,fitness_centre,Barisal Gymnesium,,,,,,,,,,22.702296,90.369893,coordinates,https://www.openstreetmap.org/way/582216377
+17205,fitness_centre,Royal Gym,,,,,,,,,,22.689041,90.356791,coordinates,https://www.openstreetmap.org/node/10137514741
+17206,food_court,Bashir Shingara Point,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.683303,90.368393,coordinates,https://www.openstreetmap.org/node/9986354437
+17207,fuel_station,Arbs Fuel Station,,,,,,,,,,22.718750,90.344866,coordinates,https://www.openstreetmap.org/way/528298762
+17208,fuel_station,Ashokathi Filling Station,,,,,,Gaurnadi,গৌরনদী,,,22.955774,90.227201,coordinates,https://www.openstreetmap.org/node/5127606331
+17209,fuel_station,Kamini Fiilling Station,,,,,Dhaka - Barisal Hwy,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.796349,90.292269,coordinates,https://www.openstreetmap.org/way/527751446
+17210,fuel_station,"Lili Filing Station, Rupatoli","লিলি ফিলিং স্টেশন, রুপাতলি",,,,,,,,,22.678038,90.346561,coordinates,https://www.openstreetmap.org/way/603940620
+17211,fuel_station,Ma Filling Station,মা ফিলিং স্টেশন,,,,ঢাকা-বরিশাল মহাসড়ক,Gaurnadi,গৌরনদী,Khanjapur,খাঞ্জাপুর,23.050146,90.209255,coordinates,https://www.openstreetmap.org/node/7747883885
+17212,fuel_station,Petrol Pump,,,,,"Dhaka - Barisal Hwy, Madhabpasha",Babuganj,বাবুগঞ্জ,Madhbpasha,মাধবপাশা,22.767994,90.309992,coordinates,https://www.openstreetmap.org/way/528033918
+17213,fuel_station,Saju Fiiling Station,,,,,"Jayosree, Uzirpur-8220, Dhaka - Barisal Hwy",Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.865870,90.265168,coordinates,https://www.openstreetmap.org/way/527709616
+17214,fuel_station,Sakura Filling Station(সাকুরা ফিলিং স্টেশন),Sakura Filling Station(সাকুরা ফিলিং স্টেশন),,,,"Isladi, Uzirpur, Dhaka - Barisal Highway, Barisal",Ujirpur,উজিরপুর,Bamrail,বামরাইল,22.836700,90.253053,coordinates,https://www.openstreetmap.org/way/527712087
+17215,fuel_station,Saown Filling Station,,,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.667340,90.346533,coordinates,https://www.openstreetmap.org/node/5146645062
+17216,fuel_station,Shurovi Filling Station,,,,,,,,,,22.718003,90.345126,coordinates,https://www.openstreetmap.org/way/528298137
+17217,fuel_station,ডোস্ট ট্রেডার্স,ডোস্ট ট্রেডার্স,,,,Barisal,,,,,22.681946,90.352328,coordinates,https://www.openstreetmap.org/way/529856417
+17218,fuel_station,মিসেস ইসরাইল তালুকদার ফাইলিং স্টেশন,মিসেস ইসরাইল তালুকদার ফাইলিং স্টেশন,,,,,,,,,22.715352,90.348107,coordinates,https://www.openstreetmap.org/way/528307139
+17219,fuel_station,"রাব্বী ফিলিং স্টেশন, বরিশাল","রাব্বী ফিলিং স্টেশন, বরিশাল",,,,Dhaka-Barisal Highway,,,,,22.731089,90.333293,coordinates,https://www.openstreetmap.org/node/3588044056
+17220,guest_house,Babuganj Upazilla Parisad Rest House,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.805501,90.302632,coordinates,https://www.openstreetmap.org/way/528003364
+17221,guest_house,Bakerganj Dak Banglow,,,,,"বরিশাল সুবিদখালী সড়ক, Bakergonj",Bakerganj,বাকেরগঞ্জ,Bharpasha,ভরপাশা,22.540839,90.338583,coordinates,https://www.openstreetmap.org/node/5153126791
+17222,guest_house,Bakergonj Guest House,,,,,"সাহেবগঞ্জ রোড, Bakergonj",Bakerganj,বাকেরগঞ্জ,Bharpasha,ভরপাশা,22.539428,90.344983,coordinates,https://www.openstreetmap.org/node/5153105744
+17223,guest_house,Gournadi Guest House,,,,,,Gaurnadi,গৌরনদী,,,22.973869,90.232243,coordinates,https://www.openstreetmap.org/node/5125784325
+17224,hostel,Bell-Islamia Hostel,বেল-ইসলামিয়া হোস্টেল,,,,"গির্জা মহল্লা, বরিশাল",,,,,22.703328,90.372640,coordinates,https://www.openstreetmap.org/node/10825562730
+17225,hostel,"IHT boys Hostel, Barisal",,,,,"ব্যাপ্টিস্ট মিশন সড়ক, বরিশাল",,,,,22.689659,90.364297,coordinates,https://www.openstreetmap.org/node/10047989818
+17226,hostel,"IHT Girl's Hostel, Barishal",,,,,"ব্যাপ্টিস্ট মিশন সড়ক, বরিশাল",,,,,22.690502,90.364959,coordinates,https://www.openstreetmap.org/node/10047992153
+17227,hostel,Polytechnical Boys Hostel,,,,,,,,,,22.697707,90.362436,coordinates,https://www.openstreetmap.org/node/5901139006
+17228,hostel,Polytechnical GirlsHostel pond,,,,,,,,,,22.697596,90.360683,coordinates,https://www.openstreetmap.org/node/5901139004
+17229,hostel,SBMC 1no. Boys Hostel,,,,,,,,,,22.688865,90.361914,coordinates,https://www.openstreetmap.org/node/14189686101
+17230,hostel,SBMC 3 no. Boys Hostel,,,,,,,,,,22.689559,90.363437,coordinates,https://www.openstreetmap.org/node/14189672903
+17231,hostel,Shariatullah House,,,,,,Babuganj,বাবুগঞ্জ,Madhbpasha,মাধবপাশা,22.779949,90.306521,coordinates,https://www.openstreetmap.org/way/1285257212
+17232,hostel,Sher E Bangla House,,,,,,Babuganj,বাবুগঞ্জ,Madhbpasha,মাধবপাশা,22.779812,90.307152,coordinates,https://www.openstreetmap.org/way/1285257213
+17233,hostel,Temporay House Building (Abandoned),,,,,,Babuganj,বাবুগঞ্জ,Madhbpasha,মাধবপাশা,22.779193,90.308263,coordinates,https://www.openstreetmap.org/way/1293690208
+17234,hostel,স্পিকার আঃ জব্বার খান হোস্টেল,স্পিকার আঃ জব্বার খান হোস্টেল,,,,,Babuganj,বাবুগঞ্জ,Deherhoti,দেহেরগতি,22.830125,90.281886,coordinates,https://www.openstreetmap.org/node/5130237073
+17235,hotel,Arena Hotel,,,,,,,,,,22.700649,90.369820,coordinates,https://www.openstreetmap.org/node/3580525330
+17236,hotel,Barishal Guest House,,,,,,,,,,22.699082,90.370303,coordinates,https://www.openstreetmap.org/node/5901156674
+17237,hotel,DHALY hotel & restaurant,,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.815973,90.244353,coordinates,https://www.openstreetmap.org/node/5129997960
+17238,hotel,Hotel Tuhin,হোটেল তুহিন,,,,,,,,,22.704835,90.372501,coordinates,https://www.openstreetmap.org/node/3733265505
+17239,hotel,Molla Hotel(মোল্লা হোটেল),Molla Hotel(মোল্লা হোটেল),,,,"Jayosree, Uzirpur-8220, Dhaka - Barisal Hwy",Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.865348,90.265171,coordinates,https://www.openstreetmap.org/node/5129870954
+17240,hotel,Sedona,,,,,,,,,,22.706504,90.370737,coordinates,https://www.openstreetmap.org/node/3580522116
+17241,industrial_area,30 government food godown,,,,,,,,,,22.681415,90.360920,coordinates,https://www.openstreetmap.org/way/440438793
+17242,industrial_area,Barisal River Port,,,,,,,,,,22.700258,90.374906,coordinates,https://www.openstreetmap.org/way/234901885
+17243,industrial_area,BSCIC Industrial Park,বিসিক শিল্প নগরী,,,,,,,,,22.721367,90.358831,coordinates,https://www.openstreetmap.org/way/349697898
+17244,industrial_area,Gournadi Polli Bidyut (গৌরনদী পল্লী বিদ্যুৎ),Gournadi Polli Bidyut (গৌরনদী পল্লী বিদ্যুৎ),,,,,Gaurnadi,গৌরনদী,,,22.973419,90.227984,coordinates,https://www.openstreetmap.org/way/337435344
+17245,industrial_area,বিআরটিসি বরিশাল বাস ডিপো,বিআরটিসি বরিশাল বাস ডিপো,,,,,,,,,22.715350,90.347755,coordinates,https://www.openstreetmap.org/way/528304700
+17246,marketplace,ABC Departmental Store,,,,,,,,,,22.712069,90.350207,coordinates,https://www.openstreetmap.org/node/5142129587
+17247,marketplace,Abdullah Market,,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.831362,90.256501,coordinates,https://www.openstreetmap.org/node/5129884976
+17248,marketplace,Ali general store,,,,,Dhaka - Barisal Highway,,,,,22.685123,90.356259,coordinates,https://www.openstreetmap.org/node/5149000326
+17249,marketplace,Ashokathi Bazar(অশোকাঠী বাজার),Ashokathi Bazar(অশোকাঠী বাজার),,,,,Gaurnadi,গৌরনদী,,,22.962602,90.225082,coordinates,https://www.openstreetmap.org/node/5127581521
+17250,marketplace,Bagdha Bazare,,,,,,Agailjhara,আগৈলঝাড়া,Bagdha,বাগধা,22.940239,90.074185,coordinates,https://www.openstreetmap.org/node/8777264613
+17251,marketplace,Bangla Bazar,বাংলাবাজার,,,,,Banaripara,বানারীপাড়া,Baishari,বাইশারী,22.799869,90.148419,coordinates,https://www.openstreetmap.org/node/3397347725
+17252,marketplace,Batazore Market,,,,,,Gaurnadi,গৌরনদী,Batajore,বাটাজোর,22.908010,90.248225,coordinates,https://www.openstreetmap.org/node/5127653089
+17253,marketplace,Billogram Bazaar,,,,,Billogram,Gaurnadi,গৌরনদী,Mahilara,মাহিলারা,22.953307,90.216607,coordinates,https://www.openstreetmap.org/node/3444298303
+17254,marketplace,Bismillah Hardware,,,,,,,,,,22.684803,90.356081,coordinates,https://www.openstreetmap.org/node/5149010134
+17255,marketplace,Bismillah Store,,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.831273,90.256465,coordinates,https://www.openstreetmap.org/node/5129905487
+17256,marketplace,Boalia Bazar,,,,,Dhaka - Patuakhali Highway,Bakerganj,বাকেরগঞ্জ,Rangasree,রঙ্গশ্রী,22.575328,90.337925,coordinates,https://www.openstreetmap.org/node/5152995669
+17257,marketplace,Bottola Bazar,,,,,"Nobogram Road, Barisal",,,,,22.701662,90.363953,coordinates,https://www.openstreetmap.org/way/577778834
+17258,marketplace,Chadni Super Market,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Kashipur,কাশীপুর,22.750293,90.320412,coordinates,https://www.openstreetmap.org/node/5132388158
+17259,marketplace,Chakahar Bazar,,,,,Chakhar Rd,Banaripara,বানারীপাড়া,Chakhar,চাখার,22.806515,90.193979,coordinates,https://www.openstreetmap.org/node/5039271488
+17260,marketplace,Choumatha Bazar (চৌমাথা বাজার),Choumatha Bazar (চৌমাথা বাজার),,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.700540,90.353826,coordinates,https://www.openstreetmap.org/way/529335254
+17261,marketplace,Chunakhali Bazar,,,,,"West khodaboxkati to Kabai Bazar Road, Bakerganj",Bakerganj,বাকেরগঞ্জ,Kabai,কবাই,22.526240,90.431450,coordinates,https://www.openstreetmap.org/node/5046769852
+17262,marketplace,DNP Express Mahilara,,,,,,Gaurnadi,গৌরনদী,Mahilara,মাহিলারা,22.930275,90.239939,coordinates,https://www.openstreetmap.org/node/5127643039
+17263,marketplace,Farmtrac Tractor,,,,,,,,,,22.676786,90.346695,coordinates,https://www.openstreetmap.org/node/5149022119
+17264,marketplace,Fazlul Haque Market,,,,,"Major M A Jalil Rd, Barisal",,,,,22.701306,90.354048,coordinates,https://www.openstreetmap.org/way/529335021
+17265,marketplace,Fish Market,,,,,,,,,,22.703667,90.375356,coordinates,https://www.openstreetmap.org/node/5717144782
+17266,marketplace,Fruit market,,,,,,,,,,22.678478,90.347166,coordinates,https://www.openstreetmap.org/node/13540137804
+17267,marketplace,Gaurango Bazar,,,,,,Banaripara,বানারীপাড়া,Illuhar,ইলুহার,22.776764,90.107055,coordinates,https://www.openstreetmap.org/node/3377493611
+17268,marketplace,Gournadi Bondor Market,,,,,,Gaurnadi,গৌরনদী,,,22.975326,90.231258,coordinates,https://www.openstreetmap.org/node/5125802486
+17269,marketplace,Guthia Bazar,,,,,,Ujirpur,উজিরপুর,Gouthia,গুঠিয়া,22.785946,90.256528,coordinates,https://www.openstreetmap.org/node/5132535487
+17270,marketplace,Hanua Bazar,,,,,"Hanua, Kabai, Bakerganj",Bakerganj,বাকেরগঞ্জ,Kabai,কবাই,22.534690,90.428699,coordinates,https://www.openstreetmap.org/node/4915368229
+17271,marketplace,Hazi MD. Mohasin Market,,,,,,,,,,22.701034,90.374238,coordinates,https://www.openstreetmap.org/way/582215965
+17272,marketplace,HM Plaza,,,,,"Sanuhar, Dhaka - Barisal Hwy",Ujirpur,উজিরপুর,Bamrail,বামরাইল,22.877221,90.263456,coordinates,https://www.openstreetmap.org/node/5129847065
+17273,marketplace,Holcim Cement ( Mahbub Treders),,,,,Barisal,,,,,22.681164,90.351161,coordinates,https://www.openstreetmap.org/node/5146552697
+17274,marketplace,Jotty Electronics,,,,,"Sagrodi Bazaar, Barisal",,,,,22.684474,90.355794,coordinates,https://www.openstreetmap.org/node/5144376222
+17275,marketplace,Kabai Bazar,,,,,West khodaboxkati to Kabai Bazar Road,Bakerganj,বাকেরগঞ্জ,Kabai,কবাই,22.514976,90.432737,coordinates,https://www.openstreetmap.org/node/5046768693
+17276,marketplace,Kasba Cattle Market,,,,,,Gaurnadi,গৌরনদী,,,22.996424,90.221386,coordinates,https://www.openstreetmap.org/node/5124538703
+17277,marketplace,Kashipur Chowmatha Bazar,,,,,,,,,,22.734498,90.330438,coordinates,https://www.openstreetmap.org/node/5132425535
+17278,marketplace,Kauria port,,,,,,Hijla,হিজলা,Guabaria,গুয়াবাড়িয়া,22.918800,90.465018,coordinates,https://www.openstreetmap.org/node/5022525362
+17279,marketplace,Laksanakathi Market(লক্ষনকাঠী মার্কেট),Laksanakathi Market(লক্ষনকাঠী মার্কেট),,,,,Gaurnadi,গৌরনদী,Batajore,বাটাজোর,22.909501,90.237840,coordinates,https://www.openstreetmap.org/node/5127669421
+17280,marketplace,Maa super market,,,,,,Gaurnadi,গৌরনদী,Batajore,বাটাজোর,22.907896,90.249772,coordinates,https://www.openstreetmap.org/node/5127658928
+17281,marketplace,Mress Ripon electronics,,,,,Dhaka - Barisal Highway,,,,,22.684741,90.356017,coordinates,https://www.openstreetmap.org/node/5144370128
+17282,marketplace,MS SARDER TRADERS,,,,,,,,,,22.681459,90.351616,coordinates,https://www.openstreetmap.org/node/5149022118
+17283,marketplace,Muladi Bazar,মুলাদি বাজার,,,,,Muladi,মুলাদী,,,22.915392,90.415115,coordinates,https://www.openstreetmap.org/node/3392401417
+17284,marketplace,Notunhat Bazar,,,,,,Babuganj,বাবুগঞ্জ,Deherhoti,দেহেরগতি,22.817690,90.272547,coordinates,https://www.openstreetmap.org/node/5130128743
+17285,marketplace,Ogrozatra Market,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.660204,90.361156,coordinates,https://www.openstreetmap.org/node/5146750375
+17286,marketplace,Pearpur Bazar,,,,,Bakerganj-Gobindapur Rd,Bakerganj,বাকেরগঞ্জ,Kabai,কবাই,22.550512,90.425332,coordinates,https://www.openstreetmap.org/node/5026243150
+17287,marketplace,Quality Feeds Limited,,,,,,,,,,22.707716,90.351700,coordinates,https://www.openstreetmap.org/node/5142179378
+17288,marketplace,Rahamatpur Bazar,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.790313,90.296725,coordinates,https://www.openstreetmap.org/node/5132271627
+17289,marketplace,Rayerhat,,,,,,Banaripara,বানারীপাড়া,Banaripara,বানারিপাড়া,22.777214,90.167231,coordinates,https://www.openstreetmap.org/node/12325144931
+17290,marketplace,sagordi bazaar,,,,,,,,,,22.684064,90.355193,coordinates,https://www.openstreetmap.org/node/9987042415
+17291,marketplace,Talikder Hat Bazar,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Chandpura,চাঁদপুরা,22.663145,90.413649,coordinates,https://www.openstreetmap.org/node/5980901052
+17292,marketplace,Torki Bazar,,,,,,Gaurnadi,গৌরনদী,,,22.997879,90.222418,coordinates,https://www.openstreetmap.org/node/5125725161
+17293,marketplace,Uzirpur Bazar,,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.815529,90.243996,coordinates,https://www.openstreetmap.org/node/5130000522
+17294,marketplace,Walton plaza. Amtoli branch,,,,,,,,,,22.691322,90.354843,coordinates,https://www.openstreetmap.org/node/5142399802
+17295,marketplace,Walton Show Room,,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.831760,90.256469,coordinates,https://www.openstreetmap.org/way/527712620
+17296,marketplace,West Khodaboxkati Bazar,,,,,"West Khodaboxkati Howladarbari to Hanua Bazar Road, Bakerganj",Bakerganj,বাকেরগঞ্জ,Kabai,কবাই,22.534431,90.429036,coordinates,https://www.openstreetmap.org/node/5046747774
+17297,marketplace,আলী মার্কেট,আলী মার্কেট,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.792534,90.302946,coordinates,https://www.openstreetmap.org/node/5132169458
+17298,marketplace,উজিরপুর পুরান বাজার,উজিরপুর পুরান বাজার,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.818876,90.242090,coordinates,https://www.openstreetmap.org/node/5129994010
+17299,marketplace,ঊদয়কাঠী বাজার,ঊদয়কাঠী বাজার,,,,,Banaripara,বানারীপাড়া,Udykhati,উদয়কাঠী,22.808395,90.095620,coordinates,https://www.openstreetmap.org/node/3384065015
+17300,marketplace,কাচা বাজার,কাচা বাজার,,,,,,,,,22.678253,90.347177,coordinates,https://www.openstreetmap.org/way/585723672
+17301,marketplace,কালীবাড়ি বাজার,কালীবাড়ি বাজার,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.817849,90.256993,coordinates,https://www.openstreetmap.org/node/5130009199
+17302,marketplace,জনতা বাজার,জনতা বাজার,,,,,Banaripara,বানারীপাড়া,Udykhati,উদয়কাঠী,22.807725,90.105098,coordinates,https://www.openstreetmap.org/node/3384056553
+17303,marketplace,দারোগার হাট,দারোগার হাট,,,,,Babuganj,বাবুগঞ্জ,Madhbpasha,মাধবপাশা,22.780967,90.254997,coordinates,https://www.openstreetmap.org/node/5132536890
+17304,marketplace,বাইশারী বাজার,বাইশারী বাজার,,,,,Banaripara,বানারীপাড়া,Baishari,বাইশারী,22.791485,90.126766,coordinates,https://www.openstreetmap.org/node/3382649739
+17305,marketplace,মৌলভীর হাঁট,মৌলভীর হাঁট,,,,,Hijla,হিজলা,Guabaria,গুয়াবাড়িয়া,22.952640,90.485795,coordinates,https://www.openstreetmap.org/node/3463016859
+17306,office,Abdul Sattar Talukdar Memorial Junior Secondary School,,,,,,Hijla,হিজলা,Hizla Gourabdi,হিজলা গৌরাব্দি,22.945225,90.551039,coordinates,https://www.openstreetmap.org/way/1034107816
+17307,office,ADARSHA SECONDARY GIRLS SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Jangalia,জাঙ্গালিয়া,22.764782,90.517622,coordinates,https://www.openstreetmap.org/node/9527996669
+17308,office,Administrative Building 1,প্রশাসনিক ভবন ১,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.659575,90.362266,coordinates,https://www.openstreetmap.org/way/1025380015
+17309,office,Administrative Building 2,প্রশাসনিক ভবন ২,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.659590,90.362670,coordinates,https://www.openstreetmap.org/way/1025380014
+17310,office,Agarpur Altaf Memorial High School,,,,,"Agarpur Road, Barisal",Gaurnadi,গৌরনদী,Sarikal,সরিকল,22.897793,90.303291,coordinates,https://www.openstreetmap.org/node/9688602076
+17311,office,Agarpur Degree College,,,,,"Agarpur Bazar Road (আগরপুর বাজার রোড), Barisal",Gaurnadi,গৌরনদী,Sarikal,সরিকল,22.899211,90.305340,coordinates,https://www.openstreetmap.org/node/9688569785
+17312,office,Alhaz Maolana Musta Fizur Rahman High School,,,,,,Hijla,হিজলা,Hizla Gourabdi,হিজলা গৌরাব্দি,22.945565,90.550634,coordinates,https://www.openstreetmap.org/way/1034108159
+17313,office,Angkur Sishu Niketan and High School,,,,,,,,,,22.715118,90.350497,coordinates,https://www.openstreetmap.org/node/9688601397
+17314,office,Babuganj Degree College,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.817967,90.324039,coordinates,https://www.openstreetmap.org/node/7050215729
+17315,office,Babuganj Girls' High School,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.816003,90.324296,coordinates,https://www.openstreetmap.org/way/754823443
+17316,office,Babuganj Model Primary School,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.818326,90.324894,coordinates,https://www.openstreetmap.org/way/754823426
+17317,office,Babuganj Pilot High School,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.819843,90.325396,coordinates,https://www.openstreetmap.org/way/754786015
+17318,office,BADARTUNI SECONDARY SCHOOL,,,,,,Hijla,হিজলা,Harinathpur,হরিনাথপুর,22.976875,90.459327,coordinates,https://www.openstreetmap.org/way/1034267563
+17319,office,Banaripara Govt Union Institution Pilot,,,,,"Banaripara, Banaripara",Banaripara,বানারীপাড়া,,,22.783314,90.160024,coordinates,https://www.openstreetmap.org/node/12324933849
+17320,office,BANGABANDHU SHEIKH MUJIB HIGH SCHOOL,,,,,,Hijla,হিজলা,Guabaria,গুয়াবাড়িয়া,22.942946,90.445505,coordinates,https://www.openstreetmap.org/node/9528014039
+17321,office,Bangladesh agriculture development corporation (বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশন0,Bangladesh agriculture development corporation (বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশন0,,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.700137,90.353123,coordinates,https://www.openstreetmap.org/way/529339261
+17322,office,Bangladesh Rice Research Institute,বাংলাদেশ ধান গবেষণা ইনস্টিটিউট,,,,"Dhan Gobeshona Road, Barishal",,,,,22.681398,90.357646,coordinates,https://www.openstreetmap.org/way/1150554424
+17323,office,BATAMARA B S JONIOR HIGH SCHOOL,,,,,,Muladi,মুলাদী,,,22.911545,90.409360,coordinates,https://www.openstreetmap.org/node/9528014035
+17324,office,BATAZORE A.K INSTITUION,,,,,,Gaurnadi,গৌরনদী,Batajore,বাটাজোর,22.906407,90.248809,coordinates,https://www.openstreetmap.org/node/5127662157
+17325,office,BHASHAN CHAR S. M. SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Bhashanchar,ভাষানচর,22.810679,90.428741,coordinates,https://www.openstreetmap.org/node/9528014024
+17326,office,BIDDYANANDAPUR M M HIGH SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Biddanandapur,বিদ্যানন্দনপুর,22.826809,90.436727,coordinates,https://www.openstreetmap.org/node/9528014026
+17327,office,BIWTA,,,,,,,,,,22.695037,90.372870,coordinates,https://www.openstreetmap.org/node/5733749070
+17328,office,Caritas Bangladesh,কারিতাস বাংলাদেশ,,,,,,,,,22.684650,90.356386,coordinates,https://www.openstreetmap.org/node/10722369242
+17329,office,Chandpasha High School and College,,,,,"Lakhutia-Babuganj Road, Barisal",Babuganj,বাবুগঞ্জ,Chandpasha,চাঁদপাশা,22.769791,90.332339,coordinates,https://www.openstreetmap.org/node/9689267391
+17330,office,CHANDPUR SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Chandpur,চানপুর,22.825620,90.578010,coordinates,https://www.openstreetmap.org/way/1034112796
+17331,office,CHAR LAXMIPUR BAZAISHULI HIGH SCHOOL,,,,,,Muladi,মুলাদী,Muladi,মুলাদী,22.895780,90.380003,coordinates,https://www.openstreetmap.org/node/9528014033
+17332,office,CHAR LAXMIPUR HIGH SCHOOL,,,,,,Muladi,মুলাদী,Muladi,মুলাদী,22.897078,90.389622,coordinates,https://www.openstreetmap.org/node/9528014032
+17333,office,CHAR LUXMIPUR IDEAL HIGH SCHOOL,,,,,,Muladi,মুলাদী,Muladi,মুলাদী,22.900489,90.370832,coordinates,https://www.openstreetmap.org/node/9528014034
+17334,office,Char Sahebrampur Govt. Primary School,,,,,,Muladi,মুলাদী,Batamara,বাটামারা,23.035925,90.320824,coordinates,https://www.openstreetmap.org/way/1034047850
+17335,office,CHAREKKARIA NADER ALI SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Charakkorea,চরএককরিয়া,22.852751,90.463001,coordinates,https://www.openstreetmap.org/node/9528014027
+17336,office,CHARKALEKHAN IDEAL SECONDARY SCHOOL,,,,,,Muladi,মুলাদী,Charkalekha,চরকালেখা,22.983847,90.406482,coordinates,https://www.openstreetmap.org/node/9528014042
+17337,office,Charmonai Ahsanabad Jamia Rashidia Islamia,চরমোনাই আহছানাবাদ জামিয়া রশিদিয়া ইসলামিয়া,,,,Barishal,Barishal Sadar (Kotwali),বরিশাল সদর,Charmonai,চরমোনাই,22.725301,90.439644,coordinates,https://www.openstreetmap.org/node/5999710140
+17338,office,DADPUR TAMUHANI SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Charakkorea,চরএককরিয়া,22.858086,90.547609,coordinates,https://www.openstreetmap.org/way/1034112799
+17339,office,DADPUR TAMUHANI SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Charakkorea,চরএককরিয়া,22.860149,90.532305,coordinates,https://www.openstreetmap.org/way/1034112800
+17340,office,DADPUR TAMUHANI SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Charakkorea,চরএককরিয়া,22.846551,90.530265,coordinates,https://www.openstreetmap.org/way/1034112801
+17341,office,FOEZ SMRITY SECONDARY SCHOOL,,,,,,Hijla,হিজলা,Guabaria,গুয়াবাড়িয়া,22.928149,90.439215,coordinates,https://www.openstreetmap.org/node/9528014038
+17342,office,GACHUA ABDUL KADER HIGH SCHOOL,,,,,,Muladi,মুলাদী,Charkalekha,চরকালেখা,22.956094,90.414393,coordinates,https://www.openstreetmap.org/node/9528014041
+17343,office,GAFUR MALLIK (PILOT) GIRLS HIGH SCHOOL,,,,,,Muladi,মুলাদী,,,22.913175,90.405527,coordinates,https://www.openstreetmap.org/node/9528014036
+17344,office,GOURIPUR KADIRABAD HIGH SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Lata,লতা,22.882631,90.406798,coordinates,https://www.openstreetmap.org/node/9528014031
+17345,office,Gournadi Press Club,,,,,,Gaurnadi,গৌরনদী,,,22.973242,90.222001,coordinates,https://www.openstreetmap.org/way/527060539
+17346,office,Gournadi Telephone Office,,,,,,Gaurnadi,গৌরনদী,,,22.972137,90.219273,coordinates,https://www.openstreetmap.org/node/5124571167
+17347,office,Gournadi Upazila Resource Center (গৌরনদী উপজেলা রিসোর্স সেন্টার),Gournadi Upazila Resource Center (গৌরনদী উপজেলা রিসোর্স সেন্টার),,,,"Gournadi Bazar Road, গৌরনদী",Gaurnadi,গৌরনদী,,,22.973266,90.229839,coordinates,https://www.openstreetmap.org/way/337434195
+17348,office,Govt. Syed Hatem Ali College,,,,,"মেজর এম এ জলিল সড়ক, Barisal",,,,,22.702183,90.354649,coordinates,https://www.openstreetmap.org/node/9688618401
+17349,office,HIZLA P.N. SECONDARY SCHOOL,,,,,,Hijla,হিজলা,Dhulkhola,ধুলখোলা,22.875399,90.574096,coordinates,https://www.openstreetmap.org/way/1034108664
+17350,office,Hosnabad High School,,,,,Barisal,Gaurnadi,গৌরনদী,Sarikal,সরিকল,22.934932,90.316071,coordinates,https://www.openstreetmap.org/node/9688662613
+17351,office,Jahapur High School,,,,,Barisal,Babuganj,বাবুগঞ্জ,,,22.911501,90.335520,coordinates,https://www.openstreetmap.org/node/9688662614
+17352,office,Kandopasha Girls School,,,,,Barisal,Gaurnadi,গৌরনদী,Sarikal,সরিকল,22.933618,90.300681,coordinates,https://www.openstreetmap.org/node/9688662611
+17353,office,KAZIRCHAR SECONDARY SCHOOL,,,,,,Muladi,মুলাদী,Kazirchar,কাজিরচর,22.870215,90.386916,coordinates,https://www.openstreetmap.org/node/9528014030
+17354,office,MAUL TALA HIGH SCOOL,,,,,,Hijla,হিজলা,Guabaria,গুয়াবাড়িয়া,22.921043,90.450390,coordinates,https://www.openstreetmap.org/node/9528014037
+17355,office,MEHENDIGONJ ADARSHA GIRLS SECONDARY SCHOOLq,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,,,22.814114,90.529440,coordinates,https://www.openstreetmap.org/way/1034112802
+17356,office,"Mohisha Govt, Primary School",,,,,"Sarikal Road, Barisal",Gaurnadi,গৌরনদী,Sarikal,সরিকল,22.910506,90.301740,coordinates,https://www.openstreetmap.org/node/9688662610
+17357,office,MUKTI JODDA MOSTOFA KAMAL SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Ulania,উলানিয়া,22.826775,90.595911,coordinates,https://www.openstreetmap.org/way/1034112795
+17358,office,NABAROON SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Biddanandapur,বিদ্যানন্দনপুর,22.817333,90.428648,coordinates,https://www.openstreetmap.org/node/9528014025
+17359,office,NAYAKHALI JUNUIR HIGH SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Ulania,উলানিয়া,22.859797,90.584329,coordinates,https://www.openstreetmap.org/way/1034112797
+17360,office,NAYAKHALI JUNUIR HIGH SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Chandpur,চানপুর,22.846138,90.566782,coordinates,https://www.openstreetmap.org/way/1034112798
+17361,office,PAIKHA HOSNABAD SECONDARY SCHOOL,,,,,,Muladi,মুলাদী,Gaschua,গাছুয়া,22.951838,90.428437,coordinates,https://www.openstreetmap.org/node/9528014040
+17362,office,PATABUNIA SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Alimabad,আলিমাবাদ,22.756047,90.556777,coordinates,https://www.openstreetmap.org/node/9527996670
+17365,office,Purbo Hosnabad Degree Collage,,,,,Barisal,Muladi,মুলাদী,Gaschua,গাছুয়া,22.956667,90.415255,coordinates,https://www.openstreetmap.org/node/9688662612
+17366,office,RAMKATI SECONDARY SCHOOL,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Shyastabad,সায়েস্তাবাদ,22.774800,90.405160,coordinates,https://www.openstreetmap.org/node/9528014023
+17367,office,Rashed khan Menon Model School and College,,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.809963,90.301839,coordinates,https://www.openstreetmap.org/node/7047449257
+17368,office,Rover Den,রোভার ডেন,,,,,,,,,22.711720,90.357152,coordinates,https://www.openstreetmap.org/way/439449450
+17369,office,SADAKPUR HIGH SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Mehendigong,মেহেন্দিগঞ্জ,22.805035,90.549877,coordinates,https://www.openstreetmap.org/way/1034112803
+17370,office,Safipur BL High School,,,,,,Muladi,মুলাদী,Safipur,সফিপুর,23.033060,90.371509,coordinates,https://www.openstreetmap.org/way/1034047851
+17371,office,SAYEDER GAON SECONNDARY SCHOOL,,,,,,Muladi,মুলাদী,Gaschua,গাছুয়া,22.983523,90.426723,coordinates,https://www.openstreetmap.org/node/9528014043
+17372,office,Sheikh Kamal IT Training and Incubation Center,,,,,,,,,,22.716898,90.348758,coordinates,https://www.openstreetmap.org/way/1487011442
+17373,office,SHONTOSHPUR SHERE BANGLA HIGH SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Lata,লতা,22.865531,90.421406,coordinates,https://www.openstreetmap.org/node/9528014029
+17374,office,Shwra Syedkhali Govt. Primary School,,,,,,Hijla,হিজলা,Hizla Gourabdi,হিজলা গৌরাব্দি,22.951443,90.563385,coordinates,https://www.openstreetmap.org/way/1034108322
+17375,office,Sundarban courier,,,,,,,,,,22.677731,90.346702,coordinates,https://www.openstreetmap.org/node/13526300201
+17376,office,Tilarchor Govt.Primary School,,,,,"Shorikol Road (শরিকল রোড), Barisal",Gaurnadi,গৌরনদী,Sarikal,সরিকল,22.912592,90.305288,coordinates,https://www.openstreetmap.org/node/9688662616
+17377,office,UDAYPUR MUSLIM AKHOND SECONDARY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Lata,লতা,22.858540,90.434187,coordinates,https://www.openstreetmap.org/node/9528014028
+17378,office,ULANIA CORONATON HIGH SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Ulania,উলানিয়া,22.857441,90.610878,coordinates,https://www.openstreetmap.org/way/1034112793
+17379,office,ULANIA GIRLS SECONDRY SCHOOL,,,,,,Mehendiganj,মেহেন্দিগঞ্জ,Gobindapur,গোবিন্দপুর,22.856498,90.611668,coordinates,https://www.openstreetmap.org/way/1034112794
+17380,office,Vaduriarchar Govt. Primary School,,,,,,Muladi,মুলাদী,Safipur,সফিপুর,23.027163,90.383320,coordinates,https://www.openstreetmap.org/way/1034048397
+17381,office,Vaduriarchar Govt. Primary School,,,,,,Muladi,মুলাদী,Safipur,সফিপুর,23.026839,90.383388,coordinates,https://www.openstreetmap.org/way/1034048398
+17382,office,উজিরপুর উপ-রেজিস্ট্রি অফিস,উজিরপুর উপ-রেজিস্ট্রি অফিস,,,,"Esladi - Ujirpur Road, Uzirpur",Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.823309,90.251468,coordinates,https://www.openstreetmap.org/node/5129960895
+17383,pharmacy,Ahmed Drugs,,,,,মেজর এম এ জলিল সড়ক,,,,,22.701245,90.363295,coordinates,https://www.openstreetmap.org/node/13525573101
+17384,pharmacy,Akan Medical Hall,,,,,,,,,,22.685408,90.361443,coordinates,https://www.openstreetmap.org/node/9777029455
+17385,pharmacy,Akber Medical Hall,,,,,"Agarpur Bazar Road (আগরপুর বাজার রোড), Barisal",Gaurnadi,গৌরনদী,Sarikal,সরিকল,22.900079,90.304428,coordinates,https://www.openstreetmap.org/node/9689356137
+17386,pharmacy,Al amin Pharmacy,,,,,,,,,,22.686223,90.363670,coordinates,https://www.openstreetmap.org/node/9777029473
+17387,pharmacy,Arafat Medical Hall,,,,,,,,,,22.685472,90.361591,coordinates,https://www.openstreetmap.org/node/9777029457
+17388,pharmacy,Asma Medical Hall,,,,,,,,,,22.685210,90.361016,coordinates,https://www.openstreetmap.org/node/9777029452
+17389,pharmacy,Atik Medical Hall,,,,,,,,,,22.686702,90.364969,coordinates,https://www.openstreetmap.org/node/9777029475
+17390,pharmacy,Badol Drug HOuse,,,,,,,,,,22.686055,90.363193,coordinates,https://www.openstreetmap.org/node/9777029472
+17391,pharmacy,Bakerganj Medical hall,,,,,,,,,,22.685509,90.361692,coordinates,https://www.openstreetmap.org/node/9777029458
+17392,pharmacy,Bappi Medical,,,,,,,,,,22.685357,90.361339,coordinates,https://www.openstreetmap.org/node/9777029454
+17393,pharmacy,Betagi Medical Hall,,,,,,,,,,22.686746,90.365031,coordinates,https://www.openstreetmap.org/node/9777029476
+17394,pharmacy,Hasem Drug HOuse,,,,,,,,,,22.686658,90.364895,coordinates,https://www.openstreetmap.org/node/9777029474
+17395,pharmacy,Hawladar Medical Hall,,,,,,,,,,22.684911,90.360256,coordinates,https://www.openstreetmap.org/node/9777029443
+17396,pharmacy,Hira Medicine House,,,,,,,,,,22.685109,90.360745,coordinates,https://www.openstreetmap.org/node/9777029451
+17397,pharmacy,Jahanara Pharmacy,,,,,,,,,,22.684968,90.360404,coordinates,https://www.openstreetmap.org/node/9777029448
+17398,pharmacy,Janata Medical Hall,,,,,,,,,,22.685632,90.361989,coordinates,https://www.openstreetmap.org/node/9777029462
+17399,pharmacy,Jhalakati Medical Hall,,,,,,,,,,22.685608,90.361930,coordinates,https://www.openstreetmap.org/node/9777029461
+17400,pharmacy,Kaji Medical Hall,,,,,,,,,,22.685688,90.362148,coordinates,https://www.openstreetmap.org/node/9777029463
+17401,pharmacy,Khan Drug HOuse,,,,,,,,,,22.685849,90.362565,coordinates,https://www.openstreetmap.org/node/9777029467
+17402,pharmacy,Limon Medica Hall,,,,,,,,,,22.685882,90.362632,coordinates,https://www.openstreetmap.org/node/9777029468
+17403,pharmacy,Ma Pharmacy,,,,,,Ujirpur,উজিরপুর,Sholok,শোলক,22.892710,90.197876,coordinates,https://www.openstreetmap.org/node/4571989402
+17404,pharmacy,Madina Pharmacy,,,,,,,,,,22.685967,90.362862,coordinates,https://www.openstreetmap.org/node/9777029470
+17405,pharmacy,Mohsin Medical Hall,,,,,,,,,,22.684956,90.360377,coordinates,https://www.openstreetmap.org/node/9777029447
+17406,pharmacy,Nijam Medical Hall,,,,,,,,,,22.684925,90.360294,coordinates,https://www.openstreetmap.org/node/9777029444
+17407,pharmacy,Nolsity Medical Hall,,,,,,,,,,22.686040,90.363108,coordinates,https://www.openstreetmap.org/node/9777029471
+17408,pharmacy,Poli Medical Hall,,,,,,,,,,22.685443,90.361521,coordinates,https://www.openstreetmap.org/node/9777029456
+17409,pharmacy,Rahat Medical,,,,,,,,,,22.686778,90.365094,coordinates,https://www.openstreetmap.org/node/9777029477
+17410,pharmacy,Rangdhanu Medical hall,,,,,,,,,,22.685237,90.361078,coordinates,https://www.openstreetmap.org/node/9777029453
+17411,pharmacy,Runa Medical Hall,,,,,,,,,,22.685538,90.361765,coordinates,https://www.openstreetmap.org/node/9777029459
+17412,pharmacy,Rupali Pharmacy,,,,,,,,,,22.684935,90.360328,coordinates,https://www.openstreetmap.org/node/9777029445
+17413,pharmacy,S Avi Drug House,,,,,,,,,,22.685574,90.361850,coordinates,https://www.openstreetmap.org/node/9777029460
+17414,pharmacy,Shamim Medical,,,,,,,,,,22.685815,90.362468,coordinates,https://www.openstreetmap.org/node/9777029466
+17415,pharmacy,Sultana Diagonestic Center,,,,,,,,,,22.685779,90.362355,coordinates,https://www.openstreetmap.org/node/9777029465
+17416,pharmacy,Taj Medical Hall,,,,,,,,,,22.686831,90.365246,coordinates,https://www.openstreetmap.org/node/9777029478
+17417,pharmacy,Tuhin Medical Hall,,,,,,,,,,22.685739,90.362261,coordinates,https://www.openstreetmap.org/node/9777029464
+17418,pharmacy,আরোগ্য ঔষধালয়,আরোগ্য ঔষধালয়,,,,মেজর এম এ জলিল সড়ক,,,,,22.701502,90.363625,coordinates,https://www.openstreetmap.org/node/13525573301
+17419,pharmacy,সেবিকা মেডিকেল হল,সেবিকা মেডিকেল হল,,,,"হারতা বাজার, উত্তর পাড়, উজিরপুর, বরিশাল",Ujirpur,উজিরপুর,Harta,হারতা,22.857532,90.102189,coordinates,https://www.openstreetmap.org/node/7385923551
+17420,pitch,Shed Bazlul Haque University Cillege Field,,,,,,Banaripara,বানারীপাড়া,Baishari,বাইশারী,22.798099,90.122053,coordinates,https://www.openstreetmap.org/way/1540954210
+17421,playground,Banaripara Degree College Playground,,,,,,Banaripara,বানারীপাড়া,,,22.778907,90.158987,coordinates,https://www.openstreetmap.org/way/1332127325
+17422,playground,Banaripara Govt Union Institution Playground,,,,,,Banaripara,বানারীপাড়া,,,22.782769,90.159500,coordinates,https://www.openstreetmap.org/way/1332126822
+17423,playground,College Field,,,,,,,,,,22.727332,90.336121,coordinates,https://www.openstreetmap.org/way/528276075
+17424,playground,College Playground,,,,,,Gaurnadi,গৌরনদী,Barthi,বার্থী,23.032556,90.207360,coordinates,https://www.openstreetmap.org/way/540614572
+17425,playground,Police traning center,,,,,,,,,,22.679937,90.364503,coordinates,https://www.openstreetmap.org/way/583842605
+17426,playground,SBMC Playground,,,,,,,,,,22.688768,90.363383,coordinates,https://www.openstreetmap.org/way/1055960541
+17427,playground,School Ground,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Raipasha Karapur,রায়পাশা কড়াপুর,22.716974,90.286317,coordinates,https://www.openstreetmap.org/way/626897117
+17428,playground,School playground,,,,,,Muladi,মুলাদী,,,22.910189,90.405339,coordinates,https://www.openstreetmap.org/way/440706343
+17429,playground,চরমোনাই মাদ্রাসা ময়দান,চরমোনাই মাদ্রাসা ময়দান,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charmonai,চরমোনাই,22.723757,90.437958,coordinates,https://www.openstreetmap.org/way/1230086043
+17430,power_substation,Barisal North,,,,,,,,,,22.754136,90.308053,coordinates,https://www.openstreetmap.org/way/369546485
+17431,power_substation,WZPDC Barishal Substation,,,,,,,,,,22.676285,90.344432,coordinates,https://www.openstreetmap.org/way/274387949
+17432,restaurant,Adarsha Mistanna Bhandar,,,,,,,,,,22.709870,90.350657,coordinates,https://www.openstreetmap.org/node/5142121165
+17433,restaurant,Allahar Dan Hotel,,,,,,,,,,22.715040,90.348671,coordinates,https://www.openstreetmap.org/node/5134495912
+17434,restaurant,Balaka Hotel,,,,,Bazar Road,,,,,22.709257,90.373841,coordinates,https://www.openstreetmap.org/node/5022447551
+17435,restaurant,Barishal King Restaurant,,,,,,,,,,22.693147,90.354690,coordinates,https://www.openstreetmap.org/node/10913146237
+17436,restaurant,Bikrampur Mistannay,,,,,,,,,,22.715762,90.347807,coordinates,https://www.openstreetmap.org/node/5134453904
+17437,restaurant,Black Queen Restaurant,,,,,,,,,,22.689046,90.356781,coordinates,https://www.openstreetmap.org/node/10137514740
+17438,restaurant,Cheap foods,,,,,,,,,,22.678077,90.343173,coordinates,https://www.openstreetmap.org/node/13563239402
+17439,restaurant,Diba Nishi Restora,,,,,,Gaurnadi,গৌরনদী,Batajore,বাটাজোর,22.907576,90.248346,coordinates,https://www.openstreetmap.org/node/5127661283
+17440,restaurant,Dodhi Ghor,,,,,K. B. Hemayet Uddin Road,,,,,22.703620,90.371323,coordinates,https://www.openstreetmap.org/node/5022447541
+17441,restaurant,Eastern Restaurant & Hotel,,,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.685247,90.356758,coordinates,https://www.openstreetmap.org/way/529832370
+17442,restaurant,El Foodie,,,,,Barisal,,,,,22.693711,90.369064,coordinates,https://www.openstreetmap.org/node/5580109444
+17443,restaurant,Garden-e-Restora,,,,,"Sadar Road, Barisal",,,,,22.701314,90.369937,coordinates,https://www.openstreetmap.org/node/4323013257
+17444,restaurant,Ghosh Sweetmeats Store,,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.831298,90.256385,coordinates,https://www.openstreetmap.org/node/5129903011
+17445,restaurant,Handi Korai Roof Top,,,,,,,,,,22.700769,90.369823,coordinates,https://www.openstreetmap.org/node/5901271046
+17446,restaurant,Haque Sweet Vandar,,,,,Bazar Road,,,,,22.708245,90.373910,coordinates,https://www.openstreetmap.org/node/5022447552
+17447,restaurant,Hoopers Live Music Cafe,,,,,,,,,,22.694977,90.365446,coordinates,https://www.openstreetmap.org/node/5901149591
+17448,restaurant,Hoppers,,,,,"Mintu mansion 1, Police Line Road, Barisal",,,,,22.694815,90.365432,coordinates,https://www.openstreetmap.org/node/5580098875
+17449,restaurant,Hotel Akash,হোটেল আকাশ,,,,,,,,,22.703443,90.372059,coordinates,https://www.openstreetmap.org/node/3875699657
+17450,restaurant,Hotel Royal,হোটেল রয়েল,,,,,,,,,22.705069,90.370862,coordinates,https://www.openstreetmap.org/node/3700856693
+17451,restaurant,Humahum,হুমাহুম,,,,,,,,,22.678772,90.346600,coordinates,https://www.openstreetmap.org/node/13526300301
+17452,restaurant,Jahanara Fast Food & Coffe (JFC),,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.659869,90.361160,coordinates,https://www.openstreetmap.org/node/5149028977
+17453,restaurant,Kutom Bari,,,,,,,,,,22.694940,90.365352,coordinates,https://www.openstreetmap.org/node/5901149592
+17454,restaurant,Kutum Bari,,,,,,,,,,22.694713,90.365247,coordinates,https://www.openstreetmap.org/node/5580093121
+17455,restaurant,Matbar Hotel & Restaurant,,,,,,Gaurnadi,গৌরনদী,,,22.972375,90.222478,coordinates,https://www.openstreetmap.org/node/5125815849
+17456,restaurant,Mayed Doa Restourent,,,,,,,,,,22.685926,90.362756,coordinates,https://www.openstreetmap.org/node/9777029469
+17457,restaurant,Monowara Khabar Hotel,,,,,,,,,,22.690571,90.368511,coordinates,https://www.openstreetmap.org/node/12162968997
+17458,restaurant,Munch Corner,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.660760,90.360708,coordinates,https://www.openstreetmap.org/node/5149022120
+17459,restaurant,Nitai Sweet Vandar,,,,,,,,,,22.711786,90.360383,coordinates,https://www.openstreetmap.org/node/5022447553
+17460,restaurant,Rajapur Restourent,,,,,,,,,,22.685086,90.360703,coordinates,https://www.openstreetmap.org/node/9777029450
+17461,restaurant,Rossogolla Restaurant,,,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.685164,90.356287,coordinates,https://www.openstreetmap.org/node/5148996586
+17462,restaurant,Sachin Ghosh Sweets,,,,,,Gaurnadi,গৌরনদী,,,22.975230,90.231798,coordinates,https://www.openstreetmap.org/node/5022526123
+17463,restaurant,Sakal Sandha,,,,,"Sadar Road, Barisal",,,,,22.704670,90.370539,coordinates,https://www.openstreetmap.org/node/5373523240
+17464,restaurant,Sokal-Sondha Sweets,,,,,Sadar Road,,,,,22.706602,90.370840,coordinates,https://www.openstreetmap.org/node/5022447550
+17465,restaurant,South King Chinese,,,,,"Bandh Road, Barisal",,,,,22.695814,90.371173,coordinates,https://www.openstreetmap.org/node/4319848359
+17466,restaurant,Supraio gornodi mistanno vander,,,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.687362,90.356327,coordinates,https://www.openstreetmap.org/node/5148980177
+17467,restaurant,The Kitchen,,,,,,,,,,22.697047,90.368737,coordinates,https://www.openstreetmap.org/node/5901156711
+17468,restaurant,Tin Bela Chainess Restaurant তিন বেলা চাইনিজ রেস্টুরেন্ট,Tin Bela Chainess Restaurant তিন বেলা চাইনিজ রেস্টুরেন্ট,,,,,Gaurnadi,গৌরনদী,,,22.973130,90.230724,coordinates,https://www.openstreetmap.org/node/5125811892
+17469,restaurant,অপূর্ব গৌরনদী মিষ্টান্ন ভান্ডার,অপূর্ব গৌরনদী মিষ্টান্ন ভান্ডার,,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.687320,90.356339,coordinates,https://www.openstreetmap.org/node/5148972898
+17470,restaurant,কাচ্চি খানা,,,,,,,,,,22.689459,90.355519,coordinates,https://www.openstreetmap.org/node/9914142418
+17471,restaurant,খাবারবাড়ি,খাবারবাড়ি,,,,,,,,,22.678894,90.346846,coordinates,https://www.openstreetmap.org/node/13526300202
+17472,restaurant,জমজম কফি শপ,জমজম কফি শপ,,,,"Kazipara Rd, Barisal",,,,,22.703999,90.352497,coordinates,https://www.openstreetmap.org/node/5142202431
+17473,restaurant,বিসমিল্লাহ্ বেকার্স,বিসমিল্লাহ্ বেকার্স,,,,,Gaurnadi,গৌরনদী,,,22.971759,90.222073,coordinates,https://www.openstreetmap.org/node/5127561898
+17474,restaurant,বিসমিল্লাহ্ রেস্তোরা,বিসমিল্লাহ্ রেস্তোরা,,,,,Gaurnadi,গৌরনদী,,,22.970046,90.222913,coordinates,https://www.openstreetmap.org/way/527413138
+17475,restaurant,ভোজন বিলাস রেস্টুরেন্ট,ভোজন বিলাস রেস্টুরেন্ট,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.795102,90.298530,coordinates,https://www.openstreetmap.org/node/5130219786
+17476,restaurant,মন্টুমিয়া হোটেল এন্ড রেস্টুরেন্ট,মন্টুমিয়া হোটেল এন্ড রেস্টুরেন্ট,,,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.795457,90.298444,coordinates,https://www.openstreetmap.org/node/5130218655
+17477,restaurant,শাহীন-হোটেল,শাহীন-হোটেল,,,,,,,,,22.707924,90.351140,coordinates,https://www.openstreetmap.org/node/5142174906
+17478,shelter,Egaro Chattar,এগারো চত্বর,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.660315,90.363476,coordinates,https://www.openstreetmap.org/way/1025380011
+17479,shelter,Hotashar Chattar,হতাশার চত্বর,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.660896,90.363424,coordinates,https://www.openstreetmap.org/way/1025380010
+17480,shelter,Mukto monch,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.661002,90.363878,coordinates,https://www.openstreetmap.org/way/1230909385
+17481,shelter,Pritilata Chattar,প্রীতিলতা চত্বর,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.661173,90.364267,coordinates,https://www.openstreetmap.org/way/1025380009
+17482,shelter,Sufia Kamal Chattar,সুফিয়া কামাল চত্ত্বর,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.660496,90.364364,coordinates,https://www.openstreetmap.org/way/1025380008
+17483,shop,Zakir Hossain Shepon Bhuyian.,,,godnice65@gmail.com,,"500055, pinglakati",Gaurnadi,গৌরনদী,Nalchira,নলচিড়া,22.962281,90.264506,coordinates,https://www.openstreetmap.org/node/5175638821
+17484,shop,3s Pastry Shop and Cafe,,,,,,,,,,22.685204,90.356647,coordinates,https://www.openstreetmap.org/node/10054785120
+17485,shop,Adiba Mobile Center,,,,,,Ujirpur,উজিরপুর,Bamrail,বামরাইল,22.877572,90.263114,coordinates,https://www.openstreetmap.org/node/5129841021
+17486,shop,Apple Gadgets - Barishal,,+8809678148148,,https://www.applegadgetsbd.com/,"সদর রোড, Barisal",,,,,22.703848,90.370254,coordinates,https://www.openstreetmap.org/node/14498090481
+17487,shop,Autorickshaw garage,,,,,,,,,,22.677946,90.342762,coordinates,https://www.openstreetmap.org/node/13969807601
+17488,shop,Bakergonj City Super Market,,,,,"Dhaka - Patuakhali Hwy, Bakergonj",Bakerganj,বাকেরগঞ্জ,Bharpasha,ভরপাশা,22.533401,90.338736,coordinates,https://www.openstreetmap.org/node/5156390003
+17489,shop,Bashail Bazar Beribadh,,,,,,Agailjhara,আগৈলঝাড়া,Rajihar,রাজিহার,23.015100,90.162395,coordinates,https://www.openstreetmap.org/node/5240597731
+17490,shop,Bismillah Computers,,,bc22.gnd@gmail.com,,Gournadi main road,Gaurnadi,গৌরনদী,,,22.972484,90.221956,coordinates,https://www.openstreetmap.org/node/10075537717
+17491,shop,Bismillah Store,,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.869103,90.267293,coordinates,https://www.openstreetmap.org/node/5129857789
+17492,shop,Dipsaha Mishtanno Vandar,দ্বীপসাহা মিষ্টান্ন ভান্ডার,,,,,Muladi,মুলাদী,Kazirchar,কাজিরচর,22.869972,90.388463,coordinates,https://www.openstreetmap.org/node/12174890287
+17493,shop,Fatema Center,,,,,"সদর রোড, Barisal",,,,,22.703907,90.370163,coordinates,https://www.openstreetmap.org/way/1595179758
+17494,shop,Ghosh Sweet Shop,,,,,,Ujirpur,উজিরপুর,Sholok,শোলক,22.891258,90.198127,coordinates,https://www.openstreetmap.org/node/4572010498
+17495,shop,H & S Shopping Mall,,,,,,Gaurnadi,গৌরনদী,Mahilara,মাহিলারা,22.930487,90.239427,coordinates,https://www.openstreetmap.org/node/5127633089
+17496,shop,Habib Manson Variety Store,,,,,"Sanuhar, Uzirpur-8220, Dhaka - Barisal Hwy",Ujirpur,উজিরপুর,Bamrail,বামরাইল,22.877156,90.263596,coordinates,https://www.openstreetmap.org/node/5129847802
+17497,shop,Jalal Store,,,,,"Rahamgang Bazar (রহমগঞ্জ বাজার), বরিশাল সুবিদখালী সড়ক, Bakergonj",Bakerganj,বাকেরগঞ্জ,Rangasree,রঙ্গশ্রী,22.536086,90.319069,coordinates,https://www.openstreetmap.org/node/5154489447
+17498,shop,Kalbari Bazar,,,,,,Agailjhara,আগৈলঝাড়া,Bagdha,বাগধা,22.952407,90.109073,coordinates,https://www.openstreetmap.org/node/5676916222
+17499,shop,Kazitelecom,,,,,,Gaurnadi,গৌরনদী,,,22.997861,90.228112,coordinates,https://www.openstreetmap.org/node/5124521976
+17500,shop,Khan Supermarket,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Chandpura,চাঁদপুরা,22.662648,90.414251,coordinates,https://www.openstreetmap.org/node/5980901050
+17501,shop,Kuwait Plaza(কুয়েত প্লাজা),Kuwait Plaza(কুয়েত প্লাজা),,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.683237,90.354691,coordinates,https://www.openstreetmap.org/way/529851827
+17502,shop,Lokman Tea Store,,,,,,,,,,22.678496,90.364580,coordinates,https://www.openstreetmap.org/node/9986439304
+17503,shop,M/S Anik Medical Hall,,,,,,Gaurnadi,গৌরনদী,,,22.972114,90.222144,coordinates,https://www.openstreetmap.org/node/5127560521
+17504,shop,Mijan Electronics,,,,,,Gaurnadi,গৌরনদী,,,22.997707,90.224885,coordinates,https://www.openstreetmap.org/node/5118991367
+17505,shop,Mohona Departmental Store,,,,,"Sadar Road, Barisal",,,,,22.705273,90.370879,coordinates,https://www.openstreetmap.org/node/4323001419
+17506,shop,Mohsin Market,মহসিন মার্কেট,,,,,,,,,22.701000,90.374617,coordinates,https://www.openstreetmap.org/node/3736985729
+17507,shop,Ms. Barishal Tea Corner,মেসার্স বরিশাল চা কর্ণার,,,,,,,,,22.695353,90.353574,coordinates,https://www.openstreetmap.org/node/10013495667
+17508,shop,Muslim Sweet Shop,,,,,,Ujirpur,উজিরপুর,Sholok,শোলক,22.891371,90.198189,coordinates,https://www.openstreetmap.org/node/4572010694
+17509,shop,NABIL AUTO HOUSE,নাবিল অটো হাউস,,,,১ নং সি এন্ড বি পুল,,,,,22.691643,90.355215,coordinates,https://www.openstreetmap.org/node/13524570101
+17510,shop,Oishi Super Shop,ঐশী সুপার শপ,,,,১ নং সি এন্ড বি পুল,,,,,22.691362,90.355341,coordinates,https://www.openstreetmap.org/node/13524561701
+17511,shop,Otobi Furniture Showroom,,,,,"C and B Rd, Barisal",,,,,22.695684,90.354006,coordinates,https://www.openstreetmap.org/way/529348004
+17512,shop,Padrishibpur New Market,,,,,"সুবিদখালী সড়ক, Bakergonj, Barisal",Bakerganj,বাকেরগঞ্জ,Padreeshibpur,পাদ্রিশিবপুর,22.518263,90.308744,coordinates,https://www.openstreetmap.org/node/5154494506
+17514,shop,River,,,,,,Muladi,মুলাদী,,,22.914545,90.409815,coordinates,https://www.openstreetmap.org/node/4384882544
+17515,shop,Rupatoli Filling Station,রুপাতলী ফিলিং স্টেশন,,,,,,,,,22.675010,90.341853,coordinates,https://www.openstreetmap.org/node/3244068144
+17516,shop,S. R. Business Point,,,,,"Shorikol Road (শরিকল রোড), Barisal",Gaurnadi,গৌরনদী,Sarikal,সরিকল,22.900732,90.304616,coordinates,https://www.openstreetmap.org/way/1053916389
+17517,shop,Shashi Mishtanna Bhandar,শশী মিষ্টান্ন ভাণ্ডার,,,,,,,,,22.701793,90.367136,coordinates,https://www.openstreetmap.org/way/582213885
+17518,shop,Shop And Medicine corner.,,,,,,Muladi,মুলাদী,,,22.912498,90.407876,coordinates,https://www.openstreetmap.org/node/4384855948
+17519,shop,Shovon Cosmatics,,,,,,Ujirpur,উজিরপুর,Sholok,শোলক,22.892444,90.197965,coordinates,https://www.openstreetmap.org/node/4572010693
+17520,shop,Shwapno,,,,,,,,,,22.680302,90.349858,coordinates,https://www.openstreetmap.org/node/10922727513
+17521,shop,Shwapno,,,,,,,,,,22.693207,90.354674,coordinates,https://www.openstreetmap.org/node/10922727514
+17522,shop,Shwapno,,,,,,,,,,22.708012,90.361836,coordinates,https://www.openstreetmap.org/node/10922727515
+17523,shop,Shwapno Express,,,,,,,,,,22.696346,90.367228,coordinates,https://www.openstreetmap.org/node/10922727516
+17524,shop,Shwapno Supershop,,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.656841,90.361433,coordinates,https://www.openstreetmap.org/node/13526300305
+17525,shop,Singer Pro,,,,,,Ujirpur,উজিরপুর,Sholok,শোলক,22.892630,90.197967,coordinates,https://www.openstreetmap.org/node/4572010692
+17526,shop,Sohag convenience store,,,,,,,,,,22.677988,90.343618,coordinates,https://www.openstreetmap.org/node/13531762836
+17527,shop,Sony(Rangs) Showroom,সনি(র্যাংগস) শোরুম,,,,,,,,,22.703904,90.371094,coordinates,https://www.openstreetmap.org/node/3874858531
+17528,shop,Sur Sharothi,,,,,"Gora Chand Dash Road, Barisal",,,,,22.701494,90.366776,coordinates,https://www.openstreetmap.org/way/277212985
+17529,shop,Taltola Bazar,,,,,"illah, gournadi, barisal",Gaurnadi,গৌরনদী,Khanjapur,খাঞ্জাপুর,23.050492,90.203527,coordinates,https://www.openstreetmap.org/node/5238876407
+17530,shop,Toma Tuli Store (তমা তুলি স্টোর),Toma Tuli Store (তমা তুলি স্টোর),,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.869382,90.267600,coordinates,https://www.openstreetmap.org/node/5129860318
+17531,shop,Tulatola Bazar,,,,,,Gaurnadi,গৌরনদী,Khanjapur,খাঞ্জাপুর,23.049006,90.226081,coordinates,https://www.openstreetmap.org/node/5039300999
+17532,shop,Valukshi Bazar,ভালুকসী বাজার,,,,"Barthi-Valukshi Road, Valukshi",Agailjhara,আগৈলঝাড়া,Rajihar,রাজিহার,23.040530,90.182305,coordinates,https://www.openstreetmap.org/node/5117391350
+17533,shop,Walton Plaza,,,,,,,,,,22.694432,90.364715,coordinates,https://www.openstreetmap.org/node/5901149598
+17534,shop,আল মদিনা টেলিকম,আল মদিনা টেলিকম,,,,"বরিশাল সুবিদখালী সড়ক, Bakergonj",Bakerganj,বাকেরগঞ্জ,Rangasree,রঙ্গশ্রী,22.522306,90.313634,coordinates,https://www.openstreetmap.org/node/5154494426
+17535,shop,দেওয়ান ইলেকট্রিক স্টোর,দেওয়ান ইলেকট্রিক স্টোর,,,,,Gaurnadi,গৌরনদী,,,22.997702,90.224111,coordinates,https://www.openstreetmap.org/node/5118863617
+17536,shop,ফুলতলা নতুন বাজার,ফুলতলা নতুন বাজার,,,,,Barishal Sadar (Kotwali),বরিশাল সদর,Charcowa,চরকাউয়া,22.653945,90.362070,coordinates,https://www.openstreetmap.org/node/5146770222
+17537,shop,"বঙ্গ বাজার, গৌরনদী","বঙ্গ বাজার, গৌরনদী",,,,,Gaurnadi,গৌরনদী,Khanjapur,খাঞ্জাপুর,23.050286,90.199607,coordinates,https://www.openstreetmap.org/node/5238875474
+17538,shop,মরিয়ম ভ্যারাইটিজ ষ্টোর্র,মরিয়ম ভ্যারাইটিজ ষ্টোর্র,,,,,,,,,22.705823,90.352263,coordinates,https://www.openstreetmap.org/node/13525573303
+17539,shop,মাগুরা বাজার,মাগুরা বাজার,,,,,Gaurnadi,গৌরনদী,Khanjapur,খাঞ্জাপুর,23.044053,90.156966,coordinates,https://www.openstreetmap.org/node/5238924981
+17540,shop,লক্ষীপাশা বাজার,লক্ষীপাশা বাজার,,,,,Bakerganj,বাকেরগঞ্জ,Bharpasha,ভরপাশা,22.504369,90.342992,coordinates,https://www.openstreetmap.org/node/5185282062
+17541,shop,"সুপারমার্কেট, গেরাকুল, গৌরনদী, বরিশাল","সুপারমার্কেট, গেরাকুল, গৌরনদী, বরিশাল",,,,,Gaurnadi,গৌরনদী,,,22.950101,90.231308,coordinates,https://www.openstreetmap.org/node/5127607887
+17542,shop,হাট সুপার সপ,হাট সুপার সপ,,,,,,,,,22.678851,90.346742,coordinates,https://www.openstreetmap.org/node/13526299605
+17543,sports_centre,BKSP Barisal,,,,,Baburbazar-Magarpara-Gariarpar Road,Barishal Sadar (Kotwali),বরিশাল সদর,Kashipur,কাশীপুর,22.750900,90.322191,coordinates,https://www.openstreetmap.org/way/528038920
+17544,theatre,ব্রজমোহন থিয়েটার,ব্রজমোহন থিয়েটার,,,,,,,,,22.712104,90.357334,coordinates,https://www.openstreetmap.org/node/9998045582
+17545,townhall,Babuganj Upazila Parishad,,,,,"Babuganj, Barisal",Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.807588,90.303200,coordinates,https://www.openstreetmap.org/node/5132265481
+17546,townhall,Bakerganj Upazila Council,,,,,"সাহেবগঞ্জ রোড, Bakergonj",Bakerganj,বাকেরগঞ্জ,Bharpasha,ভরপাশা,22.537692,90.346961,coordinates,https://www.openstreetmap.org/way/530746242
+17547,townhall,Bangladesh Rural Electrification Board,,,,,Dhaka - Patuakhali Highway,,,,,22.665348,90.346402,coordinates,https://www.openstreetmap.org/way/529869213
+17548,townhall,Barisal Education Board,,,,,"Nathullah Badh, Dhaka - Barisal Hwy, Barisal",,,,,22.717084,90.347401,coordinates,https://www.openstreetmap.org/relation/4759396
+17549,townhall,"Barisal Thana Council, Barisal (বরিশাল থানা কাউন্সিল, বরিশাল)","Barisal Thana Council, Barisal (বরিশাল থানা কাউন্সিল, বরিশাল)",,,,"Dhaka - Barisal Hwy, Barisal",,,,,22.695714,90.352170,coordinates,https://www.openstreetmap.org/way/529591296
+17550,townhall,Barisal Town Hall,বরিশাল টাউন হল,,,,"Sadar Road, Barisal",,,,,22.704701,90.370916,coordinates,https://www.openstreetmap.org/node/317729205
+17551,townhall,Barishal City Corporation,বরিশাল সিটি কর্পোরেশন,,,,,,,,,22.701871,90.373508,coordinates,https://www.openstreetmap.org/way/1111296923
+17552,townhall,Barishal Judge Court,,,,,,,,,,22.702624,90.372693,coordinates,https://www.openstreetmap.org/node/5253748718
+17553,townhall,Deputy Comissioner Office,,,,,,,,,,22.700497,90.372810,coordinates,https://www.openstreetmap.org/node/5724914616
+17554,townhall,"Divisional Passports and Visa Office, Barisal.",,,,,,,,,,22.716407,90.348048,coordinates,https://www.openstreetmap.org/relation/8422226
+17555,townhall,"Ferry Division, Barisal",,,,,,,,,,22.716566,90.346770,coordinates,https://www.openstreetmap.org/node/5922001119
+17556,townhall,Gournadi Municipility Building (গৌরনদী পৌরসভা ভবন),Gournadi Municipility Building (গৌরনদী পৌরসভা ভবন),,,,"Gournadi Bazar Road, গৌরনদী",Gaurnadi,গৌরনদী,,,22.973702,90.229656,coordinates,https://www.openstreetmap.org/way/337431907
+17557,townhall,Guthia UP Office,,,,,"Union-Guthia, Thana- Uzirpur, District- Barisal",Ujirpur,উজিরপুর,Gouthia,গুঠিয়া,22.785664,90.255337,coordinates,https://www.openstreetmap.org/way/528054942
+17558,townhall,Union complex,,,,,,Bakerganj,বাকেরগঞ্জ,Rangasree,রঙ্গশ্রী,22.525618,90.315355,coordinates,https://www.openstreetmap.org/way/530929990
+17559,townhall,Uzirpur Municipality Vabhan,,,,,,Ujirpur,উজিরপুর,Shikerpur Wazirpur,শিকারপুর উজিরপুর,22.821293,90.249421,coordinates,https://www.openstreetmap.org/way/527724830
+17560,townhall,বাকেরগঞ্জ উপজেলা পরিষদ কমপ্লেক্স,বাকেরগঞ্জ উপজেলা পরিষদ কমপ্লেক্স,,,,"বরিশাল সুবিদখালী সড়ক, Bakergonj",Bakerganj,বাকেরগঞ্জ,Rangasree,রঙ্গশ্রী,22.541017,90.331509,coordinates,https://www.openstreetmap.org/node/5153085544
+17561,workshop,Brick Field,,,,,,Bakerganj,বাকেরগঞ্জ,Rangasree,রঙ্গশ্রী,22.556506,90.339395,coordinates,https://www.openstreetmap.org/way/530735044
+17562,workshop,Brick Field,,,,,,Bakerganj,বাকেরগঞ্জ,Rangasree,রঙ্গশ্রী,22.561669,90.341784,coordinates,https://www.openstreetmap.org/way/530735228
+17563,workshop,Farazi Motor Engineering Workshop (ফরাজী মটর ইঞ্জিনিয়ারিং ওয়ার্কশপ),Farazi Motor Engineering Workshop (ফরাজী মটর ইঞ্জিনিয়ারিং ওয়ার্কশপ),,,,,,,,,22.709117,90.350812,coordinates,https://www.openstreetmap.org/node/5142121170
+17564,workshop,J.K. Automobile Repair and Servicing Center,,,,,,,,,,22.707218,90.351486,coordinates,https://www.openstreetmap.org/node/5142183560

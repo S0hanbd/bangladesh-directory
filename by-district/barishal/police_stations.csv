@@ -1,0 +1,26 @@
+﻿source_id,category,name,bn_name,phone,email,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+407,river_police,Chamta River Police Outpost,চামটা নৌ ফাঁড়ি,01320167064,,থানা: বাকেরগঞ্জ,Bakerganj,বাকেরগঞ্জ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+408,thana,Bakerganj Thana,বাকেরগঞ্জ থানা,01320151191,ocbar.bak@police.gov.bd,,Bakerganj,বাকেরগঞ্জ,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+409,thana,Babuganj Thana,বাবুগঞ্জ থানা,01320151217,,,Babuganj,বাবুগঞ্জ,Rahamtpur,রহমতপুর,22.820062,90.324994,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+410,thana,Ujirpur Thana,উজিরপুর থানা,01320151243,ocbar.uzi@police.gov.bd,,Ujirpur,উজিরপুর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+411,thana,Banaripara Thana,বানারীপাড়া থানা,01320151269,ocbar.ban@police.gov.bd,,Banaripara,বানারীপাড়া,,,22.786797,90.156756,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+412,thana,Gaurnadi Thana,গৌরনদী থানা,01320151295,ocbar.gou@police.gov.bd,,Gaurnadi,গৌরনদী,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+413,thana,Agailjhara Thana,আগৈলঝাড়া থানা,01320151321,,,Agailjhara,আগৈলঝাড়া,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+414,river_police,Kaliganj River Police Outpost,কালিগঞ্জ নৌ পুলিশ ফাঁড়ি,01320167094,,থানা: মেহেন্দীগঞ্জ,Mehendiganj,মেহেন্দিগঞ্জ,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+415,thana,Mehendiganj Thana,মেহেন্দিগঞ্জ থানা,01320151399,ocbar.mah@police.gov.bd,,Mehendiganj,মেহেন্দিগঞ্জ,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+416,river_police,Nazirpur River Police Outpost,নাজিরপুর নৌ ফাঁড়ি,01320167074,,থানা: মুলাদি,Muladi,মুলাদী,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+417,thana,Muladi Thana,মুলাদী থানা,01320151347,ocbar.mul@police.gov.bd,,Muladi,মুলাদী,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+418,river_police,Hizla River Police Outpost,হিজলা নৌ ফাঁড়ী,01320167084,,থানা: হিজলা,Hijla,হিজলা,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+419,thana,Hijla Thana,হিজলা থানা,01320151373,ocbar.hij@police.gov.bd,,Hijla,হিজলা,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+420,police_office,Barishal District Police Control Room,,01320162098,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+421,police_office,Barishal Range Police Control Room,,01320151098,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+422,river_police,Barishal Sadar River Police Station,বরিশাল সদর নৌ থানা,01320167044,,থানা: সদর,Barishal Sadar (Kotwali),বরিশাল সদর,,,,,text,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+423,thana,Airport Thana,,01320065641,ocairbmp@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+424,thana,Chormonai Thana,,01320065723,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+425,thana,Kajirhat Thana,,01320151425,ocbar.kaz@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+426,thana,Kaonia Thana,,01320065751,ockawbmp@police.gov.bd,,,,,,22.714966,90.377398,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+427,thana,Kashipur Thana,,01320065613,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+428,thana,Kowtoali Thana,,01320065833,ockotbmp@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+429,thana,Port Thana,,01320065503,ocbanbmp@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+430,thana,Rupatoli Thana,,01320065861,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+431,thana,University Thana,,01320065531,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx

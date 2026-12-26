@@ -1,0 +1,93 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+3426,bridge,Bridge of Honeygram,হানিগ্রামের ব্রিজ,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.922158,92.448597,coordinates,https://www.openstreetmap.org/way/1287606117
+3427,bridge,Dudbokshi Central Bridge,,,Beanibazar,বিয়ানীবাজার,Mathiura,মাথিউরা,24.833491,92.117176,coordinates,https://www.openstreetmap.org/way/665175287
+3428,bridge,Dudbokshi East Bridge,,,Beanibazar,বিয়ানীবাজার,Mathiura,মাথিউরা,24.832977,92.119317,coordinates,https://www.openstreetmap.org/way/665175288
+3429,bridge,Railway Overbrighe,,,Fenchuganj,ফেঞ্চুগঞ্জ,Maijgaon,মাইজগাঁও,24.685484,91.952175,coordinates,https://www.openstreetmap.org/way/497890664
+3430,bridge,Sherpur Bridge,,,Osmaninagar,ওসমানী নগর,Sadipur,সাদিরপুর,24.629997,91.680521,coordinates,https://www.openstreetmap.org/way/532659035
+3431,bridge,West Bridge Dudbokshi,,,Beanibazar,বিয়ানীবাজার,Mathiura,মাথিউরা,24.834028,92.110421,coordinates,https://www.openstreetmap.org/way/665175283
+3432,bridge,ছেংগের বাজার ব্রিজ,ছেংগের বাজার ব্রিজ,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.918929,92.452823,coordinates,https://www.openstreetmap.org/way/1287605636
+3433,bridge,ছোটফুল,ছোটফুল,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.913873,92.468779,coordinates,https://www.openstreetmap.org/way/1287605419
+3434,bridge,জুলাই ব্রীজ,জুলাই ব্রীজ,,Kanaighat,কানাইঘাট,,,24.978781,92.283708,coordinates,https://www.openstreetmap.org/way/1287927128
+3435,bridge,ডেমিখাল ব্রিজ পশ্চিমবন্দ,ডেমিখাল ব্রিজ পশ্চিমবন্দ,,Zakiganj,জকিগঞ্জ,Zakiganj,জকিগঞ্জ,24.867563,92.415022,coordinates,https://www.openstreetmap.org/way/1289022941
+3436,bridge,বড়জানে ব্রিজ,বড়জানে ব্রিজ,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.916025,92.456570,coordinates,https://www.openstreetmap.org/way/1287605565
+3437,bridge,বড়ফুল,বড়ফুল,,Zakiganj,জকিগঞ্জ,Barothakuri,বারঠাকুরী,24.911946,92.468404,coordinates,https://www.openstreetmap.org/way/1287605341
+3438,canal,Rahimpuri Canal,রহিমপুরি খাল,,Zakiganj,জকিগঞ্জ,Sultanpur,সুলতানপুর,24.888958,92.449145,coordinates,https://www.openstreetmap.org/way/1044449352
+3439,canal,Stream,,,Sylhet Sadar,সিলেট সদর,Tukerbazar,টুকেরবাজার,24.915118,91.848684,coordinates,https://www.openstreetmap.org/way/537172318
+3440,canal,"Telikhal, তেলিখাল","Telikhal, তেলিখাল",,Zakiganj,জকিগঞ্জ,Birorsri,বিরশ্রী,24.917562,92.250274,coordinates,https://www.openstreetmap.org/way/1287268920
+3441,canal,খজাপুরি খাল,খজাপুরি খাল,,Zakiganj,জকিগঞ্জ,Barothakuri,বারঠাকুরী,24.908572,92.469991,coordinates,https://www.openstreetmap.org/way/1080290025
+3442,canal,ছাতার খাই কাটা গাং,ছাতার খাই কাটা গাং,,Jaintapur,জৈন্তাপুর,Darbast,দরবস্ত,25.013533,92.137702,coordinates,https://www.openstreetmap.org/way/1288841433
+3443,canal,সাজাপুর বিনাই খাল,সাজাপুর বিনাই খাল,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.921279,92.455217,coordinates,https://www.openstreetmap.org/way/1077007283
+3444,canal,সাজাপুরি খাল,সাজাপুরি খাল,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.921132,92.453563,coordinates,https://www.openstreetmap.org/way/1285484058
+3445,canal,সাদিরখাল,সাদিরখাল,,Zakiganj,জকিগঞ্জ,Kajalshah,কাজলশার,24.976824,92.375017,coordinates,https://www.openstreetmap.org/way/1044452562
+3446,nature_reserve,Khadimnagar National Park,খাদিমনগর জাতীয় উদ্যান,,Sylhet Sadar,সিলেট সদর,Khadimnagar,খাদিমনগর,24.954411,91.946621,coordinates,https://www.openstreetmap.org/way/1012210637
+3447,park,Tilagorh Eco-Park,টিলাগড় ইকোপার্ক,,Sylhet Sadar,সিলেট সদর,Tultikor,টুলটিকর,24.916862,91.907374,coordinates,https://www.openstreetmap.org/way/1012210596
+3448,river,Basheay River,,,Bishwanath,বিশ্বনাথ,Alankari,অলংকারী,24.859441,91.793189,coordinates,https://www.openstreetmap.org/way/101122976
+3449,river,Dona Nadi,,,Kanaighat,কানাইঘাট,Lakshiprashad Purbo,লক্ষীপ্রাসাদ পূর্ব,25.015999,92.383703,coordinates,https://www.openstreetmap.org/way/666960674
+3450,river,Gowain,,,Gowainghat,গোয়াইনঘাট,Nandirgaon,নন্দিরগাঁও,25.002870,91.885220,coordinates,https://www.openstreetmap.org/way/45424869
+3451,river,Hari River,,,Jaintapur,জৈন্তাপুর,Nijpat,নিজপাট,25.093061,92.117778,coordinates,https://www.openstreetmap.org/way/715266794
+3452,river,Kushiyara River,কুশিয়ারা নদী,,Golapganj,গোলাপগঞ্জ,Bhadeshwar,ভাদেশ্বর,24.757124,92.037293,coordinates,https://www.openstreetmap.org/way/45425290
+3453,river,Piyain River,পিয়াইন নদী,,Gowainghat,গোয়াইনঘাট,Rustampur,রুস্তমপুর,25.140408,91.858580,coordinates,https://www.openstreetmap.org/way/399525658
+3454,river,riviere,,,Jaintapur,জৈন্তাপুর,Darbast,দরবস্ত,25.026827,92.144651,coordinates,https://www.openstreetmap.org/way/1083169438
+3455,river,Surma River,সুরমা নদী,,Zakiganj,জকিগঞ্জ,Kajalshah,কাজলশার,24.952840,92.397475,coordinates,https://www.openstreetmap.org/way/45424761
+3456,river,Um Sku,,,Jaintapur,জৈন্তাপুর,Jaintapur,জৈন্তাপুর,25.177402,92.092537,coordinates,https://www.openstreetmap.org/way/749059432
+3457,water_body,A-Z Fisheries,,,Gowainghat,গোয়াইনঘাট,Fothepur,ফতেপুর,25.005371,92.001013,coordinates,https://www.openstreetmap.org/way/1289247589
+3458,water_body,Agricultural Pond,,,Dakkhin Surma,দক্ষিণ সুরমা,Mollargaon,মোল্লারগাঁও,24.895021,91.823231,coordinates,https://www.openstreetmap.org/way/1515231024
+3459,water_body,Andu Lake,,,Kanaighat,কানাইঘাট,Lakshiprashad Purbo,লক্ষীপ্রাসাদ পূর্ব,25.006199,92.306561,coordinates,https://www.openstreetmap.org/way/1086803917
+3460,water_body,Baro Pal Dhigi,,,Beanibazar,বিয়ানীবাজার,,,24.837992,92.162230,coordinates,https://www.openstreetmap.org/way/509307750
+3461,water_body,Bijoy24 Hall pond,,,Sylhet Sadar,সিলেট সদর,Tukerbazar,টুকেরবাজার,24.924649,91.836656,coordinates,https://www.openstreetmap.org/way/645548001
+3462,water_body,Boro Pukur,,,Balaganj,বালাগঞ্জ,Dewanbazar,দেওয়ান বাজার,24.757496,91.837346,coordinates,https://www.openstreetmap.org/way/1494939405
+3463,water_body,Dholi Bill Mini,,,Kanaighat,কানাইঘাট,Dakhin Banigram,দক্ষিন বানিগ্রাম,24.980122,92.190965,coordinates,https://www.openstreetmap.org/way/1083040400
+3464,water_body,digghi,,,Zakiganj,জকিগঞ্জ,Barothakuri,বারঠাকুরী,24.890833,92.467816,coordinates,https://www.openstreetmap.org/way/1044449345
+3465,water_body,Fuler Dighi,ফুলের দিঘী,Zakiganj,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.929624,92.462710,coordinates,https://www.openstreetmap.org/way/1190305209
+3466,water_body,Gotatikor Lake,,,,,,,24.875837,91.888355,coordinates,https://www.openstreetmap.org/way/540952923
+3467,water_body,Gowainghat Dighi,,,Gowainghat,গোয়াইনঘাট,Paschim Jaflong,পশ্চিম জাফলং,25.094214,91.982737,coordinates,https://www.openstreetmap.org/way/1093523050
+3468,water_body,Greenland Fishery,,,Jaintapur,জৈন্তাপুর,Fatehpur,ফতেপুর,25.013655,92.054854,coordinates,https://www.openstreetmap.org/way/1288842434
+3469,water_body,Kazi Dighi,,,,,,,24.902286,91.875015,coordinates,https://www.openstreetmap.org/way/539203250
+3470,water_body,Khadim Fish Farm,,,Sylhet Sadar,সিলেট সদর,Khadimpara,খাদিমপাড়া,24.913714,91.943594,coordinates,https://www.openstreetmap.org/way/528313952
+3471,water_body,Laladighi,,,,,,,24.895859,91.853672,coordinates,https://www.openstreetmap.org/way/519046649
+3472,water_body,M.C. College Pond,,,,,,,24.898385,91.903408,coordinates,https://www.openstreetmap.org/way/540349120
+3473,water_body,Mukit's Fishery,,,Zakiganj,জকিগঞ্জ,Zakiganj,জকিগঞ্জ,24.865023,92.406416,coordinates,https://www.openstreetmap.org/way/1289022380
+3474,water_body,Pavitra Sarovar,,,Beanibazar,বিয়ানীবাজার,,,24.821165,92.152869,coordinates,https://www.openstreetmap.org/way/1290825566
+3475,water_body,Police Line Lake,,,,,,,24.900236,91.859807,coordinates,https://www.openstreetmap.org/way/537672740
+3476,water_body,Rabbani Agro Fisheries & Farm,,,Gowainghat,গোয়াইনঘাট,Alirgaon,আলীরগাঁও,25.016371,92.061997,coordinates,https://www.openstreetmap.org/way/1289801873
+3477,water_body,Shari River,,,Jaintapur,জৈন্তাপুর,Charikatha,চারিকাটা,25.108063,92.166909,coordinates,https://www.openstreetmap.org/way/1085943391
+3478,water_body,Shorkari Dighi,,,Zakiganj,জকিগঞ্জ,Kajalshah,কাজলশার,24.942193,92.367152,coordinates,https://www.openstreetmap.org/way/1289785994
+3479,water_body,SUST lake,,,Sylhet Sadar,সিলেট সদর,Tukerbazar,টুকেরবাজার,24.919613,91.833163,coordinates,https://www.openstreetmap.org/way/1382703095
+3480,water_body,TC Canal,,,Balaganj,বালাগঞ্জ,Balaganj,বালাগঞ্জ,24.672857,91.818015,coordinates,https://www.openstreetmap.org/way/1416585665
+3481,water_body,w,,,Jaintapur,জৈন্তাপুর,Fatehpur,ফতেপুর,25.004960,92.022097,coordinates,https://www.openstreetmap.org/way/1110031443
+3482,water_body,water body,,,Sylhet Sadar,সিলেট সদর,Hatkhula,হাটখোলা,24.965379,91.810383,coordinates,https://www.openstreetmap.org/way/1072662380
+3483,water_body,wudu fukur,,,Osmaninagar,ওসমানী নগর,Umorpur,উমরপুর,24.706653,91.678770,coordinates,https://www.openstreetmap.org/way/1220637030
+3484,water_body,আনদাল বিল,আনদাল বিল,,Kanaighat,কানাইঘাট,,,25.014770,92.260305,coordinates,https://www.openstreetmap.org/way/1289846296
+3485,water_body,আন্দারি বিল,আন্দারি বিল,,Gowainghat,গোয়াইনঘাট,Alirgaon,আলীরগাঁও,25.039860,92.075957,coordinates,https://www.openstreetmap.org/way/715313216
+3486,water_body,আমআমি বিল,আমআমি বিল,,Gowainghat,গোয়াইনঘাট,Alirgaon,আলীরগাঁও,25.074608,91.992489,coordinates,https://www.openstreetmap.org/way/1288860581
+3487,water_body,আমেরিকান ফিশারি,আমেরিকান ফিশারি,,Zakiganj,জকিগঞ্জ,Manikpur,মানিকপুর,24.968588,92.404494,coordinates,https://www.openstreetmap.org/way/1285086471
+3488,water_body,আমেরিকান ফিস ফার্ম লিঃ,আমেরিকান ফিস ফার্ম লিঃ,,Zakiganj,জকিগঞ্জ,Kajalshah,কাজলশার,24.959529,92.361322,coordinates,https://www.openstreetmap.org/way/1288223734
+3489,water_body,আলিশা ফিশারীজ,আলিশা ফিশারীজ,,Gowainghat,গোয়াইনঘাট,Paschim Jaflong,পশ্চিম জাফলং,25.110223,91.969223,coordinates,https://www.openstreetmap.org/way/1288868949
+3490,water_body,আশি নলী,আশি নলী,,Zakiganj,জকিগঞ্জ,Birorsri,বিরশ্রী,24.915719,92.318272,coordinates,https://www.openstreetmap.org/way/1288882245
+3491,water_body,কাশেমের ফিশারি,কাশেমের ফিশারি,,Beanibazar,বিয়ানীবাজার,Charkhai,চরখাই,24.900513,92.138502,coordinates,https://www.openstreetmap.org/way/1288239493
+3492,water_body,কুশিয়ারা ও জুড়ী নদী সংযোগস্থল,কুশিয়ারা ও জুড়ী নদী সংযোগস্থল,,Fenchuganj,ফেঞ্চুগঞ্জ,Fenchuganj,ফেঞ্চুগঞ্জ,24.706664,91.954703,coordinates,https://www.openstreetmap.org/way/1289334953
+3493,water_body,চৌধুরী দিঘি,চৌধুরী দিঘি,,Beanibazar,বিয়ানীবাজার,Charkhai,চরখাই,24.926134,92.190012,coordinates,https://www.openstreetmap.org/way/1080947632
+3494,water_body,জিয়াপুর,জিয়াপুর,,Zakiganj,জকিগঞ্জ,Manikpur,মানিকপুর,24.961108,92.406248,coordinates,https://www.openstreetmap.org/way/1289083500
+3495,water_body,দরগাহ পুকুর,দরগাহ পুকুর,,,,,,24.902661,91.866509,coordinates,https://www.openstreetmap.org/way/645175754
+3496,water_body,দেওয়াইর বাড়ির ফিশারি,দেওয়াইর বাড়ির ফিশারি,,Zakiganj,জকিগঞ্জ,Barothakuri,বারঠাকুরী,24.913352,92.454992,coordinates,https://www.openstreetmap.org/way/1090562516
+3497,water_body,ধলিবিল,ধলিবিল,,Kanaighat,কানাইঘাট,Dakhin Banigram,দক্ষিন বানিগ্রাম,24.984205,92.191803,coordinates,https://www.openstreetmap.org/way/1083040399
+3498,water_body,ধোপা দিঘী,ধোপা দিঘী,,,,,,24.893913,91.875776,coordinates,https://www.openstreetmap.org/way/539413068
+3499,water_body,নান্দিশ্রী কবরস্থান ছোট দীঘি,নান্দিশ্রী কবরস্থান ছোট দীঘি,,Zakiganj,জকিগঞ্জ,Manikpur,মানিকপুর,24.944942,92.388348,coordinates,https://www.openstreetmap.org/way/1290580869
+3500,water_body,নান্দিশ্রী কবরস্থান বড় দীঘি,নান্দিশ্রী কবরস্থান বড় দীঘি,,Zakiganj,জকিগঞ্জ,Manikpur,মানিকপুর,24.944091,92.388438,coordinates,https://www.openstreetmap.org/way/1044452551
+3501,water_body,নোয়াবাড়ি ফিসারী,নোয়াবাড়ি ফিসারী,,Zakiganj,জকিগঞ্জ,Manikpur,মানিকপুর,24.958554,92.402211,coordinates,https://www.openstreetmap.org/way/1288225753
+3502,water_body,বড়জানের ফিশারি,বড়জানের ফিশারি,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.915780,92.457654,coordinates,https://www.openstreetmap.org/way/1285080622
+3503,water_body,বাকুড়ি বিল,বাকুড়ি বিল,,Kanaighat,কানাইঘাট,Lakshiprashad Purbo,লক্ষীপ্রাসাদ পূর্ব,25.005485,92.415989,coordinates,https://www.openstreetmap.org/way/1289033340
+3504,water_body,মলিক ফিশারি এন্ড এগ্লিকালচার ফার্ম,মলিক ফিশারি এন্ড এগ্লিকালচার ফার্ম,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.919933,92.457616,coordinates,https://www.openstreetmap.org/way/1290579846
+3505,water_body,রোয়া বিল,রোয়া বিল,,Kanaighat,কানাইঘাট,Lakshiprashad Purbo,লক্ষীপ্রাসাদ পূর্ব,25.001248,92.410016,coordinates,https://www.openstreetmap.org/way/1289033244
+3506,water_body,লন্ডনী বাড়ি ফিশারি,লন্ডনী বাড়ি ফিশারি,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.915495,92.456012,coordinates,https://www.openstreetmap.org/way/1288849217
+3507,water_body,শরিফগনজ চুইসগেট,শরিফগনজ চুইসগেট,,Zakiganj,জকিগঞ্জ,Barothakuri,বারঠাকুরী,24.876481,92.459390,coordinates,https://www.openstreetmap.org/way/1289049870
+3508,water_body,শরিফগনজ চুইসগেট,শরিফগনজ চুইসগেট,,Zakiganj,জকিগঞ্জ,Barothakuri,বারঠাকুরী,24.878696,92.458596,coordinates,https://www.openstreetmap.org/way/1332631191
+3509,water_body,শাহবাগ দিঘি,শাহবাগ দিঘি,,Zakiganj,জকিগঞ্জ,Barohal,বারহাল,24.967167,92.265996,coordinates,https://www.openstreetmap.org/way/1288847110
+3510,water_body,শিয়ালাইন বিল,শিয়ালাইন বিল,,Kanaighat,কানাইঘাট,Barachotul,বড়চতুল,24.997562,92.171677,coordinates,https://www.openstreetmap.org/way/1288840937
+3511,water_body,সাজাপুর দিঘী,সাজাপুর দিঘী,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.917656,92.455981,coordinates,https://www.openstreetmap.org/way/1188577187
+3512,water_body,সাতপারী দিঘি,সাতপারী দিঘি,,Kanaighat,কানাইঘাট,,,24.981479,92.294777,coordinates,https://www.openstreetmap.org/way/1288837838
+3513,wetland,Communial Ground,,,Osmaninagar,ওসমানী নগর,Umorpur,উমরপুর,24.708222,91.678079,coordinates,https://www.openstreetmap.org/way/1220637025
+3514,wetland,Landanibari plata,লন্ডনিবাড়ি প্লট,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.921772,92.448213,coordinates,https://www.openstreetmap.org/way/1291192747
+3515,wetland,Landanibarii plata,লন্ডনিবাড়ি প্লট,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.919740,92.449372,coordinates,https://www.openstreetmap.org/way/1291189549
+3516,wetland,Ratargul Swamp Forest,রাতারগুল জলাবন,,Gowainghat,গোয়াইনঘাট,Fothepur,ফতেপুর,25.012553,91.925144,coordinates,https://www.openstreetmap.org/way/449462135
+3517,wetland,লন্ডনিবাড়ি প্লট,লন্ডনিবাড়ি প্লট,,Zakiganj,জকিগঞ্জ,Kaskanakpur,কসকনকপুর,24.920621,92.455505,coordinates,https://www.openstreetmap.org/way/1291190113

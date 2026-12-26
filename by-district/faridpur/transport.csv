@@ -1,0 +1,28 @@
+﻿source_id,category,name,bn_name,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1158,bus_terminal,BablaTola Bus Stand,,,,,Bhanga,ভাঙ্গা,Chumurdi,চুমুরদী,23.336684,89.998868,coordinates,https://www.openstreetmap.org/node/11917710169
+1159,bus_terminal,Bhanga Bus Stand,,,,,Bhanga,ভাঙ্গা,,,23.388430,89.987494,coordinates,https://www.openstreetmap.org/node/11919607424
+1160,bus_terminal,Faridpur Truck Stand ফরিদপুর ট্রাক স্ট্যান্ড,Faridpur Truck Stand ফরিদপুর ট্রাক স্ট্যান্ড,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.590777,89.814237,coordinates,https://www.openstreetmap.org/way/533548847
+1161,bus_terminal,Golden Line Own Terminal,,support@goldenlinebd.com,https://goldenlinebd.com/,"Dhaka - Faridpur Hwy, 7802",Faridpur Sadar,ফরিদপুর সদর,,,23.591022,89.812424,coordinates,https://www.openstreetmap.org/node/14206073302
+1162,bus_terminal,"Surja Nagar Bus Stand South, Chandra",,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.371855,90.090330,coordinates,https://www.openstreetmap.org/node/11841275542
+1163,ferry_ghat,Gopalpur Ghat,,,,,Char Bhadrasan,চরভদ্রাসন,Char Bhadrasan,চর ভদ্রাসন,23.568967,90.017581,coordinates,https://www.openstreetmap.org/node/9798594527
+1164,other,Bhanga Bus Stop,,,,,Bhanga,ভাঙ্গা,,,23.384401,89.982560,coordinates,https://www.openstreetmap.org/node/11919641087
+1165,other,Bogail Bus Stop,,,,,Bhanga,ভাঙ্গা,Tujerpur,তুজারপুর,23.380422,90.006299,coordinates,https://www.openstreetmap.org/node/11919652173
+1166,railway_station,Bakhunda,বাখুন্ডা,,,,Faridpur Sadar,ফরিদপুর সদর,Greda,গেরদা,23.545659,89.859987,coordinates,https://www.openstreetmap.org/node/6372117003
+1167,railway_station,Bhanga,ভাঙ্গা,,,,Bhanga,ভাঙ্গা,Tujerpur,তুজারপুর,23.400351,89.984406,coordinates,https://www.openstreetmap.org/node/6036100757
+1168,railway_station,Boalmari,বোয়ালমারী,,,,Boalmari,বোয়ালমারী,,,23.389801,89.687563,coordinates,https://www.openstreetmap.org/node/2577347608
+1169,railway_station,Faridpur College,ফরিদপুর কলেজ,,,,Faridpur Sadar,ফরিদপুর সদর,Aliabad,আলিয়াবাদ,23.595509,89.858412,coordinates,https://www.openstreetmap.org/node/6372117185
+1170,railway_station,Faridpur Railway Station,ফরিদপুর,,,,Faridpur Sadar,ফরিদপুর সদর,,,23.610876,89.842690,coordinates,https://www.openstreetmap.org/node/3615214048
+1171,railway_station,Kamarkhali Ghat,কামারখালী ঘাট,,,,Madhukhali,মধুখালী,Kamarkhali,কামারখালী,23.532878,89.541181,coordinates,https://www.openstreetmap.org/node/6269466945
+1172,railway_station,Madhukhali,মধুখালী,,,Modhukhali Bazar Road,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.546752,89.630708,coordinates,https://www.openstreetmap.org/node/2577331355
+1173,railway_station,Pukuria,পুকুরিয়া,,,,Bhanga,ভাঙ্গা,Manikdha,মানিকদহ,23.442451,89.957349,coordinates,https://www.openstreetmap.org/node/6372120711
+1174,railway_station,Satoir,সাতৈর,,,,Boalmari,বোয়ালমারী,Satair,সাতৈর,23.434461,89.665276,coordinates,https://www.openstreetmap.org/node/6372162044
+1175,railway_station,Talma,তালমা,,,,Nagarkanda,নগরকান্দা,Talma,তালমা,23.490267,89.876667,coordinates,https://www.openstreetmap.org/node/6372120710
+1176,railway_station,অম্বিকাপুর,অম্বিকাপুর,,,,Faridpur Sadar,ফরিদপুর সদর,Ambikapur,অম্বিকাপুর,23.610036,89.818972,coordinates,https://www.openstreetmap.org/node/7517284166
+1177,railway_station,আমিরাবাদ,আমিরাবাদ,,,,Faridpur Sadar,ফরিদপুর সদর,Majchar,মাচ্চর,23.639654,89.744287,coordinates,https://www.openstreetmap.org/node/7517284168
+1178,railway_station,ঘোড়াখালী,ঘোড়াখালী,,,,Madhukhali,মধুখালী,Madhukhali,মধুখালী,23.487495,89.637584,coordinates,https://www.openstreetmap.org/node/7472900666
+1179,railway_station,ধূলদী,ধূলদী,,,,Faridpur Sadar,ফরিদপুর সদর,Majchar,মাচ্চর,23.620147,89.772748,coordinates,https://www.openstreetmap.org/node/7517284167
+1180,railway_station,নগরকান্দা,নগরকান্দা,,,,Nagarkanda,নগরকান্দা,Charjashordi,চরযশোরদী,23.358794,89.896176,coordinates,https://www.openstreetmap.org/node/8737664416
+1181,railway_station,বনমালীপুর-নড়াইল,বনমালীপুর-নড়াইল,,,,Boalmari,বোয়ালমারী,Rupapat,রূপাপাত,23.298571,89.742892,coordinates,https://www.openstreetmap.org/node/7472900671
+1182,railway_station,ভাঙ্গা জংশন,ভাঙ্গা জংশন,,,,Bhanga,ভাঙ্গা,Chandra,চান্দ্রা,23.374555,90.022415,coordinates,https://www.openstreetmap.org/node/11919655322
+1183,railway_station,সহস্রাইল,সহস্রাইল,,,,Boalmari,বোয়ালমারী,Shekhar,শেখর,23.323487,89.718336,coordinates,https://www.openstreetmap.org/node/7472900668
+1184,river_port,Faridpur River Port,ফরিদপুর নদী বন্দর,,,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

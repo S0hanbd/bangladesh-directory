@@ -1,0 +1,19 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+691,bus_terminal,Ak School Bus Stand,,,Amtali,আমতলী,,,22.142289,90.233481,coordinates,https://www.openstreetmap.org/node/5225735267
+692,bus_terminal,Barguna Zilla Bus Station,,,Barguna Sadar,বরগুনা সদর,,,22.161451,90.125076,coordinates,https://www.openstreetmap.org/node/4988321723
+693,bus_terminal,Stedium Bus Stand,,Barguna Stedium,Barguna Sadar,বরগুনা সদর,,,22.159685,90.137637,coordinates,https://www.openstreetmap.org/node/4380157396
+694,bus_terminal,গলাচিপা বাস স্ট্যান্ড,গলাচিপা বাস স্ট্যান্ড,,Barguna Sadar,বরগুনা সদর,Fuljhuri,ফুলঝুড়ি,22.239983,90.144421,coordinates,https://www.openstreetmap.org/node/5158372278
+695,bus_terminal,গৌরিচন্না বাস স্ট্যান্ড,গৌরিচন্না বাস স্ট্যান্ড,,Barguna Sadar,বরগুনা সদর,Gowrichanna,গৌরিচন্না,22.213869,90.113798,coordinates,https://www.openstreetmap.org/node/5185156620
+696,bus_terminal,জোমাদ্দার বাড়ি বাস স্ট্যান্ড,জোমাদ্দার বাড়ি বাস স্ট্যান্ড,,Barguna Sadar,বরগুনা সদর,Gowrichanna,গৌরিচন্না,22.194741,90.115412,coordinates,https://www.openstreetmap.org/node/5185130925
+697,bus_terminal,বারঘর বটতলা বাস স্ট্যান্ড,বারঘর বটতলা বাস স্ট্যান্ড,,Barguna Sadar,বরগুনা সদর,Fuljhuri,ফুলঝুড়ি,22.228261,90.132390,coordinates,https://www.openstreetmap.org/node/5676898066
+698,bus_terminal,মহিষকাটা বাস স্ট্যান্ড,মহিষকাটা বাস স্ট্যান্ড,,Amtali,আমতলী,Kukua,কুকুয়া,22.216205,90.300337,coordinates,https://www.openstreetmap.org/node/5219119748
+699,ferry_ghat,Barguna Launch Terminal,,"Barguna Road, Barguna",Barguna Sadar,বরগুনা সদর,,,22.160317,90.116972,coordinates,https://www.openstreetmap.org/node/5170700482
+700,ferry_ghat,Ghat,,,Taltali,তালতলি,Chhotabagi,ছোটবগি,22.059833,90.112675,coordinates,https://www.openstreetmap.org/node/4590712294
+701,ferry_ghat,Kheya ghat,,,Taltali,তালতলি,Chhotabagi,ছোটবগি,22.061728,90.115228,coordinates,https://www.openstreetmap.org/node/6126908267
+702,ferry_ghat,Lanch ghta,,,Barguna Sadar,বরগুনা সদর,Bodorkhali,বদরখালী,22.215391,90.073963,coordinates,https://www.openstreetmap.org/node/6112326871
+703,ferry_ghat,Troller ghat,,,Barguna Sadar,বরগুনা সদর,Bodorkhali,বদরখালী,22.215863,90.074699,coordinates,https://www.openstreetmap.org/node/6112407261
+704,ferry_ghat,পুরা ঘাটা ফেরী ঘাট,পুরা ঘাটা ফেরী ঘাট,,Barguna Sadar,বরগুনা সদর,Burirchor,বুড়িরচর,22.143346,90.208585,coordinates,https://www.openstreetmap.org/node/5677306074
+705,other,Barguna BRTC Bus Stop,,,Barguna Sadar,বরগুনা সদর,,,22.159861,90.129240,coordinates,https://www.openstreetmap.org/node/5175946912
+706,other,Stadium Bus Stop,,,Barguna Sadar,বরগুনা সদর,,,22.159627,90.133414,coordinates,https://www.openstreetmap.org/node/5179299945
+707,other,খেজুরতলা বাস স্টপ,খেজুরতলা বাস স্টপ,,Barguna Sadar,বরগুনা সদর,Gowrichanna,গৌরিচন্না,22.173399,90.113190,coordinates,https://www.openstreetmap.org/node/5181174690
+708,river_port,Barguna River Port,বরগুনা নদী বন্দর,"Borguna Hwy, Barguna",Barguna Sadar,বরগুনা সদর,,,22.160262,90.117589,coordinates,

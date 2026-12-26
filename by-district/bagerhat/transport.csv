@@ -1,0 +1,25 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+550,bus_terminal,Mongla Bus Station,,,,,Mongla,মোংলা,,,22.474471,89.598099,coordinates,https://www.openstreetmap.org/way/1221603760
+551,ferry_ghat,Ferry Ghat,,,,,Mongla,মোংলা,,,22.478740,89.591566,coordinates,https://www.openstreetmap.org/way/747775649
+552,ferry_ghat,Mongla Banishanta Boat Ghat,,,,,Mongla,মোংলা,,,22.471688,89.601837,coordinates,https://www.openstreetmap.org/node/5179343060
+553,ferry_ghat,Mongla Boat Ghat মংলা নৌকা ঘাটের,Mongla Boat Ghat মংলা নৌকা ঘাটের,,,,Mongla,মোংলা,,,22.472262,89.602828,coordinates,https://www.openstreetmap.org/way/747749369
+554,ferry_ghat,Mongla Bus Stop Boat Ghat,মংলা বাস স্টপ নৌকা ঘাটের,,,,Mongla,মোংলা,,,22.473076,89.599386,coordinates,https://www.openstreetmap.org/node/5179344541
+555,ferry_ghat,Mongla Bus Stop Ferry Ghat,,,,,Mongla,মোংলা,,,22.473360,89.598127,coordinates,https://www.openstreetmap.org/node/5211495721
+556,ferry_ghat,Mongla Ferry Ghat,,,,,Mongla,মোংলা,,,22.471261,89.600495,coordinates,https://www.openstreetmap.org/way/533935857
+557,ferry_ghat,Muniganj Ferry Ghaat,,,,,Bagerhat Sadar,বাগেরহাট সদর,,,22.670089,89.790925,coordinates,https://www.openstreetmap.org/node/5711927247
+558,ferry_ghat,Sundarban tour,,,,,Mongla,মোংলা,,,22.472254,89.596770,coordinates,https://www.openstreetmap.org/way/747533498
+559,other,Khudir Bot Tola Bus Stop,কুদির বট তলা,,,,Fakirhat,ফকিরহাট,Lakhpur,লখপুর,22.774593,89.617032,coordinates,https://www.openstreetmap.org/node/5179571220
+560,railway_station,Bagerhat College,বাগেরহাট কলেজ,,,,Bagerhat Sadar,বাগেরহাট সদর,,,22.664939,89.781834,coordinates,https://www.openstreetmap.org/node/6269466358
+561,railway_station,Bagerhat Railway Station,বাগেরহাট,,,,Bagerhat Sadar,বাগেরহাট সদর,,,22.657059,89.793433,coordinates,https://www.openstreetmap.org/node/6081144039
+562,railway_station,Bahirdia,বাহিরদিয়া,,,,Fakirhat,ফকিরহাট,Bahirdia-Mansa,বাহিরদিয়া-মানসা,22.789262,89.673465,coordinates,https://www.openstreetmap.org/node/6309738088
+563,railway_station,Bhaga,ভাগা,,,,Rampal,রামপাল,Rampal,রামপাল,22.617716,89.640534,coordinates,https://www.openstreetmap.org/node/6185330324
+564,railway_station,Chulkati Bazar,চুলকাটি বাজার,,,,Bagerhat Sadar,বাগেরহাট সদর,Khanpur,খানপুর,22.690896,89.649261,coordinates,https://www.openstreetmap.org/node/6185330325
+565,railway_station,Digraj,দিগরাজ,,,,Mongla,মোংলা,Burrirdangga,বুড়িরডাঙ্গা,22.544263,89.587368,coordinates,https://www.openstreetmap.org/node/6185330285
+566,railway_station,Jatrapur,যাত্রাপুর,,,,Bagerhat Sadar,বাগেরহাট সদর,Jatharapur,যাত্রাপুর,22.717522,89.756976,coordinates,https://www.openstreetmap.org/node/6269466356
+567,railway_station,Katakhali,কাটাখালি,,,,Fakirhat,ফকিরহাট,Lakhpur,লখপুর,22.734553,89.632990,coordinates,https://www.openstreetmap.org/node/5998375243
+568,railway_station,Khanjahanpur,খানজাহানপুর,,,,Fakirhat,ফকিরহাট,Fakirhat,ফকিরহাট,22.734324,89.722110,coordinates,https://www.openstreetmap.org/node/6315498239
+569,railway_station,Mongla,মোংলা,,,,Mongla,মোংলা,,,22.477415,89.599633,coordinates,https://www.openstreetmap.org/node/6185330322
+570,railway_station,Mulghar,মূলঘর,,,,Fakirhat,ফকিরহাট,Fakirhat,ফকিরহাট,22.774361,89.711773,coordinates,https://www.openstreetmap.org/node/6269466355
+571,railway_station,Shat Gambuj,ষাট গম্বুজ,,,,Bagerhat Sadar,বাগেরহাট সদর,Karapara,কাড়াপাড়া,22.685086,89.764845,coordinates,https://www.openstreetmap.org/node/6269466357
+572,river_port,Mongla Ghasiakhali River Port,মোংলা ঘষিয়াখালী নদী বন্দর,,,,Mongla,মোংলা,,,,,text,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf
+573,sea_port,Mongla Port,মোংলা বন্দর,02-477753773,https://mpa.gov.bd,"মোংলা-৯৩৫১, মোংলা, বাগেরহাট",Mongla,মোংলা,,,22.490123,89.592015,coordinates,

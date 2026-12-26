@@ -1,0 +1,135 @@
+﻿source_id,category,name,bn_name,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+15393,temple,দয়াময়ী মন্দির,দয়াময়ী মন্দির,,"দয়াময়ী মোড়, জামালপুর সদর",Jamalpur Sadar,জামালপুর সদর,,,,,source,https://jamalpur.gov.bd/pages/tourist-spot/দয়াময়ী-মন্দির-b2f7d5-696f52aec4774958d7bb40b7
+15394,mosque,"মালঞ্চ মসজিদ, মেলান্দহ","মালঞ্চ মসজিদ, মেলান্দহ",,"মালন্চ, মেলান্দহ",Melandaha,মেলান্দহ,,,,,source,https://jamalpur.gov.bd/pages/tourist-spot/মালঞ্চ-মসজিদ-মেলান্দহ-afcefa-696f52aec4774958d7bb40b1
+15395,museum,গান্ধী আশ্রম,গান্ধী আশ্রম,,"Kapashatia, Hajipur, Jamalpur",Melandaha,মেলান্দহ,Jhaugara,ঝাউগড়া,24.862845,89.866528,coordinates,https://www.openstreetmap.org/way/791209224
+15396,other,হযরত শাহ কামাল রহঃ এর পবিত্র মাজার শরীফ,হযরত শাহ কামাল রহঃ এর পবিত্র মাজার শরীফ,,"দুরমুট বাজার, মেলান্দহ",Melandaha,মেলান্দহ,,,,,source,https://jamalpur.gov.bd/pages/tourist-spot/হযরত-শাহ-কামাল-রহঃ-এর-পবিত্র-মাজার-শরীফ-411a31-696f52aec4774958d7bb40ad
+15397,tourist_attraction,"ঝিনাই নদীর উৎসমুখ, জঙ্গলদি","ঝিনাই নদীর উৎসমুখ, জঙ্গলদি",,"জঙ্গলদি বহিরচড়, নয়ানগর, মেলান্দহ",Melandaha,মেলান্দহ,,,,,source,https://jamalpur.gov.bd/pages/tourist-spot/ঝিনাই-নদীর-উৎসমুখ-জঙ্গলদি-d0f1f0-696f52aec4774958d7bb40b3
+15398,library,"উপজেলা সরকারি গণগ্রন্থাগার, দেওয়ানগঞ্জ, জামালপুর","উপজেলা সরকারি গণগ্রন্থাগার, দেওয়ানগঞ্জ, জামালপুর",https://publiclibrary.dewangonj.jamalpur.gov.bd/,,Dewanganj,দেওয়ানগঞ্জ,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922de80933eb65569e1b188
+15399,tourist_attraction,দেওয়ানগঞ্জের সুগার মিলস,দেওয়ানগঞ্জের সুগার মিলস,,"দেওয়ানগঞ্জ, জামালপুর",Dewanganj,দেওয়ানগঞ্জ,,,,,source,https://jamalpur.gov.bd/pages/tourist-spot/দেওয়ানগঞ্জের-সুগার-মিলস-f1d1ca-696f52aec4774958d7bb40b9
+15400,tourist_attraction,যমুনা সার কারখানা,যমুনা সার কারখানা,,"সরিষাবাড়ি, জামালপুর",Sarishabari,সরিষাবাড়ী,,,,,source,https://jamalpur.gov.bd/pages/tourist-spot/যমুনা-সার-কারখানা-9fbdfc-696f52aec4774958d7bb40bb
+15401,library,"উপজেলা সরকারি গণগ্রন্থাগার, বকশীগঞ্জ, জামালপুর","উপজেলা সরকারি গণগ্রন্থাগার, বকশীগঞ্জ, জামালপুর",https://publiclibrary.bokshiganj.jamalpur.gov.bd/,,Bakshiganj,বকশীগঞ্জ,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922de80933eb65569e1b188
+15402,tourist_attraction,"লাউচাপড়া পিকনিক স্পট, বকশীগঞ্জ","লাউচাপড়া পিকনিক স্পট, বকশীগঞ্জ",,"ধানুয়া-কামালপুর, বকশীগঞ্জ",Bakshiganj,বকশীগঞ্জ,,,,,source,https://jamalpur.gov.bd/pages/tourist-spot/লাউচাপড়া-পিকনিক-স্পট-বকশীগঞ্জ-b3e629-696f52aec4774958d7bb40b5
+15403,heritage_site,Fultoli,,,,Jamalpur Sadar,জামালপুর সদর,Laxirchar,লক্ষীরচর,24.873739,90.016051,coordinates,https://www.openstreetmap.org/node/14319608028
+15404,heritage_site,islampur shohidminar,,,,Islampur,ইসলামপুর,,,25.077950,89.793141,coordinates,https://www.openstreetmap.org/node/6026622791
+15405,heritage_site,Shah Jamal Shrine,,,,Jamalpur Sadar,জামালপুর সদর,,,24.939218,89.936366,coordinates,https://www.openstreetmap.org/node/2798303648
+15406,heritage_site,Shahid Minar,শহীদ মিনার,,,Bakshiganj,বকশীগঞ্জ,Bakshigonj,বকসীগঞ্জ,25.180664,89.865447,coordinates,https://www.openstreetmap.org/way/1075384120
+15407,heritage_site,Shahid Minar,শহীদ মিনার,,,Dewanganj,দেওয়ানগঞ্জ,,,25.167818,89.766222,coordinates,https://www.openstreetmap.org/way/1310986393
+15408,library,Jamalpur Public Library,,,,Jamalpur Sadar,জামালপুর সদর,,,24.930584,89.942416,coordinates,https://www.openstreetmap.org/node/2303810726
+15409,library,Jamalpur Public Library,,,,Jamalpur Sadar,জামালপুর সদর,,,24.926554,89.944879,coordinates,https://www.openstreetmap.org/node/2798267949
+15410,library,"জেলা সরকারি গণগ্রন্থাগার, জামালপুর","জেলা সরকারি গণগ্রন্থাগার, জামালপুর",http://publiclibrary.jamalpur.gov.bd/,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922dece933eb65569e1d810
+15411,mosque,Al Modina Jame Mosjid,,,,Sarishabari,সরিষাবাড়ী,Bhatara,ভাটারা,24.771543,89.845089,coordinates,https://www.openstreetmap.org/node/4610106104
+15412,mosque,"Amlapara Jame Mosjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.932563,89.942975,coordinates,https://www.openstreetmap.org/node/12683720295
+15413,mosque,Amlapara Jame Mosque,,,"Jamalpur Zilla School Road, Amlapara, Jamalpur",Jamalpur Sadar,জামালপুর সদর,,,24.933086,89.942592,coordinates,https://www.openstreetmap.org/way/250181168
+15414,mosque,Ashek Mahmud College Mosque,,,,Jamalpur Sadar,জামালপুর সদর,,,24.931232,89.935313,coordinates,https://www.openstreetmap.org/node/5043839484
+15415,mosque,"Baitul Aman Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.805225,89.939542,coordinates,https://www.openstreetmap.org/node/12669508246
+15416,mosque,"Baitul Aqsa Jame Masjid Beltia Bazar Jamalpur, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.893728,89.949507,coordinates,https://www.openstreetmap.org/node/12683697078
+15417,mosque,"Baitul Mamur Jame Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.925857,89.947380,coordinates,https://www.openstreetmap.org/node/12679449450
+15418,mosque,"Baitullah Jame Mosjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.921104,89.952359,coordinates,https://www.openstreetmap.org/node/12692492605
+15419,mosque,"Baitun Noor Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.803333,89.939065,coordinates,https://www.openstreetmap.org/node/12669605389
+15420,mosque,baitun nur jamee mosque,,,,Jamalpur Sadar,জামালপুর সদর,,,24.916070,89.963925,coordinates,https://www.openstreetmap.org/node/2577992431
+15421,mosque,Bakshigonj Upzilla Model Mosque,,,,Bakshiganj,বকশীগঞ্জ,Bakshigonj,বকসীগঞ্জ,25.190715,89.868847,coordinates,https://www.openstreetmap.org/way/1307430561
+15422,mosque,Bakulta Mosjid,,,,Jamalpur Sadar,জামালপুর সদর,,,24.929856,89.944507,coordinates,https://www.openstreetmap.org/node/2798278701
+15423,mosque,baniya bazar jame mosque,,,,Jamalpur Sadar,জামালপুর সদর,,,24.921718,89.963424,coordinates,https://www.openstreetmap.org/way/251605551
+15424,mosque,"Beauty Motors, BSCIC Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.903933,89.951216,coordinates,https://www.openstreetmap.org/node/12690290236
+15425,mosque,Beltia Bazar Jam-E Mosque,,,,Jamalpur Sadar,জামালপুর সদর,,,24.893331,89.950353,coordinates,https://www.openstreetmap.org/node/12683720304
+15426,mosque,"Beltia Kamil Madrasa Jam-E Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.889025,89.946507,coordinates,https://www.openstreetmap.org/node/12669511875
+15427,mosque,"Beltia Lal Pukurpar Central Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.894635,89.948814,coordinates,https://www.openstreetmap.org/node/12672500835
+15428,mosque,Bilpara Madrasha Jame Mosque,,,,Jamalpur Sadar,জামালপুর সদর,,,24.911552,89.966002,coordinates,https://www.openstreetmap.org/node/12698152195
+15429,mosque,"Binanderpara Mor Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.872905,89.944979,coordinates,https://www.openstreetmap.org/node/12672565877
+15430,mosque,BJMC Jame Masjid,,,,Sarishabari,সরিষাবাড়ী,,,24.753927,89.832441,coordinates,https://www.openstreetmap.org/node/6337620355
+15431,mosque,Boira Bazar Jame Mosjid,,,,Sarishabari,সরিষাবাড়ী,Pogaldigha,পোগলদিঘা,24.709947,89.817066,coordinates,https://www.openstreetmap.org/node/4610022806
+15432,mosque,Bonderpara Jame Masjid,,,,Jamalpur Sadar,জামালপুর সদর,,,24.912069,89.960431,coordinates,https://www.openstreetmap.org/node/12695946759
+15433,mosque,"Boro bari Jame Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.909608,89.959023,coordinates,https://www.openstreetmap.org/node/12695978740
+15434,mosque,Charhatbari Purbopara Jame Mosjid,,,,Sarishabari,সরিষাবাড়ী,Doail,ডোয়াইল,24.735878,89.871146,coordinates,https://www.openstreetmap.org/node/6371983759
+15435,mosque,Collectorate Jame Masjid,,,,Jamalpur Sadar,জামালপুর সদর,,,24.938165,89.937350,coordinates,https://www.openstreetmap.org/node/12695917359
+15436,mosque,Dakpara jamee mosque,,,,Jamalpur Sadar,জামালপুর সদর,,,24.917032,89.963802,coordinates,https://www.openstreetmap.org/node/3885635232
+15437,mosque,"Dewanpara Jame Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.934652,89.940748,coordinates,https://www.openstreetmap.org/node/12683719573
+15438,mosque,Digpaith Ahlul Hadith Central Jame Masjid,,,,Jamalpur Sadar,জামালপুর সদর,Digpait,দিগপাইত,24.769365,89.925425,coordinates,https://www.openstreetmap.org/node/12669555150
+15439,mosque,"Digpaith Darul Uloom Islamia Madrasa and Hefzkhana, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Digpait,দিগপাইত,24.768639,89.925726,coordinates,https://www.openstreetmap.org/node/12669567779
+15440,mosque,Doriabad jame mosjid,,,,Islampur,ইসলামপুর,,,25.074434,89.796982,coordinates,https://www.openstreetmap.org/node/6038970527
+15441,mosque,doriabad jame mosque,,,,Islampur,ইসলামপুর,,,25.074444,89.796994,coordinates,https://www.openstreetmap.org/way/641185190
+15442,mosque,"Doripara Jame Mosjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.907788,89.950008,coordinates,https://www.openstreetmap.org/node/12675760257
+15443,mosque,"Fakirpada Old Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Digpait,দিগপাইত,24.784670,89.936063,coordinates,https://www.openstreetmap.org/node/12651854619
+15444,mosque,"Gaherpara (West) Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Kendua,কেন্দুয়া,24.855795,89.938389,coordinates,https://www.openstreetmap.org/node/12672500151
+15445,mosque,"Goherpara, Jame Mosjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Kendua,কেন্দুয়া,24.851969,89.942966,coordinates,https://www.openstreetmap.org/node/12655466319
+15446,mosque,Hamidpur Borobari Jame Masjid,হামিদপুর বড়বাড়ী জামে মসজিদ,,"Hamidpur Borobari Jame Mosque, Hamidpur",Jamalpur Sadar,জামালপুর সদর,Sharifpur,শরিফপুর,24.868164,90.012105,coordinates,https://www.openstreetmap.org/way/1571748919
+15447,mosque,Hamidpur Borobari Jame Mosque,,,Hamidpur,Jamalpur Sadar,জামালপুর সদর,Sharifpur,শরিফপুর,24.868182,90.012106,coordinates,https://www.openstreetmap.org/node/14319476277
+15448,mosque,"HaziBari Jame Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.845967,89.941111,coordinates,https://www.openstreetmap.org/node/12669508245
+15449,mosque,High School Mosque,,,jamalpur,Jamalpur Sadar,জামালপুর সদর,,,24.931010,89.941058,coordinates,https://www.openstreetmap.org/node/2971174121
+15450,mosque,"Horidrata Jame Mosjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Digpait,দিগপাইত,24.777851,89.931024,coordinates,https://www.openstreetmap.org/node/12669604344
+15451,mosque,"Jamalpur Economic Zone Central Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Digpait,দিগপাইত,24.787363,89.934560,coordinates,https://www.openstreetmap.org/node/12651846164
+15452,mosque,"Jamalpur Intercity Central Bus Terminal Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.905336,89.950001,coordinates,https://www.openstreetmap.org/node/12675763662
+15453,mosque,"Jamalpur Railway Station Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.914659,89.953835,coordinates,https://www.openstreetmap.org/node/12690328549
+15454,mosque,Jamuna Fertilizer Factory Mosque,,,Tarakandi,Sarishabari,সরিষাবাড়ী,Pogaldigha,পোগলদিঘা,24.673301,89.829203,coordinates,https://www.openstreetmap.org/way/274825740
+15455,mosque,"Jannatul Mawa Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.893357,89.946342,coordinates,https://www.openstreetmap.org/node/12672580985
+15456,mosque,Kabariabari Jame Mosjid,,,,Sarishabari,সরিষাবাড়ী,Aona,আওনা,24.640635,89.842468,coordinates,https://www.openstreetmap.org/node/13704147911
+15457,mosque,"Kachasara Tboilpar Mor Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.886603,89.944406,coordinates,https://www.openstreetmap.org/node/12655421909
+15458,mosque,"Kamal Khan Mor Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.819196,89.935799,coordinates,https://www.openstreetmap.org/node/12669630696
+15459,mosque,"Kanchasara Akand Bari Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.884526,89.942735,coordinates,https://www.openstreetmap.org/node/12672597411
+15460,mosque,"Kanchasara Natun Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.883860,89.943995,coordinates,https://www.openstreetmap.org/node/12672613913
+15461,mosque,Kendua Jame Masjid,,,,Jamalpur Sadar,জামালপুর সদর,Kendua,কেন্দুয়া,24.859451,89.910888,coordinates,https://www.openstreetmap.org/node/6372100302
+15462,mosque,Khejur Tola Jam-E-Masjid,,,"Fishary Road, Jamalpur Sadar (জামালপুর সদর)",Jamalpur Sadar,জামালপুর সদর,,,24.918090,89.946666,coordinates,https://www.openstreetmap.org/way/251045653
+15463,mosque,"Madrasatus Sofa Al Islamia, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Kendua,কেন্দুয়া,24.850049,89.945868,coordinates,https://www.openstreetmap.org/node/12655249883
+15464,mosque,Majalia Jame Mosjid,,,,Sarishabari,সরিষাবাড়ী,Doail,ডোয়াইল,24.703915,89.852833,coordinates,https://www.openstreetmap.org/node/6355830286
+15465,mosque,MD Bipul Mosque,,,,Jamalpur Sadar,জামালপুর সদর,Digpait,দিগপাইত,24.763679,89.925063,coordinates,https://www.openstreetmap.org/node/12640356310
+15466,mosque,"Mollapara Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Kendua,কেন্দুয়া,24.873279,89.940218,coordinates,https://www.openstreetmap.org/node/12672602005
+15467,mosque,"Momgalpur Jame- Maszid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.878643,89.945469,coordinates,https://www.openstreetmap.org/node/12672546350
+15468,mosque,Mosjid-e-Noor,,,,Bakshiganj,বকশীগঞ্জ,Bakshigonj,বকসীগঞ্জ,25.172541,89.873800,coordinates,https://www.openstreetmap.org/way/1076122540
+15469,mosque,Mosk,,,,Jamalpur Sadar,জামালপুর সদর,,,24.928526,89.947140,coordinates,https://www.openstreetmap.org/node/2303466275
+15470,mosque,mosque madrasha,,,,Jamalpur Sadar,জামালপুর সদর,,,24.921697,89.963645,coordinates,https://www.openstreetmap.org/way/251605476
+15471,mosque,"Munsi Bari Jame Masjid, Mosque",,,,Sarishabari,সরিষাবাড়ী,Mahadan,মহাদান,24.763225,89.925762,coordinates,https://www.openstreetmap.org/node/12651842329
+15472,mosque,"Munsipara Puraton Jame Masque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.913941,89.952547,coordinates,https://www.openstreetmap.org/node/12690300873
+15473,mosque,"Narayanpur Chaira Para Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.827072,89.934751,coordinates,https://www.openstreetmap.org/node/12669593292
+15474,mosque,"Narikeli Mor Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Kendua,কেন্দুয়া,24.861956,89.944422,coordinates,https://www.openstreetmap.org/node/12672570301
+15475,mosque,"ndolpara Jame Mosjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.909115,89.948319,coordinates,https://www.openstreetmap.org/node/12675713481
+15476,mosque,New Masjid,,,"Beltia, Jamalpur",Jamalpur Sadar,জামালপুর সদর,,,24.893799,89.949667,coordinates,https://www.openstreetmap.org/node/4451987111
+15477,mosque,Noyon Gybon Madrassa,,,,Jamalpur Sadar,জামালপুর সদর,,,24.928749,89.947443,coordinates,https://www.openstreetmap.org/node/2303592928
+15478,mosque,"Parpara Fakirbari Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Kendua,কেন্দুয়া,24.867982,89.940005,coordinates,https://www.openstreetmap.org/node/12672593479
+15479,mosque,Paschim Para Mosque,,,,Sarishabari,সরিষাবাড়ী,Pogaldigha,পোগলদিঘা,24.694644,89.831264,coordinates,https://www.openstreetmap.org/node/2317015971
+15480,mosque,"Pathachari Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.913997,89.964945,coordinates,https://www.openstreetmap.org/node/12698198835
+15481,mosque,Pathalia dutola Mosque,,,"Melandho Road, jamalpur",Jamalpur Sadar,জামালপুর সদর,,,24.946651,89.927281,coordinates,https://www.openstreetmap.org/way/293580607
+15482,mosque,Piyarpur Railway Jame Mosque,,,,Jamalpur Sadar,জামালপুর সদর,Itail,ইটাইল,24.879362,90.196069,coordinates,https://www.openstreetmap.org/node/7959248857
+15483,mosque,Polisha Mollah Bari Jame Masjid,,,,Jamalpur Sadar,জামালপুর সদর,,,24.891212,89.947223,coordinates,https://www.openstreetmap.org/node/12672607950
+15484,mosque,Polli Biddut Mosque,,,,Jamalpur Sadar,জামালপুর সদর,,,24.886739,89.943039,coordinates,https://www.openstreetmap.org/node/12672601423
+15485,mosque,Primary Teachers Training Institute Mosque,,,,Jamalpur Sadar,জামালপুর সদর,,,24.912555,89.950887,coordinates,https://www.openstreetmap.org/node/12675691363
+15486,mosque,"Pump Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Kendua,কেন্দুয়া,24.868102,89.945253,coordinates,https://www.openstreetmap.org/node/12672601411
+15487,mosque,Rangamatia Jame Mosjid,,,,Jamalpur Sadar,জামালপুর সদর,Sharifpur,শরিফপুর,24.879729,89.991329,coordinates,https://www.openstreetmap.org/node/12339489521
+15488,mosque,"Ranigonj Bazar Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.925821,89.949170,coordinates,https://www.openstreetmap.org/node/12692510652
+15489,mosque,"Sadrabari Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.921426,89.952146,coordinates,https://www.openstreetmap.org/node/12692497646
+15490,mosque,Sainchirpar Jame Masjid,,,,Sarishabari,সরিষাবাড়ী,,,24.735395,89.834620,coordinates,https://www.openstreetmap.org/node/4610022872
+15491,mosque,Sarishabari Town Jame Mosjid,,,,Sarishabari,সরিষাবাড়ী,,,24.767817,89.840276,coordinates,https://www.openstreetmap.org/node/6337656606
+15492,mosque,"Shahapur Jamtala Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.910153,89.956274,coordinates,https://www.openstreetmap.org/node/12695823181
+15493,mosque,Sharishabari Old Jame Masjid,,,,Sarishabari,সরিষাবাড়ী,,,24.768159,89.842572,coordinates,https://www.openstreetmap.org/node/6337650706
+15494,mosque,"Shauniya Mosjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Shahbajpur,শাহবাজপুর,24.813542,89.943731,coordinates,https://www.openstreetmap.org/node/12655221970
+15495,mosque,"Shimultoly Jam-E Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.833319,89.938978,coordinates,https://www.openstreetmap.org/node/12669527816
+15496,mosque,Soya Bazar Masjid,,,,Sarishabari,সরিষাবাড়ী,Aona,আওনা,24.668866,89.870515,coordinates,https://www.openstreetmap.org/node/6344876402
+15497,mosque,Tarakandi Uttar Para Mosque,,,,Sarishabari,সরিষাবাড়ী,Pogaldigha,পোগলদিঘা,24.692109,89.828444,coordinates,https://www.openstreetmap.org/node/2317013725
+15498,mosque,"Titpalla Bus Stand Jam-E Mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.839245,89.940083,coordinates,https://www.openstreetmap.org/node/12669631405
+15499,mosque,"Titpalla Moddapara Jam-E mosque, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.835631,89.935611,coordinates,https://www.openstreetmap.org/node/12669621656
+15500,mosque,Upazila Jame Masjid,,,,Islampur,ইসলামপুর,,,25.077536,89.794354,coordinates,https://www.openstreetmap.org/node/6026565298
+15501,mosque,Upazila Model Mosque,,,,Bakshiganj,বকশীগঞ্জ,Bakshigonj,বকসীগঞ্জ,25.190755,89.868849,coordinates,https://www.openstreetmap.org/way/1358575092
+15502,mosque,Upazila Parishad Mosque,,,,Sarishabari,সরিষাবাড়ী,,,24.752909,89.837567,coordinates,https://www.openstreetmap.org/node/6337620337
+15503,mosque,Uttarpara mosque,,,,Jamalpur Sadar,জামালপুর সদর,Kendua,কেন্দুয়া,24.863770,89.947398,coordinates,https://www.openstreetmap.org/node/12655254496
+15504,mosque,"Waqt Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.897730,89.947601,coordinates,https://www.openstreetmap.org/node/12675648269
+15505,mosque,"Washia Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.926644,89.947140,coordinates,https://www.openstreetmap.org/node/12679546042
+15506,mosque,"Water Development Board Jame Masjid, Mosque",,,,Jamalpur Sadar,জামালপুর সদর,,,24.920027,89.950767,coordinates,https://www.openstreetmap.org/node/12679460819
+15507,mosque,west dakpara mosque,,,,Jamalpur Sadar,জামালপুর সদর,,,24.918192,89.962331,coordinates,https://www.openstreetmap.org/way/251608481
+15508,mosque,আমিনবাগ জামে মসজিদ,আমিনবাগ জামে মসজিদ,,,Jamalpur Sadar,জামালপুর সদর,,,24.918926,89.942880,coordinates,https://www.openstreetmap.org/node/8042874527
+15509,mosque,ঝাউগড়া কেন্দ্রীয় জামে মসজিদ,ঝাউগড়া কেন্দ্রীয় জামে মসজিদ,,"Jhawgora, Melandha, Jamalpur",Melandaha,মেলান্দহ,Jhaugara,ঝাউগড়া,24.890957,89.873160,coordinates,https://www.openstreetmap.org/node/7391415893
+15510,mosque,দহেরপাড় নতুন জামে মসজিদ,দহেরপাড় নতুন জামে মসজিদ,,"Dohelpar, Jhaugara, Melandha, Jamalpur",Melandaha,মেলান্দহ,Jhaugara,ঝাউগড়া,24.887095,89.875946,coordinates,https://www.openstreetmap.org/node/7396824490
+15511,other,Gaibandha Central Eid Gah,,,,Islampur,ইসলামপুর,Gaibandha,গাইবান্ধা,25.099772,89.862028,coordinates,https://www.openstreetmap.org/way/730151890
+15512,other,"Kojgarh Eidgah Ground, Religious destination",,,,Jamalpur Sadar,জামালপুর সদর,,,24.877023,89.944566,coordinates,https://www.openstreetmap.org/node/12672625622
+15513,other,Tarakandi Eidgah Mosque,,,,Sarishabari,সরিষাবাড়ী,Pogaldigha,পোগলদিঘা,24.687486,89.826891,coordinates,https://www.openstreetmap.org/node/2317023752
+15514,other,কাপাশাটিয়া কেন্দ্রীয় ঈদগাহ মাঠ,কাপাশাটিয়া কেন্দ্রীয় ঈদগাহ মাঠ,,"Hajipur, Jamalpur",Melandaha,মেলান্দহ,Jhaugara,ঝাউগড়া,24.861888,89.877184,coordinates,https://www.openstreetmap.org/node/7396625734
+15515,other,ঝাউগড়া ঈদগাহ মাঠ,ঝাউগড়া ঈদগাহ মাঠ,,"Jhaugara, Melandha, Jamalpur",Melandaha,মেলান্দহ,Jhaugara,ঝাউগড়া,24.893559,89.876462,coordinates,https://www.openstreetmap.org/way/790623668
+15516,other,হযরত শাহ জামাল রহঃ পবিত্র মাজার শরীফ,হযরত শাহ জামাল রহঃ পবিত্র মাজার শরীফ,,"জেলা প্রশাসকের কার্যালয় ও পুলিশ সুপারের কার্যালয়, জামালপুর এর সন্নিকটে অবস্থিত",,,,,,,source,https://jamalpur.gov.bd/pages/tourist-spot/হযরত-শাহ-জামাল-রহঃ-পবিত্র-মাজার-শরীফ-42160e-696f52aec4774958d7bb40ab
+15517,park,JFCL Jetty Park,,,,Sarishabari,সরিষাবাড়ী,Aona,আওনা,24.651526,89.809785,coordinates,https://www.openstreetmap.org/way/222766264
+15518,park,Lauchapra Leisure Spot,লাউচাপড়া অবকাশ কেন্দ্র,,,Bakshiganj,বকশীগঞ্জ,Danua,ধানুয়া,25.283409,89.920940,coordinates,https://www.openstreetmap.org/node/9798912181
+15519,park,"Shetuli Bamboo Park N Restaurant, Park",,,,Jamalpur Sadar,জামালপুর সদর,,,24.915068,89.966003,coordinates,https://www.openstreetmap.org/node/12698194042
+15520,stadium,Jamalpur Stadium,,,,Jamalpur Sadar,জামালপুর সদর,,,24.936229,89.934464,coordinates,https://www.openstreetmap.org/way/1273886845
+15521,temple,"Doyamoyee Temple, Hindu temple",,,,Jamalpur Sadar,জামালপুর সদর,,,24.923217,89.949852,coordinates,https://www.openstreetmap.org/node/12679532032
+15522,temple,"Durgabari Mondir, Hindu temple",,,,Jamalpur Sadar,জামালপুর সদর,,,24.930412,89.943632,coordinates,https://www.openstreetmap.org/node/12683640025
+15523,temple,"Radhamohon Jeo Mondir, Hindu temple",,,,Jamalpur Sadar,জামালপুর সদর,,,24.923431,89.949531,coordinates,https://www.openstreetmap.org/node/12679529598
+15524,temple,"Seeb mondir/Kali mondir, Hindu temple",,,,Jamalpur Sadar,জামালপুর সদর,,,24.931980,89.943902,coordinates,https://www.openstreetmap.org/node/12692554084
+15525,temple,"Shri Shri Kali Mandir, Hindu temple",,,,Jamalpur Sadar,জামালপুর সদর,,,24.916635,89.951483,coordinates,https://www.openstreetmap.org/node/12690331677
+15526,temple,"Sree Sree Durga Mandob, Hindu temple",,,,Jamalpur Sadar,জামালপুর সদর,,,24.916051,89.951761,coordinates,https://www.openstreetmap.org/node/12690312563

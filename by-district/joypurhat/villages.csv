@@ -1,0 +1,1095 @@
+﻿id,name,bn_name,upazila,upazila_bn,union,union_bn,union_or_municipality,mauza,mauza_bn,households,population,female,lat,lon,census_code,bn_name_source
+80787,Amatta,আমট্ট,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Amatta,আমট্ট,494,1865,934,,,38-13-25-001-041-008,dlrs
+80788,Beharpur Part,বেহারপুর পার্ট,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Beharpur,বেহারপুর,150,519,272,,,38-13-25-001-081-070,ai
+80789,Beharpur,বেহারপুর,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Beharpur,বেহারপুর,675,2405,1197,24.968580,89.017950,38-13-25-002-081-028,dlrs
+80790,Rajkanda,রাজকান্দা,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Rajkanda,রাজকান্দা,320,1192,614,24.978480,89.029200,38-13-25-002-688-348,dlrs
+80791,Thengapur,ঠেঙ্গাপুর,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Thengapur,ঠেঙ্গাপুর,162,613,289,24.969550,89.028800,38-13-25-002-772-388,dlrs
+80792,Pashchim Akkelpur,পশ্চিম আক্কেলপুর,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Akkelpur,আক্কেলপুর,628,2419,1201,,,38-13-25-003-037-308,words
+80793,Purba Akkelpur,পূর্ব আক্কেলপুর,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Akkelpur,আক্কেলপুর,1326,4676,2390,,,38-13-25-004-037-316,words
+80794,Pashchim Hastabasantapur,পশ্চিম হাস্তাবসন্তপুর,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Hastabasantapur,হাস্তাবসন্তপুর,755,2616,1296,,,38-13-25-005-312-308,words
+80795,Purba Hastabasantapur,পূর্ব হাস্তাবসন্তপুর,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Hastabasantapur,হাস্তাবসন্তপুর,440,1790,947,,,38-13-25-006-312-316,words
+80796,Srikrishnapur,শ্রীকৃষ্ণপুর,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Srikrishnapur,শ্রীকৃষ্ণপুর,384,1421,750,,,38-13-25-006-734-368,dlrs
+80797,Gurki,গুরকী,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Gurki,গুরকী,124,440,223,24.954180,89.039220,38-13-25-007-274-128,dlrs
+80798,Keshabpur,কেশবপুর,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Keshabpur,কেশবপুর,717,2693,1325,24.953910,89.028700,38-13-25-007-427-208,dlrs
+80799,Manikpara,মানিকপাড়া,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Manikpara,মানিকপাড়া,285,1047,519,24.969720,89.031560,38-13-25-008-503-248,dlrs
+80800,Santa,শান্তা,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Santa,শান্তা,451,1605,827,24.957840,89.043150,38-13-25-008-728-368,dlrs
+80801,Chakrapara,চকরাপাড়া,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Chakrapara,চকরাপাড়া,515,1741,897,24.969950,89.045850,38-13-25-009-125-048,dlrs
+80802,Makimpur,মকিমপুর,Akkelpur,আক্কেলপুর,,,Akkelpur Paurashava,Makimpur,মকিমপুর,324,1124,560,24.972850,89.044120,38-13-25-009-500-248,dlrs
+80803,Abadpur,আবাদপুর,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Abadpur,আবাদপুর,474,1556,794,24.952150,89.061480,38-13-307-034-008,dlrs
+80804,Ahladipur,আহলাদিপুর,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Ahladipur,আহলাদিপুর,248,820,431,24.951660,89.064000,38-13-307-036-008,dlrs
+80805,Khayerkuri,খয়েরকুড়ি,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Ahladipur,আহলাদিপুর,57,212,102,24.950522,89.064354,38-13-307-036-208,ai
+80806,Ali Mohammadpur,আলী মোহম্মদপুর,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Ali Mohammadpur,আলী মোহম্মদপুর,331,1131,575,24.971740,89.076080,38-13-307-038-008,dlrs
+80807,Barail,বারইল,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Barail,বারইল,519,1704,885,24.973226,89.091728,38-13-307-079-028,dlrs
+80808,Belgharia,বেলঘরিয়া,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Belgharia,বেলঘরিয়া,74,235,121,24.942270,89.087590,38-13-307-082-028,dlrs
+80809,Ratnahar,রত্নহার,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Belgharia,বেলঘরিয়া,147,462,240,24.937795,89.084185,38-13-307-082-348,ai
+80810,Bhanurkanda,ভানুরকান্দা,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Bhanurkanda,ভানুরকান্দা,218,850,439,24.961340,89.051910,38-13-307-086-028,dlrs
+80811,Bhikni,ভিকনী,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Bhikni,ভিকনী,287,1108,515,24.969140,89.061460,38-13-307-088-028,dlrs
+80812,Chapagachhi,চাপাগাছি,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Chapagachhi,চাপাগাছি,284,930,499,24.955332,89.083911,38-13-307-126-048,ai
+80813,Dhekuncha,ঢেকুঞ্চা,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Dhekuncha,ঢেকুঞ্চা,198,650,355,24.930193,89.073350,38-13-307-165-068,dlrs
+80814,Diyal,দিয়াল,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Diyal,দিয়াল,261,812,415,24.933968,89.079575,38-13-307-166-068,dlrs
+80815,Dulali,দুলালী,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Dulali,দুলালী,299,1002,539,24.945500,89.076760,38-13-307-167-068,dlrs
+80816,Gopalpur,গোপালপুর,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Gopalpur,গোপালপুর,883,3213,1661,24.966880,89.089180,38-13-307-270-128,dlrs
+80817,Gundimsara,গুনডিমসারা,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Gundimsara,গুনডিমসারা,227,793,403,24.959110,89.073540,38-13-307-273-128,dlrs
+80818,Haripur,হরিপুর,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Haripur,হরিপুর,46,214,113,24.942690,89.080550,38-13-307-310-148,dlrs
+80819,Lochanpara,লোচনপাড়া,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Haripur,হরিপুর,72,238,120,24.947651,89.073199,38-13-307-310-228,same_name
+80820,Harisara,হরিসারা,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Harisara,হরিসারা,239,778,404,24.950233,89.086958,38-13-307-311-148,dlrs
+80821,Hosennagar,হোসেননগর,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Hosennagar,হোসেননগর,123,470,240,24.961488,89.061598,38-13-307-314-148,ai
+80822,Jogibhita,যোগীভিটা,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Jogibhita,যোগীভিটা,179,598,324,24.941514,89.064020,38-13-307-385-188,dlrs
+80823,Kashira,কাশিরা,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Kashira,কাশিরা,479,1679,874,24.927470,89.053430,38-13-307-425-208,dlrs
+80824,Lakkhibhatta,লক্ষীভাট্টা,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Lakkhibhatta,লক্ষীভাট্টা,138,450,235,24.937356,89.068739,38-13-307-465-228,dlrs
+80825,Mahatair,মহাতৈর,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Mahatair,মহাতৈর,333,1164,625,24.939155,89.054880,38-13-307-499-248,dlrs
+80826,Purna Gopinathpur,পূর্ণ গোপিনাথপুর,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Purna Gopinathpur,পূর্ণ গোপিনাথপুর,206,755,382,24.975810,89.075500,38-13-307-621-308,dlrs
+80827,Sonai,সোনাই,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Sonai,সোনাই,144,499,263,24.927891,89.066887,38-13-307-732-368,dlrs
+80828,Susrishti,সুসৃষ্টি,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Susrishti,সুসৃষ্টি,171,579,286,24.976423,89.061754,38-13-307-736-368,dlrs
+80829,Danshkuri,দানশকুড়ি,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Temaria,টেমারিয়া,26,97,48,24.928082,89.042505,38-13-307-771-068,ai
+80830,Loharpara,লহরাপাড়া,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Temaria,টেমারিয়া,111,366,197,24.922257,89.045801,38-13-307-771-228,same_name
+80831,Temaria,টেমারিয়া,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Temaria,টেমারিয়া,140,435,225,24.919820,89.046150,38-13-307-771-388,dlrs
+80832,Talukdar Para,তালুকদার পাড়া,Akkelpur,আক্কেলপুর,Gopinathpur,গোপীনাথপুর,Gopinathpur Union,Temaria,টেমারিয়া,60,245,125,24.926982,89.048633,38-13-307-771-695,words
+80833,Amanpur,আমনপুর,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Amanpur,আমনপুর,237,741,389,,,38-13-671-040-008,dlrs
+80834,Ambari,আমবাড়ী,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Ambari,আমবাড়ী,155,581,292,,,38-13-671-042-008,dlrs
+80835,Balukapara,ভালুকাপাড়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Ambari,আমবাড়ী,126,425,225,,,38-13-671-042-028,same_name
+80836,Khapara,খাপড়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Ambari,আমবাড়ী,82,293,165,,,38-13-671-042-208,ai
+80837,Bagirbaria,বাগীরবাড়িয়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Bagirbaria,বাগীরবাড়িয়া,152,532,263,,,38-13-671-078-028,dlrs
+80838,Chandrapail,চন্দ্রপাই,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Bagirbaria,বাগীরবাড়িয়া,55,193,95,,,38-13-671-078-048,ai
+80839,Harinatara,হরিনাতারা,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Bagirbaria,বাগীরবাড়িয়া,49,167,86,,,38-13-671-078-148,ai
+80840,Banamalipara,বন মালীপাড়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Chiarigram,চিয়ারীগ্রাম,317,1127,560,,,38-13-671-128-028,same_name
+80841,Chak Bishturampur,চক বিষ্টুরামপুর,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Chiarigram,চিয়ারীগ্রাম,484,1592,840,,,38-13-671-128-048,ai
+80842,Debisaul,দেবীসাউল,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Debisaul,দেবীসাউল,358,1184,626,,,38-13-671-163-068,dlrs
+80843,Chak Bhabani,চকভবানী,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Deora,দেওরা,229,773,410,,,38-13-671-164-048,same_name
+80844,Chak Budai,চক বুড়াই,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Deora,দেওরা,117,412,206,,,38-13-671-164-056,ai
+80845,Deora,দেওরা,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Deora,দেওরা,216,784,402,,,38-13-671-164-068,dlrs
+80846,Gudumba Dasra,গুডুম্বা দশরা,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Gudumba,গুডুম্বা,391,1269,660,,,38-13-671-272-128,ai
+80847,Hari Sadi,হরি সাদি,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Hari Sadi,হরি সাদি,173,649,333,,,38-13-671-309-148,words
+80848,Jagati Dalapara,জগতি দালাপাড়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Jagati,জগতী,214,753,380,,,38-13-671-383-188,ai
+80849,Kalanja Rasulpur,কালঞ্জা রসুলপুর,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Kalanja,কালঞ্জা,236,771,407,,,38-13-671-420-208,words
+80850,Khosalpara,খোসালপাড়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Khosalpara,খোসালপাড়া,102,328,168,,,38-13-671-429-208,ai
+80851,Madhaipukur,মধাইপুকুর,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Maligaon,মালিগাঁও,113,406,219,,,38-13-671-501-248,ai
+80852,Maligaon,মালিগাঁও,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Maligaon,মালিগাঁও,258,831,433,,,38-13-671-501-256,dlrs
+80853,Manjia,মঞ্জিয়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Manjia,মঞ্জিয়া,286,935,486,,,38-13-671-505-248,dlrs
+80854,Naota Sardarpara,নওটা সর্দ্দারপাড়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Naota,নওতা,210,730,351,,,38-13-671-547-268,words
+80855,Aushagari,আউসগাড়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Narikeli,নারিকেলি,125,429,223,,,38-13-671-548-008,dlrs
+80856,Budhapukur,বুড়াপুকুর,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Narikeli,নারিকেলি,55,198,112,,,38-13-671-548-028,ai
+80857,Dighalgari,দিঘলগাড়ী,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Narikeli,নারিকেলি,59,184,91,,,38-13-671-548-068,ai
+80858,Dukhapara,দুখাপাড়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Narikeli,নারিকেলি,128,376,205,,,38-13-671-548-076,ai
+80859,Gholagari,ঘোলাগাড়ী,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Narikeli,নারিকেলি,48,170,90,,,38-13-671-548-128,same_name
+80860,Narikeli,নারিকেলি,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Narikeli,নারিকেলি,244,814,450,24.906410,89.068540,38-13-671-548-268,dlrs
+80861,Pundaria,পুন্ডরিয়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Pundaria,পুন্ডরিয়া,332,1180,604,,,38-13-671-619-308,dlrs
+80862,Guchchhagram,গুচ্ছগ্রাম,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Raykali,রায়কালী,39,120,61,,,38-13-671-690-128,same_name
+80863,Hargachha,হরগাছা,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Raykali,রায়কালী,212,709,376,,,38-13-671-690-148,ai
+80864,Kalikapur,কালিকাপুর,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Raykali,রায়কালী,164,544,292,,,38-13-671-690-208,same_name
+80865,Khapara,খাপড়া,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Raykali,রায়কালী,123,441,231,,,38-13-671-690-216,ai
+80866,Raykali,রায়কালী,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Raykali,রায়কালী,222,789,407,24.908620,89.086880,38-13-671-690-348,dlrs
+80867,Sreegaldighi,শ্রীগালদিঘী,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Raykali,রায়কালী,165,505,262,,,38-13-671-690-368,ai
+80868,Sanatanpur,সনাতনপুর,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Sanatanpur,সনাতনপুর,118,424,222,,,38-13-671-727-368,dlrs
+80869,Shiala,শিয়ালা,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Shiala,শিয়ালা,175,592,302,,,38-13-671-730-368,dlrs
+80870,Sujaldighi,সুজালদিঘী,Akkelpur,আক্কেলপুর,Raikali,রায়কালী,Raykali Union,Sujaldighi,সুজালদিঘী,184,595,316,,,38-13-671-735-368,dlrs
+80871,Awalgari,আওয়ালগাড়ী,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Awalgari,আওয়ালগাড়ী,950,3505,1763,24.990450,89.053630,38-13-680-044-008,dlrs
+80872,Begunbari,বেগুনবাড়ী,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Begunbari,বেগুনবাড়ী,133,455,249,24.989700,89.011390,38-13-680-080-028,dlrs
+80873,Bhandaripara,ভান্ডারিপাড়া,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Bhandaripara,ভান্ডারিপাড়া,282,964,510,24.993830,89.024750,38-13-680-085-028,dlrs
+80874,Chak Bila,চকবিলা,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Chak Bila,চকবিলা,244,871,475,25.017210,89.019690,38-13-680-123-048,dlrs
+80875,Gobarpur,গোবরপুর,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Gobarpur,গোবরপুর,130,475,244,,,38-13-680-267-128,dlrs
+80876,Gangaprasad,গঙ্গাপ্রসাদ,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Gangaprasad,গঙ্গাপ্রসাদ,103,380,199,25.021220,89.033690,38-13-680-268-128,dlrs
+80877,Ismailpur,ইসমাইলপুর,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Ismailpur,ইসমাইলপুর,691,2365,1215,25.017090,89.029880,38-13-680-348-168,dlrs
+80878,Jalalpur,জালালপুর,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Jalalpur,জালালপুর,425,1589,771,,,38-13-680-384-188,dlrs
+80879,Kanupur,কানুপুর,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Kanupur,কানুপুর,919,3134,1606,24.996640,89.021020,38-13-680-423-208,dlrs
+80880,Manail,মনইল,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Manail,মনইল,112,390,198,25.000220,89.010860,38-13-680-502-248,dlrs
+80881,Pashchim Matapur,পশ্চিম মাতাপুর,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Matapur,মাতাপুর,401,1382,746,,,38-13-680-507-308,words
+80882,Purba Matapur,পূর্ব মাতাপুর,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Matapur,মাতাপুর,508,1779,938,,,38-13-680-507-316,words
+80883,Naldanga,নলডাঙ্গা,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Naldanga,নলডাঙ্গা,257,863,425,25.001070,89.032700,38-13-680-545-268,dlrs
+80884,Palsa,পালসা,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Palsa,পালসা,386,1396,729,25.014910,89.040830,38-13-680-617-308,dlrs
+80885,Roar,রোয়ার,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Roar,রোয়ার,710,2661,1382,24.990820,89.040670,38-13-680-692-348,dlrs
+80886,Rukundipur,রুকুন্দিপুর,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Rukundipur,রুকুন্দিপুর,1276,4653,2394,25.032760,89.011120,38-13-680-693-348,dlrs
+80887,Ulipur,উলিপুর,Akkelpur,আক্কেলপুর,Rukindipur,রুকিন্দীপুর,Rukundipur Union,Ulipur,উলিপুর,58,186,88,24.984670,89.047790,38-13-680-807-408,dlrs
+80888,Anantapur,অনন্তপুর,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Anantapur,অনন্তপুর,461,1683,860,24.941950,89.009330,38-13-706-043-008,dlrs
+80889,Bhadrakali,ভদ্রকালী,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Bhadrakali,ভদ্রকালী,164,601,310,24.948440,89.017300,38-13-706-083-028,dlrs
+80890,Chak Bijli,চকবিজলী,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Chak Bijli,চকবিজলী,180,584,313,24.948310,89.023900,38-13-706-122-048,dlrs
+80891,Chak Raghunath,চকরঘুনাথ,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Chak Raghunath,চকরঘুনাথ,256,932,463,24.945380,89.010900,38-13-706-124-048,union_list
+80892,Chukaibari,চুকাইবাড়ী,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Chukaibari,চুকাইবাড়ী,126,431,215,24.940200,89.023410,38-13-706-129-048,dlrs
+80893,Halhalia,হলহলিয়া,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Halhalia,হলহলিয়া,160,531,282,24.933300,89.015480,38-13-706-308-148,dlrs
+80894,Hazrapara,হাজরাপাড়া,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Hazrapara,হাজরাপাড়া,114,408,214,24.933490,89.029550,38-13-706-313-148,dlrs
+80895,Jafarpur,জাফরপুর,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Jafarpur,জাফরপুর,319,1105,576,24.926170,89.024740,38-13-706-382-188,dlrs
+80896,Kanthalbari,কাঁঠালবাড়ী,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Kanthalbari,কাঁঠালবাড়ী,310,1037,558,24.941576,89.035275,38-13-706-422-208,same_name
+80897,Kola,কোলা,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Kola,কোলা,556,1930,1021,24.922840,89.010490,38-13-706-430-208,dlrs
+80898,Mohammadpukur,মহম্মদপুকুর,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Mohammadpukur,মহম্মদপুকুর,396,1526,795,24.942190,89.039100,38-13-706-510-248,dlrs
+80899,Palashbari,পলাশবাড়ী,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Palashbari,পলাশবাড়ী,90,318,166,24.927983,89.023747,38-13-706-616-308,dlrs
+80900,Ramshala,রামশালা,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Ramshala,রামশালা,774,2591,1382,24.929710,89.033720,38-13-706-689-348,dlrs
+80901,Talgharia,তালঘরিয়া,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Talgharia,তালঘরিয়া,82,216,103,24.937150,89.017660,38-13-706-770-388,dlrs
+80902,Uttar Ganipur,উত্তরগণিপুর,Akkelpur,আক্কেলপুর,Sonamukhi,সোনামূখী,Sonamukhi Union,Uttar Ganipur,উত্তরগণিপুর,665,2403,1254,24.927760,89.010710,38-13-706-809-408,dlrs
+80903,Abdullapur,আব্দুল্লাপুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Abdullapur,আব্দুল্লাপুর,252,951,482,24.858980,89.009090,38-13-740-035-008,dlrs
+80904,Amail,আমৈল,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Amail,আমৈল,50,182,90,24.859218,89.020900,38-13-740-039-008,dlrs
+80905,Bhagbura,ভাগবুরা,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Bhagbura,ভাগবুরা,35,109,55,24.896512,89.028346,38-13-740-084-028,dlrs
+80906,Bhatkuri,ভাটকুড়ি,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Bhatkuri,ভাটকুড়ি,391,1431,712,24.880956,89.005623,38-13-740-087-028,dlrs
+80907,Bamanigram,বামনীগ্রাম,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Chardighi,চাড়দিঘী,136,552,280,24.892781,89.020272,38-13-740-127-028,union_list
+80908,Chardighi,চাড়দিঘী,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Chardighi,চাড়দিঘী,133,456,229,24.896753,89.011729,38-13-740-127-048,dlrs
+80909,Pukuriapara,পুকুরিয়াপাড়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Chardighi,চাড়দিঘী,82,248,136,24.899921,89.021643,38-13-740-127-308,union_list
+80910,Gholkuri,ঘোলকুড়ি,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Gholkuri,ঘোলকুড়ি,82,282,147,24.865871,89.039183,38-13-740-269-128,dlrs
+80911,Gopinathpur,গোপিনাথপুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Gopinathpur,গোপিনাথপুর,86,270,148,24.913315,89.015535,38-13-740-271-128,dlrs
+80912,Kadoa,কাদোয়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Kadoa,কাদোয়া,123,441,218,24.909807,89.026189,38-13-740-419-208,dlrs
+80913,Kholagari,খুলাগাড়ি,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Kadoa,কাদোয়া,60,201,108,24.908861,89.033561,38-13-740-419-216,union_list
+80914,Kannachpara,কাঁনচপাড়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Kannachpara,কাঁনচপাড়া,262,919,489,24.886213,89.014042,38-13-740-421-208,dlrs
+80915,Kaigari,কইগাড়ী,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Karamji,করমজি,23,68,35,24.899447,89.028885,38-13-740-424-208,union_list
+80916,Karamji,করমজি,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Karamji,করমজি,133,408,216,24.903623,89.030824,38-13-740-424-216,dlrs
+80917,Kaya,কয়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Kaya,কয়া,329,1139,605,24.905291,89.009245,38-13-740-426-208,dlrs
+80918,Chak Ismailpur,চক ইসমাইলপুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Khanpura,খাঁপুরা,86,277,143,24.865548,89.019671,38-13-740-428-048,words
+80919,Khanpura,খাঁপুরা,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Khanpura,খাঁপুরা,84,288,149,24.870594,89.018974,38-13-740-428-208,dlrs
+80920,Chichuria,চেচুরিয়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Krishnakola,কৃষ্ণকোলা,127,410,210,24.894774,89.035891,38-13-740-431-048,union_list
+80921,Krishnakola,কৃষ্ণকোলা,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Krishnakola,কৃষ্ণকোলা,81,334,155,24.890801,89.034315,38-13-740-431-208,dlrs
+80922,Jafrapara,জফরাপাড়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Manikpur,মানিকপুর,95,326,163,24.865350,89.013572,38-13-740-504-188,union_list
+80923,Manikpur,মানিকপুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Manikpur,মানিকপুর,162,560,300,24.861571,89.010868,38-13-740-504-248,dlrs
+80924,Padmapukur,পদ্মপুকুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Manikpur,মানিকপুর,19,90,51,24.854730,89.014772,38-13-740-504-308,same_name
+80925,Marma,মারমা,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Marma,মারমা,144,515,266,24.871355,89.045529,38-13-740-506-248,dlrs
+80926,Miapara,আয়মাপাড়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Marma,মারমা,89,277,144,24.869868,89.049832,38-13-740-506-256,dlrs
+80927,Matiakuri,মাটিয়াকুড়ি,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Matiakuri,মাটিয়াকুড়ি,128,464,239,24.875594,89.028304,38-13-740-508-248,dlrs
+80928,Bargachha,বড়গাছা,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Mirzapur,মির্জাপুর,150,451,253,24.899797,89.036439,38-13-740-509-028,union_list
+80929,Jhalgharia,ঝালঘরিয়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Mirzapur,মির্জাপুর,149,541,275,24.898960,89.042607,38-13-740-509-188,same_name
+80930,Baghapukur,বাঘাপুকুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Mohanpur,মোহনপুর,62,205,99,24.881524,89.039084,38-13-740-511-028,ai
+80931,Mohanpur,মোহনপুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Mohanpur,মোহনপুর,304,976,535,24.887978,89.040473,38-13-740-511-248,dlrs
+80932,Naojore,নওজোড়,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Naojore,নওজোড়,256,976,520,24.878326,89.021640,38-13-740-546-268,dlrs
+80933,Dararkul,দাড়ার কুল,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Nurnagar,নুরনগর,163,492,265,24.875218,88.995280,38-13-740-549-068,union_list
+80934,Kacharipara,কাচারিপাড়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Nurnagar,নুরনগর,223,821,417,24.869106,89.003410,38-13-740-549-208,union_list
+80935,Majhipara,মাঝিপাড়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Nurnagar,নুরনগর,62,241,116,24.865332,89.004314,38-13-740-549-248,same_name
+80936,Nayapara,নয়াপাড়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Nurnagar,নুরনগর,82,289,146,24.870010,88.996265,38-13-740-549-268,union_list
+80937,Pashchim Bazar,পশ্চিম বাজার,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Nurnagar,নুরনগর,243,857,467,24.879242,88.996403,38-13-740-549-308,words
+80938,Purba Bazar,পূর্ব বাজার,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Nurnagar,নুরনগর,246,975,538,24.874417,89.004750,38-13-740-549-316,words
+80939,Shialapara,শিয়ালাপাড়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Nurnagar,নুরনগর,190,722,365,24.868829,89.010479,38-13-740-549-368,ai
+80940,Pathandhara,পাঠানধারা,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Pathandhara,পাঠানধারা,169,604,311,24.887792,89.027446,38-13-740-618-308,dlrs
+80941,Punghardighi,পুনঘরদিঘী,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Punghardighi,পুনঘরদিঘী,307,1077,586,24.865252,89.028057,38-13-740-620-308,dlrs
+80942,Fulbari,ফুলবাড়ী,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Raynagar,রায়নগর,85,256,128,24.893065,89.007520,38-13-740-691-108,union_list
+80943,Raynagar,রায়নগর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Raynagar,রায়নগর,208,722,371,24.887701,89.004333,38-13-740-691-348,dlrs
+80944,Saraswatipur,সরস্বতীপুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Saraswatipur,সরস্বতীপুর,232,882,459,24.877045,89.035693,38-13-740-729-368,ai
+80945,Shyampur,শ্যামপুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Shyampur,শ্যামপুর,254,871,457,24.884201,89.033693,38-13-740-731-368,ai
+80946,Srikarnadighi,শ্রী কর্ণদিঘী,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Srikarnadighi,শ্রী কর্ণদিঘী,99,331,174,24.868362,89.034421,38-13-740-733-368,dlrs
+80947,Purbapara,পূর্বপাড়া,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Tilakpur Bhatta Palashi,তিলকপুর ভট্ট পলাশী,254,883,473,24.873856,89.013804,38-13-740-773-308,same_name
+80948,Tilakpur,তিলকপুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Tilakpur Bhatta Palashi,তিলকপুর ভট্ট পলাশী,101,370,205,24.876963,89.009927,38-13-740-773-388,dlrs
+80949,Uttar Bishnupur,উত্তর বিষ্ণুপুর,Akkelpur,আক্কেলপুর,Tilakpur,তিলকপুর,Tilakpur Union,Uttar Bishnupur,উত্তর বিষ্ণুপুর,242,852,422,24.905296,89.020725,38-13-740-808-408,dlrs
+80950,Bulupara,বলুপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Bulupara,বলুপাড়া,624,2294,1126,,,38-47-50-001-093-028,dlrs
+80951,Hatil Ahmed Alipara,হাতিল আহমেদ আলীপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Hatil,হাতিল,97,313,161,,,38-47-50-001-325-148,ai
+80952,Hatil Hajipara,হাতিল হাজীপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Hatil,হাতিল,251,897,436,,,38-47-50-001-325-164,words
+80953,Purbo Hatil,পূর্ব হাতিল,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Hatil,হাতিল,201,650,333,,,38-47-50-001-325-555,words
+80954,Gulshanmor,গুলশানমোড়,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,136,511,245,,,38-47-50-001-398-156,ai
+80955,Mastarpara,মাস্টারপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,821,2860,1448,,,38-47-50-001-398-284,ai
+80956,Rupnagar,রূপনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,319,1227,641,,,38-47-50-001-398-436,same_name
+80957,Sugarmillpara,সুগার মিলপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,169,648,325,,,38-47-50-001-398-528,ai
+80958,Tazurmor,তাজুরমোড়,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,118,464,247,,,38-47-50-001-398-536,ai
+80959,Banamalipara,বন মালীপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Kashiabari,কাশিয়াবাড়ী,50,186,97,,,38-47-50-001-439-028,same_name
+80960,Hatil Fakirpara,হাতিল ফকিরপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Hatil,হাতিল,395,1495,718,,,38-47-50-002-325-156,words
+80961,Joypur,জয়পুর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypur,জয়পুর,359,1234,644,25.109560,88.992470,38-47-50-002-397-188,dlrs
+80962,Khanjanpur Hatkhola,খঞ্জনপুর হাটখোলা,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Khanjanpur,খঞ্জনপুর,62,242,126,,,38-47-50-002-444-208,words
+80963,Khanjanpur Purbapara,খঞ্জনপুর পূর্বপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Khanjanpur,খঞ্জনপুর,269,968,496,,,38-47-50-002-444-216,words
+80964,Khanjanpur Sakhidarpara,খঞ্জনপুর সখিদারপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Khanjanpur,খঞ্জনপুর,76,283,144,,,38-47-50-002-444-224,ai
+80965,Khanjanpur Uttarpara,খঞ্জনপুর উত্তরপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Khanjanpur,খঞ্জনপুর,315,1048,527,,,38-47-50-002-444-232,words
+80966,Mission Bangabandhupara,মিশন বঙ্গবন্ধুপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Khanjanpur,খঞ্জনপুর,41,162,94,,,38-47-50-002-444-268,ai
+80967,Palibari,পালিবাড়ী,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Khanjanpur,খঞ্জনপুর,207,804,395,25.071370,88.977820,38-47-50-002-444-328,dlrs
+80968,Subalerpara,সুবালেরপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Khanjanpur,খঞ্জনপুর,12,34,17,,,38-47-50-002-444-388,ai
+80969,Dakkhin Bulupara,দক্ষিণ বলুপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Bulupara,বলুপাড়া,86,342,159,,,38-47-50-003-093-068,words
+80970,Buraburirara,বুড়াবুড়ীরা,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Chak Gopal,চকগোপাল,37,129,60,,,38-47-50-003-128-028,ai
+80971,Chak Gopal,চকগোপাল,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Chak Gopal,চকগোপাল,222,790,393,,,38-47-50-003-128-048,dlrs
+80972,Patwaripara,পাটওয়ারীপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Chak Gopal,চকগোপাল,96,387,201,,,38-47-50-003-128-308,ai
+80973,Gariakanta,গাড়িয়াকান্তা,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Hatil,হাতিল,483,2060,1216,,,38-47-50-003-325-128,ai
+80974,Adarshapara,আদর্শপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,174,768,323,,,38-47-50-003-398-008,same_name
+80975,Cement Karkhana Coloni,সিমেন্ট কারখানা কলোনি,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,75,307,162,,,38-47-50-003-398-068,ai
+80976,Rahmatpur,রহমতপুর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,206,740,380,,,38-47-50-003-398-428,dlrs
+80977,Sahebpara,সাহেবপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,557,2090,1063,,,38-47-50-003-398-456,same_name
+80978,Tantipara,তাঁতিপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,121,494,244,,,38-47-50-003-398-528,same_name
+80979,Debipur,দেবীপুর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Debipur,দেবীপুর,408,1593,823,25.089960,89.028640,38-47-50-004-180-068,dlrs
+80980,Ardarshapara,আদর্শপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,277,1113,559,,,38-47-50-004-398-040,ai
+80981,Kader Mandalpara,কাদের মন্ডলপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,97,412,208,,,38-47-50-004-398-228,ai
+80982,Sagarpara,সাগরপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,233,1046,419,,,38-47-50-004-398-448,same_name
+80983,Sakidarpara,সাকিদারপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,39,121,69,,,38-47-50-004-398-464,ai
+80984,Shantinagar,শান্তিনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,1228,4738,2324,,,38-47-50-004-398-504,same_name
+80985,Chitrapara,চিত্রাপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,238,1548,989,,,38-47-50-005-398-076,same_name
+80986,Dewanpara,দেওয়ান পাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,515,2159,879,,,38-47-50-005-398-096,same_name
+80987,Gouripara,গৌড়ীপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,226,1130,454,,,38-47-50-005-398-148,same_name
+80988,Kinapara,কিনাপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,95,392,198,,,38-47-50-005-398-236,ai
+80989,Mujibnagar,মুজিবনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,143,586,277,,,38-47-50-005-398-292,ai
+80990,Pashchim Janiarbagan,পশ্চিম জানিয়ারবাগান,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,336,1174,534,,,38-47-50-005-398-348,ai
+80991,Purba Debipur,পূর্ব্ব দেবীপুর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,192,686,355,,,38-47-50-005-398-396,same_name
+80992,Mahela College Para,মহেলা কলেজ পাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,416,1537,784,,,38-47-50-005-398-455,ai
+80993,Sheikhpara,সেখপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,555,2124,986,,,38-47-50-005-398-520,dlrs
+80994,Zila Adhunik Haspatal,জেলা আধুনিক হাসপাতাল,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Harail,হারাইল,9,164,153,,,38-47-50-006-322-508,ai
+80995,Amtali,আমতলী,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,220,768,390,,,38-47-50-006-398-016,same_name
+80996,Arafatnagar,আরাফাতনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,528,1855,951,,,38-47-50-006-398-024,same_name
+80997,Academi Nagar,একাডেমি নগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,248,848,429,,,38-47-50-006-398-042,ai
+80998,Biharipara,বেহারিপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,129,463,231,,,38-47-50-006-398-048,same_name
+80999,Co Colony,কো কলোনি,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,54,198,98,,,38-47-50-006-398-084,ai
+81000,Dc Chattar,ডিসি ছাত্তার,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,31,124,50,,,38-47-50-006-398-088,ai
+81001,Madrasapara,মাদ্রাসাপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,213,753,395,,,38-47-50-006-398-268,ai
+81002,Police Line,পুলিশ লাইন,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,28,85,46,,,38-47-50-006-398-364,ai
+81003,Police Brack,পুলিশ ব্র্যাক,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,16,204,42,,,38-47-50-006-398-365,ai
+81004,Professorpara,প্রফেসরপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,194,704,357,,,38-47-50-006-398-380,ai
+81005,Purba Janiarbagan,পূর্ব জানিয়ারবাগান,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,638,2522,1252,,,38-47-50-006-398-404,ai
+81006,Sardarpara,সর্দ্দারপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,460,1927,1071,,,38-47-50-006-398-472,same_name
+81007,Sawdagarpara,সওদাগর পাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,73,289,130,,,38-47-50-006-398-496,same_name
+81008,Shaplanagar,শাপলানগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,164,585,301,,,38-47-50-006-398-512,ai
+81009,Zila Karagar,জেলা কারাগার,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,,,,,,38-47-50-006-398-585,ai
+81010,Panchurchak Panchpara,পাঁচউড়চক পাঁচপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Bamanpur,বামনপুর,725,2744,1342,,,38-47-50-007-071-308,ai
+81011,Sabujnagar,সবুজনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Bamanpur,বামনপুর,805,2971,1521,,,38-47-50-007-071-368,ai
+81012,Babupara,বাবুপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Harail,হারাইল,220,702,365,,,38-47-50-007-322-028,ai
+81013,Bagichapara,বাগিচা পাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Harail,হারাইল,314,1963,657,,,38-47-50-007-322-036,same_name
+81014,Housing Estate,হাউজিং এস্টেট,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Harail,হারাইল,237,868,495,,,38-47-50-007-322-148,ai
+81015,Muslimnagar,মুসলিমনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Harail,হারাইল,172,612,278,,,38-47-50-007-322-248,same_name
+81016,Harail,হারাইল,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Harail,হারাইল,375,1396,663,,,38-47-50-007-322-298,dlrs
+81017,Patarpara,পাটরপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Harail,হারাইল,180,715,399,,,38-47-50-007-322-308,same_name
+81018,Nabingar,নবীনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Harail,হারাইল,136,548,237,,,38-47-50-007-322-485,ai
+81019,Bamanpur,বামনপুর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Bamanpur,বামনপুর,277,1059,542,25.110580,89.036900,38-47-50-008-072-076,dlrs
+81020,Madarganj,মাদারগঞ্জ,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Bamanpur,বামনপুর,357,1345,676,,,38-47-50-008-072-248,same_name
+81021,Dhanmandi,ধানমন্ডি,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,746,2718,1388,,,38-47-50-008-398-104,ai
+81022,Iraqnagar,ইরাকনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,114,397,217,,,38-47-50-008-398-188,ai
+81023,Jabbar Mandalpara,জব্বর মন্ডলপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,369,1347,688,,,38-47-50-008-398-208,words
+81024,Pashchim Sabujnagar,পশ্চিম সবুজনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,352,1273,657,,,38-47-50-008-398-356,ai
+81025,Purba Bazar Chhitpatti,পূর্ব বাজার ছিটপট্টি,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,23,79,41,,,38-47-50-008-398-388,ai
+81026,Pashchim Madarganj,পশ্চিম মাদারগঞ্জ,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Bamanpur,বামনপুর,379,1422,719,,,38-47-50-009-072-308,words
+81027,Raichpara,রাইচপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Bamanpur,বামনপুর,51,204,102,,,38-47-50-009-072-348,ai
+81028,Aramnagar,রামনগর,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,253,919,448,,,38-47-50-009-398-032,dlrs
+81029,Bishwaspara,বিশ্বাসপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,654,2299,1184,,,38-47-50-009-398-056,ai
+81030,Kundupara,কুন্ডুপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,150,559,287,,,38-47-50-009-398-244,ai
+81031,Marwaripatti,মারোয়ারীপট্টি,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,83,288,138,,,38-47-50-009-398-276,ai
+81032,Poura Market,পৌরা মার্কেট,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,62,224,87,,,38-47-50-009-398-372,ai
+81033,Sarkarpara,সরকারীপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,14,49,23,,,38-47-50-009-398-480,same_name
+81034,Satishpara,সতীশপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Joypurhat,জয়পুরহাট,36,137,72,,,38-47-50-009-398-488,ai
+81035,Kabirajpara,কবিরাজপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Kashiabari,কাশিয়াবাড়ী,157,564,271,,,38-47-50-009-439-208,same_name
+81036,Kashiabari,কাশিয়াবাড়ী,Joypurhat Sadar,জয়পুরহাট সদর,,,Joypurhat Paurashava,Kashiabari,কাশিয়াবাড়ী,162,547,273,,,38-47-50-009-439-409,dlrs
+81037,Amdai,আমদৈ,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Amdai,আমদৈ,393,1364,688,25.121912,89.119861,38-47-109-032-008,dlrs
+81038,Amdai Gopalpur,আমদৈ গোপালপুর,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Amdai Gopalpur,আমদৈ গোপালপুর,134,491,242,25.121030,89.105430,38-47-109-033-008,dlrs
+81039,Bankila,বাঁকিলা,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Bankila,বাঁকিলা,304,1026,529,25.123340,89.138790,38-47-109-075-028,ai
+81040,Chakpara,চকপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kadoa,কাদোয়া,77,299,147,25.098558,89.115116,38-47-109-432-048,union_list
+81041,Dholpara,ধোলপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kadoa,কাদোয়া,198,675,336,25.090206,89.112732,38-47-109-432-068,ai
+81042,Fakirpara,ফকির পাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kadoa,কাদোয়া,350,1228,630,25.092875,89.104996,38-47-109-432-108,union_list
+81043,Kayrapara,কয়রাপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kadoa,কাদোয়া,114,397,193,25.095263,89.095434,38-47-109-432-208,union_list
+81044,Palikadoa,পলিকাদোয়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kadoa,কাদোয়া,406,1456,729,25.087556,89.095805,38-47-109-432-308,union_list
+81045,Hatubhanga,হাটুভাংগা,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kaytahar,কয়তাহার,300,1005,536,25.141770,89.135325,38-47-109-440-148,union_list
+81046,Kaytahar,কয়তাহার,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kaytahar,কয়তাহার,782,2626,1330,25.133250,89.147830,38-47-109-440-208,dlrs
+81047,Jelepara,জেলে পাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kendul,কেন্দুল,79,329,172,25.140012,89.121563,38-47-109-442-188,same_name
+81048,Kendul,কেন্দুল,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kendul,কেন্দুল,595,2232,1100,25.132520,89.114390,38-47-109-442-208,dlrs
+81049,Nayapara,নয়াপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Kendul,কেন্দুল,106,373,177,25.135017,89.103151,38-47-109-442-268,union_list
+81050,Mirgaon,মিরগাঁও,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Mirgaon,মিরগাঁও,223,786,383,25.105980,89.104689,38-47-109-522-248,dlrs
+81051,Mitna,মিটনা,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Mitna,মিটনা,295,1069,548,25.113008,89.121910,38-47-109-523-248,dlrs
+81052,Paterpukur,পাটেরপুকুর,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Mitna,মিটনা,101,362,179,25.108739,89.115439,38-47-109-523-308,union_list
+81053,Muraripur,মুরারীপুর,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Muraripur,মুরারীপুর,146,537,276,25.115610,89.087660,38-47-109-525-248,dlrs
+81054,Monnapara,মন্নাপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Paikar,পাইকর,95,321,162,25.115209,89.105856,38-47-109-626-248,ai
+81055,Paikar,পাইকর,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Paikar,পাইকর,195,694,359,25.118340,89.105440,38-47-109-626-308,dlrs
+81056,Purba Madhainagar,পূর্ব্ব মাধাইনগর,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Purba Madhainagar,পূর্ব্ব মাধাইনগর,483,1685,836,25.135612,89.129460,38-47-109-637-308,dlrs
+81057,Purba Sundarpur,পূর্ব্ব সুন্দরপুর,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Purba Sundarpur,পূর্ব্ব সুন্দরপুর,395,1389,692,25.130540,89.107450,38-47-109-638-308,dlrs
+81058,Chowdhurypara,চৌধুরী পাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Rangta,রাংতা,71,275,131,25.104195,89.090249,38-47-109-705-048,same_name
+81059,Ghonapara,ঘোনাপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Rangta,রাংতা,63,216,106,25.109115,89.091217,38-47-109-705-128,same_name
+81060,Rangta,রাংতা,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Rangta,রাংতা,237,837,431,25.112390,89.089030,38-47-109-705-348,dlrs
+81061,Dandapani,দন্ডপানি,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Teghara Dandapani,তেঘড়া দন্ডপানি,283,956,488,25.108482,89.113858,38-47-109-773-068,union_list
+81062,Teghara,তেঘড়া,Joypurhat Sadar,জয়পুরহাট সদর,Amdai,আমদই,Amdai Union,Teghara Dandapani,তেঘড়া দন্ডপানি,67,230,115,25.107700,89.098080,38-47-109-773-388,union_list
+81063,Bambu,বাম্বু,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Bambu,বাম্বু,957,3444,1694,25.067240,89.061870,38-47-143-073-028,dlrs
+81064,Binodpur Baniapara,বিনোদপুর বানিয়াপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Binodpur,বিনোদপুর,1036,3576,1789,,,38-47-143-091-028,words
+81065,Dharki,ধারকী,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Dharki,ধারকী,1896,6963,3473,25.061940,89.067810,38-47-143-186-068,dlrs
+81066,Hanail,হানাইল,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Hanail,হানাইল,734,2822,1366,,,38-47-143-320-148,dlrs
+81067,Hanail Bambu,হানাইল বাম্বু,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Hanail Bambu,হানাইল বাম্বু,435,1644,821,25.096320,89.059780,38-47-143-321-148,dlrs
+81068,Hichmi,হিচমী,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Hichmi,হিচমী,658,2415,1176,,,38-47-143-327-148,dlrs
+81069,Kadirpur,কাদিরপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Kadirpur,কাদিরপুর,67,207,89,,,38-47-143-431-208,dlrs
+81070,Karai,কড়ই,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Karai,কড়ই,679,2585,1283,25.103920,89.078960,38-47-143-438-208,dlrs
+81071,Komargram,কোমারগ্রাম,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Kuargaon,কুয়ারগাঁও,1064,3737,1863,,,38-47-143-451-208,ai
+81072,Mamudpur Buzrug,মামুদপুর বুজরুগ,Joypurhat Sadar,জয়পুরহাট সদর,Bamb,বম্বু,Bambu Union,Mamudpur Buzrug,মামুদপুর বুজরুগ,281,909,443,,,38-47-143-519-248,dlrs
+81073,Banshkata,বাঁশকাটা,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Banshkata,বাঁশকাটা,416,1302,656,25.048540,88.946410,38-47-152-076-028,dlrs
+81074,Bara Majhipara,বড়মাঝিপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Bara Majhipara,বড়মাঝিপাড়া,379,1387,710,,,38-47-152-077-028,dlrs
+81075,Bazarpur,বজর পুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Bazarpur,বজর পুর,80,263,138,,,38-47-152-080-028,union_list
+81076,Bhadsa,ভাদসা,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Bhadsa,ভাদসা,786,2740,1378,25.067510,88.980740,38-47-152-083-028,dlrs
+81077,Bhagabanpur,ভগবানপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Bhagabanpur,ভগবানপুর,102,319,162,,,38-47-152-084-028,dlrs
+81078,Bilasbari,বিলাসবাড়ী,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Bilasbari,বিলাসবাড়ী,92,311,162,25.059730,88.978840,38-47-152-089-028,dlrs
+81079,Buzrug,বুজরুগ,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Buzrug,বুজরুগ,464,1554,797,,,38-47-152-094-028,dlrs
+81080,Chak Jagadishpur,চক জগদিশপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Chak Jagadishpur,চক জগদিশপুর,186,691,345,25.053760,89.000610,38-47-152-130-048,dlrs
+81081,Chak Joykrishnapur,চক জয়কৃষ্ণপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Chak Joykrishnapur,চক জয়কৃষ্ণপুর,231,847,433,,,38-47-152-131-048,dlrs
+81082,Chak Kamal,চক কমল,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Chak Kamal,চক কমল,116,416,216,25.058340,88.968420,38-47-152-132-048,same_name
+81083,Chandipur,চন্ডিপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Chandipur,চন্ডিপুর,151,507,266,25.080590,88.944360,38-47-152-138-048,union_list
+81084,Chhawalpara,ছাওয়ালপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Chhawalpara,ছাওয়ালপাড়া,609,2218,1111,25.078430,88.966280,38-47-152-140-048,dlrs
+81085,Chhit Dalimba,ছিট ডালিম্বা,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Chhit Dalimba,ছিট ডালিম্বা,60,193,94,,,38-47-152-141-048,union_list
+81086,Chhota Majhipara,ছোট মাঝিপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Chhota Majhipara,ছোট মাঝিপাড়া,148,542,279,25.084770,88.963060,38-47-152-144-048,union_list
+81087,Debipur Khas,দেবীপুর খাস,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Debipur Khas,দেবীপুর খাস,,,,,,38-47-152-181-068,dlrs
+81088,Debrail,দেবরাইল,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Debrail,দেবরাইল,157,545,268,,,38-47-152-182-068,dlrs
+81089,Deonahar,দেওনাহার,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Deonahar,দেওনাহার,207,684,353,25.044130,88.952690,38-47-152-183-068,dlrs
+81090,Dior,দিওর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Dior,দিওর,680,2349,1207,25.074570,88.937690,38-47-152-187-068,dlrs
+81091,Durgadaha,দুর্গাদহ,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Durgadaha,দুর্গাদহ,206,755,364,25.082610,88.988240,38-47-152-190-068,dlrs
+81092,Faridpur,ফরিদপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Faridpur,ফরিদপুর,299,1028,533,25.062700,88.972900,38-47-152-251-108,dlrs
+81093,Gopalpur,গোপালপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Gopalpur,গোপালপুর,237,870,436,25.064680,88.971920,38-47-152-287-128,dlrs
+81094,Haripur,হরিপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Haripur,হরিপুর,658,2223,1134,25.072450,88.948310,38-47-152-323-148,dlrs
+81095,Ichhakpur,ইছাকপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Ichhakpur,ইছাকপুর,58,197,106,,,38-47-152-358-168,dlrs
+81096,Kadamgachhi,কদমগাছি,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Kadamgachhi,কদমগাছি,164,584,294,25.052940,88.951470,38-47-152-430-208,dlrs
+81097,Kandi,কান্দি,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Kandi,কান্দি,363,1319,660,,,38-47-152-437-208,dlrs
+81098,Kazikar,কাজীকার,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Kazikar,কাজীকার,72,240,118,25.084190,88.950640,38-47-152-441-208,ai
+81099,Khorda Saguna,খোর্দ্দসগুনা,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Khorda Saguna,খোর্দ্দসগুনা,199,676,342,,,38-47-152-448-208,dlrs
+81100,Kochkuri,কুচকুড়ি,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Kochkuri,কুচকুড়ি,306,1083,536,,,38-47-152-449-208,dlrs
+81101,Kochnapur,কোচনাপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Kochnapur,কোচনাপুর,100,340,176,,,38-47-152-450-208,dlrs
+81102,Malaipur,মলাইপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Malaipur,মলাইপুর,92,348,170,25.067910,88.942560,38-47-152-517-248,dlrs
+81103,Nurpur,নুরপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Nurpur,নুরপুর,420,1405,689,25.061730,89.000110,38-47-152-564-268,dlrs
+81104,Pakurdari,পাকুরদাড়ী,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Pakurdari,পাকুরদাড়ী,415,1594,780,25.078930,88.980830,38-47-152-627-308,dlrs
+81105,Pali,পালী,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Pali,পালী,614,2182,1079,25.060720,89.011510,38-47-152-628-308,dlrs
+81106,Palibari,পালিবাড়ী,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Palibari,পালিবাড়ী,346,1242,604,25.071370,88.977820,38-47-152-629-308,dlrs
+81107,Panditpur,পন্ডিতপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Panditpur,পন্ডিতপুর,310,995,520,25.063550,88.983220,38-47-152-630-308,dlrs
+81108,Parbatipur,পার্ব্বতিপুর,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Parbatipur,পার্ব্বতিপুর,178,618,322,25.060090,88.992570,38-47-152-631-308,dlrs
+81109,Tekana,তেকানা,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Tekana,তেকানা,205,718,353,25.056490,88.956190,38-47-152-776-388,dlrs
+81110,Tupara,তুপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Bhadsha,ভাদসা,Bhadsa Union,Tupara,তুপাড়া,268,987,497,25.068770,88.956630,38-47-152-781-388,dlrs
+81111,Arazi Jagadishpur,আরাজী জগদীশপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Arazi Jagadishpur,আরাজী জগদীশপুর,159,459,236,25.171990,88.947870,38-47-178-035-008,words
+81112,Bhatkota,ভাতকোটা,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Bhatkota,ভাতকোটা,120,466,198,,,38-47-178-086-028,dlrs
+81113,Bhutiapara,ভূটিয়াপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Bhutiapara,ভূটিয়াপাড়া,113,369,189,25.163540,88.936090,38-47-178-088-028,same_name
+81114,Barkatpara,বরকতপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Chak Barkat,চক বরকত,294,979,469,,,38-47-178-126-028,dlrs
+81115,Chak Ishwarpur,চক সেরপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Chak Ishwarpur,চক সেরপুর,27,87,44,,,38-47-178-129-048,words
+81116,Chak Pahunanda,চক পাহুননন্দ,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Chak Pahunanda,চক পাহুননন্দ,303,957,489,25.145370,88.933700,38-47-178-134-048,ai
+81117,Chak Ujjal,চকউজ্জল,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Chak Ujjal,চকউজ্জল,226,735,381,25.158230,88.940370,38-47-178-136-048,dlrs
+81118,Chirala,চিরলা,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Chirala,চিরলা,310,1023,517,25.154230,88.937980,38-47-178-145-048,dlrs
+81119,Dhaoa,ধাওয়া,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Dhaoa,ধাওয়া,17,42,21,25.166190,88.945920,38-47-178-185-068,same_name
+81120,Dogar,দোগর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Dogar,দোগর,103,366,168,,,38-47-178-189-068,dlrs
+81121,Jagadishpur,জগদীশপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Jagadishpur,জগদীশপুর,521,1674,864,25.166190,88.935360,38-47-178-391-188,dlrs
+81122,Kamalpur,কামালপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Kamalpur,কামালপুর,,,,25.149730,88.955320,38-47-178-435-208,dlrs
+81123,Kamarpur,কমরপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Kamarpur,কমরপুর,336,961,498,25.175590,88.937350,38-47-178-436-208,dlrs
+81124,Khas Pahunanda,খাসপাহুনন্দা,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Khas Pahunanda,খাসপাহুনন্দা,798,2684,1359,25.138580,88.966470,38-47-178-446-208,dlrs
+81125,Mahadipur,মহদীপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Mahadipur,মহদীপুর,292,937,494,,,38-47-178-515-248,dlrs
+81126,Mallikpur,মল্লিকপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Mallikpur,মল্লিকপুর,19,65,37,,,38-47-178-518-248,dlrs
+81127,Namuja,নামুজা,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Namuja,নামুজা,235,805,392,25.157200,88.934820,38-47-178-557-268,dlrs
+81128,Naopara,নওপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Naopara,নওপাড়া,157,525,267,25.141150,88.941730,38-47-178-558-268,dlrs
+81129,Nejampur,নেজামপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Nejampur,নেজামপুর,134,403,205,25.162230,88.938910,38-47-178-561-268,dlrs
+81130,Nidhi,নিধি,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Nidhi,নিধি,74,288,152,25.150630,88.928690,38-47-178-562-268,ai
+81131,Pahananda,পাহাননন্দ,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Pahananda,পাহাননন্দ,158,528,281,,,38-47-178-625-308,ai
+81132,Rajnagar,রাজনগর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Rajnagar,রাজনগর,117,376,189,25.149420,88.962230,38-47-178-702-348,dlrs
+81133,Ramnagar,রামনগর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Ramnagar,রামনগর,23,74,38,25.158050,88.949820,38-47-178-704-348,dlrs
+81134,Sundarpur,সুন্দরপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Sundarpur,সুন্দরপুর,178,574,288,25.150150,88.965940,38-47-178-741-368,dlrs
+81135,Teraganti,তেরাগাঁতী,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Teraganti,তেরাগাঁতী,194,612,300,,,38-47-178-777-388,ai
+81136,Udpur,উদপুর,Joypurhat Sadar,জয়পুরহাট সদর,Chakborkat,চকবরকত,Chak Barkat Union,Udpur,উদপুর,27,92,47,,,38-47-178-812-408,dlrs
+81137,Atthoka,অষ্টোকা,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Atthoka,অষ্টোকা,371,1221,624,25.167940,88.953610,38-47-212-036-008,ai
+81138,Baliator,বালিয়াতোর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Baliator,বালিয়াতোর,437,1461,730,25.180392,88.968342,38-47-212-070-028,dlrs
+81139,Bhanuikushalia,ভানুইকুশলিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Bhanuikushalia,ভানুইকুশলিয়া,796,2663,1345,25.156591,88.979350,38-47-212-085-028,dlrs
+81140,Bishnupur,বিষ্ণুপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Bishnupur,বিষ্ণুপুর,636,2206,1116,25.144420,88.988660,38-47-212-092-028,dlrs
+81141,Chandpur,চাঁদপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Chandpur,চাঁদপুর,216,737,396,25.161830,88.965640,38-47-212-139-048,dlrs
+81142,Chhota Baliator,ছোট বালিয়াতোর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Chhota Baliator,ছোট বালিয়াতোর,54,183,86,25.176810,88.963830,38-47-212-142-048,dlrs
+81143,Dariapara,দরিয়াপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Dariapara,দরিয়াপাড়া,287,937,477,25.184130,88.957560,38-47-212-178-068,dlrs
+81144,Dhalahar,ধলাহার,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Dhalahar,ধলাহার,522,1736,859,25.178280,88.953810,38-47-212-184-068,dlrs
+81145,Kaikuri,কৈকুড়ী,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Kaikuri,কৈকুড়ী,97,324,167,25.180390,88.954930,38-47-212-433-208,dlrs
+81146,Kalyanpur,কালিয়ানপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Kalyanpur,কালিয়ানপুর,200,647,318,25.202420,88.938230,38-47-212-434-208,same_name
+81147,Madhainagar,মাধাইনগর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Madhainagar,মাধাইনগর,151,524,264,25.172580,88.958730,38-47-212-514-248,dlrs
+81148,Niktipara,নিক্তিপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Niktipara,নিক্তিপাড়া,388,1374,703,25.141010,88.980490,38-47-212-563-268,dlrs
+81149,Raghunathpur,রঘুনাথপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Raghunathpur,রঘুনাথপুর,110,352,194,25.171835,88.971755,38-47-212-700-348,dlrs
+81150,Rahimapur,রহিমাপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Rahimapur,রহিমাপুর,36,124,67,25.181520,88.971680,38-47-212-701-348,dlrs
+81151,Ramkrishnapur,রামকৃষ্ণপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Ramkrishnapur,রামকৃষ্ণপুর,590,2093,1031,25.197250,88.942120,38-47-212-703-348,dlrs
+81152,Sheikhpara,সেখপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Sheikhpara,সেখপাড়া,178,546,265,25.165520,88.961840,38-47-212-738-368,dlrs
+81153,Thipur,থিপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Thipur,থিপুর,285,902,467,25.173200,88.966470,38-47-212-779-388,dlrs
+81154,Uttar Sheikhpur,উত্তর সেখপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dhalahar,ধলাহার,Dhalahar Union,Uttar Sheikhpur,উত্তর সেখপুর,82,246,123,25.185708,88.961249,38-47-212-815-408,dlrs
+81155,Baguan,বাগুয়ান,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Baguan,বাগুয়ান,228,775,388,,,38-47-221-068-028,dlrs
+81156,Baranasi,বারানসী,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Baranasi,বারানসী,150,593,299,25.086080,88.990380,38-47-221-079-028,dlrs
+81157,Billa,বিল্লা,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Billa,বিল্লা,579,2093,1026,,,38-47-221-090-028,dlrs
+81158,Buzrug Bharunia,বুজরুগ ভারুনিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Buzrug Bharunia,বুজরুগ ভারুনিয়া,294,1109,509,,,38-47-221-095-028,dlrs
+81159,Chak Bharunia,চকভারুনিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Chak Bharunia,চকভারুনিয়া,363,1350,647,,,38-47-221-127-048,dlrs
+81160,Chak Shyam,চক শ্যাম,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Chak Shyam,চক শ্যাম,429,1505,715,,,38-47-221-135-048,ai
+81161,Dalimba,ডালিম্বা,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Dalimba,ডালিম্বা,153,577,284,25.096460,88.954000,38-47-221-177-068,dlrs
+81162,Dakkhin Dogachhi,দক্ষিণ দোগাছি,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Dogachhi,দোগাছি,375,1466,705,,,38-47-221-188-068,words
+81163,Uttar Dogachhi,উত্তর দোগাছি,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Dogachhi,দোগাছি,861,3144,1530,,,38-47-221-188-408,words
+81164,Ghasuria,ঘাসুরিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Ghasuria,ঘাসুরিয়া,352,1270,629,25.121040,89.006180,38-47-221-285-128,dlrs
+81165,Ichhua,ইছুয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Ichhua,ইছুয়া,669,2413,1210,25.130360,88.936140,38-47-221-359-168,dlrs
+81166,Ishwarpur,সরিপ পুর,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Ishwarpur,সরিপ পুর,429,1619,801,25.124150,88.936090,38-47-221-360-168,same_name
+81167,Jitapur,জিতাপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Jitapur,জিতাপুর,97,344,174,,,38-47-221-394-188,dlrs
+81168,Jitarpur,জিতারপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Jitarpur,জিতারপুর,465,1663,840,25.105720,88.952930,38-47-221-395-188,dlrs
+81169,Mojahidpur,মাজাহিদপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Mojahidpur,মাজাহিদপুর,36,125,64,,,38-47-221-524-248,dlrs
+81170,Nakuria,নাকুরিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Nakuria,নাকুরিয়া,104,394,199,25.090390,88.992760,38-47-221-556-268,dlrs
+81171,Pashchim Paturia,পশ্চিম পাতুরিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Paturia,পাতুরিয়া,262,1075,525,,,38-47-221-634-308,words
+81172,Purba Paturia,পূর্ব পাতুরিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Paturia,পাতুরিয়া,727,2559,1293,,,38-47-221-634-316,words
+81173,Pashchim Pechulia,পশ্চিম পেচুলিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Pechulia,পেচুলিয়া,787,2900,1426,,,38-47-221-635-308,words
+81174,Purba Pechulia,পূর্ব পেচুলিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Pechulia,পেচুলিয়া,677,2354,1175,,,38-47-221-635-316,words
+81175,Raghabpur,রাঘবপুর,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Raghabpur,রাঘবপুর,570,2008,993,25.126070,88.985340,38-47-221-699-348,dlrs
+81176,Shimulia,সিমুলিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Shimulia,সিমুলিয়া,187,732,364,25.103110,88.975330,38-47-221-739-368,dlrs
+81177,Thiot,থিয়ট,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Thiot,থিয়ট,265,1005,484,25.092410,88.967540,38-47-221-778-388,dlrs
+81178,Uttar Joypur,উত্তরজয়পুর,Joypurhat Sadar,জয়পুরহাট সদর,Dogachi,দোগাছি,Dogachhi Union,Uttar Joypur,উত্তরজয়পুর,809,2747,1365,25.122090,89.002600,38-47-221-814-408,dlrs
+81179,Berail,বেড়াইল,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Berail,বেড়াইল,152,527,265,25.042370,89.051440,38-47-412-082-028,dlrs
+81180,Bhiti,ভিটি,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Bhiti,ভিটি,554,2260,1195,25.083720,89.033969,38-47-412-087-028,dlrs
+81181,Chanda,চান্দা,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Chanda,চান্দা,138,500,261,25.050650,89.038820,38-47-412-137-048,dlrs
+81182,Chak Dadra,চক দাদরা,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Dadra Jantigram,দাদরা জন্তিগ্রাম,555,2066,982,25.080274,89.045015,38-47-412-176-048,words
+81183,Dakkhin Dadra,দক্ষিণ দাদরা,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Dadra Jantigram,দাদরা জন্তিগ্রাম,136,517,250,25.048558,89.036293,38-47-412-176-068,words
+81184,Dhulatar,ধুলাতার,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Dadra Jantigram,দাদরা জন্তিগ্রাম,575,2059,1051,25.053169,89.041746,38-47-412-176-076,ai
+81185,Janti Sardarpara,জান্তি সর্দ্দারপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Dadra Jantigram,দাদরা জন্তিগ্রাম,525,1863,927,25.070266,89.043792,38-47-412-176-188,ai
+81186,Khetu Charbaria,খেতু চারবাড়ীয়া,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Dadra Jantigram,দাদরা জন্তিগ্রাম,326,1456,605,25.073958,89.029729,38-47-412-176-208,ai
+81187,Madhya Dadra Jantigram,মধ্য দাদরা জন্তিগ্রাম,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Dadra Jantigram,দাদরা জন্তিগ্রাম,346,1309,663,25.063690,89.039119,38-47-412-176-248,ai
+81188,Shuktahar,শুক্তাহার,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Dadra Jantigram,দাদরা জন্তিগ্রাম,351,1253,626,25.058317,89.041080,38-47-412-176-368,ai
+81189,Dakkhin Jamalpur,দক্ষিণ জামালপুর,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Jamalpur,জামালপুর,629,2349,1194,25.029738,89.037599,38-47-412-393-068,same_name
+81190,Uttar Jamalpur,উত্তর জামালপুর,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Jamalpur,জামালপুর,980,3786,1864,25.039952,89.036660,38-47-412-393-408,same_name
+81191,Madhabpara,মাধবপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Madhabpara,মাধবপাড়া,293,1069,542,25.048440,89.025000,38-47-412-513-248,dlrs
+81192,Narayanpara,নারায়ণপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Narayanpara,নারায়ণপাড়া,506,1909,985,25.064549,89.026896,38-47-412-560-268,dlrs
+81193,Pashchim Sahapur,পশ্চিম সাহাপুর,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Sahapur,সাহাপুর,411,1454,748,25.052346,89.009203,38-47-412-736-308,same_name
+81194,Purba Sahapur,পূর্ব্ব সাহাপুর,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Sahapur,সাহাপুর,388,1437,726,25.049783,89.020360,38-47-412-736-316,same_name
+81195,Uri,উড়ি,Joypurhat Sadar,জয়পুরহাট সদর,Jamalpur,জামালপুর,Jamalpur Union,Uri,উড়ি,292,1083,531,25.052760,89.030080,38-47-412-813-408,dlrs
+81196,Ausgara,আউসগাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Ausgara,আউসগাড়া,371,1411,696,25.092270,89.004560,38-47-512-037-008,dlrs
+81197,Balarampur,বলরামপুর,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Balarampur,বলরামপুর,105,337,167,25.130499,89.010782,38-47-512-069-028,dlrs
+81198,Bel Amla,বেলআমলা,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Bel Amla,বেলআমলা,440,1557,778,25.126826,89.012526,38-47-512-081-028,dlrs
+81199,Chak Mohan,চকমোহন,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Chak Mohan,চকমোহন,409,1575,794,25.071355,89.007090,38-47-512-133-048,dlrs
+81200,Jumnipara,জুমনীপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Jumnipara,জুমনীপাড়া,100,318,172,25.125166,89.010328,38-47-512-399-188,dlrs
+81201,Keshabpur,কেশবপুর,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Keshabpur,কেশবপুর,343,1342,667,25.122050,89.023010,38-47-512-443-208,dlrs
+81202,Khayerdara,খয়েরদাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Khayerdara,খয়েরদাড়া,86,323,163,25.079240,89.001630,38-47-512-447-208,dlrs
+81203,Kuzishahar,কুজিসহর,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Kuzishahar,কুজিসহর,130,471,239,25.083611,88.996306,38-47-512-452-208,dlrs
+81204,Mahurul,মহুরুল,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Mahurul,মহুরুল,249,931,463,25.070890,89.008320,38-47-512-516-248,dlrs
+81205,Mandalpara,মন্ডলপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Mandalpara,মন্ডলপাড়া,136,496,243,25.082320,89.010550,38-47-512-520-248,dlrs
+81206,Mangnipara,মাঙ্গনীপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Mangnipara,মাঙ্গনীপাড়া,100,336,168,25.121628,89.011267,38-47-512-521-248,dlrs
+81207,Parulia,পারুলিয়া,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Parulia,পারুলিয়া,1233,4647,2253,25.123526,89.032042,38-47-512-633-308,dlrs
+81208,Tajpur,তাজপুর,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Tajpur,তাজপুর,211,758,379,25.069925,89.017654,38-47-512-772-388,dlrs
+81209,Kalupara,কালুপাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Tegharbisha,তেঘরবিশা,79,305,159,25.085122,89.016471,38-47-512-775-208,same_name
+81210,Tegharbisha,তেঘরবিশা,Joypurhat Sadar,জয়পুরহাট সদর,Mohammadabad,মোহাম্মদাবাদ,Mohammadabad Union,Tegharbisha,তেঘরবিশা,1266,4606,2341,25.079240,89.023410,38-47-512-775-388,dlrs
+81211,Bankhur,বনখুর,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Bankhur,বনখুর,413,1441,713,25.151353,89.022655,38-47-612-074-028,dlrs
+81212,Bara Tajpur,বড়তাজপুর,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Bara Tajpur,বড়তাজপুর,1071,3997,2016,25.147400,89.036229,38-47-612-078-028,union_list
+81213,Chhota Helkunda,ছোট হেলকুন্ডা,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Chhota Helkunda,ছোট হেলকুন্ডা,216,785,411,25.130860,89.064090,38-47-612-143-048,words
+81214,Dastapur,দস্তপুর,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Dastapur,দস্তপুর,274,973,506,25.142150,89.057040,38-47-612-179-068,dlrs
+81215,Gangadaspur,গঙ্গাদাসপুর,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Gangadaspur,গঙ্গাদাসপুর,143,516,253,25.114278,89.083236,38-47-612-282-128,dlrs
+81216,Gangarail,গাংরাইল,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Gangarail,গাংরাইল,146,543,269,25.135480,89.047070,38-47-612-283-128,dlrs
+81217,Gatanshahar,গতনশহর,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Gatanshahar,গতনশহর,262,909,454,25.139980,89.020080,38-47-612-284-128,union_list
+81218,Gobindapur,গোবিন্দপুর,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Gobindapur,গোবিন্দপুর,90,308,158,25.119747,89.081238,38-47-612-286-128,dlrs
+81219,Gopinathpur,গোপিনাথপুর,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Gopinathpur,গোপিনাথপুর,293,1119,582,25.112890,89.053914,38-47-612-288-128,dlrs
+81220,Halat,হালট,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Halat,হালট,516,1876,944,25.145150,89.076230,38-47-612-319-148,dlrs
+81221,Hatigara,হাতীগাড়া,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Hatigara,হাতীগাড়া,323,1150,572,25.136250,89.081680,38-47-612-324-148,dlrs
+81222,Helkunda,হেলকুন্ডা,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Helkunda,হেলকুন্ডা,937,3492,1730,25.118240,89.067070,38-47-612-326-148,dlrs
+81223,Jalatul,জলাটুল,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Jalatul,জলাটুল,468,1673,803,25.130480,89.076360,38-47-612-392-188,dlrs
+81224,Parbatta,পারবাট্টা,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Parbatta,পারবাট্টা,214,765,387,25.155743,89.028767,38-47-612-632-308,dlrs
+81225,Purana Pail,পুরান আপইল,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Purana Pail,পুরান আপইল,1059,3883,1983,25.138220,89.031280,38-47-612-636-308,dlrs
+81226,Shalgaon,শালগাঁও,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Shalgaon,শালগাঁও,201,720,362,25.141197,89.047873,38-47-612-737-368,dlrs
+81227,Shyampur,শ্যামপুর,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Shyampur,শ্যামপুর,209,765,399,25.130630,89.043840,38-47-612-740-368,ai
+81228,Tulat,তুলট,Joypurhat Sadar,জয়পুরহাট সদর,Puranapail,পুরানাপৈল,Puranapail Union,Tulat,তুলট,343,1420,688,25.144390,89.082120,38-47-612-780-388,dlrs
+81229,Adarshapara,আদর্শপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,108,341,176,,,38-58-60-001-425-008,same_name
+81230,Chandavita,চান্দাভিটা,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,20,82,42,,,38-58-60-001-425-048,ai
+81231,Kalai Hospital,কালাই হসপিটাল,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,28,77,42,,,38-58-60-001-425-256,words
+81232,Kalai Kazipara,কালাই কাজীপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,151,538,295,,,38-58-60-001-425-280,words
+81233,Kalai Natunbazar,কালাই নতুনবাজার,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,141,513,277,,,38-58-60-001-425-296,ai
+81234,Thupsara,থুপসারা,Kalai,কালাই,,,Kalai Paurashava,Thupsara,থুপসারা,283,964,486,25.071070,89.161340,38-58-60-001-769-388,dlrs
+81235,Kalai Akandapara,কালাই কান্দাপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,123,423,218,,,38-58-60-002-425-224,words
+81236,Kalai Fakirpara,কালাই ফকিরপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,7,21,11,,,38-58-60-002-425-248,words
+81237,Kalai Purbapara,কালাই পূর্বপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,272,906,477,,,38-58-60-002-425-304,words
+81238,Kalai Upazila Chattar,কালাই উপজেলা ছাত্তার,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,166,591,277,,,38-58-60-002-425-312,ai
+81239,Masterpara,মাস্টারপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,46,178,96,,,38-58-60-002-425-348,same_name
+81240,Panchshira,পাঁচশিরা,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,299,1082,525,,,38-58-60-002-425-408,ai
+81241,Pourapara,পৌরাপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,42,154,77,,,38-58-60-002-425-416,ai
+81242,Duranja,দুরঞ্জ,Kalai,কালাই,,,Kalai Paurashava,Duranja,দুরঞ্জ,289,1077,545,25.074290,89.178200,38-58-60-003-172-068,dlrs
+81243,Hatior Nayapara,হাতিউর নয়াপাড়া,Kalai,কালাই,,,Kalai Paurashava,Hatior,হাতিউর,130,467,231,,,38-58-60-003-317-156,words
+81244,Sitahar Adarshapara,সীতাহার আদর্শপাড়া,Kalai,কালাই,,,Kalai Paurashava,Hatior,হাতিউর,99,299,146,,,38-58-60-003-317-368,ai
+81245,Kalai Collegepara,কালাই কলেজপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,159,578,299,,,38-58-60-003-425-232,ai
+81246,Aora,আওরা,Kalai,কালাই,,,Kalai Paurashava,Aora,আওরা,407,1420,726,25.067420,89.189730,38-58-60-004-036-008,dlrs
+81247,Aora,আওরা,Kalai,কালাই,,,Kalai Paurashava,Aora,আওরা,478,1681,869,25.067420,89.189730,38-58-60-005-036-016,dlrs
+81248,Kalimoharpara,কালীমোহরপাড়া,Kalai,কালাই,,,Kalai Paurashava,Aora,আওরা,92,324,152,,,38-58-60-006-036-208,ai
+81249,Purba Sarail,পূর্ব সরাইল,Kalai,কালাই,,,Kalai Paurashava,Purba Sarail,পূর্ব সরাইল,360,1262,618,25.058720,89.199800,38-58-60-006-622-308,dlrs
+81250,Bara Belalpara,বড় বেলালপাড়া,Kalai,কালাই,,,Kalai Paurashava,Dahara,ডহরা,25,71,38,,,38-58-60-007-166-028,ai
+81251,Dahara,ডহরা,Kalai,কালাই,,,Kalai Paurashava,Dahara,ডহরা,85,265,142,,,38-58-60-007-166-068,dlrs
+81252,Thushigaripara,থুশিগাড়িপাড়া,Kalai,কালাই,,,Kalai Paurashava,Dahara,ডহরা,44,173,82,,,38-58-60-007-166-388,ai
+81253,Mulgram Fakirpara,মূলগ্রাম ফকিরপাড়া,Kalai,কালাই,,,Kalai Paurashava,Mulgram,মুলগ্রাম,58,191,96,,,38-58-60-007-510-256,words
+81254,Mulgram Madhyapara,মূলগ্রাম মধ্যপাড়া,Kalai,কালাই,,,Kalai Paurashava,Mulgram,মুলগ্রাম,174,584,308,,,38-58-60-007-510-272,words
+81255,Mulgram Mandalpara,মূলগ্রাম মন্ডলপাড়া,Kalai,কালাই,,,Kalai Paurashava,Mulgram,মুলগ্রাম,38,131,73,,,38-58-60-007-510-280,words
+81256,Mulgram Purbapara,মূলগ্রাম পূর্বপাড়া,Kalai,কালাই,,,Kalai Paurashava,Mulgram,মুলগ্রাম,84,338,177,,,38-58-60-007-510-288,words
+81257,Dahara,ডহরা,Kalai,কালাই,,,Kalai Paurashava,Dahara,ডহরা,30,114,52,,,38-58-60-008-166-076,dlrs
+81258,Dhap Kalai,ধাপ কালাই,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,131,443,224,,,38-58-60-008-425-068,words
+81259,Kathail,কাথাইল,Kalai,কালাই,,,Kalai Paurashava,Kathail,কাথাইল,156,522,280,25.052050,89.170420,38-58-60-008-430-208,dlrs
+81260,Mulgram Dakkhinpara,মূলগ্রাম দক্ষিণপাড়া,Kalai,কালাই,,,Kalai Paurashava,Mulgram,মুলগ্রাম,101,354,180,,,38-58-60-008-510-248,words
+81261,Mulgram Hindupara,মূলগ্রাম হিন্দুপাড়া,Kalai,কালাই,,,Kalai Paurashava,Mulgram,মুলগ্রাম,69,249,130,,,38-58-60-008-510-264,words
+81262,Kalai Talukdarpara,কালাই তালুকদারপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,92,289,152,,,38-58-60-009-425-208,words
+81263,Kalai Afzal Talukderpara,কালাই আফজাল তালুকদারপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,96,332,183,,,38-58-60-009-425-216,ai
+81264,Kalai Dokandarpara,কালাই দোকানদারপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,82,272,146,,,38-58-60-009-425-240,ai
+81265,Kalai Jummapara,কালাই জুম্মপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,38,143,75,,,38-58-60-009-425-264,words
+81266,Kalai Karmakarpara,কালাই কর্মকারপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,52,185,96,,,38-58-60-009-425-272,ai
+81267,Kalai Munsipara,কালাই মুন্সীপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,58,186,96,,,38-58-60-009-425-288,words
+81268,Nail Pukurpara,নাইল পাকুড়িয়াপাড়া,Kalai,কালাই,,,Kalai Paurashava,Kalai,কালাই,40,118,65,,,38-58-60-009-425-368,ai
+81269,Balati,বালাটি,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Balati,বালাটি,161,646,321,25.059450,89.153960,38-58-109-078-028,dlrs
+81270,Pashchim Balait,পশ্চিম বালাইট,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Balati,বালাটি,80,298,144,,,38-58-109-078-308,ai
+81271,Surail,সড়াইল,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Balati,বালাটি,116,466,244,,,38-58-109-078-368,dlrs
+81272,Bamanihari,বামনিহাড়ী,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Bamanihari,বামনিহাড়ী,19,88,41,25.066260,89.152910,38-58-109-081-028,dlrs
+81273,Banihara,বানিহারা,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Banihara,বানিহারা,247,890,441,,,38-58-109-083-028,dlrs
+81274,Dakkhin Bhabki,দক্ষিণ ভাবকী,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Bhabki,ভাবকী,114,420,223,,,38-58-109-087-068,words
+81275,Dakkhin Bhabki Adarshapara,দক্ষিণ ভাবকী আদর্শপাড়া,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Bhabki,ভাবকী,103,427,211,,,38-58-109-087-076,words
+81276,Uttar Bhabki,উত্তর ভাবকী,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Bhabki,ভাবকী,146,493,260,,,38-58-109-087-408,words
+81277,Borai,বোরাই,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Borai,বোরাই,320,1083,561,25.094740,89.197730,38-58-109-094-028,dlrs
+81278,Raghobpur,রাঘবপুর,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Borai,বোরাই,191,640,321,,,38-58-109-094-348,dlrs
+81279,Ekdala,একডালা,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Ekdala,একডালা,124,469,241,25.063620,89.143320,38-58-109-206-088,dlrs
+81280,Harunja,হারুঞ্জা,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Harunja,হারুঞ্জা,948,3172,1663,25.044800,89.150890,38-58-109-316-148,dlrs
+81281,Durgapara,দুর্গাপাড়া,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Hatior,হাতিউর,81,278,137,,,38-58-109-317-068,same_name
+81282,Hatior,হাতিউর,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Hatior,হাতিউর,506,1717,859,,,38-58-109-317-148,dlrs
+81283,Jhamutpur,ঝামুটপুর,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Jhamutpur,ঝামুটপুর,385,1333,685,25.092080,89.188960,38-58-109-389-188,dlrs
+81284,Kathail Gopinathpur,কাথাইল গোপিনাথপুর,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Kathail Gopinathpur,কাথাইল গোপিনাথপুর,157,581,280,25.055680,89.133630,38-58-109-431-208,dlrs
+81285,Dakkhin Pakuria,দক্ষিণ পাকুরিয়া,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Kharija Pakuria,খারিজা পাকুরিয়া,119,439,213,,,38-58-109-433-068,words
+81286,Uttar Pakuria,উত্তর পাকুরিয়া,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Kharija Pakuria,খারিজা পাকুরিয়া,71,256,132,,,38-58-109-433-408,same_name
+81287,Murail,মুরাইল,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Murail,মুরাইল,172,552,287,25.056610,89.145230,38-58-109-511-248,dlrs
+81288,Rupnarayanpur,রুপনারায়নপুর,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Rupnarayanpur,রুপনারায়নপুর,25,83,45,,,38-58-109-690-348,dlrs
+81289,Hajipara,হাজীপাড়া,Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Thupsara,থুপসারা,153,511,247,,,38-58-109-768-148,words
+81290,Nayapara (Kosilpur),নয়াপাড়া (কোশিলপুর),Kalai,কালাই,Ahammedabad,আহম্মেদাবাদ,Ahmmedabad Union,Thupsara,থুপসারা,81,276,157,,,38-58-109-768-268,ai
+81291,Atahar,আতাহার,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Atahar,আতাহার,409,1328,696,25.003240,89.170530,38-58-407-040-008,dlrs
+81292,Badauchcha,বাদাউচ্চ,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Badauchcha,বাদাউচ্চ,417,1409,752,25.020570,89.179380,38-58-407-074-028,dlrs
+81293,Bakhara,বাখরা,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Bakhara,বাখরা,497,1727,883,25.000260,89.190360,38-58-407-077-028,dlrs
+81294,Belgaria,বেলগাড়ীয়া,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Bakhara,বাখরা,116,378,189,,,38-58-407-077-036,union_list
+81295,Bamangaon,বামনগাঁও,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Bamangaon,বামনগাঁও,433,1427,728,25.007750,89.170750,38-58-407-080-028,dlrs
+81296,Begungaon,বেগুনগাঁও,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Begungaon,বেগুনগাঁও,541,1886,933,25.038360,89.175690,38-58-407-085-028,dlrs
+81297,Dakkhin Maheshpur,দক্ষিণ মহেষপুর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Dakkhin Maheshpur,দক্ষিণ মহেষপুর,398,1234,664,,,38-58-407-167-068,dlrs
+81298,Elta,এলতা,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Elta,এলতা,238,789,396,25.042950,89.186920,38-58-407-207-088,dlrs
+81299,Imampur,ইমামপুর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Elta,এলতা,132,433,230,,,38-58-407-207-168,union_list
+81300,Ghaturia,ঘাটুরিয়া,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Ghaturia,ঘাটুরিয়া,408,1516,755,24.991080,89.180520,38-58-407-278-128,dlrs
+81301,Nanahar,নানাহার,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Ghaturia,ঘাটুরিয়া,139,484,246,25.000070,89.174900,38-58-407-278-268,union_list
+81302,Bistapur,বিষ্টপুর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Hajipur,হাজিপুর,93,300,156,,,38-58-407-315-028,union_list
+81303,Hajipur,হাজিপুর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Hajipur,হাজিপুর,302,1017,519,24.986530,89.181250,38-58-407-315-148,dlrs
+81304,Jindarpur,জিন্দারপুর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Jindarpur,জিন্দারপুর,277,1002,485,25.017150,89.176280,38-58-407-390-188,dlrs
+81305,Dhap Kadirpur,ধাপ- কাদিরপুর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Kadirpur,কাদিরপুর,101,345,191,,,38-58-407-424-068,union_list
+81306,Kadirpur,কাদিরপুর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Kadirpur,কাদিরপুর,570,1895,953,25.012640,89.184920,38-58-407-424-208,dlrs
+81307,Molamgari,মোলামগাড়ী,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Kadirpur,কাদিরপুর,542,1832,928,,,38-58-407-424-248,union_list
+81308,Karimpur,করিমপুর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Karimpur,করিমপুর,355,1155,596,25.027690,89.159450,38-58-407-427-208,dlrs
+81309,Pashchim Kujail,পশ্চিম কুজাইল,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Kujail,কুজাইল,249,904,446,,,38-58-407-434-308,union_list
+81310,Purba Kujail,পূর্ব কুজাইল,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Kujail,কুজাইল,246,780,405,,,38-58-407-434-316,union_list
+81311,Madarpur,মাদারপুর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Madarpur,মাদারপুর,303,1003,502,25.032710,89.175330,38-58-407-503-248,dlrs
+81312,Mahiram,মহিরম,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Mahiram,মহিরম,93,291,140,25.023580,89.176380,38-58-407-505-248,dlrs
+81313,Damthar,দামথর,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Purba Itail,পূর্বইটাইল,55,171,97,,,38-58-407-620-068,union_list
+81314,Purba Itail,পূর্বইটাইল,Kalai,কালাই,Zindarpur,জিন্দারপুর,Jindarpur Union,Purba Itail,পূর্বইটাইল,652,2051,1054,,,38-58-407-620-308,dlrs
+81315,Abdalsing,আবদাল সিং,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Abdalsing,আবদাল সিং,162,541,273,25.129570,89.207170,38-58-507-034-008,dlrs
+81316,Anihar,অনিহার,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Anihar,অনিহার,66,215,115,25.126743,89.212932,38-58-507-035-008,dlrs
+81317,Arazi Garail,আরজি গাড়ইল,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Arazi Garail,আরজি গাড়ইল,103,328,173,25.150760,89.215190,38-58-507-038-008,dlrs
+81318,Baligram,বলিগ্রাম,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Baligram,বলিগ্রাম,368,1383,678,25.152800,89.176050,38-58-507-079-028,dlrs
+81319,Chak Shalukgari,চক শালুকগাড়ী,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Baligram,বলিগ্রাম,188,647,329,25.146512,89.178248,38-58-507-079-048,union_list
+81320,Bandighi,বানদিঘী,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Bandighi,বানদিঘী,230,863,433,25.140800,89.220900,38-58-507-082-028,dlrs
+81321,Bezkhanda,বেজখন্ড,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Bezkhanda,বেজখন্ড,167,548,259,25.167410,89.196260,38-58-507-086-028,dlrs
+81322,Bherendi,ভেরেন্ডী,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Bherendi,ভেরেন্ডী,272,880,445,25.116874,89.202288,38-58-507-089-028,dlrs
+81323,Bhauzapatar,ভাউজাপাতার,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Biala,বিয়ালা,230,725,364,25.159482,89.191712,38-58-507-091-028,union_list
+81324,Biala,বিয়ালা,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Biala,বিয়ালা,620,2218,1108,25.153370,89.196730,38-58-507-091-036,dlrs
+81325,Bolishibsamudra,বলিশিব সমুদ্র,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Bolishibsamudra,বলিশিব সমুদ্র,224,716,366,25.160890,89.214910,38-58-507-093-028,dlrs
+81326,Chhatragram,ছত্রগ্রাম,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Chhatragram,ছত্রগ্রাম,240,789,401,25.136400,89.215480,38-58-507-132-048,union_list
+81327,Raghunathpur,রঘুনাথপুর,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Chhatragram,ছত্রগ্রাম,140,530,260,25.136820,89.212180,38-58-507-132-348,union_list
+81328,Ashurail,আশুরাইল,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Daudia,দাউদিয়া,150,500,250,25.120650,89.174840,38-58-507-168-008,union_list
+81329,Daudia,দাউদিয়া,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Daudia,দাউদিয়া,180,561,297,25.115980,89.175860,38-58-507-168-068,dlrs
+81330,Garail,গাড়ইল,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Garail,গাড়ইল,306,1024,502,25.146630,89.214080,38-58-507-277-128,dlrs
+81331,Himail,হিমাইল,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Himail,হিমাইল,239,815,436,25.166780,89.193380,38-58-507-318-148,dlrs
+81332,Paikshwar,পাইকর,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Inkkhur,ইনক্ষুর,134,451,235,25.118230,89.194520,38-58-507-352-308,dlrs
+81333,Ulipur,উলিপুর,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Inkkhur,ইনক্ষুর,257,888,474,25.114570,89.201300,38-58-507-352-408,union_list
+81334,Kantahar,কাঁটাহার,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Kantahar,কাঁটাহার,278,955,473,25.111139,89.167299,38-58-507-426-208,dlrs
+81335,Kusumsara,কুসুম সারা,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Kusumsara,কুসুম সারা,527,1802,905,25.108390,89.183490,38-58-507-435-208,dlrs
+81336,Matrai,মাত্রাই,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Matrai,মাত্রাই,1113,3963,1981,25.132180,89.193670,38-58-507-508-248,dlrs
+81337,Parbatipur,পার্বতীপুর,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Parbatipur,পার্বতীপুর,140,486,245,25.163790,89.198440,38-58-507-615-308,dlrs
+81338,Balakhur,বালাখুর,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Samshira,সমশীরা,171,583,273,25.119342,89.162096,38-58-507-724-028,union_list
+81339,Samshira,সমশীরা,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Samshira,সমশীরা,313,1035,536,25.121010,89.164560,38-58-507-724-368,dlrs
+81340,Santar,সাঁতার,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Santar,সাঁতার,188,596,303,25.105139,89.188588,38-58-507-725-368,ai
+81341,Shailgun,শাইলগুণ,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Shalgun,শালগুন,743,2587,1305,25.132570,89.179260,38-58-507-727-368,union_list
+81342,Shibsamudra,শিবসমুদ্র,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Shibsamudra,শিবসমুদ্র,382,1273,648,25.155120,89.214810,38-58-507-728-368,dlrs
+81343,Bhagina Pathar,বাগিনাপাতার,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Silimpur,সিলিমপুর,85,306,161,25.156905,89.187093,38-58-507-730-028,union_list
+81344,Lakkhichapar,লক্ষিচাপর,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Silimpur,সিলিমপুর,155,534,269,25.147875,89.191171,38-58-507-730-228,union_list
+81345,Silimpur,সিলিমপুর,Kalai,কালাই,Matrai,মাত্রাই,Matrai Union,Silimpur,সিলিমপুর,205,751,367,25.152330,89.185740,38-58-507-730-368,dlrs
+81346,Burail,বুরইল,Kalai,কালাই,Punot,পুনট,Punat Union,Burail,বুরইল,175,554,285,25.052770,89.235500,38-58-607-095-028,dlrs
+81347,Chakalmua,চাকলমুয়া,Kalai,কালাই,Punot,পুনট,Punat Union,Burail,বুরইল,403,1302,680,,,38-58-607-095-048,union_list
+81348,Chak Murail,চক মূরাইল,Kalai,কালাই,Punot,পুনট,Punat Union,Gar Balani Nandail,গড় বলানী নান্দাইল,210,711,356,,,38-58-607-276-048,words
+81349,Dighipara,দিঘীপাড়া,Kalai,কালাই,Punot,পুনট,Punat Union,Gar Balani Nandail,গড় বলানী নান্দাইল,141,508,235,,,38-58-607-276-068,union_list
+81350,Nandail,নান্দাইল,Kalai,কালাই,Punot,পুনট,Punat Union,Gar Balani Nandail,গড় বলানী নান্দাইল,463,1521,792,25.063010,89.215730,38-58-607-276-268,union_list
+81351,Gobindapur,গোবিন্দপুর,Kalai,কালাই,Punot,পুনট,Punat Union,Gobindapur,গোবিন্দপুর,219,730,386,25.059150,89.241700,38-58-607-279-128,dlrs
+81352,Gohara,গোহারা,Kalai,কালাই,Punot,পুনট,Punat Union,Gohara,গোহারা,50,184,96,25.071920,89.214520,38-58-607-280-128,dlrs
+81353,Utrail,উৎরাইল,Kalai,কালাই,Punot,পুনট,Punat Union,Gohara,গোহারা,104,357,176,,,38-58-607-280-408,union_list
+81354,Gopinathpur,গোপীনাথপুর,Kalai,কালাই,Punot,পুনট,Punat Union,Gopinathpur,গোপীনাথপুর,98,340,171,25.063420,89.224330,38-58-607-281-128,dlrs
+81355,Jagadambur,জগডুম্বর,Kalai,কালাই,Punot,পুনট,Punat Union,Jagadambur,জগডুম্বর,326,1062,553,25.065750,89.230820,38-58-607-386-188,dlrs
+81356,Madai,মাদাই,Kalai,কালাই,Punot,পুনট,Punat Union,Madai,মাদাই,336,1079,555,,,38-58-607-502-248,dlrs
+81357,Moail,মোয়াইল,Kalai,কালাই,Punot,পুনট,Punat Union,Moail,মোয়াইল,258,847,426,,,38-58-607-509-248,dlrs
+81358,Panchgaon,পাঁচগাঁও,Kalai,কালাই,Punot,পুনট,Punat Union,Panchgaon,পাঁচগাঁও,984,3267,1688,,,38-58-607-614-308,dlrs
+81359,Tishrapara,তিশরাপাড়া,Kalai,কালাই,Punot,পুনট,Punat Union,Panchgaon,পাঁচগাঁও,141,452,241,,,38-58-607-614-388,union_list
+81360,Bafalgari,বফলগাড়ী,Kalai,কালাই,Punot,পুনট,Punat Union,Punat,পুনট,304,1001,509,25.029810,89.214970,38-58-607-616-028,union_list
+81361,Dingrapara,ডিংড়াপাড়া,Kalai,কালাই,Punot,পুনট,Punat Union,Punat,পুনট,266,919,480,25.036910,89.231730,38-58-607-616-068,union_list
+81362,Kharpa,খরপা,Kalai,কালাই,Punot,পুনট,Punat Union,Punat,পুনট,132,394,182,25.028740,89.223630,38-58-607-616-208,union_list
+81363,Panchpaika,পাঁচপাইকা,Kalai,কালাই,Punot,পুনট,Punat Union,Punat,পুনট,362,1190,592,,,38-58-607-616-308,union_list
+81364,Pashchim Nayapara,পশ্চিম নয়াপাড়া,Kalai,কালাই,Punot,পুনট,Punat Union,Punat,পুনট,87,352,179,,,38-58-607-616-316,words
+81365,Punat,পুনট,Kalai,কালাই,Punot,পুনট,Punat Union,Punat,পুনট,1352,4880,2473,25.046260,89.218930,38-58-607-616-324,dlrs
+81366,Purba Nayapara,পূর্ব নয়া পাড়া,Kalai,কালাই,Punot,পুনট,Punat Union,Punat,পুনট,127,452,250,,,38-58-607-616-332,same_name
+81367,Purba Deogaon,পূর্বদেওগাঁও,Kalai,কালাই,Punot,পুনট,Punat Union,Purba Deogaon,পূর্বদেওগাঁও,417,1445,760,,,38-58-607-618-308,dlrs
+81368,Purba Durgapur,পূর্বদূর্গাপুর,Kalai,কালাই,Punot,পুনট,Punat Union,Purba Durgapur,পূর্বদূর্গাপুর,238,808,400,25.036580,89.192260,38-58-607-619-308,dlrs
+81369,Radhanagar,রাধানগর,Kalai,কালাই,Punot,পুনট,Punat Union,Radhanagar,রাধানগর,251,857,430,,,38-58-607-689-348,dlrs
+81370,Dhapshikta,ধাপশিক্তা,Kalai,কালাই,Punot,পুনট,Punat Union,Shikta,সিকটা,255,901,460,,,38-58-607-729-068,ai
+81371,Shikta,সিকটা,Kalai,কালাই,Punot,পুনট,Punat Union,Shikta,সিকটা,683,2252,1142,25.030780,89.231030,38-58-607-729-368,dlrs
+81372,Bhugoil,ভূগোইল,Kalai,কালাই,Punot,পুনট,Punat Union,Talkhur,তালখুর,427,1437,737,,,38-58-607-766-028,union_list
+81373,Talkhur,তালখুর,Kalai,কালাই,Punot,পুনট,Punat Union,Talkhur,তালখুর,186,631,324,25.068240,89.242130,38-58-607-766-388,dlrs
+81374,Arbab,আরবাব,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Arbab,আরবাব,41,153,82,25.094110,89.204320,38-58-773-039-008,dlrs
+81375,Bagail,বাগইল,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Bagail,বাগইল,164,572,277,,,38-58-773-075-028,dlrs
+81376,Bahuti,বহুতি,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Bahuti,বহুতি,161,546,281,25.111900,89.210630,38-58-773-076-028,dlrs
+81377,Durgapur,দুর্গাপুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Bahuti,বহুতি,242,864,415,25.107940,89.212070,38-58-773-076-068,union_list
+81378,Joypur,জয়পুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Bahuti,বহুতি,82,300,152,25.116450,89.211290,38-58-773-076-188,dlrs
+81379,Basura,বাসুরা,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Basura,বাসুরা,271,914,490,25.086220,89.263400,38-58-773-084-028,dlrs
+81380,Bhatahar,ভাটাহার,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Bhatahar,ভাটাহার,132,432,221,25.129030,89.233080,38-58-773-088-028,dlrs
+81381,Binail,বিনইল,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Binail,বিনইল,430,1419,712,25.099370,89.217560,38-58-773-092-028,dlrs
+81382,Chak Barai,চক বারই,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Chak Barai,চক বারই,113,380,185,,,38-58-773-129-048,dlrs
+81383,Chak Basura,চক বাসুরা,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Chak Basura,চক বাসুরা,60,183,91,,,38-58-773-130-048,dlrs
+81384,Chenchuria,চেঁচুরিয়া,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Chenchuria,চেঁচুরিয়া,166,571,300,,,38-58-773-131-048,dlrs
+81385,Dhunat,ধুনট,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Dhunat,ধুনট,329,1104,544,25.091070,89.212060,38-58-773-170-068,dlrs
+81386,Aklapara,আকলাপাড়া,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Dudhail,দুধাইল,277,937,466,25.113400,89.243740,38-58-773-171-008,union_list
+81387,Dudhail,দুধাইল,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Dudhail,দুধাইল,278,991,521,25.111710,89.231550,38-58-773-171-068,dlrs
+81388,Nayapara,নয়াপাড়া,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Dudhail,দুধাইল,134,465,252,25.114970,89.226070,38-58-773-171-268,union_list
+81389,Ganeshpur,গণেশপুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Ganeshpur,গণেশপুর,24,74,35,,,38-58-773-274-128,dlrs
+81390,Amlapukur,আমলাপুকুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Gangadaspur,গঙ্গাদাসপুর,23,83,42,,,38-58-773-275-008,union_list
+81391,Basilapara,বাশিলাপাড়া,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Gangadaspur,গঙ্গাদাসপুর,230,759,380,,,38-58-773-275-028,union_list
+81392,Elyagari,এল্লাগাড়ী,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Gangadaspur,গঙ্গাদাসপুর,96,345,169,,,38-58-773-275-088,union_list
+81393,Gangadaspur,গঙ্গাদাসপুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Gangadaspur,গঙ্গাদাসপুর,197,648,326,25.075820,89.246270,38-58-773-275-128,dlrs
+81394,Jagannathpur,জগন্নাথপুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Jagannathpur,জগন্নাথপুর,56,174,92,,,38-58-773-387-188,dlrs
+81395,Jamura,জামুরা,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Jamura,জামুরা,289,947,490,25.090440,89.267770,38-58-773-388-188,dlrs
+81396,Karamka,করমকা,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Karamka,করমকা,162,539,290,,,38-58-773-428-208,union_list
+81397,Kashipur,কাশীপুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Kashipur,কাশীপুর,214,731,363,25.123660,89.217580,38-58-773-429-208,dlrs
+81398,Mandai,মান্দাই,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Mandai,মান্দাই,217,698,366,25.105580,89.226800,38-58-773-506-248,dlrs
+81399,Moslemganj Bazar,মুসলিমগঞ্জ বাজার,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Mandai,মান্দাই,92,375,214,25.106080,89.232770,38-58-773-506-256,ai
+81400,Mastar,মাস্তর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Mastar,মাস্তর,128,415,213,25.074920,89.229960,38-58-773-507-248,dlrs
+81401,Uttar Mastar,উত্তর মাস্তর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Mastar,মাস্তর,75,330,165,,,38-58-773-507-408,union_list
+81402,Nimerpara,নিমের পাড়া,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Nimerpara,নিমের পাড়া,59,211,116,25.102710,89.227030,38-58-773-545-268,union_list
+81403,Nunaj,নুনুজ,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Nunaj,নুনুজ,248,878,450,25.084420,89.255920,38-58-773-546-268,dlrs
+81404,Paikpara,পাইকপাড়া,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Paikpara,পাইকপাড়া,209,671,345,25.121460,89.231080,38-58-773-613-308,dlrs
+81405,Jaminpur,জমিনপুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Pur,পুর,72,261,127,25.087120,89.249820,38-58-773-617-188,union_list
+81406,Maltia,মালটিয়া,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Pur,পুর,59,230,106,,,38-58-773-617-248,union_list
+81407,Pur,পুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Pur,পুর,210,711,374,25.093760,89.248850,38-58-773-617-308,dlrs
+81408,Sheikhpur,শেখপুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Pur,পুর,121,399,201,25.094660,89.256920,38-58-773-617-368,union_list
+81409,Purba Krishnapur,পূর্বকৃষ্ণপুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Purba Krishnapur,পূর্বকৃষ্ণপুর,348,1179,589,,,38-58-773-621-308,dlrs
+81410,Saranja,সারঞ্জা,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Saranja,সারঞ্জা,193,693,333,25.088150,89.236330,38-58-773-726-368,dlrs
+81411,Sripur,শ্রীপুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Sripur,শ্রীপুর,131,496,271,,,38-58-773-731-368,dlrs
+81412,Chak Takahut,চকটাকাহুত,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Takahut,টাকাহুত,92,402,175,25.102810,89.231730,38-58-773-765-048,union_list
+81413,Takahut,টাকাহুত,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Takahut,টাকাহুত,383,1188,609,25.096940,89.242860,38-58-773-765-388,dlrs
+81414,Talora Baguni,তালোড়াবাগুনী,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Talora Baguni,তালোড়াবাগুনী,413,1437,729,25.075660,89.203610,38-58-773-767-388,dlrs
+81415,Thal,থল,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Udaypur,উদয়পুর,222,782,400,25.084280,89.224000,38-58-773-803-388,union_list
+81416,Udaypur,উদয়পুর,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Udaypur,উদয়পুর,187,654,332,25.082120,89.230680,38-58-773-803-408,dlrs
+81417,Uttar Telihar,উত্তর তেলিহার,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Uttar Telihar,উত্তর তেলিহার,320,1108,558,,,38-58-773-804-408,dlrs
+81418,Uttar Telihar Bhusha,উত্তর তেলিহার ভুষা,Kalai,কালাই,Udaipur,উদয়পুর,Udaypur Union,Uttar Telihar,উত্তর তেলিহার,136,467,235,,,38-58-773-804-416,ai
+81419,Battali,বাথইল,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,45,160,79,,,38-61-67-001-743-028,same_name
+81420,Ghonapara,ঘোনাপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,26,95,48,,,38-61-67-001-743-128,same_name
+81421,Madhyapara,মধ্যপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,134,570,238,,,38-61-67-001-743-248,words
+81422,Mridhapara,মৃধাপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,129,423,212,,,38-61-67-001-743-256,dlrs
+81423,Munsipara,মুন্সীপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,38,138,68,,,38-61-67-001-743-264,same_name
+81424,Namapara,নামাপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,208,729,374,,,38-61-67-001-743-268,same_name
+81425,Shahapara,শাহপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,104,366,184,,,38-61-67-001-743-376,same_name
+81426,Burail,বুরাইল,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Burail,বুরাইল,330,1108,577,25.056620,89.116010,38-61-67-002-083-028,dlrs
+81427,Fakirpara,ফকির পাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,53,163,87,,,38-61-67-002-743-108,same_name
+81428,Himadri,হিমাদ্রি,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,50,157,75,,,38-61-67-002-743-148,ai
+81429,Kamargari,কামারগাড়ী,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,91,309,157,,,38-61-67-002-743-208,ai
+81430,Nardanpara,নরদানপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,33,129,57,,,38-61-67-002-743-276,ai
+81431,Sakidarpara,সাকিদারপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Telabadul,তেলাবদল,112,395,206,,,38-61-67-002-743-368,ai
+81432,Dhankurail,ধানকুরাইল,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,107,400,196,,,38-61-67-003-409-068,ai
+81433,Islampur,ইসলামপুর,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,63,217,100,,,38-61-67-003-409-168,same_name
+81434,Malipara,মালিপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,136,495,275,,,38-61-67-003-409-268,same_name
+81435,Paikpara,পাইকপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,120,364,194,,,38-61-67-003-409-328,dlrs
+81436,Patbari,পাটিবাড়ী,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,57,211,117,,,38-61-67-003-409-336,same_name
+81437,Sagrampur,সাগরামপুর,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,43,145,83,,,38-61-67-003-409-388,ai
+81438,Dighipara,দিঘীপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,101,350,184,,,38-61-67-004-409-076,same_name
+81439,Khalishagari,খলিশাগাড়ী,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,282,877,450,,,38-61-67-004-409-224,dlrs
+81440,Khetlal Sadar,ক্ষেতলাল সদর,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,266,843,403,,,38-61-67-004-409-232,words
+81441,Surjaban,সূর্যবান,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,212,692,378,,,38-61-67-004-409-404,ai
+81442,Ghugail,ঘুঘাইল,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Ati,আটি,42,133,61,,,38-61-67-005-038-128,ai
+81443,Bakshipara,বক্সীপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,72,240,124,,,38-61-67-005-409-028,ai
+81444,Kanpara,কানপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,41,121,64,,,38-61-67-005-409-208,same_name
+81445,Koralgari,করালগাড়ী,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,254,869,453,,,38-61-67-005-409-248,ai
+81446,Rampura,রামপুরা,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,263,950,490,,,38-61-67-005-409-368,same_name
+81447,Fakirpara,ফকির পাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,202,683,339,,,38-61-67-006-409-108,same_name
+81448,Jaliapara,জালিয়া পাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,272,929,485,,,38-61-67-006-409-188,same_name
+81449,Sardarpara,সর্দ্দারপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,85,276,139,,,38-61-67-006-409-396,same_name
+81450,Khunziapara,খুনজিয়াপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,111,373,191,,,38-61-67-007-409-240,ai
+81451,Mundail,মুন্দাইল,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,348,1159,590,,,38-61-67-007-409-276,same_name
+81452,Rasalpara,রসালপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,125,419,216,,,38-61-67-007-409-376,ai
+81453,Bhasila,ভাসিলা,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Bhasila,ভাসিলা,430,1484,748,25.016210,89.133390,38-61-67-008-080-028,dlrs
+81454,Gaduka,গাদুকা,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,89,296,144,,,38-61-67-008-409-128,ai
+81455,Itakhola,ইটাখোলা,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,209,765,377,25.029430,89.129320,38-61-67-008-409-176,same_name
+81456,Kazipara,কাজিপাড়া,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,53,170,86,,,38-61-67-008-409-216,dlrs
+81457,Herakula,হেরাকুলা,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Khetlal,ক্ষেতলাল,288,980,510,25.024840,89.134630,38-61-67-009-409-148,ai
+81458,Shakharanja,শাখারঞ্জ,Khetlal,ক্ষেতলাল,,,Khetlal Paurashava,Shakharanja,শাখারঞ্জ,347,1154,573,25.019450,89.151810,38-61-67-009-701-368,dlrs
+81459,Aklas,আকলাস,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Aklas,আকলাস,62,205,122,24.973550,89.165930,38-61-109-034-008,dlrs
+81460,Shyampur,শ্যামপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Aklas,আকলাস,66,220,121,24.976477,89.159450,38-61-109-034-368,ai
+81461,Alampur,আলমপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Alampur,আলমপুর,626,2328,1211,24.957650,89.169210,38-61-109-035-008,dlrs
+81462,Nalpukur,নলপুকুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Alampur,আলমপুর,121,400,202,24.962723,89.161953,38-61-109-035-268,same_name
+81463,Alipur,আলীপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Banaich,বানাইচ,196,680,343,24.977311,89.127005,38-61-109-074-008,union_list
+81464,Banaich,বানাইচ,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Banaich,বানাইচ,169,571,297,24.974080,89.125830,38-61-109-074-028,dlrs
+81465,Hapania,হাপুনিয়া,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Banaich,বানাইচ,71,202,104,24.969424,89.112007,38-61-109-074-148,union_list
+81466,Thamra,থামড়া,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Banaich,বানাইচ,90,312,163,24.970672,89.120593,38-61-109-074-388,union_list
+81467,Amuniapara,আমুনিয়াপাড়া,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Baniachapar,বানিয়াচাপর,148,533,280,24.954641,89.180108,38-61-109-075-008,ai
+81468,Baniachapar,বানিয়াচাপর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Baniachapar,বানিয়াচাপর,242,881,427,24.946300,89.184030,38-61-109-075-028,dlrs
+81469,Dakkhin Basta,দক্ষিণ বাস্তা,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Dakkhin Basta,দক্ষিণ বাস্তা,194,673,349,24.959050,89.175480,38-61-109-151-068,dlrs
+81470,Damgar,দামগর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Damgar,দামগর,61,178,97,25.007769,89.156263,38-61-109-155-068,dlrs
+81471,Daulatpur,দৌলতপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Daulatpur,দৌলতপুর,476,1679,862,24.960720,89.136790,38-61-109-157-068,dlrs
+81472,Kanaipukur,কানাইপুকুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Daulatpur,দৌলতপুর,96,301,143,24.971452,89.133856,38-61-109-157-208,union_list
+81473,Deotahar,দেওতাহার,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Deotahar,দেওতাহার,45,155,79,24.980232,89.136332,38-61-109-158-068,union_list
+81474,Dhamsunda,ধামসুন্ডা,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Dhamsunda,ধামসুন্ডা,114,398,201,24.976410,89.172760,38-61-109-160-068,dlrs
+81475,Gopalpur,গোপালপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Gopalpur,গোপালপুর,131,428,224,25.002172,89.160955,38-61-109-262-128,dlrs
+81476,Gurura,গুড়ুরা,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Gurura,গুড়ুরা,131,435,219,24.963950,89.150630,38-61-109-264-128,dlrs
+81477,Hantanabaz,হন্তানাবাজ,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Hantanabaz,হন্তানাবাজ,94,336,171,24.993830,89.159280,38-61-109-298-148,dlrs
+81478,Kapastikri,কাপাসটিকরী,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Kapastikri,কাপাসটিকরী,89,300,156,24.985170,89.140750,38-61-109-403-208,dlrs
+81479,Khariza Deotahar,খারিজা দেওতাহার,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Khariza Deotahar,খারিজা দেওতাহার,62,189,101,24.976819,89.150164,38-61-109-408-208,dlrs
+81480,Mirzapur,মির্জাপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Nashirpur,নসিরপুর,182,589,295,24.993647,89.145941,38-61-109-518-248,dlrs
+81481,Nashirpur,নসিরপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Nashirpur,নসিরপুর,239,716,357,24.996322,89.162982,38-61-109-518-268,dlrs
+81482,Nazirpur,নাজিরপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Nazirpur,নাজিরপুর,139,467,232,24.998790,89.155270,38-61-109-521-268,dlrs
+81483,Khottapara,খোট্টাপাড়া,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Pachul,পাচুল,102,307,158,24.951884,89.144611,38-61-109-589-208,same_name
+81484,Pachul,পাচুল,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Pachul,পাচুল,415,1394,699,24.964950,89.141610,38-61-109-589-308,dlrs
+81485,Phoprapara,ফোপ্রাপাড়া,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Pachul,পাচুল,78,268,141,24.971862,89.140700,38-61-109-589-316,ai
+81486,Poulanja,পৌলঞ্জ,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Poulanja,পৌলঞ্জ,335,1083,555,24.958070,89.152650,38-61-109-596-308,dlrs
+81487,Raghunathpur,রঘুনাথপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Raghunathpur,রঘুনাথপুর,142,435,236,24.992810,89.155490,38-61-109-663-348,dlrs
+81488,Sahalapara,সহলাপাড়া,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Sahalapara,সহলাপাড়া,117,423,212,24.990090,89.150430,38-61-109-699-368,dlrs
+81489,Shibpur,শিবপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Shibpur,শিবপুর,698,2308,1189,24.972720,89.170640,38-61-109-704-368,dlrs
+81490,Suhali,সুহলী,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Suhali,সুহলী,267,893,474,24.971150,89.153990,38-61-109-706-368,dlrs
+81491,Sujapur,সুজাপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Sujapur,সুজাপুর,228,728,376,24.974580,89.141710,38-61-109-707-368,dlrs
+81492,Sultanpur,সুলতানপুর,Khetlal,ক্ষেতলাল,Alampur,আলমপুর,Alampur Union,Sultanpur,সুলতানপুর,48,176,96,24.981850,89.152480,38-61-109-708-368,dlrs
+81493,Chhota Tara,ছোটতারা,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Chhota Tara,ছোটতারা,358,1218,633,25.093670,89.127030,38-61-143-117-048,dlrs
+81494,Dhatlipur,ধাতালীপুর,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Dhatlipur,ধাতালীপুর,137,443,227,25.092210,89.123840,38-61-143-161-068,dlrs
+81495,Hop,হোপ,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Hop,হোপ,477,1608,823,25.107490,89.133380,38-61-143-299-148,dlrs
+81496,Jamuhali,জামুহালী,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Jamuhali,জামুহালী,210,627,331,25.055180,89.127180,38-61-143-367-188,dlrs
+81497,Kanchakul,কাঁচকুল,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Kanchakul,কাঁচকুল,160,504,258,25.115570,89.151900,38-61-143-402-208,dlrs
+81498,Kharikata,খড়িকাটা,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Kanchakul,কাঁচকুল,44,148,75,,,38-61-143-402-216,union_list
+81499,Dakkhin Keshurta,দক্ষিণ কেশুরতা,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Keshurta,কেশুরতা,100,367,178,,,38-61-143-405-068,words
+81500,Uttar Keshurta,উত্তর কেশুরতা,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Keshurta,কেশুরতা,99,310,170,,,38-61-143-405-408,words
+81501,Kharita,খারিতা,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Kharita,খারিতা,239,819,425,,,38-61-143-407-208,dlrs
+81502,Fakirpara,ফকিরপাড়া,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Krishnanagar,কৃষ্ণনগর,260,807,426,,,38-61-143-410-108,union_list
+81503,Madhyapara,মধ্যপাড়া,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Krishnanagar,কৃষ্ণনগর,266,888,445,,,38-61-143-410-248,words
+81504,Maziathal,মাজিয়াথাল,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Krishnanagar,কৃষ্ণনগর,334,1152,594,,,38-61-143-410-256,ai
+81505,Nazirpara,নাজিরপাড়া,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Krishnanagar,কৃষ্ণনগর,194,641,342,,,38-61-143-410-268,ai
+81506,Shalban,শালবন,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Krishnanagar,কৃষ্ণনগর,383,1307,675,,,38-61-143-410-368,union_list
+81507,Tarakul,তারাকুল,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Krishnanagar,কৃষ্ণনগর,372,1288,636,25.077690,89.136640,38-61-143-410-388,union_list
+81508,Bhutpara,ভুতপাড়া,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Naytika,নয়টিকা,42,159,87,,,38-61-143-519-028,union_list
+81509,Naytika,নয়টিকা,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Naytika,নয়টিকা,161,610,313,25.097400,89.150000,38-61-143-519-268,dlrs
+81510,Nishchinta,নিশ্চিন্তা,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Nishchinta,নিশ্চিন্তা,243,859,451,25.072990,89.140900,38-61-143-522-268,dlrs
+81511,Kharikata,খড়িকাটা,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Pathanpara,পাঠানপাড়া,98,328,175,,,38-61-143-595-208,union_list
+81512,Pathanpara,পাঠানপাড়া,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Pathanpara,পাঠানপাড়া,129,451,216,25.113410,89.146640,38-61-143-595-308,dlrs
+81513,Amanipara,আমানিপাড়া,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Roair,রোয়াইর,82,287,148,,,38-61-143-665-008,union_list
+81514,Ghorshal,ঘোড়শাল,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Roair,রোয়াইর,90,321,161,,,38-61-143-665-128,union_list
+81515,Roair,রোয়াইর,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Roair,রোয়াইর,204,724,361,25.096740,89.169570,38-61-143-665-348,dlrs
+81516,Shishi,শিশি,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Shishi,শিশি,126,411,225,25.066970,89.130200,38-61-143-705-368,dlrs
+81517,Baghopara,বাঘাপাড়া,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Tarapani,তারাপানি,199,687,336,25.082470,89.144600,38-61-143-742-028,union_list
+81518,Bara Tara,বড়তারা,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Tarapani,তারাপানি,543,1848,931,,,38-61-143-742-036,union_list
+81519,Hajirpara,হাজরাপাড়া,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Uttar Hatshahar,উত্তর হাটশহর,139,518,252,,,38-61-143-778-148,dlrs
+81520,Naopara,নওপাড়া,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Uttar Hatshahar,উত্তর হাটশহর,56,236,126,,,38-61-143-778-268,union_list
+81521,Uttar Hatshahar,উত্তর হাটশহর,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Uttar Hatshahar,উত্তর হাটশহর,254,890,458,25.088590,89.154300,38-61-143-778-408,dlrs
+81522,Shalukdubi,শালুকডুবী,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Uttar Maheshpur,উত্তর মহেশপুর,199,660,329,,,38-61-143-779-368,union_list
+81523,Uttar Maheshpur,উত্তর মহেশপুর,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Uttar Maheshpur,উত্তর মহেশপুর,177,663,339,25.076680,89.111870,38-61-143-779-408,dlrs
+81524,Uttar Tausara,উত্তর টাইসার,Khetlal,ক্ষেতলাল,Boratara,বড়তারা,Bara Tara Union,Uttar Tausara,উত্তর টাইসার,123,392,205,,,38-61-143-780-408,dlrs
+81525,Alunja,আলুঞ্জা,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Alunja,আলুঞ্জা,43,144,75,25.007640,89.128460,38-61-152-036-008,union_list
+81526,Bakhera Kamalgari,বাখেরা কমলগাড়ী,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Bakhera Kamalgari,বাখেরা কমলগাড়ী,204,689,336,25.003560,89.113710,38-61-152-073-028,dlrs
+81527,Barail,বরাইল,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Barail,বরাইল,197,620,323,,,38-61-152-076-028,dlrs
+81528,Binay,বিনয়,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Binay,বিনয়,420,1395,729,24.985470,89.117070,38-61-152-081-028,dlrs
+81529,Binay Panchkhupi,বিনয় পাঁচখুপী,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Binay,বিনয়,189,585,311,,,38-61-152-081-036,words
+81530,Haripur,হরিপুর,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Binay,বিনয়,39,152,76,,,38-61-152-081-148,union_list
+81531,Pratappara,প্রতাপপাড়া,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Binay,বিনয়,103,303,151,,,38-61-152-081-308,ai
+81532,Dakkhin Hatshahar,দক্ষিণ হাটশহর,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Dakkhin Hatshahar,দক্ষিণ হাটশহর,342,1187,584,25.004880,89.110380,38-61-152-152-068,dlrs
+81533,Dakkhin Telihar,দক্ষিণ তেলিহারা,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Dakkhin Telihar,দক্ষিণ তেলিহারা,122,416,212,,,38-61-152-154-068,dlrs
+81534,Deulia,দেউলিয়া,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Deulia,দেউলিয়া,195,622,330,24.987300,89.132940,38-61-152-159-068,dlrs
+81535,Golahar,গোলাহার,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Golahar,গোলাহার,249,770,400,25.010960,89.151450,38-61-152-261-128,dlrs
+81536,Gotahar,গোতাহার,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Gotahar,গোতাহার,232,835,441,25.001820,89.104660,38-61-152-263-128,dlrs
+81537,Kalinga,কালিঙ্গা,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Kalinga,কালিঙ্গা,121,401,210,25.005140,89.124190,38-61-152-401-208,dlrs
+81538,Gangair,গাংগাইর,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Kasba,কসবা,91,275,134,,,38-61-152-404-128,union_list
+81539,Hinda Kasba,হিন্দা কসবা,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Kasba,কসবা,312,1037,539,,,38-61-152-404-148,words
+81540,Hindabazar Barahi,হিন্দাবাজার বারাহি,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Kasba,কসবা,221,704,355,,,38-61-152-404-156,ai
+81541,Rajbinay,রাজ বিনাই,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Kasba,কসবা,72,231,119,,,38-61-152-404-348,union_list
+81542,Khalishagari,খলিশাগাড়ী,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Khalishagari,খলিশাগাড়ী,,,,,,38-61-152-406-236,dlrs
+81543,Kusumshahar,কুসুমশহর,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Kusumshahar,কুসুমশহর,209,767,407,25.014320,89.108560,38-61-152-411-208,dlrs
+81544,Maiam Sherkol,মৈয়ম সেরকোল,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Maiam Sherkol,মৈয়ম সেরকোল,133,451,229,24.992890,89.099850,38-61-152-479-248,dlrs
+81545,Matihas,মাটিহাস,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Matihas,মাটিহাস,233,744,407,24.979430,89.102830,38-61-152-481-248,dlrs
+81546,Muraripur,মুরারীপুর,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Muraripur,মুরারীপুর,102,351,178,,,38-61-152-484-248,dlrs
+81547,Hinda Panchkhupi,হিন্দা পাঁচখুপী,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Pashchim Itail,পশ্চিম ইটাইল,189,647,339,,,38-61-152-592-148,union_list
+81548,Pashchim Itail,পশ্চিম ইটাইল,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Pashchim Itail,পশ্চিম ইটাইল,84,246,123,25.002010,89.128620,38-61-152-592-308,dlrs
+81549,Shankarbag,শঙ্করবাগ,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Shankarbag,শঙ্করবাগ,171,535,273,24.976640,89.113020,38-61-152-702-368,ai
+81550,Belgari,বেলগাড়ী,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Shashigram,শশীগ্রাম,73,246,125,,,38-61-152-703-028,union_list
+81551,Shashigram,শশীগ্রাম,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Shashigram,শশীগ্রাম,120,382,199,25.007140,89.133050,38-61-152-703-368,dlrs
+81552,Uttar Basta,উত্তর বস্তা,Khetlal,ক্ষেতলাল,Borail,বড়াইল,Barail Union,Uttar Basta,উত্তর বস্তা,217,702,358,25.011260,89.136420,38-61-152-777-408,dlrs
+81553,Amira,আমিরা,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Amira,আমিরা,332,1150,577,25.001830,89.050890,38-61-508-037-008,dlrs
+81554,Aymapur,আয়মাপুর,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Aymapur,আয়মাপুর,432,1331,691,25.008870,89.098320,38-61-508-039-008,dlrs
+81555,Kaniapara,কানিয়াপাড়া,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Aymapur,আয়মাপুর,87,267,128,25.016760,89.106447,38-61-508-039-208,ai
+81556,Baruil,বারুইল,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Baruil,বারুইল,437,1357,708,24.981174,89.086434,38-61-508-077-028,dlrs
+81557,Amjhuki,আমঝুকি,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Belta Bandighi,বেলতাবানদিঘী,56,183,98,24.978768,89.098812,38-61-508-079-008,ai
+81558,Bandighi,বানদিঘী,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Belta Bandighi,বেলতাবানদিঘী,142,448,232,24.981679,89.101698,38-61-508-079-028,dlrs
+81559,Belta,বেলতা,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Belta Bandighi,বেলতাবানদিঘী,57,173,91,24.983998,89.100244,38-61-508-079-036,same_name
+81560,Dakkhin Tausara,দক্ষিণ তাউসারা,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Dakkhin Tausara,দক্ষিণ তাউসারা,146,385,208,24.987302,89.099478,38-61-508-153-068,dlrs
+81561,Dighirpara,দিঘীরপাড়া,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Mahabatpur,মহবতপুর,58,238,103,25.030597,89.060035,38-61-508-478-068,same_name
+81562,Mahabatpur,মহবতপুর,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Mahabatpur,মহবতপুর,1249,4355,2176,25.030410,89.053030,38-61-508-478-248,dlrs
+81563,Mamudpur,মামুদপুর,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Mamudpur,মামুদপুর,758,2478,1284,24.996621,89.081082,38-61-508-480-248,dlrs
+81564,Mirzapur,মির্জাপুর,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Mirzapur,মির্জাপুর,458,1543,794,25.008360,89.091910,38-61-508-482-248,dlrs
+81565,Pashchim Deogaon,পশ্চিম দেওগাঁও,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Pashchim Deogaon,পশ্চিম দেওগাঁও,454,1531,774,24.984860,89.073150,38-61-508-590-308,dlrs
+81566,Joysinga,জয়সিংগা,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Pashchim Durgapur,পশ্চিম দুর্গাপুর,35,135,65,25.029621,89.049502,38-61-508-591-188,ai
+81567,Khandar,খন্দার,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Pashchim Durgapur,পশ্চিম দুর্গাপুর,45,166,84,25.035936,89.048258,38-61-508-591-208,ai
+81568,Pashchim Durgapur,পশ্চিম দুর্গাপুর,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Pashchim Durgapur,পশ্চিম দুর্গাপুর,19,57,28,25.035250,89.048370,38-61-508-591-308,dlrs
+81569,Pashchim Krishnapur,পশ্চিম কৃষ্ণপুর,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Pashchim Krishnapur,পশ্চিম কৃষ্ণপুর,,,,25.012740,89.052230,38-61-508-593-308,dlrs
+81570,Rasulpur,রসুলপুর,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Rasulpur,রসুলপুর,691,2391,1171,25.004860,89.080680,38-61-508-664-348,dlrs
+81571,Samantahar,সামন্তহার,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Samantahar,সামন্তহার,355,1156,617,24.990690,89.091670,38-61-508-700-368,dlrs
+81572,Ziapur,জিয়াপুর,Khetlal,ক্ষেতলাল,Mamudpur,মামুদপুর,Mamudpur Union,Ziapur,জিয়াপুর,489,1806,922,25.023540,89.043050,38-61-508-946-508,dlrs
+81573,Ati,আটি,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Ati,আটি,442,1510,746,25.031910,89.099130,38-61-740-038-008,dlrs
+81574,Dighipara,দিঘীপাড়া,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Ati,আটি,105,344,182,,,38-61-740-038-068,same_name
+81575,Ghugail,ঘুঘাইল,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Ati,আটি,180,527,264,,,38-61-740-038-136,ai
+81576,Binsara,বিনসারা,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Binsara,বিনসারা,456,1500,721,25.052870,89.103640,38-61-740-082-028,dlrs
+81577,Dhoanpukur,ধোয়ানপুকুর,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,199,701,356,,,38-61-740-156-068,ai
+81578,Fakirpara,ফকির পাড়া,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,156,594,295,,,38-61-740-156-108,same_name
+81579,Kazipara,কাজিপাড়া,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,55,188,96,,,38-61-740-156-208,dlrs
+81580,Khanpara,খানপাড়া,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,128,438,214,,,38-61-740-156-216,same_name
+81581,Maligari,আমলাগাড়ী,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,140,474,238,,,38-61-740-156-248,dlrs
+81582,Manjhahar,মাঞ্ঝাহার,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,103,379,188,,,38-61-740-156-256,ai
+81583,Masandal,মাসান্দাল,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,118,412,213,,,38-61-740-156-264,ai
+81584,Shialapara,শিয়ালাপাড়া,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,101,338,162,,,38-61-740-156-368,ai
+81585,Talshan,তালশান,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,112,388,182,,,38-61-740-156-388,ai
+81586,Uttarpara,উত্তরপাড়া,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Dasra,দশরা,143,486,244,,,38-61-740-156-408,same_name
+81587,Ikargara,ইকরগাড়া,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Ikargara,ইকরগাড়া,400,1333,681,25.058340,89.090780,38-61-740-333-168,dlrs
+81588,Mukul,মুকুল,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Mukul,মুকুল,111,388,193,25.028710,89.088340,38-61-740-483-248,dlrs
+81589,Pashchim Sarail,পশ্চিম সরাইল,Khetlal,ক্ষেতলাল,,,Tulsiganga Union,Pashchim Sarail,পশ্চিম সরাইল,179,560,282,25.040450,89.095230,38-61-740-594-308,words
+81590,Dhakaia Patti,ঢাকাইয়া পট্টি,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,101,395,205,,,38-74-75-001-082-071,words
+81591,Khajapara,কাজিপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,129,487,245,,,38-74-75-001-082-211,dlrs
+81592,Monnapara,মন্নাপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,51,174,85,,,38-74-75-001-082-247,ai
+81593,Pashchim Balighata Kader Para,পশ্চিম বালিঘাটা কাদের পাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,142,540,254,,,38-74-75-001-082-305,ai
+81594,Purba Balighata,পূর্ব বালিঘাটা,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,70,240,108,,,38-74-75-001-082-308,words
+81595,Ramtanu School Para,রামতনু স্কুল পাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,30,112,54,,,38-74-75-001-082-349,ai
+81596,T And T Purbapara,টি অ্যান্ড টি পূর্বপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,134,432,223,,,38-74-75-001-082-375,ai
+81597,Balighata Pashchim Balighata,বালিঘাটা পশ্চিম বালিঘাটা,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,124,521,313,,,38-74-75-002-082-029,words
+81598,Kaharullapara,কাহারুল্লাপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,68,261,131,,,38-74-75-002-082-212,ai
+81599,Textilepara,টেক্সটাইলপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,463,1815,975,,,38-74-75-002-082-382,ai
+81600,Shimultali,শিমুলতলী,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Khas Baguri,খাসবাগুড়ী,461,1622,851,,,38-74-75-002-436-365,same_name
+81601,Switchgatepara,সুইচগেটপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Patabuka,পাটবুকা,104,363,177,,,38-74-75-002-635-368,ai
+81602,Balighata Bazar,বালিঘাটা বাজার,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,149,554,274,,,38-74-75-003-082-035,words
+81603,Colony,কলোনি,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,113,407,202,,,38-74-75-003-082-064,words
+81604,Gohata Elaka,গোহাটা এলাকা,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,21,80,40,,,38-74-75-003-082-128,ai
+81605,Khadya Gudampara,খাদ্য গুদামপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,15,54,22,,,38-74-75-003-082-218,ai
+81606,Pashchim Balighata,পশ্চিম বালিঘাটা,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,117,403,193,25.180300,89.018720,38-74-75-003-082-309,words
+81607,T & T Pashchimpara,টি & টি পশ্চিমপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Balighata,বালিঘাটা,63,383,273,,,38-74-75-003-082-378,ai
+81608,Bara Narayanpur,বড় নারায়নপুর,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Bara Narayanpur,বড় নারায়নপুর,226,767,376,25.183430,89.013910,38-74-75-004-084-032,dlrs
+81609,Malancha,মালঞ্চ,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Malancha,মালঞ্চ,512,1695,874,25.188450,89.013340,38-74-75-004-515-248,dlrs
+81610,Sita,সিতা,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Sita,সিতা,179,633,331,25.182550,89.005580,38-74-75-004-758-367,dlrs
+81611,Damdama,দম্দমা,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Damdama,দম্দমা,265,1000,462,25.195510,89.016380,38-74-75-005-183-068,same_name
+81612,Khaterpara,খাটেরপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Damdama,দম্দমা,138,467,237,,,38-74-75-005-183-208,ai
+81613,Krishi Bank Para,কৃষি ব্যাংক পাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Damdama,দম্দমা,109,372,194,,,38-74-75-005-183-215,ai
+81614,Patnipara,পাঠানপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Damdama,দম্দমা,180,674,325,,,38-74-75-005-183-307,dlrs
+81615,Karatti,করট্টী,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Karatti,করট্টী,134,509,252,,,38-74-75-006-428-212,dlrs
+81616,Marhum Osmanpara,মারহুম ওসমানপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Karatti,করট্টী,18,69,35,,,38-74-75-006-428-245,ai
+81617,Radhanagar,রাধানগর,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Karatti,করট্টী,58,212,104,,,38-74-75-006-428-351,dlrs
+81618,Mahabbatpur Madrasapara,মহব্বতপুর মাদ্রাসাপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Mahabbatpur,মহব্বতপুর,10,37,17,,,38-74-75-006-512-235,ai
+81619,Nakurgachhi,নাকুরগাছি,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Nakurgachhi,নাকুরগাছি,314,1214,602,25.201580,89.014740,38-74-75-006-552-267,dlrs
+81620,Radhabari,রাধাবাড়ী,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Radhabari,রাধাবাড়ী,192,706,362,25.201130,89.028170,38-74-75-006-701-348,dlrs
+81621,Gopalpur,গোপালপুর,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Gopalpur,গোপালপুর,471,1837,896,25.194200,89.024140,38-74-75-007-181-129,dlrs
+81622,Damdama Railgate Para,দম্দমা রেলগেট পাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Damdama,দম্দমা,120,412,214,,,38-74-75-007-183-065,ai
+81623,Danejpur Adibasipara,দানেজপুর আদিবাসীপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Danejpur,দানেজপুর,102,382,197,,,38-74-75-007-185-068,ai
+81624,Madina Masjidpara,মদিনা মসজিদপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Danejpur,দানেজপুর,203,862,484,,,38-74-75-007-185-231,ai
+81625,Ganeshpur Marhum Niamat Mondaler Para,গনেশপুর মারহুম নিয়ামত মন্ডলের পাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Ganeshpur,গনেশপুর,66,240,121,,,38-74-75-007-282-131,ai
+81626,Hospital,হসপিটাল,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Ganeshpur,গনেশপুর,65,216,106,,,38-74-75-007-282-143,words
+81627,Bank House Para,ব্যাংক হাউজ পাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Damdama,দম্দমা,113,405,207,,,38-74-75-008-183-027,ai
+81628,Damdama Box Para,দম্দমা বক্স পাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Damdama,দম্দমা,29,100,51,,,38-74-75-008-183-069,ai
+81629,Drimland School,ড্রিমল্যান্ড স্কুল,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Damdama,দম্দমা,63,238,124,,,38-74-75-008-183-074,ai
+81630,Thanapara,থানা পাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Damdama,দম্দমা,73,331,195,,,38-74-75-008-183-384,same_name
+81631,Panchbibi (Purna) Balighata Bazar,পাঁচবিবি (পূর্ণ) বালিঘাটা বাজার,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Panchbibi,পাঁচবিবি,464,1760,871,,,38-74-75-008-626-306,words
+81632,Danejpur Chatalpatti,দানেজপুর চাটালপট্টি,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Danejpur,দানেজপুর,146,576,276,,,38-74-75-009-185-072,ai
+81633,Danejpur Dakkhinpara,দানেজপুর দক্ষিণপাড়া,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Danejpur,দানেজপুর,157,565,296,,,38-74-75-009-185-075,words
+81634,Haranpatti,হরণপট্টি,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Danejpur,দানেজপুর,125,484,246,,,38-74-75-009-185-148,ai
+81635,Hariharpur,হরিহরপুর,Panchbibi,পাঁচবিবি,,,Panchbibi Paurashava,Hariharpur,হরিহরপুর,273,971,525,,,38-74-75-009-322-148,dlrs
+81636,Abdul Bahadurpur,আব্দুল বাহাদুরপুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Abdul Bahadurpur,আব্দুল বাহাদুরপুর,135,532,265,25.233890,89.161780,38-74-109-030-008,dlrs
+81637,Aolai,আওলাই,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Aolai,আওলাই,242,832,431,25.211190,89.184910,38-74-109-038-008,dlrs
+81638,Dugarpara,দুগারপাড়া,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Baulia,বাউলিয়া,188,700,359,25.212800,89.157200,38-74-109-089-068,ai
+81639,Jantari,জন্তরী,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Baulia,বাউলিয়া,127,463,223,25.211894,89.166641,38-74-109-089-188,same_name
+81640,Mugarchandipur,মুগারচন্ডীপুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Baulia,বাউলিয়া,107,356,174,25.215410,89.165680,38-74-109-089-248,ai
+81641,Bayra,বয়রা,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Bayra,বয়রা,108,358,169,25.200150,89.159720,38-74-109-090-028,dlrs
+81642,Bharahut,ভারাহুত,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Bharahut,ভারাহুত,287,1015,510,25.157060,89.153700,38-74-109-096-028,dlrs
+81643,Haripur,হরিপুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Bharahut,ভারাহুত,101,330,159,25.163720,89.154090,38-74-109-096-148,dlrs
+81644,Khariapara,খরিয়াপাড়া,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Bharahut,ভারাহুত,90,323,157,25.168440,89.152430,38-74-109-096-208,same_name
+81645,Nayapara,নওপাড়া,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Bharahut,ভারাহুত,197,684,339,25.167052,89.147513,38-74-109-096-268,dlrs
+81646,Shiratti,সিরতা,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Bharahut,ভারাহুত,335,1159,596,25.158026,89.142816,38-74-109-096-368,dlrs
+81647,Bihigaon,বিহিগাঁও,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Bihigaon,বিহিগাঁও,61,225,115,25.229007,89.201807,38-74-109-099-028,dlrs
+81648,Binshira,বিনসারা,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Binshira,বিনসারা,171,642,324,25.146980,89.157870,38-74-109-101-028,dlrs
+81649,Chhatinali,ছাতিনালী,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Chhatinali,ছাতিনালী,417,1418,725,25.196450,89.169370,38-74-109-145-048,dlrs
+81650,Dhaltikar,ধলটিকর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Dhaltikar,ধলটিকর,24,92,46,25.220898,89.174295,38-74-109-189-068,dlrs
+81651,Gorna,গোরনা,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Gorna,গোরনা,581,2059,1057,25.144800,89.155780,38-74-109-289-128,same_name
+81652,Jabekpur,যাবেকপুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Jabekpur,যাবেকপুর,80,280,146,25.150090,89.154580,38-74-109-384-188,dlrs
+81653,Jhanjair,ঝাঞ্জাইর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Jhanjair,ঝাঞ্জাইর,58,222,109,25.217199,89.166673,38-74-109-387-188,dlrs
+81654,Jhinail,ঝিনাইল,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Jhinail,ঝিনাইল,116,382,181,25.191526,89.175205,38-74-109-388-188,dlrs
+81655,Kankra Pathanpur,কাঁকড়া পাঠানপুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Kankra Pathanpur,কাঁকড়া পাঠানপুর,178,662,335,25.227117,89.169472,38-74-109-425-208,ai
+81656,Kanthali,কাঁঠালী,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Kanthali,কাঁঠালী,234,839,424,25.232956,89.190191,38-74-109-427-208,dlrs
+81657,Khidirpur,ক্ষিদিরপুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Khidirpur,ক্ষিদিরপুর,104,368,175,25.202990,89.158350,38-74-109-439-208,dlrs
+81658,Kulachya,কুলাছ্যা,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Kulachya,কুলাছ্যা,221,714,362,25.204080,89.163940,38-74-109-447-208,ai
+81659,Lakkhikul,লক্ষীকোল,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Lakkhikul,লক্ষীকোল,62,212,121,25.234635,89.181844,38-74-109-479-228,same_name
+81660,Magura,মাগুড়া,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Magura,মাগুড়া,143,512,249,25.244420,89.157300,38-74-109-511-248,dlrs
+81661,Naogaon,নওগাঁ,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Naogaon,নওগাঁ,298,1134,573,25.226830,89.191410,38-74-109-558-268,dlrs
+81662,Paikar Dari,পাইকড়দরি,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Paikar Dari,পাইকড়দরি,174,666,339,25.214160,89.186800,38-74-109-622-308,dlrs
+81663,Mamudapara,মামুদাপাড়া,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Panial,পানিয়াল,81,260,131,25.182425,89.160087,38-74-109-628-248,ai
+81664,Panial,পানিয়াল,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Panial,পানিয়াল,437,1470,719,25.185139,89.158029,38-74-109-628-308,dlrs
+81665,Pinglu,পিঙ্গলু,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Pinglu,পিঙ্গলু,372,1321,652,25.235733,89.171358,38-74-109-636-308,dlrs
+81666,Chatkhur,চাটখুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Raigaon,রাইগাঁও,284,916,461,25.172830,89.163620,38-74-109-704-048,ai
+81667,Daoria,দেওরা,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Raigaon,রাইগাঁও,182,591,289,25.173663,89.182492,38-74-109-704-068,dlrs
+81668,Fatepur,ফতেপুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Raigaon,রাইগাঁও,156,458,232,25.169080,89.164725,38-74-109-704-108,same_name
+81669,Makul,মুকুল,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Raigaon,রাইগাঁও,115,417,198,25.180600,89.175890,38-74-109-704-248,dlrs
+81670,Naodoba,নাওডোবা,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Raigaon,রাইগাঁও,337,1228,629,25.171500,89.177070,38-74-109-704-268,same_name
+81671,Raigaon,রাইগাঁও,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Raigaon,রাইগাঁও,209,710,364,25.176820,89.169860,38-74-109-704-348,dlrs
+81672,Sahargari,সহরগাড়ী,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Sahargari,সহরগাড়ী,51,200,117,25.240123,89.194856,38-74-109-745-368,dlrs
+81673,Baniapukur,বানিয়াপুকুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Salatti,সালট্টি,110,338,171,25.182142,89.177891,38-74-109-746-028,ai
+81674,Binnipara,বিন্নিপাড়া,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Salatti,সালট্টি,159,546,280,25.179490,89.187640,38-74-109-746-036,same_name
+81675,Salatti,সালট্টি,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Salatti,সালট্টি,236,851,411,25.183920,89.188530,38-74-109-746-368,dlrs
+81676,Chak Siddheshwari,চক সিদ্ধেশ্বরী,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Shantadigar,শান্তাদিগর,32,109,56,25.155386,89.163771,38-74-109-752-048,ai
+81677,Dulipara,দুলীপাড়া,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Shantadigar,শান্তাদিগর,146,501,266,25.160729,89.163797,38-74-109-752-068,ai
+81678,Shantagurni,শান্তগুর্নি,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Shantargurni,শান্তারগুর্ণী,300,1092,566,25.157190,89.157525,38-74-109-753-368,ai
+81679,Shimulgari,শিমুলগাড়ী,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Shimulgari,শিমুলগাড়ী,60,214,112,25.245620,89.156490,38-74-109-754-368,dlrs
+81680,Shukna Pushkarini,সুকনা পুস্করিনী,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Shukna Pushkarini,সুকনা পুস্করিনী,140,543,267,25.153253,89.134073,38-74-109-755-368,dlrs
+81681,Sirata,সিরতা,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Sirata,সিরতা,181,651,331,25.222972,89.156663,38-74-109-757-368,dlrs
+81682,Srikrishnapur,শ্রীকৃষ্ণপুর,Panchbibi,পাঁচবিবি,Aolai,আওলাই,Aolai Union,Srikrishnapur,শ্রীকৃষ্ণপুর,550,1894,953,25.197583,89.185705,38-74-109-762-368,dlrs
+81683,Angara,আঙ্গরা,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Angara,আঙ্গরা,246,878,439,25.252030,89.082310,38-74-118-037-008,dlrs
+81684,Fulban,ফুলবন,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Angara,আঙ্গরা,43,151,74,25.244100,89.084440,38-74-118-037-108,same_name
+81685,Mukundapur,মুকুন্দপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Angara,আঙ্গরা,146,546,253,25.260603,89.073019,38-74-118-037-248,same_name
+81686,Sarakchara,সারাকছড়া,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Angara,আঙ্গরা,46,163,82,25.246798,89.093304,38-74-118-037-368,ai
+81687,Atapur,আটাপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Atapur,আটাপুর,483,1707,857,25.223783,89.069143,38-74-118-042-008,dlrs
+81688,Galakata,গলাকাটা,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Atapur,আটাপুর,164,607,301,25.221213,89.078489,38-74-118-042-128,ai
+81689,Aymapara,আয়মাপাড়া,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Aymapara,আয়মাপাড়া,184,589,299,25.255029,89.065771,38-74-118-044-008,dlrs
+81690,Baran,বরনা,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Baran,বরনা,325,1105,564,25.217370,89.029060,38-74-118-087-028,dlrs
+81691,Bazitpur,বাজিতপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Bazitpur,বাজিতপুর,354,1915,933,25.221550,89.051830,38-74-118-091-028,dlrs
+81692,Bhalukgari,ভালুকগাড়ী,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Bhalukgari,ভালুকগাড়ী,214,732,401,25.238750,89.051330,38-74-118-095-028,dlrs
+81693,Biranjan,বিরঞ্জন,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Biranjan,বিরঞ্জন,192,699,353,25.226330,89.061520,38-74-118-102-028,dlrs
+81694,Chandpur,চাঁদপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Chandpur,চাঁদপুর,325,1136,599,25.222687,89.053702,38-74-118-142-048,dlrs
+81695,Chhelobelo,ছেলোবেলো,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Chhelobelo,ছেলোবেলো,173,611,299,25.226430,89.027740,38-74-118-146-048,dlrs
+81696,Dadpur,দাদপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Dadpur,দাদপুর,56,216,117,25.232860,89.086120,38-74-118-178-068,dlrs
+81697,Dibakarpur,দিবাকরপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Dibakarpur,দিবাকরপুর,113,414,212,25.223980,89.036610,38-74-118-192-068,dlrs
+81698,Ganai,গনাই,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Ganai,গনাই,161,582,286,25.214310,89.049180,38-74-118-281-128,dlrs
+81699,Fiparchar,ফিপারচর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Hazrapur,হাজরাপুর,66,246,125,25.264074,89.051405,38-74-118-325-108,ai
+81700,Hazrapur,হাজরাপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Hazrapur,হাজরাপুর,214,902,485,25.258263,89.059085,38-74-118-325-148,dlrs
+81701,Jagadishpur,জগদীশপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Jagadishpur,জগদীশপুর,76,284,143,25.240540,89.082000,38-74-118-385-188,dlrs
+81702,Kalandarpur,কালন্দরপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Kalandarpur,কালন্দরপুর,189,694,348,25.238980,89.082280,38-74-118-422-208,dlrs
+81703,Dhaoyaipur,ওয়াদাপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Mahipur,মহিপুর,182,693,349,25.202020,89.048030,38-74-118-513-068,dlrs
+81704,Mahipur,মহিপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Mahipur,মহিপুর,449,1654,820,25.188350,89.053680,38-74-118-513-248,dlrs
+81705,Majhina,মাঝিনা,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Majhina,মাঝিনা,325,1234,635,25.254170,89.060530,38-74-118-514-248,dlrs
+81706,Nilti,নিলতি,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Nilti,নিলতি,205,729,367,25.240600,89.065030,38-74-118-561-268,dlrs
+81707,Niltipara,নীলটিপাড়া,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Nilti,নিলতি,66,250,121,25.234153,89.061804,38-74-118-561-276,ai
+81708,Pakuria,পাকুড়িয়া,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Pakuria,পাকুড়িয়া,343,1237,642,25.234000,89.045530,38-74-118-623-308,dlrs
+81709,Prannathpur,প্রাণ্নাথপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Prannathpur,প্রাণ্নাথপুর,14,57,32,25.188707,89.059649,38-74-118-637-308,same_name
+81710,Rampur,রামপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Rampur,রামপুর,127,481,251,25.247280,89.087410,38-74-118-708-348,dlrs
+81711,Chakpara,চকপাড়া,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Uchai,উচাই,158,556,270,25.212506,89.068956,38-74-118-826-048,same_name
+81712,Kaimari,কৈমারী,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Uchai,উচাই,62,237,117,25.217039,89.061399,38-74-118-826-208,same_name
+81713,Surjapur,সুর্যপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Uchai,উচাই,240,980,492,25.207080,89.067530,38-74-118-826-368,same_name
+81714,Uchai,উচাই,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Uchai,উচাই,396,1394,729,25.205750,89.056790,38-74-118-826-408,dlrs
+81715,Uchitpur,উচিৎপুর,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Uchitpur,উচিৎপুর,311,1082,540,25.208820,89.036840,38-74-118-827-408,dlrs
+81716,Urani,উড়ানী,Panchbibi,পাঁচবিবি,Atapur,আটাপুর,Atapur Union,Urani,উড়ানী,43,163,80,25.245710,89.070470,38-74-118-829-408,dlrs
+81717,Agar,আগর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Agar,আগর,129,483,242,25.175050,88.982490,38-74-127-031-008,dlrs
+81718,Anantapur,অনন্তপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Anantapur,অনন্তপুর,100,364,171,25.173810,88.987040,38-74-127-035-008,dlrs
+81719,Araji Anantapur,আরাজি অনন্তপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Araji Anantapur,আরাজি অনন্তপুর,524,1907,962,25.166460,88.982300,38-74-127-039-008,dlrs
+81720,Bhagabanpur,ভগবানপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Bhagabanpur,ভগবানপুর,30,138,67,25.162337,89.003059,38-74-127-094-028,dlrs
+81721,Birinchi,বিরিঞ্চি,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Birinchi,বিরিঞ্চি,78,289,140,25.171054,88.988129,38-74-127-103-028,dlrs
+81722,Budhail,বুধইল,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Budhail,বুধইল,295,1059,526,25.135120,89.014040,38-74-127-106-028,dlrs
+81723,Chhit Manik,ছোট মানিক,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Chhit Manik,ছোট মানিক,298,1118,539,25.187796,89.003467,38-74-127-147-048,dlrs
+81724,Chhota Manik,ছোট মানিক,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Chhota Manik,ছোট মানিক,312,1060,551,25.191280,89.000990,38-74-127-148-048,dlrs
+81725,Dakkhin Joydebpur,দক্ষিণ জয়দেবপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Dakkhin Joydebpur,দক্ষিণ জয়দেবপুর,134,432,224,25.179090,88.981810,38-74-127-182-068,dlrs
+81726,Damodarpur,দামোদরপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Damodarpur,দামোদরপুর,186,677,328,25.182420,88.987120,38-74-127-184-068,dlrs
+81727,Darpal,দরপাল,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Darpal,দরপাল,74,291,140,25.179860,88.990380,38-74-127-186-068,dlrs
+81728,Gopinathpur,গোপীনাথপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Gopinathpur,গোপীনাথপুর,155,585,311,25.152222,89.005419,38-74-127-288-128,dlrs
+81729,Jamalpur,জামালপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Jamalpur,জামালপুর,208,766,411,25.151580,88.997830,38-74-127-386-188,dlrs
+81730,Kadubari,কাদুবাড়ী,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Karia,কড়িয়া,252,850,433,25.204959,88.967299,38-74-127-430-208,ai
+81731,Karia,কড়িয়া,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Karia,কড়িয়া,1130,3982,1984,25.200810,88.969980,38-74-127-430-216,dlrs
+81732,Lakma,লাকমা,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Karia,কড়িয়া,281,927,471,25.204614,88.948738,38-74-127-430-228,ai
+81733,Nadayna,নাদাইনা,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Karia,কড়িয়া,98,346,175,25.190886,88.973918,38-74-127-430-268,ai
+81734,Satbaria,সাতবাড়িয়া,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Karia,কড়িয়া,98,304,151,25.200785,88.958130,38-74-127-430-368,same_name
+81735,Keshabpur,কেশবপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Keshabpur,কেশবপুর,295,1043,521,25.194277,88.992825,38-74-127-435-208,dlrs
+81736,Khas Batta,খাসবাট্টা,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Khas Batta,খাসবাট্টা,593,2087,1048,25.157491,89.013073,38-74-127-437-208,dlrs
+81737,Kutubpur,কুতুবপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Kutubpur,কুতুবপুর,39,145,75,25.153380,88.993250,38-74-127-449-208,dlrs
+81738,Malidaha,মালিদহ,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Malidaha,মালিদহ,525,1914,979,25.162370,88.991890,38-74-127-516-248,dlrs
+81739,Mridhapara,মৃধাপাড়া,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Mridhapara,মৃধাপাড়া,132,448,226,25.146670,89.015140,38-74-127-521-248,dlrs
+81740,Pashchim Krishnapur,পশ্চিম কৃষ্ণপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Pashchim Krishnapur,পশ্চিম কৃষ্ণপুর,148,530,278,25.181432,88.997583,38-74-127-632-308,dlrs
+81741,Pashchim Manik,পশ্চিম মানিক,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Pashchim Manik,পশ্চিম মানিক,340,1129,604,25.198710,89.010390,38-74-127-633-308,dlrs
+81742,Raghunathpur,রঘুনাথপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Raghunathpur,রঘুনাথপুর,288,994,491,25.169430,88.972510,38-74-127-702-348,dlrs
+81743,Ramnagar,রামনগর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Ramnagar,রামনগর,276,873,437,25.191680,88.984680,38-74-127-707-348,dlrs
+81744,Rasulpur,রসুলপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Rasulpur,রসুলপুর,1059,3748,1911,25.142419,88.998843,38-74-127-710-348,dlrs
+81745,Uttar Joydebpur,উত্তর জয়দেবপুর,Panchbibi,পাঁচবিবি,Aymarasulpur,আয়মারসুলপুর,Ayma Rasulpur Union,Uttar Joydebpur,উত্তর জয়দেবপুর,111,351,182,25.187540,88.985850,38-74-127-831-408,dlrs
+81746,Amail,আমইল,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Amail,আমইল,120,393,197,25.257460,89.045710,38-74-145-032-008,dlrs
+81747,Bagjana,বাগজানা,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Bagjana,বাগজানা,160,574,282,25.228650,89.016360,38-74-145-076-028,dlrs
+81748,Bhimpur,ভীমপুর,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Bhimpur,ভীমপুর,336,1245,621,25.262710,89.013710,38-74-145-097-028,dlrs
+81749,Bhuindoba,ভুঁইডোবা,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Bhuindoba,ভুঁইডোবা,272,968,494,25.266024,88.984644,38-74-145-098-028,union_list
+81750,Chak Samser,চক্ সমসের,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Chak Samser,চক্ সমসের,114,431,216,25.250310,89.028333,38-74-145-138-048,dlrs
+81751,Chechra,চেচড়া,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Chechra,চেচড়া,357,1404,712,25.264780,88.992380,38-74-145-143-048,dlrs
+81752,Ghorapa,গোরাপা,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Ghorapa,গোরাপা,287,1071,530,25.230885,89.022691,38-74-145-285-128,dlrs
+81753,Jibanpur,জীবনপুর,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Jibanpur,জীবনপুর,232,865,432,25.248054,89.051976,38-74-145-389-188,dlrs
+81754,Kaya,কয়া,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Kaya,কয়া,333,1211,596,25.259900,88.982150,38-74-145-432-208,dlrs
+81755,Khorda,খোর্দ্দা,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Khorda,খোর্দ্দা,105,422,194,25.243723,89.014954,38-74-145-441-208,union_list
+81756,Khorda Mahasul,খোর্দ্দমহসুল,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Khorda Mahasul,খোর্দ্দমহসুল,777,2927,1511,25.263442,89.032994,38-74-145-442-208,dlrs
+81757,Kutahara,কুটহারা,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Kutahara,কুটহারা,568,1983,1011,25.235950,89.020790,38-74-145-448-208,dlrs
+81758,Pashchim Ramchandrapur,পশ্চিম রামচন্দ্রপুর,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Pashchim Ramchandrapur,পশ্চিম রামচন্দ্রপুর,782,2864,1390,25.248981,89.013852,38-74-145-634-308,dlrs
+81759,Rambhadrapur,রামভদ্রপুর,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Rambhadrapur,রামভদ্রপুর,508,1965,985,25.257870,89.006820,38-74-145-705-348,dlrs
+81760,Dangapara,ডাঙ্গাপাড়া,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Sekta,সেকটা,254,877,455,25.245590,89.042380,38-74-145-750-068,union_list
+81761,Sekta,সেকটা,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Sekta,সেকটা,433,1629,831,25.240290,89.037700,38-74-145-750-368,dlrs
+81762,Tripura,ত্রিপুরা,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Tripura,ত্রিপুরা,188,716,361,25.262140,88.992260,38-74-145-796-388,dlrs
+81763,Uttar Gopalpur,উত্তর গোপালপুর,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Uttar Gopalpur,উত্তর গোপালপুর,456,1710,886,25.261032,89.007692,38-74-145-830-408,dlrs
+81764,Gangaprasad,গঙ্গাপ্রসাদ,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Uttar Krishnapur,উত্তর কৃষ্ণপুর,,,,25.246410,89.007480,38-74-145-832-128,dlrs
+81765,Uttar Krishnapur,উত্তর কৃষ্ণপুর,Panchbibi,পাঁচবিবি,Bagjana,বাগজানা,Bagjana Union,Uttar Krishnapur,উত্তর কৃষ্ণপুর,175,771,356,25.255386,89.008161,38-74-145-832-408,dlrs
+81766,Araji Patabuka,আরাজি পাটবুকা,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Araji Patabuka,আরাজি পাটবুকা,193,669,337,25.171477,89.009179,38-74-154-041-008,dlrs
+81767,Atul,আটুল,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Atul,আটুল,516,1805,882,25.159920,89.062790,38-74-154-043-008,dlrs
+81768,Baguri,বাগুড়ী,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Baguri,বাগুড়ী,174,619,308,25.171720,89.031520,38-74-154-078-028,dlrs
+81769,Birnagar,বিরনগর,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Birnagar,বিরনগর,1264,4450,2270,25.171820,89.051050,38-74-154-104-028,dlrs
+81770,Debkhanda,দেবখণ্ডা,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Debkhanda,দেবখণ্ডা,470,1682,800,25.179330,89.058840,38-74-154-187-068,union_list
+81771,Ganeshpur,গনেশপুর,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Ganeshpur,গনেশপুর,382,1300,666,25.194690,89.040163,38-74-154-282-128,dlrs
+81772,Kanshpur,কাঁশপুর,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Kanshpur,কাঁশপুর,289,1038,557,25.164660,89.036450,38-74-154-426-208,dlrs
+81773,Bhagabanpur,ভগবানপুর,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Karatti,করট্টী,80,275,134,25.214446,89.022261,38-74-154-428-028,dlrs
+81774,Dargapara,দরগাপাড়া,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Karatti,করট্টী,189,650,347,25.218542,89.016919,38-74-154-428-076,same_name
+81775,Koktara,কোকতারা,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Koktara,কোকতারা,410,1472,759,25.221942,89.012331,38-74-154-443-208,dlrs
+81776,Krishnapur,কৃষ্ণপুর,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Krishnapur,কৃষ্ণপুর,126,489,232,25.159900,89.047060,38-74-154-445-208,dlrs
+81777,Madhkhur,মাধখোর,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Madhkhur,মাধখোর,320,1163,568,25.175810,89.003480,38-74-154-510-248,dlrs
+81778,Mahabbatpur,মহব্বতপুর,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Mahabbatpur,মহব্বতপুর,55,199,102,25.204279,89.032521,38-74-154-512-248,dlrs
+81779,Naoda,নাওদা,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Naoda,নাওদা,460,1754,890,25.219600,89.013230,38-74-154-557-268,dlrs
+81780,Patabuka,পাটবুকা,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Patabuka,পাটবুকা,339,1059,542,25.167695,89.010611,38-74-154-635-308,dlrs
+81781,Prayagpur,প্রয়াগপুর,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Prayagpur,প্রয়াগপুর,88,329,167,25.206700,89.011630,38-74-154-638-308,dlrs
+81782,Purba Manik,পূর্ব্বমানিক,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Purba Manik,পূর্ব্বমানিক,85,293,155,25.201581,89.033825,38-74-154-641-308,dlrs
+81783,Sultanpur,সুলতানপুর,Panchbibi,পাঁচবিবি,Balighata,বালিঘাটা,Balighata Union,Sultanpur,সুলতানপুর,421,1552,800,25.172490,89.039430,38-74-154-764-368,dlrs
+81784,Baguan,বাগুয়ান,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Baguan,বাগুয়ান,329,1167,599,25.220450,89.000350,38-74-213-077-028,dlrs
+81785,Chak Shimulia,চক শিমুলিয়া,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Chak Shimulia,চক শিমুলিয়া,100,329,177,25.238577,89.003127,38-74-213-140-048,words
+81786,Daibakinandanpur,দৈবকনন্দনপুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Daibakinandanpur,দৈবকনন্দনপুর,292,1032,512,25.224720,89.000110,38-74-213-180-068,union_list
+81787,Dharanji,ধরঞ্জি,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Dharanji,ধরঞ্জি,840,3026,1498,25.231740,88.968130,38-74-213-190-068,dlrs
+81788,Doghara,দোঘরা,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Doghara,দোঘরা,115,381,195,25.245630,88.995540,38-74-213-193-068,dlrs
+81789,Hajipur,হাজিপুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Hajipur,হাজিপুর,120,418,213,25.214830,88.962140,38-74-213-320-148,dlrs
+81790,Hatkhola,হাটখোলা,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Hatkhola,হাটখোলা,174,660,311,25.234520,88.960720,38-74-213-324-148,dlrs
+81791,Jogaipur,জোগাইপুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Jogaipur,জোগাইপুর,143,507,270,25.231200,88.980060,38-74-213-390-188,dlrs
+81792,Kachna,কাচনা,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Kachna,কাচনা,164,553,290,25.207950,88.967060,38-74-213-421-208,dlrs
+81793,Kotalibag,কোটালীভাগ,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Kotalibag,কোটালীভাগ,203,737,385,25.224720,88.992760,38-74-213-444-208,dlrs
+81794,Mirzapur,মির্জ্জাপুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Mirzapur,মির্জ্জাপুর,173,540,273,25.226120,88.971970,38-74-213-518-248,dlrs
+81795,Nandail,নন্দইল,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Nandail,নন্দইল,408,1444,737,25.230030,88.962580,38-74-213-553-268,dlrs
+81796,Nitaran,নিতারন,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Nitaran,নিতারন,118,413,203,25.220180,88.991740,38-74-213-562-268,dlrs
+81797,Palashgar,পলাশগড়,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Palashgar,পলাশগড়,151,526,254,25.228150,89.001170,38-74-213-624-308,dlrs
+81798,Parail,পারইল,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Parail,পারইল,587,2077,1084,25.210813,88.977234,38-74-213-630-308,dlrs
+81799,Parbatipur,পার্ব্বতীপুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Parbatipur,পার্ব্বতীপুর,221,775,369,25.204408,89.005316,38-74-213-631-308,dlrs
+81800,Ratanpur,রতনপুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Ratanpur,রতনপুর,1130,4051,2045,25.238610,88.990130,38-74-213-711-348,dlrs
+81801,Raypur,রায়পুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Raypur,রায়পুর,430,1524,768,25.234520,89.001750,38-74-213-713-348,dlrs
+81802,Rupapur,রুপাপুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Rupapur,রুপাপুর,96,377,191,25.230290,89.005180,38-74-213-715-348,dlrs
+81803,Salua,সালুয়া,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Salua,সালুয়া,320,1266,622,25.246930,88.969730,38-74-213-747-368,dlrs
+81804,Samasabad,সামসাবাদ,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Samasabad,সামসাবাদ,492,1683,848,25.203107,88.990925,38-74-213-748-368,dlrs
+81805,Srimantapur,শ্রীমান্তপুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Srimantapur,শ্রীমান্তপুর,362,1215,612,25.239380,88.968220,38-74-213-763-368,dlrs
+81806,Tajpur,তাজপুর,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Tajpur,তাজপুর,154,550,276,25.220270,88.970070,38-74-213-794-388,dlrs
+81807,Uchna,উচনা,Panchbibi,পাঁচবিবি,Dharanji,ধরঞ্জি,Dharanji Union,Uchna,উচনা,1049,3860,1917,25.243600,88.962090,38-74-213-828-408,dlrs
+81808,Andalgaon,আন্দলগাঁও,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Andalgaon,আন্দলগাঁও,255,842,419,25.169150,89.127190,38-74-445-036-008,dlrs
+81809,Azra Sidhail,আজরাসিধইল,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Azra Sidhail,আজরাসিধইল,232,811,389,25.161100,89.084990,38-74-445-045-008,dlrs
+81810,Bagan,বাগান,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Bagan,বাগান,285,1110,541,25.172440,89.098870,38-74-445-075-028,dlrs
+81811,Baje Dhurail,বাজেধুরইল,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Baje Dhurail,বাজেধুরইল,85,263,130,25.166171,89.066073,38-74-445-080-028,dlrs
+81812,Banshkhur,বাঁসখুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Banshkhur,বাঁসখুর,453,1653,802,25.159990,89.119230,38-74-445-083-028,dlrs
+81813,Bara Pukuria,বড়পুকুরিয়া,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Bara Pukuria,বড়পুকুরিয়া,38,137,68,25.173570,89.112250,38-74-445-085-028,dlrs
+81814,Briddhigram,বৃদ্ধিগ্রাম,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Briddhigram,বৃদ্ধিগ্রাম,394,1394,688,25.191750,89.100430,38-74-445-105-028,dlrs
+81815,Chak Ghoshal,চকঘোষাল,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Chak Ghoshal,চকঘোষাল,100,365,185,25.161200,89.116110,38-74-445-136-048,dlrs
+81816,Chak Gobinda,চকগোবিন্দ,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Chak Gobinda,চকগোবিন্দ,17,62,33,25.173260,89.126435,38-74-445-137-048,dlrs
+81817,Chak Shalaipur,চক সালাইপুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Chak Shalaipur,চক সালাইপুর,49,221,77,25.181483,89.119523,38-74-445-139-048,words
+81818,Chak Sidhail,চকসিধইল,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Chak Sidhail,চকসিধইল,274,902,438,25.167240,89.084880,38-74-445-141-048,dlrs
+81819,Chhalakhur,ছালাখুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Chhalakhur,ছালাখুর,50,184,95,25.192400,89.121740,38-74-445-144-048,dlrs
+81820,Dahadpur,দহদপুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Dahadpur,দহদপুর,61,233,117,25.188823,89.066785,38-74-445-179-068,dlrs
+81821,Dhakarpara,ঢাকারপাড়া,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Dhakarpara,ঢাকারপাড়া,176,614,306,25.189263,89.128934,38-74-445-188-068,dlrs
+81822,Dhurail,ধুরইল,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Dhurail,ধুরইল,577,2005,1016,25.175362,89.070888,38-74-445-191-068,dlrs
+81823,Abarpara,আবারপাড়া,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,113,411,203,25.188871,89.086705,38-74-445-284-008,ai
+81824,Joyhar,জয়হার,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,217,719,360,25.198719,89.077328,38-74-445-284-188,ai
+81825,Kadampukur,কদমপুকুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,74,274,147,25.209675,89.088899,38-74-445-284-208,ai
+81826,Kamarpara,খামারপাড়া,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,167,627,302,25.191170,89.129420,38-74-445-284-216,union_list
+81827,Kashiabari,কাশিয়াবাড়ী,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,70,244,126,25.208540,89.087180,38-74-445-284-224,dlrs
+81828,Katapukur,কাটাপুকুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,184,632,334,25.206351,89.089975,38-74-445-284-232,same_name
+81829,Latpara,লাট পাড়া,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,196,669,328,25.175772,89.083554,38-74-445-284-248,same_name
+81830,Mathpara,মঠপাড়া,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,246,899,452,25.198771,89.093245,38-74-445-284-268,union_list
+81831,Pirpal,পীরপাল,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,134,456,228,25.187838,89.074583,38-74-445-284-328,ai
+81832,Sararpara,সাড়ারপাড়া,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gangaria,গাঙ্গরিয়া,242,835,439,25.188060,89.080770,38-74-445-284-388,union_list
+81833,Gobindapur,গোবিন্দপুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gobindapur,গোবিন্দপুর,373,1299,617,25.147580,89.106630,38-74-445-286-128,dlrs
+81834,Gohara,গোহারা,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Gohara,গোহারা,93,348,171,25.182140,89.123590,38-74-445-287-128,dlrs
+81835,Habibpur,হবিবপুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Habibpur,হবিবপুর,369,1218,569,25.165790,89.076800,38-74-445-319-148,dlrs
+81836,Hakimpur Kaijuri,হাকিমপুর কৈজুরী,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Hakimpur Kaijuri,হাকিমপুর কৈজুরী,267,946,472,25.165857,89.096880,38-74-445-321-148,dlrs
+81837,Jora,জোরা,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Jora,জোরা,70,227,107,25.137399,89.096334,38-74-445-391-188,dlrs
+81838,Kamalpur,কামালপুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Kamalpur,কামালপুর,55,209,106,25.177280,89.098663,38-74-445-423-208,dlrs
+81839,Kasara,কাসারা,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Kasara,কাসারা,448,1504,768,25.157575,89.104909,38-74-445-431-208,dlrs
+81840,Khas Sidhail,খাস সিধাইল,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Khas Sidhail,খাস সিধাইল,47,159,81,25.163440,89.086600,38-74-445-438-208,words
+81841,Kuatpur,কুয়াতপুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Kuatpur,কুয়াতপুর,284,979,514,25.169383,89.136399,38-74-445-446-208,dlrs
+81842,Narayanpur,নারায়নপুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Narayanpur,নারায়নপুর,130,476,248,25.175310,89.111580,38-74-445-559-268,dlrs
+81843,Panchail,পাঁচইল,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Panchail,পাঁচইল,206,771,430,25.180220,89.124780,38-74-445-625-308,dlrs
+81844,Pukurpar,পুকুরপাড়,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Pukurpar,পুকুরপাড়,137,451,228,25.191450,89.116100,38-74-445-639-308,dlrs
+81845,Purba Krishnapur,পূর্ব্বকৃষ্ণপুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Purba Krishnapur,পূর্ব্বকৃষ্ণপুর,335,1233,634,25.177840,89.142870,38-74-445-640-308,dlrs
+81846,Rahamatpur,রহমতপুর,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Rahamatpur,রহমতপুর,102,342,174,25.146550,89.122530,38-74-445-703-348,dlrs
+81847,Runihali,রুনিহালী,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Runihali,রুনিহালী,173,599,310,25.187524,89.112515,38-74-445-714-348,dlrs
+81848,Sonakul,সোনাকুল,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Sonakul,সোনাকুল,89,352,169,25.176620,89.136560,38-74-445-759-368,dlrs
+81849,Sosari,সোসারী,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Sosari,সোসারী,52,161,84,25.182270,89.138380,38-74-445-761-368,dlrs
+81850,Telihar,তেলিহার,Panchbibi,পাঁচবিবি,Kusumba,কুসুম্বা,Kusumba Union,Telihar,তেলিহার,197,687,330,25.153410,89.087950,38-74-445-795-388,dlrs
+81851,Amirpur,আমিরপুর,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Amirpur,আমিরপুর,190,660,336,25.186630,89.144050,38-74-512-033-008,dlrs
+81852,Amlagari,আমলাগাড়ী,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Amlagari,আমলাগাড়ী,93,325,167,25.240973,89.150070,38-74-512-034-008,dlrs
+81853,Baharampur,বহরমপুর,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Baharampur,বহরমপুর,286,1055,518,25.217750,89.088150,38-74-512-079-028,dlrs
+81854,Bakila,বাকিলা,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Bakila,বাকিলা,108,372,196,25.207380,89.118780,38-74-512-081-028,dlrs
+81855,Barail,বড়ইল,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Barail,বড়ইল,216,776,401,25.223950,89.124070,38-74-512-086-028,dlrs
+81856,Barokandari,বারকান্দরী,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Barokandari,বারকান্দরী,389,1480,752,25.254151,89.149881,38-74-512-088-028,dlrs
+81857,Belkhur,বেলখুর,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Belkhur,বেলখুর,318,1066,553,25.209765,89.111443,38-74-512-092-028,dlrs
+81858,Berakhai,বেড়াখাই,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Berakhai,বেড়াখাই,114,431,214,25.223460,89.103020,38-74-512-093-028,dlrs
+81859,Bindhara,বিন্ধারা,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Bindhara,বিন্ধারা,215,735,357,25.229150,89.141940,38-74-512-100-028,dlrs
+81860,Kamargaon,কামারগাঁও,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Kamargaon,কামারগাঁও,212,771,387,25.195166,89.143797,38-74-512-424-208,dlrs
+81861,Kayeskul,কয়েশকুল,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Kayeskul,কয়েশকুল,98,345,165,25.188834,89.141864,38-74-512-433-208,dlrs
+81862,Keorta,কেওর্তা,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Keorta,কেওর্তা,279,1114,573,25.247290,89.143450,38-74-512-434-208,dlrs
+81863,Khoksagari,খোকশগাড়ী,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Khoksagari,খোকশগাড়ী,152,595,293,25.235910,89.107240,38-74-512-440-208,dlrs
+81864,Laknahar,লকনাহার,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Laknahar,লকনাহার,91,332,171,25.200932,89.132418,38-74-512-480-228,dlrs
+81865,Mohammadpur,মহম্মদপুর,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Mohammadpur,মহম্মদপুর,474,1643,850,25.222230,89.113670,38-74-512-519-248,dlrs
+81866,Molan,মোলান,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Molan,মোলান,255,975,465,25.243850,89.126040,38-74-512-520-248,union_list
+81867,Nakura,নাকুড়া,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Nakura,নাকুড়া,16,56,30,25.212229,89.100385,38-74-512-551-268,dlrs
+81868,Nandala,নান্দলা,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Nandala,নান্দলা,124,435,217,25.211240,89.128190,38-74-512-554-268,dlrs
+81869,Nandas,নান্দাস,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Nandas,নান্দাস,142,515,248,25.230060,89.102140,38-74-512-555-268,dlrs
+81870,Nandigaon,নন্দিগাঁও,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Nandigaon,নন্দিগাঁও,650,2321,1164,25.208338,89.142966,38-74-512-556-268,dlrs
+81871,Nikardighi,নিকড়দিঘী,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Nikardighi,নিকড়দিঘী,149,523,262,25.210360,89.128227,38-74-512-560-268,dlrs
+81872,Pabahar,পবাহার,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Pabahar,পবাহার,161,578,287,25.231020,89.135120,38-74-512-621-308,dlrs
+81873,Panchgachhi,পাঁচগাছি,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Panchgachhi,পাঁচগাছি,260,1021,560,25.239340,89.141770,38-74-512-627-308,dlrs
+81874,Panikhur,পানীখুর,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Panikhur,পানীখুর,121,428,205,25.205290,89.115400,38-74-512-629-308,dlrs
+81875,Rashidpur,রশিদপুর,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Rashidpur,রশিদপুর,614,2211,1110,25.242170,89.113940,38-74-512-709-348,dlrs
+81876,Raygaon,রায়গাঁও,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Raygaon,রায়গাঁও,294,1094,563,25.215917,89.135966,38-74-512-712-348,dlrs
+81877,Sarail,সড়াইল,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Sarail,সড়াইল,270,976,493,25.232356,89.118604,38-74-512-749-368,dlrs
+81878,Shahazadpur,শাহাজাদপুর,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Shahazadpur,শাহাজাদপুর,43,167,81,25.233080,89.096620,38-74-512-751-368,dlrs
+81879,Shukurmayi,শুকুরময়ী,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Shukurmayi,শুকুরময়ী,332,1170,577,25.199970,89.109390,38-74-512-756-368,dlrs
+81880,Sonapara,সোনাপাড়া,Panchbibi,পাঁচবিবি,Mohammadpur,মোহাম্মদপুর,Mohammadpur Union,Sonapara,সোনাপাড়া,336,1132,583,25.220870,89.142320,38-74-512-760-368,dlrs

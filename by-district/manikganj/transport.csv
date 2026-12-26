@@ -1,0 +1,6 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+948,bus_terminal,Manikganj Bus Terminal,,Manikganj Sadar,মানিকগঞ্জ সদর,,,23.871371,90.000542,coordinates,https://www.openstreetmap.org/way/549171530
+949,ferry_ghat,Aricha,আরিচা,Shibalay,শিবালয়,Shibaloy,শিবালয়,23.835922,89.780052,coordinates,https://www.openstreetmap.org/node/4861923216
+950,ferry_ghat,Ferry Terminal,,Shibalay,শিবালয়,Shibaloy,শিবালয়,23.831828,89.781222,coordinates,https://www.openstreetmap.org/node/8485646193
+951,ferry_ghat,Paturia Ferry Terminal,পাটুরিয়া ফেরি টার্মিনাল,Shibalay,শিবালয়,Aruoa,আরুয়া,23.786579,89.810516,coordinates,https://www.openstreetmap.org/node/2428943725
+952,river_port,Aricha River Port,আরিচা নদী বন্দর,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

@@ -1,0 +1,90 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+17083,assembly_point,Barai Bunia Eid Gah Ground,,,Nazirpur,নাজিরপুর,Mativangga,মাটিভাংগা,22.791947,89.936168,coordinates,https://www.openstreetmap.org/node/13922372425
+17084,atm,Dutch-Bangla Bank ATM,,,Nesarabad (Swarupkathi),নেছারাবাদ,,,22.747912,90.101065,coordinates,https://www.openstreetmap.org/node/3751180730
+17085,cinema,Nadim Cinema Hall,নাদিম সিনেমা হল,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.630044,90.061585,coordinates,https://www.openstreetmap.org/node/2867849774
+17086,graveyard,Hazipara Graveyard,হাজীপাড়া গোরস্থান,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.621114,90.060977,coordinates,https://www.openstreetmap.org/way/285945192
+17087,graveyard,Pirojpur Certral Grave Yard,পিরোজপুর কেন্দ্রীয় কবরস্থান,,Pirojpur Sadar,পিরোজপুর সদর,,,22.579366,89.984462,coordinates,https://www.openstreetmap.org/way/342634683
+17088,guest_house,Dakbangla,ডাকবাংলা,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.624116,90.059546,coordinates,https://www.openstreetmap.org/node/2875776854
+17089,guest_house,Govt. Pilot House,সরকারী পাইলট হাউজ,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.631738,90.059679,coordinates,https://www.openstreetmap.org/node/3056210996
+17091,hotel,Hotel Ifty,,,Nesarabad (Swarupkathi),নেছারাবাদ,Sohagdal,সোহাগদল,22.751960,90.088683,coordinates,https://www.openstreetmap.org/way/771755672
+17092,hotel,Hotel Obokas,হোটেল অবকাশ,,Pirojpur Sadar,পিরোজপুর সদর,,,22.579277,89.972822,coordinates,https://www.openstreetmap.org/node/2881474984
+17093,industrial_area,Government Food Warehouse,সরকারী খাদ্য গুদাম,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.632410,90.060790,coordinates,https://www.openstreetmap.org/way/301559018
+17094,industrial_area,Kumian Government Fertilizer Warehouse,কুমিয়ান সরকারী সার গুদাম,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.632615,90.062258,coordinates,https://www.openstreetmap.org/way/301559021
+17095,marketplace,Atghar Boat Market,আটঘর নৌকার বাজার,,Nesarabad (Swarupkathi),নেছারাবাদ,Atghorkuriana,আটঘর কুড়িয়ানা,22.738158,90.179633,coordinates,https://www.openstreetmap.org/node/11494693974
+17096,marketplace,Atghar Market,,,Nesarabad (Swarupkathi),নেছারাবাদ,Atghorkuriana,আটঘর কুড়িয়ানা,22.738180,90.180192,coordinates,https://www.openstreetmap.org/node/5022447645
+17097,marketplace,Atghar Market,,,Nesarabad (Swarupkathi),নেছারাবাদ,Atghorkuriana,আটঘর কুড়িয়ানা,22.738047,90.179888,coordinates,https://www.openstreetmap.org/way/513966205
+17098,marketplace,Balipara Bazar,,,Indurkani,ইন্দুরকানী,Balipara,বালিপাড়া,22.429129,89.932547,coordinates,https://www.openstreetmap.org/node/5706078293
+17099,marketplace,Chandipur Bazar,,,Indurkani,ইন্দুরকানী,Balipara,বালিপাড়া,22.413459,89.912241,coordinates,https://www.openstreetmap.org/node/5706103936
+17100,marketplace,Chandkhati Bazar,,"দীর্ঘা ইউনিয়ন, Nazirpur",Nazirpur,নাজিরপুর,Malikhali,মালিখালী,22.768062,89.997557,coordinates,https://www.openstreetmap.org/node/13922519667
+17101,marketplace,Dakshin Bazaar,দক্ষিণ বাজার,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.623013,90.058114,coordinates,https://www.openstreetmap.org/way/333129266
+17102,marketplace,Dirgha Bazar,,"দীর্ঘা ইউনিয়ন, Nazirpur",Nazirpur,নাজিরপুর,Shakharikathi,শাখারীকাঠী,22.741012,89.998618,coordinates,https://www.openstreetmap.org/node/13922508960
+17103,marketplace,Kuriana Market,,Shorupkathi-Kuriana-Atghar Rd,Nesarabad (Swarupkathi),নেছারাবাদ,Atghorkuriana,আটঘর কুড়িয়ানা,22.739717,90.154544,coordinates,https://www.openstreetmap.org/node/5022447731
+17104,marketplace,Kuriana Market,,,Nesarabad (Swarupkathi),নেছারাবাদ,Atghorkuriana,আটঘর কুড়িয়ানা,22.739651,90.154286,coordinates,https://www.openstreetmap.org/way/513966213
+17105,marketplace,Mathbaria Bazaar,মঠবাড়িয়া বাজার,,Mathbaria,মঠবাড়ীয়া,Mathbaria,মঠবাড়িয়া,22.288468,89.958557,coordinates,https://www.openstreetmap.org/node/3382226994
+17106,marketplace,Matibhanga Bazar,,,Nazirpur,নাজিরপুর,Mativangga,মাটিভাংগা,22.820408,89.939219,coordinates,https://www.openstreetmap.org/node/13204722378
+17107,marketplace,Nanduhar Bazar,নান্দুহার বাজার,,Nesarabad (Swarupkathi),নেছারাবাদ,Sutiakathi,সুটিয়াকাঠী,22.773900,90.103243,coordinates,https://www.openstreetmap.org/node/3377489424
+17108,marketplace,Penakhali Bazar,,Nazirpur,Nazirpur,নাজিরপুর,Malikhali,মালিখালী,22.852207,89.966076,coordinates,https://www.openstreetmap.org/node/13922671436
+17109,marketplace,Rajbari Bajar,,,Nesarabad (Swarupkathi),নেছারাবাদ,Guarekha,গুয়ারেখা,22.685491,90.067028,coordinates,https://www.openstreetmap.org/way/545446536
+17110,marketplace,Satkashemia Bazar,,"নাজিরপুর সদর ইউনিয়ন, Nazirpur",Nazirpur,নাজিরপুর,Nazirpur Sadar,নাজিরপুর সদর,22.718464,89.976291,coordinates,https://www.openstreetmap.org/node/13922510911
+17111,marketplace,Telekhali Bazar,,,Bhandaria,ভান্ডারিয়া,Telikhali,তেলিখালী,22.423815,89.969061,coordinates,https://www.openstreetmap.org/node/5707508946
+17112,marketplace,Uttar Juniya Bazar,,,Bhandaria,ভান্ডারিয়া,Telikhali,তেলিখালী,22.402065,89.947433,coordinates,https://www.openstreetmap.org/node/5709347423
+17113,marketplace,আদাজুড়ি বাজার,আদাজুড়ি বাজার,,Pirojpur Sadar,পিরোজপুর সদর,Shikder Mallik,শিকদার মল্লিক,22.691801,89.961703,coordinates,https://www.openstreetmap.org/node/14438144596
+17114,marketplace,কবিরাজবাড়ি বাজার,কবিরাজবাড়ি বাজার,নাজিরপুর সদর ইউনিয়ন,Nazirpur,নাজিরপুর,Nazirpur Sadar,নাজিরপুর সদর,22.743586,89.959361,coordinates,https://www.openstreetmap.org/way/1587635882
+17115,marketplace,কাঠালিয়া বাস স্টান্ড বাজার,কাঠালিয়া বাস স্টান্ড বাজার,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.605162,90.077416,coordinates,https://www.openstreetmap.org/node/11715605012
+17116,marketplace,গাঁওখালী বাজার,গাঁওখালী বাজার,,Nazirpur,নাজিরপুর,,,22.801305,90.007440,coordinates,https://www.openstreetmap.org/node/13922532641
+17117,marketplace,দীঘিরজান বাজার,দীঘিরজান বাজার,নাজিরপুর সদর ইউনিয়ন,Nazirpur,নাজিরপুর,Nazirpur Sadar,নাজিরপুর সদর,22.764661,89.951950,coordinates,https://www.openstreetmap.org/way/1587577268
+17118,marketplace,শাখারীকাঠী বাজার,শাখারীকাঠী বাজার,"শাখারীকাঠী ইউনিয়ন, Nazirpur",Nazirpur,নাজিরপুর,Sriramkathi,শ্রীরামকাঠী,22.729594,89.985037,coordinates,https://www.openstreetmap.org/node/13922508959
+17119,marketplace,সাচিয়া বাজার,সাচিয়া বাজার,"সাচিয়া, মালিখালী ইউনিয়ন, নাজিরপুর",Nazirpur,নাজিরপুর,Malikhali,মালিখালী,22.819391,89.966314,coordinates,https://www.openstreetmap.org/node/13198132924
+17120,office,42 No. Kuriana Govt Primary School,৪২নং কুড়িয়ানা সরকারী প্রাথমিক বিদ্যালয়,,Nesarabad (Swarupkathi),নেছারাবাদ,Atghorkuriana,আটঘর কুড়িয়ানা,22.739717,90.155692,coordinates,https://www.openstreetmap.org/node/11494505359
+17121,office,Bahota Srejon Shangho,,"Hogalabunia, Tarabunia, Nazirpur",Nazirpur,নাজিরপুর,Mativangga,মাটিভাংগা,22.780655,89.940121,coordinates,https://www.openstreetmap.org/node/13195497754
+17122,office,Bangladesh Telephone and Cable LTD.,বাংলাদেশ তার ও টেলিফোন লিমিটেড,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.620030,90.062780,coordinates,https://www.openstreetmap.org/way/719136392
+17123,office,Bangladesh Women's Association,বাংলাদেশ মহিলা সমিতি,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.625817,90.058282,coordinates,https://www.openstreetmap.org/node/3063309635
+17124,office,"Bazukathi High School/Secondary School, Pirojpur",,,Pirojpur Sadar,পিরোজপুর সদর,Durgapur,দূর্গাপুর,22.642264,89.995741,coordinates,https://www.openstreetmap.org/node/13700762183
+17125,office,"Bazukathi Primary School, Pirojpur",,,Pirojpur Sadar,পিরোজপুর সদর,Durgapur,দূর্গাপুর,22.642078,89.995976,coordinates,https://www.openstreetmap.org/node/13700792506
+17126,office,Dighirjan Primary School,,,Nazirpur,নাজিরপুর,Nazirpur Sadar,নাজিরপুর সদর,22.764441,89.951306,coordinates,https://www.openstreetmap.org/node/14438144542
+17127,office,Kuriana Arya Sammilany Vidyalya,কুড়িয়ানা আর্য্য সম্মিলনী বিদ্যালয়,,Nesarabad (Swarupkathi),নেছারাবাদ,Atghorkuriana,আটঘর কুড়িয়ানা,22.739610,90.156287,coordinates,https://www.openstreetmap.org/node/11494505358
+17128,office,Satkashemia Madrasa,,"নাজিরপুর সদর ইউনিয়ন, Nazirpur",Nazirpur,নাজিরপুর,Nazirpur Sadar,নাজিরপুর সদর,22.719322,89.976438,coordinates,https://www.openstreetmap.org/node/13922507515
+17129,office,কবি গুরু রবীন্দ্রনাথ ডিগ্রি কলেজ,কবি গুরু রবীন্দ্রনাথ ডিগ্রি কলেজ,,Nesarabad (Swarupkathi),নেছারাবাদ,Atghorkuriana,আটঘর কুড়িয়ানা,22.739586,90.157002,coordinates,https://www.openstreetmap.org/node/11494505205
+17130,office,জয়কুল আদর্শ মাধ্যমিক বিদ্যালয় ও কারিগরি স্কুল এন্ড কলেজ,জয়কুল আদর্শ মাধ্যমিক বিদ্যালয় ও কারিগরি স্কুল এন্ড কলেজ,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.601552,90.092558,coordinates,https://www.openstreetmap.org/node/12323746855
+17131,pharmacy,Bidhan Pharmacy,বিধান ফার্মেসি,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628705,90.058331,coordinates,https://www.openstreetmap.org/node/3084100554
+17132,pharmacy,Hazi Toyob Pharmacy,হাজী তৈয়ব ফার্মেসী,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628200,90.058025,coordinates,https://www.openstreetmap.org/node/3575114297
+17133,pharmacy,Uposom Pharmacy,উপশম ফার্মেসী,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.622775,90.059423,coordinates,https://www.openstreetmap.org/node/3084100550
+17134,pitch,Boys School Field,বয়েজ স্কুল মাঠ,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.622308,90.059844,coordinates,https://www.openstreetmap.org/way/282780233
+17135,pitch,College Math,কলেজ মাঠ,,Kawkhali,কাউখালী,Chirapara,চিরাপাড়া,22.618693,90.063941,coordinates,https://www.openstreetmap.org/way/301827220
+17136,pitch,Dighirjan School Field,,,Nazirpur,নাজিরপুর,Nazirpur Sadar,নাজিরপুর সদর,22.764340,89.952115,coordinates,https://www.openstreetmap.org/way/1587635890
+17137,playground,College Playground,কলেজের খেলার মাঠ,,Bhandaria,ভান্ডারিয়া,Vandaria Sadar,ভান্ডারিয়া সদর,22.490208,90.066935,coordinates,https://www.openstreetmap.org/way/961004237
+17138,playground,Pirojpur District Stadium,পিরোজপুর স্টেডিয়াম,,Pirojpur Sadar,পিরোজপুর সদর,,,22.578208,89.983276,coordinates,https://www.openstreetmap.org/relation/8433512
+17139,playground,Rajbari College Math,,,Nesarabad (Swarupkathi),নেছারাবাদ,Guarekha,গুয়ারেখা,22.686761,90.066199,coordinates,https://www.openstreetmap.org/way/543851399
+17140,playground,School Playground,,,Indurkani,ইন্দুরকানী,Balipara,বালিপাড়া,22.428630,89.933567,coordinates,https://www.openstreetmap.org/way/599925008
+17141,playground,স্বরূপকাঠী কলেজিয়েট একাডেমি মাঠ,স্বরূপকাঠী কলেজিয়েট একাডেমি মাঠ,,Nesarabad (Swarupkathi),নেছারাবাদ,Sohagdal,সোহাগদল,22.748823,90.088499,coordinates,https://www.openstreetmap.org/way/441405484
+17142,power_substation,Bhandaria,,,Bhandaria,ভান্ডারিয়া,Vandaria Sadar,ভান্ডারিয়া সদর,22.480609,90.069677,coordinates,https://www.openstreetmap.org/way/274387964
+17143,restaurant,Balaka Hotel,বলাকা হোটেল,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.628541,90.057871,coordinates,https://www.openstreetmap.org/node/3425702770
+17144,restaurant,Bonoful Mistanno Vandar,বনফুল মিষ্টান্ন ভাণ্ডার,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628018,90.058025,coordinates,https://www.openstreetmap.org/node/3084100562
+17145,restaurant,Dulaler Dodhi Vandar,,,Pirojpur Sadar,পিরোজপুর সদর,,,22.580668,89.968829,coordinates,https://www.openstreetmap.org/node/5039203578
+17146,restaurant,Hotel Dip,হোটেল দ্বীপ,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.628869,90.057478,coordinates,https://www.openstreetmap.org/node/3235061323
+17147,restaurant,Hotel Shohag,হোটেল সোহাগ,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.624460,90.057308,coordinates,https://www.openstreetmap.org/node/3050409411
+17148,restaurant,Sokal-Sondha Mistanno Vandar,সকাল-সন্ধ্যা মিষ্টান্ন ভাণ্ডার,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628370,90.058174,coordinates,https://www.openstreetmap.org/node/3084100565
+17149,shelter,Weather House,আবহাওয়া ভবন,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.631883,90.059855,coordinates,https://www.openstreetmap.org/node/3056210997
+17150,shop,Beauty Store,বিউটি স্টোর,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628224,90.058112,coordinates,https://www.openstreetmap.org/node/3235148321
+17151,shop,Bindu's Shop,বিন্দুর দোকান,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628720,90.061152,coordinates,https://www.openstreetmap.org/node/3235148322
+17152,shop,BIWTC,,,Pirojpur Sadar,পিরোজপুর সদর,Shariktola,শরিকতলা,22.598884,90.014621,coordinates,https://www.openstreetmap.org/node/6188866107
+17153,shop,Book House,বুক হাউজ,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.624688,90.057040,coordinates,https://www.openstreetmap.org/node/2867789799
+17154,shop,Efti Shopping Complex,,Tushkhali-Telekhali- Ikri Road,Bhandaria,ভান্ডারিয়া,Telikhali,তেলিখালী,22.392302,89.943383,coordinates,https://www.openstreetmap.org/node/5709372192
+17155,shop,Globe Corner,গ্লোব কর্নার,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628377,90.058083,coordinates,https://www.openstreetmap.org/node/3050409410
+17156,shop,Kawkhali Press Club,কাউখালী প্রেসক্লাব,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.624335,90.057705,coordinates,https://www.openstreetmap.org/node/2867791002
+17157,shop,Matrivandar,মাতৃভাণ্ডার,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628441,90.057936,coordinates,https://www.openstreetmap.org/node/3382285192
+17158,shop,Mini Market,,"সি. এন্ড বি. রোড, Kawkhali",Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.622855,90.061880,coordinates,https://www.openstreetmap.org/way/433049023
+17159,shop,Mizan Tea Store,,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.605223,90.077397,coordinates,https://www.openstreetmap.org/node/11715529975
+17160,shop,Moon Bakery,মুন বেকারী,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.627345,90.056993,coordinates,https://www.openstreetmap.org/node/3235061325
+17161,shop,New Market,,,Pirojpur Sadar,পিরোজপুর সদর,,,22.581296,89.968424,coordinates,https://www.openstreetmap.org/node/2424160155
+17162,shop,Nishi Kundu Mistanno Vandar,নিশি কুণ্ডু মিষ্টান্ন ভাণ্ডার,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628281,90.058213,coordinates,https://www.openstreetmap.org/node/3425702771
+17163,shop,Popi Library,পপি লাইব্রেরী,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.624743,90.057179,coordinates,https://www.openstreetmap.org/node/3065996154
+17164,shop,Sagor General Store,সাগর জেনারেল স্টোর,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.628696,90.058237,coordinates,https://www.openstreetmap.org/node/3235148323
+17165,shop,Seba Telecom,সেবা টেলিকম,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.627023,90.057582,coordinates,https://www.openstreetmap.org/node/3084100564
+17166,shop,Shohag Shoe Store,সোহাগ সু স্টোর,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.627938,90.057917,coordinates,https://www.openstreetmap.org/node/3575114298
+17167,shop,Sreyosi Treding,শ্রেয়সী ট্রেডিং,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.625721,90.057003,coordinates,https://www.openstreetmap.org/node/3084100563
+17168,shop,Sri Bostraloy,শ্রী বস্ত্রালয়,,Kawkhali,কাউখালী,Amrazuri,আমড়াজুড়ি,22.626807,90.057386,coordinates,https://www.openstreetmap.org/node/3084100541
+17169,shop,Taki News Agency,তাকী নিউজ এজেন্সী,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.623951,90.059193,coordinates,https://www.openstreetmap.org/node/2875776863
+17170,shop,Walton Showroom,ওয়ালটন শোরুম,,Kawkhali,কাউখালী,Kawkhali Sadar,কাউখালি সদর,22.627190,90.057643,coordinates,https://www.openstreetmap.org/node/3469894809
+17171,shop,মিয়ারহাট মাছ বাজার,মিয়ারহাট মাছ বাজার,,Nesarabad (Swarupkathi),নেছারাবাদ,Sohagdal,সোহাগদল,22.752596,90.086187,coordinates,https://www.openstreetmap.org/node/3377550612
+17172,townhall,স্বরুপকাঠী পৌরসভা কার্যালয়,স্বরুপকাঠী পৌরসভা কার্যালয়,,Nesarabad (Swarupkathi),নেছারাবাদ,,,22.746036,90.098849,coordinates,https://www.openstreetmap.org/way/1548285539

@@ -1,0 +1,11 @@
+﻿source_id,category,name,bn_name,phone,email,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+846,thana,Melandaha Thana,মেলান্দহ থানা,01320105236,ocjam.mel@police.gov.bd,,Melandaha,মেলান্দহ,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+847,thana,Islampur Thana,ইসলামপুর থানা,01320105288,ocjam.isl@police.gov.bd,,Islampur,ইসলামপুর,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+848,thana,Dewanganj Thana,দেওয়ানগঞ্জ থানা,01320105314,ocjam.dew@police.gov.bd,,Dewanganj,দেওয়ানগঞ্জ,,,25.164148,89.765076,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+849,thana,Sarishabari Thana,সরিষাবাড়ী থানা,01320105210,ocjam.sha@police.gov.bd,,Sarishabari,সরিষাবাড়ী,,,24.769880,89.842793,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+850,thana,Bakshiganj Thana,বকশীগঞ্জ থানা,01320105340,ocjam.bak@police.gov.bd,,Bakshiganj,বকশীগঞ্জ,Bakshigonj,বকসীগঞ্জ,25.176081,89.867149,coordinates,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+851,investigation_centre,Narayanpur Police Investigation Centre,,,,,Jamalpur Sadar,জামালপুর সদর,Titpalla,তিতপল্লা,24.816726,89.937430,coordinates,https://www.openstreetmap.org/node/12655243937
+852,police_office,Jamalpur District Police Control Room,,01320106098,,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+853,river_police,Bahadurabad River Police Station,বাহাদুরবাদ নৌ থানা,01320165044,,থানা: বাহাদুরাবাদ,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-riverpolice/2024/12/ea1ec8d6e8484fef868c859c2b5108f9.pdf
+854,thana,Jamalpur Thana,,01320105184,ocjam.jam@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx
+855,thana,Matherganj Thana,,01320105262,ocjam.med@police.gov.bd,,,,,,,,source,https://www.police.gov.bd/storage/upload/announcement/EcDDy28T7DJdOqyuVB2CSiTjUAX8kTiy1HBoOPHj.xlsx

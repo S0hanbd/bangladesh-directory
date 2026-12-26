@@ -1,0 +1,352 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+994,beach,মান্দারবাড়িয়া,মান্দারবাড়িয়া,,Shyamnagar,শ্যামনগর,,,21.677748,89.277054,coordinates,https://www.openstreetmap.org/way/800678416
+995,canal,Lake Paar,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.710489,89.087238,coordinates,https://www.openstreetmap.org/way/1267361539
+996,canal,Pran Sahar Khal,,Majerpara Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.693400,89.071840,coordinates,https://www.openstreetmap.org/way/617337085
+997,canal,Sapmara Khal,,,Ashashuni,আশাশুনি,Sobhnali,শোভনালী,22.567455,89.100151,coordinates,https://www.openstreetmap.org/way/184589567
+998,canal,Satkhira khal,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.733997,89.067698,coordinates,https://www.openstreetmap.org/way/619955072
+999,coastline,Hasher Char,হাঁসের চর,,Shyamnagar,শ্যামনগর,,,21.677190,89.250459,coordinates,https://www.openstreetmap.org/way/34638400
+1000,protected_area,The Sundarbans,সুন্দরবন,,Shyamnagar,শ্যামনগর,,,21.786389,89.272500,coordinates,https://www.openstreetmap.org/way/1012210567
+1001,river,Betna River,,,Ashashuni,আশাশুনি,Kulla,কুল্যা,22.635696,89.153267,coordinates,https://www.openstreetmap.org/way/249331696
+1002,river,Betraboty,,,Kalaroa,কলারোয়া,,,22.864887,89.042640,coordinates,https://www.openstreetmap.org/way/436834747
+1003,river,Ichamati,ইছামতি,,Shyamnagar,শ্যামনগর,,,22.157577,89.075754,coordinates,https://www.openstreetmap.org/way/682309725
+1004,river,Jagbariar Khal,,,Kaliganj,কালিগঞ্জ,Krishnanagar,কৃষ্ণনগর,22.408062,89.100636,coordinates,https://www.openstreetmap.org/way/759672094
+1005,river,Jagbarier khal,,,Kaliganj,কালিগঞ্জ,Krishnanagar,কৃষ্ণনগর,22.401866,89.109794,coordinates,https://www.openstreetmap.org/way/759672093
+1006,river,Kholpetua River,,,Ashashuni,আশাশুনি,Anulia,আনুলিয়া,22.422403,89.221780,coordinates,https://www.openstreetmap.org/way/556101737
+1007,river,Kopotakkho River,কপোতাক্ষ নদ,,Tala,তালা,Magura,মাগুরা,22.720083,89.236902,coordinates,https://www.openstreetmap.org/way/965447430
+1008,river,Labangaboti,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.634905,88.977065,coordinates,https://www.openstreetmap.org/way/517178089
+1009,river,Morrichap River,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.623898,89.080779,coordinates,https://www.openstreetmap.org/way/184574146
+1010,water_body,8 Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.728836,89.063124,coordinates,https://www.openstreetmap.org/way/612907602
+1011,water_body,8 Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.728695,89.062760,coordinates,https://www.openstreetmap.org/way/612907605
+1012,water_body,8 Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.727484,89.062967,coordinates,https://www.openstreetmap.org/way/612907619
+1013,water_body,AB. Khalek Morol,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618227,89.044343,coordinates,https://www.openstreetmap.org/way/664586318
+1014,water_body,"Abadcondipur, Bonbibitola",,,Shyamnagar,শ্যামনগর,Burigoalini,বুড়িগোয়ালিনী,22.285829,89.164742,coordinates,https://www.openstreetmap.org/way/677883241
+1015,water_body,Abass Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.702432,89.094645,coordinates,https://www.openstreetmap.org/way/1267660494
+1016,water_body,Abc,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.704591,89.085500,coordinates,https://www.openstreetmap.org/way/1267885058
+1017,water_body,Abdul Khalek,,Khukrali Aamtola Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.684826,89.066786,coordinates,https://www.openstreetmap.org/way/1267856273
+1018,water_body,Abdur Razzak,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618214,89.041471,coordinates,https://www.openstreetmap.org/way/664573918
+1019,water_body,Abu Shattar Pukur,,Khukrali Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.688634,89.067242,coordinates,https://www.openstreetmap.org/way/1267856303
+1020,water_body,Agriculture Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.700832,89.063293,coordinates,https://www.openstreetmap.org/node/9597775341
+1021,water_body,Ahad Ali,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622026,89.042974,coordinates,https://www.openstreetmap.org/way/665031242
+1022,water_body,Ahed Ali,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618267,89.043276,coordinates,https://www.openstreetmap.org/way/664574620
+1023,water_body,Ahmadeya Madrasha Pukur,,Satkhira - Kaliganj Highway,Satkhira Sadar,সাতক্ষীরা সদর,,,22.690926,89.047287,coordinates,https://www.openstreetmap.org/way/1267365771
+1024,water_body,Ajhar Pond,,Arow Road Munjitpur,Satkhira Sadar,সাতক্ষীরা সদর,,,22.712715,89.077889,coordinates,https://www.openstreetmap.org/way/614193672
+1025,water_body,Ajoy Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.609367,89.062261,coordinates,https://www.openstreetmap.org/way/679769696
+1026,water_body,Akbor Sarder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622097,89.041029,coordinates,https://www.openstreetmap.org/way/679473891
+1027,water_body,Alok Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.625907,89.024733,coordinates,https://www.openstreetmap.org/way/679648396
+1028,water_body,Amir Pukur,,Sultanpur Shaikhpara Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.707112,89.074915,coordinates,https://www.openstreetmap.org/way/1267870143
+1029,water_body,Amit Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.626662,89.024597,coordinates,https://www.openstreetmap.org/way/679646075
+1030,water_body,Anarul islam,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.586684,89.037156,coordinates,https://www.openstreetmap.org/way/664568189
+1031,water_body,Anil Gain,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622236,89.041901,coordinates,https://www.openstreetmap.org/way/679473888
+1032,water_body,Animesh Sarker,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.623269,89.026848,coordinates,https://www.openstreetmap.org/way/679646747
+1033,water_body,Animesh Sarker,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.624196,89.025785,coordinates,https://www.openstreetmap.org/way/679646748
+1034,water_body,Anis Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.607420,89.066010,coordinates,https://www.openstreetmap.org/way/679773741
+1035,water_body,Anno Morol Dighi,,,Shyamnagar,শ্যামনগর,Munshiganj,মুন্সীগজ্ঞ,22.226127,89.116717,coordinates,https://www.openstreetmap.org/way/678079274
+1036,water_body,Anowara Clinic Pond,,Satkhira Kaligonj Hayway Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.690551,89.051033,coordinates,https://www.openstreetmap.org/way/1267659785
+1037,water_body,Anup Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621280,89.028130,coordinates,https://www.openstreetmap.org/way/679251400
+1038,water_body,Arun Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.625779,89.027730,coordinates,https://www.openstreetmap.org/way/679445403
+1039,water_body,Asikur Rhaman Pond,,Shohor Ali Kabiraj Bari Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.696990,89.082627,coordinates,https://www.openstreetmap.org/way/1267885055
+1040,water_body,Asit Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.625597,89.027885,coordinates,https://www.openstreetmap.org/way/679444213
+1041,water_body,Aslam Sarder,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.617164,89.046524,coordinates,https://www.openstreetmap.org/way/664588195
+1042,water_body,Asmatullah,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618464,89.049910,coordinates,https://www.openstreetmap.org/way/664590597
+1043,water_body,Asraful Sarder,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.616510,89.047894,coordinates,https://www.openstreetmap.org/way/664590091
+1044,water_body,Assasuni Gighi,,,Ashashuni,আশাশুনি,Assasuni,আশাশুনি,22.544112,89.173716,coordinates,https://www.openstreetmap.org/way/682215200
+1045,water_body,Assasuni Nirmol Das Pukur,,,Ashashuni,আশাশুনি,Assasuni,আশাশুনি,22.547482,89.172857,coordinates,https://www.openstreetmap.org/way/682215667
+1046,water_body,Assasuni Thana Pukur,,,Ashashuni,আশাশুনি,Assasuni,আশাশুনি,22.546464,89.175043,coordinates,https://www.openstreetmap.org/way/682215506
+1047,water_body,Asutos Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.624449,89.027697,coordinates,https://www.openstreetmap.org/way/679261200
+1048,water_body,Atulia Kasari Pukur,,,Shyamnagar,শ্যামনগর,Atulia,আটুলিয়া,22.345258,89.177984,coordinates,https://www.openstreetmap.org/way/679212582
+1049,water_body,AtuliaPukur,,,Shyamnagar,শ্যামনগর,Atulia,আটুলিয়া,22.309735,89.175324,coordinates,https://www.openstreetmap.org/way/679206972
+1050,water_body,Babar Mondir Pukur,,,Kaliganj,কালিগঞ্জ,Champaphul,চাম্পাফুল,22.520620,89.145044,coordinates,https://www.openstreetmap.org/way/682213241
+1051,water_body,Babu Shek,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622480,89.042327,coordinates,https://www.openstreetmap.org/way/679478600
+1052,water_body,Baburam,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.590220,89.033181,coordinates,https://www.openstreetmap.org/way/656111800
+1053,water_body,Baburam,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.585604,89.036282,coordinates,https://www.openstreetmap.org/way/656122779
+1054,water_body,Badshar Pukur,,Sultanpur Shaikhpara Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.706848,89.076429,coordinates,https://www.openstreetmap.org/way/1267870147
+1055,water_body,"Bamonkhali Bazar, Daira",,,Kalaroa,কলারোয়া,Jogikhali,যুগিখালী,22.872152,89.080832,coordinates,https://www.openstreetmap.org/way/682075958
+1056,water_body,Bankal Khayaghat Pond,,Satkhira Kaligonj Hayway Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.691368,89.050472,coordinates,https://www.openstreetmap.org/way/1267659762
+1057,water_body,Barar Pukur,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.710736,89.068673,coordinates,https://www.openstreetmap.org/way/1267679263
+1058,water_body,Batra Bazar Pukur,,,Kalaroa,কলারোয়া,Jallabad,জালালাবাদ,22.831622,89.090422,coordinates,https://www.openstreetmap.org/way/682076066
+1059,water_body,Beddi Para Pukur,,Sultanpur Shaikhpara Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.704327,89.076432,coordinates,https://www.openstreetmap.org/way/1267870141
+1060,water_body,Bidhan Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.623333,89.027432,coordinates,https://www.openstreetmap.org/way/667098215
+1061,water_body,Binoy Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.626657,89.025943,coordinates,https://www.openstreetmap.org/way/679646073
+1062,water_body,Biplop Khan,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622523,89.040320,coordinates,https://www.openstreetmap.org/way/679497646
+1063,water_body,Bishonath,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618378,89.047845,coordinates,https://www.openstreetmap.org/way/664589023
+1064,water_body,Bishonath mridha,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.586725,89.036622,coordinates,https://www.openstreetmap.org/way/664568183
+1065,water_body,Bismillah Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.712907,89.075975,coordinates,https://www.openstreetmap.org/way/588859321
+1066,water_body,Bismojit Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.627607,89.027736,coordinates,https://www.openstreetmap.org/way/679448863
+1067,water_body,Bisojit Gain,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622323,89.041563,coordinates,https://www.openstreetmap.org/way/679473890
+1068,water_body,Bisojit Sarder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622235,89.041732,coordinates,https://www.openstreetmap.org/way/679473889
+1069,water_body,Bissonathpur Pukur,,,Kaliganj,কালিগঞ্জ,Tarali,তারালী,22.502822,89.087809,coordinates,https://www.openstreetmap.org/way/682216192
+1070,water_body,Biswanath Gosh,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.569692,89.063723,coordinates,https://www.openstreetmap.org/way/656146691
+1071,water_body,Biswanath Gosh,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.568891,89.066366,coordinates,https://www.openstreetmap.org/way/656146692
+1072,water_body,Boksia pukur,,,Tala,তালা,Kumira,কুমিরা,22.773581,89.197089,coordinates,https://www.openstreetmap.org/way/682078300
+1073,water_body,"Boladanga, Jhaudanga",,,Satkhira Sadar,সাতক্ষীরা সদর,Jhaudanga,ঝাউডাঙ্গা,22.785878,89.041317,coordinates,https://www.openstreetmap.org/way/613376781
+1074,water_body,Bongshipur,,,Shyamnagar,শ্যামনগর,Ishwaripur,ঈশ্বরীপুর,22.305868,89.104964,coordinates,https://www.openstreetmap.org/way/679014637
+1075,water_body,Bonossre Primary school,,,Shyamnagar,শ্যামনগর,Munshiganj,মুন্সীগজ্ঞ,22.227896,89.153885,coordinates,https://www.openstreetmap.org/way/679008988
+1076,water_body,Boro Pond,,Ghudderdengi Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.690777,89.088406,coordinates,https://www.openstreetmap.org/way/1267885073
+1077,water_body,Burigoalini Pukur,,,Shyamnagar,শ্যামনগর,Burigoalini,বুড়িগোয়ালিনী,22.287844,89.196567,coordinates,https://www.openstreetmap.org/way/679210716
+1078,water_body,Chack,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618831,89.040887,coordinates,https://www.openstreetmap.org/way/722099719
+1079,water_body,Champaful Dighi,,,Kaliganj,কালিগঞ্জ,Champaphul,চাম্পাফুল,22.535172,89.143997,coordinates,https://www.openstreetmap.org/way/682214546
+1080,water_body,Chandro Kanto Mollick,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622037,89.025706,coordinates,https://www.openstreetmap.org/way/664799298
+1081,water_body,Chotosanta-2,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.601980,89.051090,coordinates,https://www.openstreetmap.org/way/680252850
+1082,water_body,Chotosanta_1,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.599947,89.048611,coordinates,https://www.openstreetmap.org/way/680252072
+1083,water_body,Chotoshanta-3,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.608831,89.048342,coordinates,https://www.openstreetmap.org/way/664087288
+1084,water_body,Choy Ani Jame Mosjid Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.701761,89.087901,coordinates,https://www.openstreetmap.org/way/1268131752
+1085,water_body,Church Pond,,Chaltetola Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.699356,89.073633,coordinates,https://www.openstreetmap.org/way/615082530
+1086,water_body,Civil Sarjon Ar Karjaloi Pond,,Thana Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.713985,89.075150,coordinates,https://www.openstreetmap.org/way/588859320
+1087,water_body,College Pond,,Machkhola Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.708619,89.087271,coordinates,https://www.openstreetmap.org/way/1267361533
+1088,water_body,College Small Pond,,Government College Lake,Satkhira Sadar,সাতক্ষীরা সদর,,,22.708968,89.088458,coordinates,https://www.openstreetmap.org/way/615189527
+1089,water_body,Condipur Sorkari Pukur,,,Shyamnagar,শ্যামনগর,Shyamnagar,শ্যামনগর,22.347440,89.104646,coordinates,https://www.openstreetmap.org/way/679728810
+1090,water_body,Coubaria Siddr Pukur,,,Kaliganj,কালিগঞ্জ,Bharasimla,ভাড়াশিমলা,22.503349,89.002406,coordinates,https://www.openstreetmap.org/way/682225668
+1091,water_body,Dabu Pond,,Dhopapukur Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.715322,89.083099,coordinates,https://www.openstreetmap.org/way/1267878708
+1092,water_body,Debdash Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621226,89.026011,coordinates,https://www.openstreetmap.org/way/679255564
+1093,water_body,Debdash Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.609276,89.065549,coordinates,https://www.openstreetmap.org/way/679778321
+1094,water_body,Debungsu Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.620348,89.028773,coordinates,https://www.openstreetmap.org/way/664795959
+1095,water_body,Delip Sarker,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.617563,89.049672,coordinates,https://www.openstreetmap.org/way/664590591
+1096,water_body,Dhonnohati Pukur,,,Ashashuni,আশাশুনি,Assasuni,আশাশুনি,22.536804,89.138664,coordinates,https://www.openstreetmap.org/way/682214875
+1097,water_body,Dhopa Pukur,,Dhopa Pukur Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.716860,89.080952,coordinates,https://www.openstreetmap.org/way/614187874
+1098,water_body,Dhum Ghat Kapali Para,,,Shyamnagar,শ্যামনগর,Ishwaripur,ঈশ্বরীপুর,22.260203,89.105798,coordinates,https://www.openstreetmap.org/way/677410375
+1099,water_body,Dhumghat,,,Shyamnagar,শ্যামনগর,Ishwaripur,ঈশ্বরীপুর,22.263700,89.133899,coordinates,https://www.openstreetmap.org/way/679011887
+1100,water_body,Dhumghat uttor para,,,Shyamnagar,শ্যামনগর,Ishwaripur,ঈশ্বরীপুর,22.278172,89.113482,coordinates,https://www.openstreetmap.org/way/679016234
+1101,water_body,Dipok Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.627352,89.025731,coordinates,https://www.openstreetmap.org/way/679646071
+1102,water_body,Dutta Bari pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.724992,89.065636,coordinates,https://www.openstreetmap.org/way/1042551234
+1103,water_body,Eliyas Er Pond,,Atiram Bagan Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.713986,89.080801,coordinates,https://www.openstreetmap.org/way/1267878709
+1104,water_body,Fazlur Rahman,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618374,89.044773,coordinates,https://www.openstreetmap.org/way/664586932
+1105,water_body,Gabura Bazar Pukur,,,Shyamnagar,শ্যামনগর,Gabura,গাবুরা,22.288955,89.276508,coordinates,https://www.openstreetmap.org/way/679023338
+1106,water_body,Gabura Eidgha pukur,,,Shyamnagar,শ্যামনগর,Gabura,গাবুরা,22.278767,89.286969,coordinates,https://www.openstreetmap.org/way/679027835
+1107,water_body,Gabura Hat khola Pukur,,,Shyamnagar,শ্যামনগর,Gabura,গাবুরা,22.287857,89.274569,coordinates,https://www.openstreetmap.org/way/679023912
+1108,water_body,"Gazipur, Sreelue",,,Ashashuni,আশাশুনি,Sreeula,শ্রীউলা,22.438863,89.159504,coordinates,https://www.openstreetmap.org/way/682049882
+1109,water_body,Ghosh Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.700267,89.084497,coordinates,https://www.openstreetmap.org/way/1267885071
+1110,water_body,Ghosh Pond,,Ghoshpara Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.702664,89.083928,coordinates,https://www.openstreetmap.org/way/1268131749
+1111,water_body,"Godara, Sobnali Pukur",,,Ashashuni,আশাশুনি,Sobhnali,শোভনালী,22.532215,89.122004,coordinates,https://www.openstreetmap.org/way/682214182
+1112,water_body,Gofur Shaheb Ar Pond,,Chaltetala Baganbari,Satkhira Sadar,সাতক্ষীরা সদর,,,22.694948,89.078904,coordinates,https://www.openstreetmap.org/way/590484207
+1113,water_body,Gofur Shaheb Ar Pond,,Gor Ar Kanda Vari Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.694039,89.068521,coordinates,https://www.openstreetmap.org/way/616894799
+1114,water_body,Gofur Shaheb Ar Pond,,Batkakhali Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.694032,89.071344,coordinates,https://www.openstreetmap.org/way/616894802
+1115,water_body,Gos Pukur,,Khukrali Courasta Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.693528,89.066177,coordinates,https://www.openstreetmap.org/way/1033555218
+1116,water_body,Gour Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.624926,89.024342,coordinates,https://www.openstreetmap.org/way/679648669
+1117,water_body,Govt Pond,,Mozaffer Garden Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.702233,89.060770,coordinates,https://www.openstreetmap.org/way/1267680686
+1118,water_body,Govt. College Pond,,,Kalaroa,কলারোয়া,,,22.854650,89.041899,coordinates,https://www.openstreetmap.org/way/436840358
+1119,water_body,Graveyard Pond,,Vater Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.679151,89.071733,coordinates,https://www.openstreetmap.org/way/1268090427
+1120,water_body,Gur pukur,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.716387,89.071944,coordinates,https://www.openstreetmap.org/way/368163724
+1121,water_body,Gurur Pukur,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.721854,89.079878,coordinates,https://www.openstreetmap.org/way/1267482015
+1122,water_body,Hafijul,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.599620,89.050631,coordinates,https://www.openstreetmap.org/way/680253697
+1123,water_body,Hannan Chaca Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.704981,89.065277,coordinates,https://www.openstreetmap.org/way/1267356530
+1124,water_body,Hassan Pond,,Vater Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.682925,89.067281,coordinates,https://www.openstreetmap.org/way/588462872
+1125,water_body,Health Complex Pond,,,Shyamnagar,শ্যামনগর,Shyamnagar,শ্যামনগর,22.342982,89.102497,coordinates,https://www.openstreetmap.org/way/721114974
+1126,water_body,Hetalkhli,,,Shyamnagar,শ্যামনগর,Munshiganj,মুন্সীগজ্ঞ,22.240158,89.118853,coordinates,https://www.openstreetmap.org/way/679009592
+1127,water_body,Hijla Pukur,,,Ashashuni,আশাশুনি,Pratapnagar,প্রতাপনগর,22.399941,89.185505,coordinates,https://www.openstreetmap.org/way/679205238
+1128,water_body,Hosen Morol,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.608597,89.039618,coordinates,https://www.openstreetmap.org/way/664625394
+1129,water_body,Idrees Khan,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.620718,89.040624,coordinates,https://www.openstreetmap.org/way/679494315
+1130,water_body,Islamkhati bodor mor sorkari pukur,,,Tala,তালা,Islamkati,ইসলামকাটি,22.755031,89.196020,coordinates,https://www.openstreetmap.org/way/682078069
+1131,water_body,Jakir Hosen,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.628984,89.028733,coordinates,https://www.openstreetmap.org/way/679458427
+1132,water_body,Jama Masjid Pond,,Roisepur Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.706984,89.035261,coordinates,https://www.openstreetmap.org/way/616546749
+1133,water_body,Jama Masjid Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.703980,89.053603,coordinates,https://www.openstreetmap.org/way/1267680664
+1134,water_body,Jama Masjid Pond,,Khukralir Mor Satkhira - kaligonj Mohasorok,Satkhira Sadar,সাতক্ষীরা সদর,,,22.699183,89.065893,coordinates,https://www.openstreetmap.org/way/1267680695
+1135,water_body,Java Khali Bazar Pukur,,,Shyamnagar,শ্যামনগর,Burigoalini,বুড়িগোয়ালিনী,22.307368,89.158019,coordinates,https://www.openstreetmap.org/way/679207947
+1136,water_body,Jhil Pukur,,Sultanpur Shaikhpara Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.701710,89.076366,coordinates,https://www.openstreetmap.org/way/1267870135
+1137,water_body,Jograjpur Jhaudanga,,,Satkhira Sadar,সাতক্ষীরা সদর,Jhaudanga,ঝাউডাঙ্গা,22.755845,89.061093,coordinates,https://www.openstreetmap.org/way/683092503
+1138,water_body,Jomidar bari sodor pukur,,,Shyamnagar,শ্যামনগর,Shyamnagar,শ্যামনগর,22.336834,89.116869,coordinates,https://www.openstreetmap.org/way/679647256
+1139,water_body,Julfikder Pukur,,Majaripara Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.689331,89.067412,coordinates,https://www.openstreetmap.org/way/1267856278
+1140,water_body,Kalam Pond,,Dhopapukur Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.716687,89.082457,coordinates,https://www.openstreetmap.org/way/614187875
+1141,water_body,Kalenche Dighi,,,Shyamnagar,শ্যামনগর,Ramjannagar,রমজাননগর,22.211316,89.081838,coordinates,https://www.openstreetmap.org/way/678077096
+1142,water_body,Kallbari Bazar pukur,,,Shyamnagar,শ্যামনগর,Burigoalini,বুড়িগোয়ালিনী,22.272799,89.202846,coordinates,https://www.openstreetmap.org/way/679019136
+1143,water_body,Kamalnagor Alha Hadis Modjid Pukur,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.711841,89.068080,coordinates,https://www.openstreetmap.org/way/1267679261
+1144,water_body,Kana Chowdhury Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.716259,89.074099,coordinates,https://www.openstreetmap.org/way/612924267
+1145,water_body,Kana Pukur,,,Tala,তালা,Tentulia,তেতুলিয়া,22.798411,89.237256,coordinates,https://www.openstreetmap.org/way/682077589
+1146,water_body,Karim Pond,,Munshipara School Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.708333,89.079317,coordinates,https://www.openstreetmap.org/way/615199372
+1147,water_body,Kasari Pukur,,,Shyamnagar,শ্যামনগর,Gabura,গাবুরা,22.279930,89.294374,coordinates,https://www.openstreetmap.org/way/679026448
+1148,water_body,Kasari Pukur,,,Shyamnagar,শ্যামনগর,Padmapukur,পদ্মপুকুর,22.363529,89.226430,coordinates,https://www.openstreetmap.org/way/679203214
+1149,water_body,Kasaribari Pukur,,,Tala,তালা,Nagarghata,নগরঘাটা,22.772379,89.115565,coordinates,https://www.openstreetmap.org/way/682079064
+1150,water_body,Kasem Gazi,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622097,89.042566,coordinates,https://www.openstreetmap.org/way/665038651
+1151,water_body,Kashempur Mosque Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.729787,89.063851,coordinates,https://www.openstreetmap.org/way/1042551621
+1152,water_body,Kashob mondol,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.587362,89.035931,coordinates,https://www.openstreetmap.org/way/664566195
+1153,water_body,Kellar Pukur,,,Shyamnagar,শ্যামনগর,Gabura,গাবুরা,22.279077,89.269667,coordinates,https://www.openstreetmap.org/way/679022829
+1154,water_body,Khagradana dighi,,,Shyamnagar,শ্যামনগর,Shyamnagar,শ্যামনগর,22.326038,89.112214,coordinates,https://www.openstreetmap.org/way/679015316
+1155,water_body,Khalisha Bunia pukur,,,Shyamnagar,শ্যামনগর,Gabura,গাবুরা,22.259895,89.258425,coordinates,https://www.openstreetmap.org/way/679020076
+1156,water_body,Khan,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.679603,89.063956,coordinates,https://www.openstreetmap.org/way/1267856285
+1157,water_body,Khan,,Touwerdangi Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.680159,89.072586,coordinates,https://www.openstreetmap.org/way/1267856289
+1158,water_body,Khasam Ar Pond,,Primary School Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.703153,89.049484,coordinates,https://www.openstreetmap.org/way/1044170843
+1159,water_body,Khogendro Nath Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.611788,89.060941,coordinates,https://www.openstreetmap.org/way/679778326
+1160,water_body,Khoka Sarder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621960,89.043141,coordinates,https://www.openstreetmap.org/way/665029497
+1161,water_body,Khokon,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.616363,89.043763,coordinates,https://www.openstreetmap.org/way/664575178
+1162,water_body,Khokon Shaheb Er Pukur,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.721800,89.079040,coordinates,https://www.openstreetmap.org/way/1267482013
+1163,water_body,Kholirur Rahman Sana,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.619094,89.046502,coordinates,https://www.openstreetmap.org/way/664588050
+1164,water_body,Khritis Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.623622,89.029320,coordinates,https://www.openstreetmap.org/way/679260589
+1165,water_body,Kodanda pukur,,,Ashashuni,আশাশুনি,Assasuni,আশাশুনি,22.524409,89.153612,coordinates,https://www.openstreetmap.org/way/682213748
+1166,water_body,Krisno nagar Roghunath pur pond,,,Kaliganj,কালিগঞ্জ,Krishnanagar,কৃষ্ণনগর,22.370877,89.136396,coordinates,https://www.openstreetmap.org/way/679750829
+1167,water_body,"Kumera, kodomtola pukur",,,Tala,তালা,Kumira,কুমিরা,22.769720,89.177252,coordinates,https://www.openstreetmap.org/way/682078431
+1168,water_body,Kumor Para Pond,,KumorPara Road itagasa,Satkhira Sadar,সাতক্ষীরা সদর,,,22.700939,89.069843,coordinates,https://www.openstreetmap.org/way/1268093413
+1169,water_body,Kurkahunia Pukur,,,Ashashuni,আশাশুনি,Pratapnagar,প্রতাপনগর,22.384225,89.227086,coordinates,https://www.openstreetmap.org/way/679203844
+1170,water_body,l,,,Kaliganj,কালিগঞ্জ,Tarali,তারালী,22.490357,89.072286,coordinates,https://www.openstreetmap.org/way/758770740
+1171,water_body,l,,,Kaliganj,কালিগঞ্জ,Kushlia,কুশুলিয়া,22.472180,89.081279,coordinates,https://www.openstreetmap.org/way/758770769
+1172,water_body,Lake,,Mozaffar Garden,Satkhira Sadar,সাতক্ষীরা সদর,,,22.709681,89.045530,coordinates,https://www.openstreetmap.org/way/1267875133
+1173,water_body,Langolbaria Sreelue,,,Ashashuni,আশাশুনি,Sreeula,শ্রীউলা,22.428215,89.170466,coordinates,https://www.openstreetmap.org/way/682047964
+1174,water_body,Madrasah Pond,,Mozaffer Garden Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.706047,89.046739,coordinates,https://www.openstreetmap.org/way/1267680666
+1175,water_body,Mander Tola Pond,,Satkhira Alarchor Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.690049,89.075728,coordinates,https://www.openstreetmap.org/way/1268059004
+1176,water_body,Mazat Mitha Pukur,,,Shyamnagar,শ্যামনগর,Shyamnagar,শ্যামনগর,22.326320,89.113951,coordinates,https://www.openstreetmap.org/way/679015372
+1177,water_body,Md. Harunnorashid Pond,,Khukrali Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.690838,89.066348,coordinates,https://www.openstreetmap.org/way/1267856284
+1178,water_body,Md. Rassid,,Aminur To Rashid Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.693433,89.064690,coordinates,https://www.openstreetmap.org/way/1267856304
+1179,water_body,Meghlader Pukur,,Sultanpur Shaikh Para Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.703384,89.075639,coordinates,https://www.openstreetmap.org/way/1267661477
+1180,water_body,Megnath Gain,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622123,89.041358,coordinates,https://www.openstreetmap.org/way/679482484
+1181,water_body,Mia Shaheb Ar Dighi,,Chaltetala Baganbari,Satkhira Sadar,সাতক্ষীরা সদর,,,22.686266,89.079273,coordinates,https://www.openstreetmap.org/way/591487780
+1182,water_body,Mill Pukur,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.699705,89.075792,coordinates,https://www.openstreetmap.org/way/1267870138
+1183,water_body,Milon Bormon,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622310,89.029598,coordinates,https://www.openstreetmap.org/way/664786071
+1184,water_body,Milon Bormon,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.626997,89.028264,coordinates,https://www.openstreetmap.org/way/679448862
+1185,water_body,Milon Gain,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622193,89.042125,coordinates,https://www.openstreetmap.org/way/679473886
+1186,water_body,Mirgang Dighi,,,Shyamnagar,শ্যামনগর,Munshiganj,মুন্সীগজ্ঞ,22.204518,89.115447,coordinates,https://www.openstreetmap.org/way/678067791
+1187,water_body,Mission Pukur,,Chaltetola Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.699108,89.074730,coordinates,https://www.openstreetmap.org/way/615082531
+1188,water_body,Mizanur Mollah,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622211,89.044795,coordinates,https://www.openstreetmap.org/way/665029745
+1189,water_body,Modhukader Pond,,Obaidullah Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.699243,89.083702,coordinates,https://www.openstreetmap.org/way/1267885052
+1190,water_body,Mohiskur Primary School pond,,,Ashashuni,আশাশুনি,Sreeula,শ্রীউলা,22.452445,89.155974,coordinates,https://www.openstreetmap.org/way/682050398
+1191,water_body,Mohmmed Ali,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618761,89.043437,coordinates,https://www.openstreetmap.org/way/664575109
+1192,water_body,Mojubor Pond,,Vater Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.682946,89.067745,coordinates,https://www.openstreetmap.org/way/1268090420
+1193,water_body,Molay Mondol,,,Ashashuni,আশাশুনি,Sobhnali,শোভনালী,22.606762,89.065354,coordinates,https://www.openstreetmap.org/way/679773740
+1194,water_body,"Molombohara, Pukur",,,Kaliganj,কালিগঞ্জ,Tarali,তারালী,22.497480,89.099517,coordinates,https://www.openstreetmap.org/way/682216978
+1195,water_body,Monaem Ali,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618155,89.042464,coordinates,https://www.openstreetmap.org/way/664574224
+1196,water_body,Mongol Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.625121,89.027806,coordinates,https://www.openstreetmap.org/way/679262104
+1197,water_body,Monirul Islam,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.608373,89.035253,coordinates,https://www.openstreetmap.org/relation/9436266
+1198,water_body,Moslem,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.625202,89.023666,coordinates,https://www.openstreetmap.org/way/679648395
+1199,water_body,Mothurapur Labsa,,,Satkhira Sadar,সাতক্ষীরা সদর,Labsa,লাবসা,22.750044,89.069033,coordinates,https://www.openstreetmap.org/way/617753053
+1200,water_body,Mukuler Pukur,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.619470,89.042188,coordinates,https://www.openstreetmap.org/way/664087308
+1201,water_body,Munshigang Bazar Pukur,,,Shyamnagar,শ্যামনগর,Munshiganj,মুন্সীগজ্ঞ,22.269521,89.195264,coordinates,https://www.openstreetmap.org/way/679018627
+1202,water_body,Munsur,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.628251,89.025725,coordinates,https://www.openstreetmap.org/way/679646067
+1203,water_body,Munto Shaheb Ar Vata Pond,,Gor Ar Kanda Kukrali Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.697117,89.070550,coordinates,https://www.openstreetmap.org/way/590485708
+1204,water_body,Murary Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.628888,89.027478,coordinates,https://www.openstreetmap.org/way/679454632
+1205,water_body,Murary Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.628251,89.028731,coordinates,https://www.openstreetmap.org/way/679467578
+1206,water_body,Nazim Uddin,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618104,89.047248,coordinates,https://www.openstreetmap.org/way/664588842
+1207,water_body,Nazirergher-2,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.608065,89.036318,coordinates,https://www.openstreetmap.org/way/664625010
+1208,water_body,Neranjon Sarder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.626317,89.028302,coordinates,https://www.openstreetmap.org/way/679446539
+1209,water_body,Nezam Uddin,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618330,89.046939,coordinates,https://www.openstreetmap.org/way/664588299
+1210,water_body,Nironjon Sarder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621755,89.039979,coordinates,https://www.openstreetmap.org/way/679497648
+1211,water_body,Norarchak Purbopara,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.585146,89.044047,coordinates,https://www.openstreetmap.org/way/664801137
+1212,water_body,Norarchak Uttarpara-1,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.585878,89.038102,coordinates,https://www.openstreetmap.org/way/664563370
+1213,water_body,Norarchak Uttarpara-2,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.587342,89.043086,coordinates,https://www.openstreetmap.org/way/664080776
+1214,water_body,Nozrul Islam,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618325,89.042767,coordinates,https://www.openstreetmap.org/way/664574467
+1215,water_body,Nur islam,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.585187,89.036501,coordinates,https://www.openstreetmap.org/way/664568762
+1216,water_body,Nur Mohmmed,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.617240,89.043750,coordinates,https://www.openstreetmap.org/way/664575124
+1217,water_body,Nurruzaman,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618956,89.041465,coordinates,https://www.openstreetmap.org/way/664573944
+1218,water_body,Obda Pond,,"Inside Of Bangladesh Water Development Board, Satkhira",Satkhira Sadar,সাতক্ষীরা সদর,,,22.704408,89.069551,coordinates,https://www.openstreetmap.org/way/588868092
+1219,water_body,Onath-bidhan Mandal Pond,,Bajuyadangi Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.683101,89.053412,coordinates,https://www.openstreetmap.org/way/1267659763
+1220,water_body,Pachu Mridha,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.608968,89.066083,coordinates,https://www.openstreetmap.org/way/679773745
+1221,water_body,PadmaPukur,,,Shyamnagar,শ্যামনগর,Padmapukur,পদ্মপুকুর,22.359049,89.228302,coordinates,https://www.openstreetmap.org/way/679199946
+1222,water_body,Paikara Borobari Pukur,,,Kaliganj,কালিগঞ্জ,Nalta,নলতা,22.508507,89.061661,coordinates,https://www.openstreetmap.org/way/682218408
+1223,water_body,Pajurob,,Bajuyadangi Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.685024,89.053637,coordinates,https://www.openstreetmap.org/way/1267659764
+1224,water_body,Pakhimara Pukur,,,Shyamnagar,শ্যামনগর,Padmapukur,পদ্মপুকুর,22.349627,89.220564,coordinates,https://www.openstreetmap.org/way/679033912
+1225,water_body,Passe khali/Alek Gazi,,,Shyamnagar,শ্যামনগর,Munshiganj,মুন্সীগজ্ঞ,22.217915,89.120494,coordinates,https://www.openstreetmap.org/way/678075932
+1226,water_body,Patakhali School pukur,,,Shyamnagar,শ্যামনগর,Padmapukur,পদ্মপুকুর,22.303852,89.266639,coordinates,https://www.openstreetmap.org/way/679030446
+1227,water_body,"Patulia, Daira",,,Kalaroa,কলারোয়া,Deara,দেয়ারা,22.923354,89.064235,coordinates,https://www.openstreetmap.org/way/682073775
+1228,water_body,Personal,,Sultanpur Shaikh Para Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.704280,89.075632,coordinates,https://www.openstreetmap.org/way/1267661479
+1229,water_body,Personal Pond,,Kathaltola Kukrali Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.686918,89.072623,coordinates,https://www.openstreetmap.org/way/1268090568
+1230,water_body,Pintu Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.626084,89.027705,coordinates,https://www.openstreetmap.org/way/679446538
+1231,water_body,Polaspole Jama Mosjid Pukur,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.718486,89.075298,coordinates,https://www.openstreetmap.org/way/612898877
+1232,water_body,Police Outpost Pond,,Obaidullah Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.702542,89.085391,coordinates,https://www.openstreetmap.org/way/1267885061
+1233,water_body,Pond-1,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.703218,89.095513,coordinates,https://www.openstreetmap.org/way/258418567
+1234,water_body,Pond-2,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.703180,89.097101,coordinates,https://www.openstreetmap.org/way/258418588
+1235,water_body,Ponkoj Dhali,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621773,89.039414,coordinates,https://www.openstreetmap.org/way/679498659
+1236,water_body,Porakatla Goverment pond (Nildumur),,,Shyamnagar,শ্যামনগর,Burigoalini,বুড়িগোয়ালিনী,22.249739,89.241146,coordinates,https://www.openstreetmap.org/way/677394735
+1237,water_body,PoranPur Koikhali,,,Shyamnagar,শ্যামনগর,Kaikhali,কৈখালী,22.274076,89.050610,coordinates,https://www.openstreetmap.org/way/677414186
+1238,water_body,Poritos Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.623627,89.028798,coordinates,https://www.openstreetmap.org/way/679259982
+1239,water_body,Porno Pukur,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.610332,89.001350,coordinates,https://www.openstreetmap.org/way/483467073
+1240,water_body,Potikhali pukur sorulia,,,Tala,তালা,Sarulia,সরুলিয়া,22.786844,89.164366,coordinates,https://www.openstreetmap.org/way/682078589
+1241,water_body,Power House Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.712791,89.072451,coordinates,https://www.openstreetmap.org/way/617398639
+1242,water_body,Pran Nath Sahar Canal,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.687581,89.071068,coordinates,https://www.openstreetmap.org/way/620000127
+1243,water_body,Pran Shah Khal,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.717288,89.074028,coordinates,https://www.openstreetmap.org/way/617385641
+1244,water_body,Profullo Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.624877,89.027674,coordinates,https://www.openstreetmap.org/way/679261454
+1245,water_body,prosanto bacher,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.573505,89.068058,coordinates,https://www.openstreetmap.org/way/656150870
+1246,water_body,Prosanto Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621436,89.026148,coordinates,https://www.openstreetmap.org/way/679256100
+1247,water_body,Proshad mridha,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.586639,89.037745,coordinates,https://www.openstreetmap.org/way/664568193
+1248,water_body,Prosun Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.608890,89.065389,coordinates,https://www.openstreetmap.org/way/679773746
+1249,water_body,PTI Pond,,PTI Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.704872,89.070720,coordinates,https://www.openstreetmap.org/way/588868072
+1250,water_body,pukur,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.725798,89.065354,coordinates,https://www.openstreetmap.org/way/1042551434
+1251,water_body,Pulok Haldar,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621188,89.028749,coordinates,https://www.openstreetmap.org/way/664793081
+1252,water_body,Rabindro nath sarkar,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.586764,89.036224,coordinates,https://www.openstreetmap.org/way/664568132
+1253,water_body,Rajack,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.624199,89.026794,coordinates,https://www.openstreetmap.org/way/679646078
+1254,water_body,Rajib Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.625653,89.026224,coordinates,https://www.openstreetmap.org/way/679646076
+1255,water_body,Rajob Ali,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618761,89.049992,coordinates,https://www.openstreetmap.org/way/664590599
+1256,water_body,Raju Ahmed,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621061,89.042395,coordinates,https://www.openstreetmap.org/way/679478601
+1257,water_body,Ramesh Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.609564,89.065595,coordinates,https://www.openstreetmap.org/way/679778322
+1258,water_body,Ramjannagar pond,,,Shyamnagar,শ্যামনগর,Ramjannagar,রমজাননগর,22.283231,89.098466,coordinates,https://www.openstreetmap.org/way/677860569
+1259,water_body,Ranjon Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.610670,89.063172,coordinates,https://www.openstreetmap.org/way/679778325
+1260,water_body,Ranjon Sarkrr,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.616665,89.049188,coordinates,https://www.openstreetmap.org/way/664590370
+1261,water_body,Ranojit,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.625271,89.029052,coordinates,https://www.openstreetmap.org/way/679461417
+1262,water_body,Ranojit Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621835,89.029250,coordinates,https://www.openstreetmap.org/way/664792781
+1263,water_body,Ranojit Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622368,89.028702,coordinates,https://www.openstreetmap.org/way/664793209
+1264,water_body,Ranojit Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.623628,89.028362,coordinates,https://www.openstreetmap.org/way/679259699
+1265,water_body,Ranojit Sarker,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621365,89.026468,coordinates,https://www.openstreetmap.org/way/679255014
+1266,water_body,Rashid Gazi,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622014,89.042805,coordinates,https://www.openstreetmap.org/way/665038140
+1267,water_body,Reyajul Khan,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621841,89.038641,coordinates,https://www.openstreetmap.org/way/679500162
+1268,water_body,Sadat Sana,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622071,89.043501,coordinates,https://www.openstreetmap.org/way/665030026
+1269,water_body,Sahab Ali Sarder,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618721,89.042916,coordinates,https://www.openstreetmap.org/way/664574428
+1270,water_body,Saheb Ali,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618058,89.042018,coordinates,https://www.openstreetmap.org/way/664573981
+1271,water_body,Saheb Ali Morol,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618306,89.045253,coordinates,https://www.openstreetmap.org/way/664587469
+1272,water_body,Sakdha sorulia,,,Tala,তালা,Sarulia,সরুলিয়া,22.760293,89.142825,coordinates,https://www.openstreetmap.org/way/682078661
+1273,water_body,Samad,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.624997,89.025023,coordinates,https://www.openstreetmap.org/way/679648397
+1274,water_body,Samad Morol,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618441,89.048906,coordinates,https://www.openstreetmap.org/way/664590090
+1275,water_body,Samim Sarder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622386,89.046198,coordinates,https://www.openstreetmap.org/way/679475168
+1276,water_body,Saner Pukur,,,Shyamnagar,শ্যামনগর,Shyamnagar,শ্যামনগর,22.342385,89.116366,coordinates,https://www.openstreetmap.org/way/679648107
+1277,water_body,Sanjib Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.608430,89.065186,coordinates,https://www.openstreetmap.org/way/679773743
+1278,water_body,Sanjoy Mridha,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.623073,89.026173,coordinates,https://www.openstreetmap.org/way/664800199
+1279,water_body,Sankor mondol,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.585942,89.036907,coordinates,https://www.openstreetmap.org/way/664568763
+1280,water_body,Satkhira Alia Kamil Madrsha,,Satkhira - Assasuni Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.698059,89.090016,coordinates,https://www.openstreetmap.org/way/1268131740
+1281,water_body,Satkhira Medical College Lake,,Satkhira - Kaliganj Highway,Satkhira Sadar,সাতক্ষীরা সদর,,,22.688447,89.049853,coordinates,https://www.openstreetmap.org/way/1267365751
+1282,water_body,Satkhira pouro dighi,,Satkhira-Assasuni Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.709619,89.073501,coordinates,https://www.openstreetmap.org/way/368165172
+1283,water_body,Satkhira Sadar Vhumi Office Pukur,,Polaspole,Satkhira Sadar,সাতক্ষীরা সদর,,,22.712573,89.071982,coordinates,https://www.openstreetmap.org/way/1268090868
+1284,water_body,Satkhira Upazila Parishad,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.728260,89.064662,coordinates,https://www.openstreetmap.org/way/612907583
+1285,water_body,Sattar,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.678887,89.064299,coordinates,https://www.openstreetmap.org/way/1267856310
+1286,water_body,School Pond,,Roisepur Primary School Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.704116,89.029875,coordinates,https://www.openstreetmap.org/way/616091070
+1287,water_body,Shabuddin Sarder,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618042,89.045961,coordinates,https://www.openstreetmap.org/way/664587821
+1288,water_body,Shaheb Bari Pond,,Shaheb Bari Pond Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.697506,89.072267,coordinates,https://www.openstreetmap.org/way/615084550
+1289,water_body,Shajan Khan,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622048,89.039141,coordinates,https://www.openstreetmap.org/way/679500808
+1290,water_body,Shak Abdul Anu Pukur,,Aminur To Rashid Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.692621,89.064098,coordinates,https://www.openstreetmap.org/way/1033555217
+1291,water_body,Shamsundor Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.706541,89.084374,coordinates,https://www.openstreetmap.org/way/1268162827
+1292,water_body,Shankar mondal,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.586142,89.035904,coordinates,https://www.openstreetmap.org/way/656123833
+1293,water_body,Sheikhpara Jame Mosjid Pond,,Shohor Ali Kobirajbari Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.694422,89.083134,coordinates,https://www.openstreetmap.org/way/1267885050
+1294,water_body,Shohidul,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618742,89.043883,coordinates,https://www.openstreetmap.org/way/664575456
+1295,water_body,Sholien Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.624790,89.026759,coordinates,https://www.openstreetmap.org/way/679646077
+1296,water_body,"shonakhali, Voirabnagar",,,Shyamnagar,শ্যামনগর,Ramjannagar,রমজাননগর,22.290998,89.086802,coordinates,https://www.openstreetmap.org/way/677882700
+1297,water_body,Shubarnabad B,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.626225,89.028250,coordinates,https://www.openstreetmap.org/way/664801955
+1298,water_body,Shubarnabad C,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.625770,89.025046,coordinates,https://www.openstreetmap.org/way/664801956
+1299,water_body,Shubarnabad-A,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621656,89.027595,coordinates,https://www.openstreetmap.org/way/664783420
+1300,water_body,Shuvash Mrida,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621650,89.026122,coordinates,https://www.openstreetmap.org/way/679256324
+1301,water_body,Shuvash Sarker,,,Debhata,দেবহাটা,Parulia,পারুলিয়া,22.618033,89.049744,coordinates,https://www.openstreetmap.org/way/664590593
+1302,water_body,shyamnagar Girls School Pond,,,Shyamnagar,শ্যামনগর,Shyamnagar,শ্যামনগর,22.346985,89.101659,coordinates,https://www.openstreetmap.org/way/679730111
+1303,water_body,Sib Mondir pukur Nokipur,,,Shyamnagar,শ্যামনগর,Shyamnagar,শ্যামনগর,22.335364,89.117723,coordinates,https://www.openstreetmap.org/way/679646652
+1304,water_body,"Soighoria, jhaudanga",,,Satkhira Sadar,সাতক্ষীরা সদর,Jhaudanga,ঝাউডাঙ্গা,22.772783,89.048025,coordinates,https://www.openstreetmap.org/way/682079931
+1305,water_body,Solimpur Pond,,,Kalaroa,কলারোয়া,Deara,দেয়ারা,22.918930,89.068012,coordinates,https://www.openstreetmap.org/way/682073894
+1306,water_body,Songram Mill Pond,,Mozaffar Garden,Satkhira Sadar,সাতক্ষীরা সদর,,,22.701706,89.059823,coordinates,https://www.openstreetmap.org/way/1042686578
+1307,water_body,Sonjit Sarker,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621962,89.027200,coordinates,https://www.openstreetmap.org/way/664797814
+1308,water_body,Sosadanga Pond,,Satkhira Kaligonj Hayway Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.690548,89.051491,coordinates,https://www.openstreetmap.org/way/1267659784
+1309,water_body,Sosadanga Uttorpara Pond,,Satkhira Kaligonj Hayway Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.690570,89.051364,coordinates,https://www.openstreetmap.org/way/1267659768
+1310,water_body,Sreeula Boron Pukur,,,Ashashuni,আশাশুনি,Sreeula,শ্রীউলা,22.472519,89.153626,coordinates,https://www.openstreetmap.org/way/682223045
+1311,water_body,Subarnabad -2,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622186,89.037511,coordinates,https://www.openstreetmap.org/way/664633186
+1312,water_body,Subarnabad-1,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622121,89.044053,coordinates,https://www.openstreetmap.org/way/664632296
+1313,water_body,Sudhir Monsol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.624517,89.034728,coordinates,https://www.openstreetmap.org/way/679241264
+1314,water_body,Sufal Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.628078,89.027478,coordinates,https://www.openstreetmap.org/way/679450677
+1315,water_body,Sukanto Mrida,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622687,89.027564,coordinates,https://www.openstreetmap.org/way/679252386
+1316,water_body,Sultanpur Club Pond,,Sultanpur Shaikh Para Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.705640,89.073942,coordinates,https://www.openstreetmap.org/way/1267661465
+1317,water_body,Sumon Mollick,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.624590,89.028920,coordinates,https://www.openstreetmap.org/way/679260858
+1318,water_body,Sumon Mollick,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.625750,89.029137,coordinates,https://www.openstreetmap.org/way/679463230
+1319,water_body,Sunil Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.623641,89.027841,coordinates,https://www.openstreetmap.org/way/679259698
+1320,water_body,Sunil Sornoker,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.627598,89.029038,coordinates,https://www.openstreetmap.org/way/679464907
+1321,water_body,Suranjon Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.607293,89.065190,coordinates,https://www.openstreetmap.org/way/679773739
+1322,water_body,Surjo Podo Mandal,,Bajuyadangi Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.683682,89.053837,coordinates,https://www.openstreetmap.org/way/1267659789
+1323,water_body,Susanto Mridha,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622644,89.026415,coordinates,https://www.openstreetmap.org/way/664799805
+1324,water_body,Tal Pukur,,Khukrali Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.690151,89.067540,coordinates,https://www.openstreetmap.org/way/1267856307
+1325,water_body,Tara Mandal,,Bajuyadangi Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.685637,89.054515,coordinates,https://www.openstreetmap.org/way/1267659788
+1326,water_body,Tarani Pur Ramjan Nagar,,,Shyamnagar,শ্যামনগর,Ramjannagar,রমজাননগর,22.238598,89.084667,coordinates,https://www.openstreetmap.org/way/678086635
+1327,water_body,Teket -2,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.613390,89.060210,coordinates,https://www.openstreetmap.org/way/664635062
+1328,water_body,Teket-1,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.609579,89.062522,coordinates,https://www.openstreetmap.org/way/664636706
+1329,water_body,Tengra Khali,,,Shyamnagar,শ্যামনগর,Ramjannagar,রমজাননগর,22.218894,89.096807,coordinates,https://www.openstreetmap.org/way/678078631
+1330,water_body,"Toilkup, sorulia",,,Tala,তালা,Sarulia,সরুলিয়া,22.756555,89.156459,coordinates,https://www.openstreetmap.org/way/682078745
+1331,water_body,Udoy Sarker,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.622263,89.027176,coordinates,https://www.openstreetmap.org/way/664798191
+1332,water_body,"Ujirpur, Kalibari Bazar Pukur",,,Kaliganj,কালিগঞ্জ,Champaphul,চাম্পাফুল,22.528295,89.131713,coordinates,https://www.openstreetmap.org/way/682214028
+1333,water_body,Unkone,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.628530,89.027383,coordinates,https://www.openstreetmap.org/way/679451234
+1334,water_body,Upozilla Back Side Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.709039,89.078276,coordinates,https://www.openstreetmap.org/way/615199373
+1335,water_body,Upozilla Front Side Pond,,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.708286,89.077833,coordinates,https://www.openstreetmap.org/way/1268114765
+1336,water_body,Uttaran_Pond_1,,,Tala,তালা,Tala,তালা,22.738342,89.260066,coordinates,https://www.openstreetmap.org/way/386283963
+1337,water_body,Uttaran_Pond_2,,,Tala,তালা,Khalilnagar,খলিলনগর,22.737476,89.260604,coordinates,https://www.openstreetmap.org/way/351310189
+1338,water_body,Vobendro Halder,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.620552,89.028133,coordinates,https://www.openstreetmap.org/way/679250069
+1339,water_body,Vobotos Mondol,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.621192,89.029659,coordinates,https://www.openstreetmap.org/way/664790121
+1340,water_body,Vogi Rot Mollick,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.627801,89.025728,coordinates,https://www.openstreetmap.org/way/679646069
+1341,water_body,Vogirot Mollick,,,Debhata,দেবহাটা,Kulia,কুলিয়া,22.623667,89.026825,coordinates,https://www.openstreetmap.org/way/679646079
+1342,water_body,Weather Member Pond,,Khukrali Road,Satkhira Sadar,সাতক্ষীরা সদর,,,22.691188,89.067256,coordinates,https://www.openstreetmap.org/way/1267856272
+1343,water_body,কৃষি অফিসের ড্রেন,কৃষি অফিসের ড্রেন,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.721394,89.076235,coordinates,https://www.openstreetmap.org/node/11773397877
+1344,waterfall,টাউন বাজারের পানির কল,টাউন বাজারের পানির কল,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.721859,89.076286,coordinates,https://www.openstreetmap.org/node/11773397966

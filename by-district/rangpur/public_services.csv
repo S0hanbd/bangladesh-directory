@@ -1,0 +1,125 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+7347,digital_centre,Chandanpat Union Digital Centre,চন্দনপাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangpur Sadar,রংপুর সদর,Chandanpat,চন্দনপাট,,,source,https://chandanpatup.rangpur.gov.bd/
+7348,digital_centre,Horidebpur Union Digital Centre,হরিদেবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangpur Sadar,রংপুর সদর,Horidebpur,হরিদেবপুর,,,source,https://horidebpurup.rangpur.gov.bd/
+7349,digital_centre,Mominpur Union Digital Centre,মমিনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangpur Sadar,রংপুর সদর,Mominpur,মমিনপুর,,,source,https://mominpurup.rangpur.gov.bd/
+7350,digital_centre,Sadwapuskoroni Union Digital Centre,সদ্যপুস্করনী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangpur Sadar,রংপুর সদর,Sadwapuskoroni,সদ্যপুস্করনী,,,source,https://sadwapuskoroniup.rangpur.gov.bd/
+7351,post_office,Alamnagar,,,,,,Rangpur Sadar,রংপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7352,post_office,Mahiganj,,,,,,Rangpur Sadar,রংপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7353,post_office,Rangpur Cadet Colleg,,,,,,Rangpur Sadar,রংপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7354,post_office,Rangpur Carmiecal Col,,,,,,Rangpur Sadar,রংপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7355,post_office,Rangpur Sadar,,,,,,Rangpur Sadar,রংপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7356,post_office,Rangpur Upa-Shahar,,,,,,Rangpur Sadar,রংপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7357,water_office,"জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, সদর, রংপুর","জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, সদর, রংপুর",,,https://dphe.rangpursadar.rangpur.gov.bd/,,Rangpur Sadar,রংপুর সদর,,,,,source,https://dphe.rangpursadar.rangpur.gov.bd/
+7358,digital_centre,Alambiditor Union Digital Centre,আলমবিদিতর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gangachara,গংগাচড়া,Alambiditor,আলমবিদিতর,,,source,https://alambiditorup.rangpur.gov.bd/
+7359,digital_centre,Betgari Union Digital Centre,বেতগাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gangachara,গংগাচড়া,Betgari,বেতগাড়ী,,,source,https://betgariup.rangpur.gov.bd/
+7360,digital_centre,Borobil Union Digital Centre,বড়বিল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gangachara,গংগাচড়া,Borobil,বড়বিল,,,source,https://borobilup.rangpur.gov.bd/
+7361,digital_centre,Gojoghonta Union Digital Centre,গজঘন্টা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gangachara,গংগাচড়া,Gojoghonta,গজঘন্টা,,,source,https://gojoghontaup.rangpur.gov.bd/
+7362,digital_centre,Gongachora Union Digital Centre,গংগাচড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gangachara,গংগাচড়া,Gongachora,গংগাচড়া,,,source,https://gongachoraup.rangpur.gov.bd/
+7363,digital_centre,Kholeya Union Digital Centre,খলেয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangpur Sadar,রংপুর সদর,Kholeya,খলেয়া,,,source,https://kholeyaup.rangpur.gov.bd/
+7364,digital_centre,Kolcondo Union Digital Centre,কোলকোন্দ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gangachara,গংগাচড়া,Kolcondo,কোলকোন্দ,,,source,https://kolcondoup.rangpur.gov.bd/
+7365,digital_centre,Lakkhitari Union Digital Centre,লক্ষীটারী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gangachara,গংগাচড়া,Lakkhitari,লক্ষীটারী,,,source,https://lakkhitariup.rangpur.gov.bd/
+7366,digital_centre,Morneya Union Digital Centre,মর্ণেয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gangachara,গংগাচড়া,Morneya,মর্ণেয়া,,,source,https://morneyaup.rangpur.gov.bd/
+7367,digital_centre,Nohali Union Digital Centre,নোহালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gangachara,গংগাচড়া,Nohali,নোহালী,,,source,https://nohaliup.rangpur.gov.bd/
+7368,post_office,Gangachara,,,,,,Gangachara,গংগাচড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7369,post_office,"উপজেলা ডাকঘর, গংগাচড়া, রংপুর","উপজেলা ডাকঘর, গংগাচড়া, রংপুর",,,https://post.gangachara.rangpur.gov.bd/,,Gangachara,গংগাচড়া,,,,,source,https://post.gangachara.rangpur.gov.bd/
+7370,water_office,"উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, গংগাচড়া, রংপুর","উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, গংগাচড়া, রংপুর",,,https://dphe.gangachara.rangpur.gov.bd/,,Gangachara,গংগাচড়া,,,,,source,https://dphe.gangachara.rangpur.gov.bd/
+7371,digital_centre,Alampur Union Digital Centre,আলমপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Taraganj,তারাগঞ্জ,Alampur,আলমপুর,,,source,https://alampurup.rangpur.gov.bd/
+7372,digital_centre,Hariarkuthi Union Digital Centre,হাড়িয়ারকুঠি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Taraganj,তারাগঞ্জ,Hariarkuthi,হাড়িয়ারকুঠি,,,source,https://hariarkuthiup.rangpur.gov.bd/
+7373,digital_centre,Ikorchali Union Digital Centre,ইকরচালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Taraganj,তারাগঞ্জ,Ikorchali,ইকরচালী,,,source,https://ikorchaliup.rangpur.gov.bd/
+7374,digital_centre,Kurshatara Union Digital Centre,কুর্শা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,,,source,https://kurshataraup.rangpur.gov.bd/
+7375,digital_centre,Soyar Union Digital Centre,সয়ার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Taraganj,তারাগঞ্জ,Soyar,সয়ার,,,source,https://soyarup.rangpur.gov.bd/
+7376,post_office,Taraganj,,,,,,Taraganj,তারাগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7377,post_office,"উপজেলা ডাকঘর, তারাগঞ্জ উপজেলা","উপজেলা ডাকঘর, তারাগঞ্জ উপজেলা",,,https://post.taragonj.rangpur.gov.bd/,,Taraganj,তারাগঞ্জ,,,,,source,https://post.taragonj.rangpur.gov.bd/
+7378,telecom_office,"বিটিসিএল, তারাগঞ্জ উপজেলা","বিটিসিএল, তারাগঞ্জ উপজেলা",,,https://btcl.taragonj.rangpur.gov.bd/,,Taraganj,তারাগঞ্জ,,,,,source,https://btcl.taragonj.rangpur.gov.bd/
+7379,water_office,"জনস্বাস্হ্য প্রকৌশলীর কার্যালয়, তারাগঞ্জ, রংপুর","জনস্বাস্হ্য প্রকৌশলীর কার্যালয়, তারাগঞ্জ, রংপুর",,mniqbal1234@gmail.com,https://dphe.taragonj.rangpur.gov.bd/,,Taraganj,তারাগঞ্জ,,,,,source,https://dphe.taragonj.rangpur.gov.bd/pages/static-pages/69776997c4774958d7c22f47
+7380,digital_centre,Bishnapur Union Digital Centre,বিষ্ণপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Badarganj,বদরগঞ্জ,Bishnapur,বিষ্ণপুর,,,source,https://bishnapurup.rangpur.gov.bd/
+7381,digital_centre,Damodorpur Union Digital Centre,দামোদরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Badarganj,বদরগঞ্জ,Damodorpur,দামোদরপুর,,,source,https://damodorpurup.rangpur.gov.bd/
+7382,digital_centre,Gopalpur Union Digital Centre,গোপালপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Badarganj,বদরগঞ্জ,Gopalpur,গোপালপুর,,,source,https://gopalpurup.rangpur.gov.bd/
+7383,digital_centre,Gopinathpur Union Digital Centre,গোপীনাথপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Badarganj,বদরগঞ্জ,Gopinathpur,গোপীনাথপুর,,,source,https://gopinathpurup.rangpur.gov.bd/
+7384,digital_centre,Kalupara Union Digital Centre,কালুপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Badarganj,বদরগঞ্জ,Kalupara,কালুপাড়া,,,source,https://kaluparaup.rangpur.gov.bd/
+7385,digital_centre,Lohanipara Union Digital Centre,লোহানীপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Badarganj,বদরগঞ্জ,Lohanipara,লোহানীপাড়া,,,source,https://lohaniparaup.rangpur.gov.bd/
+7386,digital_centre,Modhupur Union Digital Centre,মধুপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Badarganj,বদরগঞ্জ,Modhupur,মধুপুর,,,source,https://modhupurup.rangpur.gov.bd/
+7387,digital_centre,Radhanagar Union Digital Centre,রাধানগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Badarganj,বদরগঞ্জ,Radhanagar,রাধানগর,,,source,https://radhanagarup.rangpur.gov.bd/
+7388,digital_centre,Ramnathpurupb Union Digital Centre,রামনাথপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Badarganj,বদরগঞ্জ,Ramnathpurupb,রামনাথপুর,,,source,https://ramnathpurupb.rangpur.gov.bd/
+7389,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs2.badargonj.rangpur.gov.bd/,,Badarganj,বদরগঞ্জ,,,,,source,https://pbs2.badargonj.rangpur.gov.bd/
+7390,post_office,Badarganj,,,,,,Badarganj,বদরগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7391,post_office,Shyampur,,,,,,Badarganj,বদরগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7392,post_office,Upazila Post Office,Upazila Post Office,,,https://post.badargonj.rangpur.gov.bd/,,Badarganj,বদরগঞ্জ,,,,,source,https://post.badargonj.rangpur.gov.bd/
+7393,water_office,"উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, বদরগঞ্জ, রংপুর","উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, বদরগঞ্জ, রংপুর",,,https://dphe.badargonj.rangpur.gov.bd/,,Badarganj,বদরগঞ্জ,,,,,source,https://dphe.badargonj.rangpur.gov.bd/
+7394,digital_centre,Balarhat Union Digital Centre,বালারহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Balarhat,বালারহাট,,,source,https://balarhatup.rangpur.gov.bd/
+7395,digital_centre,Baluya Masimpur Union Digital Centre,বালুয়া মাসিমপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Baluya Masimpur,বালুয়া মাসিমপুর,,,source,https://baluyamasimpurup.rangpur.gov.bd/
+7396,digital_centre,Boro Hazratpur Union Digital Centre,বড় হযরতপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Boro Hazratpur,বড় হযরতপুর,,,source,https://borohazratpurup.rangpur.gov.bd/
+7397,digital_centre,Borobala Union Digital Centre,বড়বালা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Borobala,বড়বালা,,,source,https://borobalaup.rangpur.gov.bd/
+7398,digital_centre,Chengmari Union Digital Centre,চেংমারী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Chengmari,চেংমারী,,,source,https://chengmariup.rangpur.gov.bd/
+7399,digital_centre,Durgapur Union Digital Centre,দূর্গাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,,,source,https://durgapurup.rangpur.gov.bd/
+7400,digital_centre,Imadpur Union Digital Centre,ইমাদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Imadpur,ইমাদপুর,,,source,https://imadpurup.rangpur.gov.bd/
+7401,digital_centre,Kafrikhal Union Digital Centre,কাফ্রিখাল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Kafrikhal,কাফ্রিখাল,,,source,https://kafrikhalup.rangpur.gov.bd/
+7402,digital_centre,Khoragach Union Digital Centre,খোরাগাছ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Khoragach,খোরাগাছ,,,source,https://khoragachup.rangpur.gov.bd/
+7403,digital_centre,Latibpur Union Digital Centre,লতিবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Latibpur,লতিবপুর,,,source,https://latibpurup.rangpur.gov.bd/
+7404,digital_centre,Mgopalpur Union Digital Centre,গোপালপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Mgopalpur,গোপালপুর,,,source,https://mgopalpurup.rangpur.gov.bd/
+7405,digital_centre,Milonpur Union Digital Centre,মিলনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Milonpur,মিলনপুর,,,source,https://milonpurup.rangpur.gov.bd/
+7406,digital_centre,Mirzapur Union Digital Centre,মির্জাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Mirzapur,মির্জাপুর,,,source,https://mirzapurup.rangpur.gov.bd/
+7407,digital_centre,Moyenpur Union Digital Centre,ময়েনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Moyenpur,ময়েনপুর,,,source,https://moyenpurup.rangpur.gov.bd/
+7408,digital_centre,Payrabond Union Digital Centre,পায়রাবন্দ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Payrabond,পায়রাবন্দ,,,source,https://payrabondup.rangpur.gov.bd/
+7409,digital_centre,Ranipukur Union Digital Centre,রাণীপুকুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Ranipukur,রাণীপুকুর,,,source,https://ranipukurup.rangpur.gov.bd/
+7410,digital_centre,Vangni Union Digital Centre,ভাংনী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Mithapukur,মিঠাপুকুর,Vangni,ভাংনী,,,source,https://vangniup.rangpur.gov.bd/
+7411,electricity_office,"রংপুর পল্লী বিদ্যুৎ সমিতি-১, মিঠাপুকুর, রংপুর","রংপুর পল্লী বিদ্যুৎ সমিতি-১, মিঠাপুকুর, রংপুর",,,https://pbs1.mithapukur.rangpur.gov.bd/,,Mithapukur,মিঠাপুকুর,,,,,source,https://pbs1.mithapukur.rangpur.gov.bd/
+7412,post_office,Mithapukur,,,,,,Mithapukur,মিঠাপুকুর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7413,water_office,"উপজেলা জনস্বাস্থ্য প্রকৌশল, মিঠাপুকুর, রংপুর","উপজেলা জনস্বাস্থ্য প্রকৌশল, মিঠাপুকুর, রংপুর",,,https://dphe.mithapukur.rangpur.gov.bd/,,Mithapukur,মিঠাপুকুর,,,,,source,https://dphe.mithapukur.rangpur.gov.bd/
+7414,digital_centre,Boro Alampur Union Digital Centre,বড় আলমপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Boro Alampur,বড় আলমপুর,,,source,https://boroalampurup.rangpur.gov.bd/
+7415,digital_centre,Borodargah Union Digital Centre,বড়দরগাহ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Borodargah,বড়দরগাহ,,,source,https://borodargahup.rangpur.gov.bd/
+7416,digital_centre,Chattra Union Digital Centre,চতরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Chattra,চতরা,,,source,https://chattraup.rangpur.gov.bd/
+7417,digital_centre,Chattracol Union Digital Centre,চৈত্রকোল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Chattracol,চৈত্রকোল,,,source,https://chattracolup.rangpur.gov.bd/
+7418,digital_centre,Kumedpur Union Digital Centre,কুমেদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Kumedpur,কুমেদপুর,,,source,https://kumedpurup.rangpur.gov.bd/
+7419,digital_centre,Mithipur Union Digital Centre,মিঠিপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Mithipur,মিঠিপুর,,,source,https://mithipurup.rangpur.gov.bd/
+7420,digital_centre,Modankhali Union Digital Centre,মদনখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Modankhali,মদনখালী,,,source,https://modankhaliup.rangpur.gov.bd/
+7421,digital_centre,Pachgachi Union Digital Centre,পাঁচগাছী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Pachgachi,পাঁচগাছী,,,source,https://pachgachiup.rangpur.gov.bd/
+7422,digital_centre,Pirgonj Union Digital Centre,পীরগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,,,source,https://pirgonjup.rangpur.gov.bd/
+7423,digital_centre,Ramnathpur Union Digital Centre,রামনাথপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,,,source,https://ramnathpurup1.rangpur.gov.bd/
+7424,digital_centre,Raypur Union Digital Centre,রায়পুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Raypur,রায়পুর,,,source,https://raypurup.rangpur.gov.bd/
+7425,digital_centre,Shanerhat Union Digital Centre,শানেরহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Shanerhat,শানেরহাট,,,source,https://shanerhatup.rangpur.gov.bd/
+7426,digital_centre,Tukuria Union Digital Centre,টুকুরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Tukuria,টুকুরিয়া,,,source,https://tukuriaup.rangpur.gov.bd/
+7427,digital_centre,Vendabari Union Digital Centre,ভেন্ডাবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirganj,পীরগঞ্জ,Vendabari,ভেন্ডাবাড়ী,,,source,https://vendabariup.rangpur.gov.bd/
+7428,water_office,"জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, পীরগঞ্জ, রংপুর","জনস্বাস্থ্য প্রকৌশলীর কার্যালয়, পীরগঞ্জ, রংপুর",,,https://dphe.pirgonj.rangpur.gov.bd/,,Pirganj,পীরগঞ্জ,,,,,source,https://dphe.pirgonj.rangpur.gov.bd/
+7429,digital_centre,Balapara Union Digital Centre,বালাপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaunia,কাউনিয়া,Balapara,বালাপাড়া,,,source,https://balaparaup.rangpur.gov.bd/
+7430,digital_centre,Haragach Union Digital Centre,হারাগাছ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaunia,কাউনিয়া,Haragach,হারাগাছ,,,source,https://haragachup.rangpur.gov.bd/
+7431,digital_centre,Kurshaupk Union Digital Centre,কুর্শা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaunia,কাউনিয়া,Kurshaupk,কুর্শা,,,source,https://kurshaupk.rangpur.gov.bd/
+7432,digital_centre,Sarai Union Digital Centre,সারাই ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaunia,কাউনিয়া,Sarai,সারাই,,,source,https://saraiup.rangpur.gov.bd/
+7433,digital_centre,Shahidbag Union Digital Centre,শহীদবাগ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaunia,কাউনিয়া,Shahidbag,শহীদবাগ,,,source,https://shahidbagup.rangpur.gov.bd/
+7434,digital_centre,Tepamodhupur Union Digital Centre,টেপামধুপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaunia,কাউনিয়া,Tepamodhupur,টেপামধুপুর,,,source,https://tepamodhupurup.rangpur.gov.bd/
+7435,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.kaunia.rangpur.gov.bd/,,Kaunia,কাউনিয়া,,,,,source,https://pbs.kaunia.rangpur.gov.bd/
+7436,post_office,Haragachh,,,,,,Kaunia,কাউনিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7437,post_office,Kaunia,,,,,,Kaunia,কাউনিয়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7438,post_office,"কাউনিয়া উপজেলা ডাকঘর- ৫৪৪০, কাউনিয়া, রংপুর","কাউনিয়া উপজেলা ডাকঘর- ৫৪৪০, কাউনিয়া, রংপুর",,,https://post.kaunia.rangpur.gov.bd/,,Kaunia,কাউনিয়া,,,,,source,https://post.kaunia.rangpur.gov.bd/
+7439,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, কাউনিয়া, রংপুর","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, কাউনিয়া, রংপুর",,,https://dphe.kaunia.rangpur.gov.bd/,,Kaunia,কাউনিয়া,,,,,source,https://dphe.kaunia.rangpur.gov.bd/
+7440,digital_centre,Annodanagar Union Digital Centre,অন্নদানগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirgachha,পীরগাছা,Annodanagar,অন্নদানগর,,,source,https://annodanagarup.rangpur.gov.bd/
+7441,digital_centre,Itakumari Union Digital Centre,ইটাকুমারী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirgachha,পীরগাছা,Itakumari,ইটাকুমারী,,,source,https://itakumariup.rangpur.gov.bd/
+7442,digital_centre,Kandi Union Digital Centre,কান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirgachha,পীরগাছা,Kandi,কান্দি,,,source,https://kandiup.rangpur.gov.bd/
+7443,digital_centre,Koikuri Union Digital Centre,কৈকুড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirgachha,পীরগাছা,Koikuri,কৈকুড়ী,,,source,https://koikuriup.rangpur.gov.bd/
+7444,digital_centre,Kollyani Union Digital Centre,কল্যাণী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirgachha,পীরগাছা,Kollyani,কল্যাণী,,,source,https://kollyaniup.rangpur.gov.bd/
+7445,digital_centre,Parul Union Digital Centre,পারুল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirgachha,পীরগাছা,Parul,পারুল,,,source,https://parulup.rangpur.gov.bd/
+7446,digital_centre,Pirgacha Union Digital Centre,পীরগাছা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirgachha,পীরগাছা,Pirgacha,পীরগাছা,,,source,https://pirgachaup.rangpur.gov.bd/
+7447,digital_centre,Saula Union Digital Centre,ছাওলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirgachha,পীরগাছা,Saula,ছাওলা,,,source,https://saulaup.rangpur.gov.bd/
+7448,digital_centre,Tambulpur Union Digital Centre,তাম্বুলপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Pirgachha,পীরগাছা,Tambulpur,তাম্বুলপুর,,,source,https://tambulpurup.rangpur.gov.bd/
+7449,electricity_office,Upazila Palli Biddut Somitee Office,Upazila Palli Biddut Somitee Office,,,https://pbs.pirgacha.rangpur.gov.bd/,,Pirgachha,পীরগাছা,,,,,source,https://pbs.pirgacha.rangpur.gov.bd/
+7450,post_office,Pirgachha,,,,,,Pirgachha,পীরগাছা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7451,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, পীরগাছা, রংপুর","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, পীরগাছা, রংপুর",,,https://dphe.pirgacha.rangpur.gov.bd/,,Pirgachha,পীরগাছা,,,,,source,https://dphe.pirgacha.rangpur.gov.bd/
+7452,digital_centre,"Digital Center Ramnathpur, Corporate office",,,,,,Pirganj,পীরগঞ্জ,Ramnathpur,রামনাথপুর,25.389766,89.328836,coordinates,https://www.openstreetmap.org/node/13033774391
+7453,digital_centre,"Upazila Parishad Digital Center, Government office",,,,,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.775342,89.223680,coordinates,https://www.openstreetmap.org/node/13086613174
+7454,electricity_office,"Polli Bidyut Office, Government office",,,,,,Rangpur Sadar,রংপুর সদর,Uttam,উত্তম,25.788303,89.209341,coordinates,https://www.openstreetmap.org/node/13094301972
+7455,electricity_office,Rangpur PBS-1,রংপুর পল্লী বিদ্যুৎ সমিতি-১,"01769-400069, 01769-404048",rangpurpbs1@gmail.com,https://pbs1.rangpur.gov.bd/,,,,,,,,source,https://pbs1.rangpur.gov.bd/pages/static-pages/69775a12c4774958d7c1f3d0
+7456,electricity_office,Rangpur PBS-2,রংপুর পল্লী বিদ্যুৎ সমিতি-২,01769404049,gmrpbs2@gmail.com,https://pbs2.rangpur.gov.bd/,,,,,,,,source,https://pbs2.rangpur.gov.bd/pages/static-pages/6977403fc4774958d7c14f78
+7457,electricity_office,"নির্বাহী প্রকৌশলী (এসওডি) এর কার্যালয়, বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড ( বিআরইবি), রংপুর","নির্বাহী প্রকৌশলী (এসওডি) এর কার্যালয়, বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড ( বিআরইবি), রংপুর",,,https://reb.rangpur.gov.bd/,,,,,,,,source,https://reb.rangpur.gov.bd/
+7458,post_office,Cadet College Post Office ক্যাডেট কলেজ পোস্ট অফিস,Cadet College Post Office ক্যাডেট কলেজ পোস্ট অফিস,,,,,,,,,25.711329,89.259637,coordinates,https://www.openstreetmap.org/way/540647881
+7459,post_office,Carmichael College Sub Post Office,,,,,,,,,,25.719893,89.256506,coordinates,https://www.openstreetmap.org/node/13061688366
+7460,post_office,"Laldighi Post Office, Post office",,,,,,Pirganj,পীরগঞ্জ,Pirgonj,পীরগঞ্জ,25.441363,89.300607,coordinates,https://www.openstreetmap.org/node/13037243114
+7461,post_office,Mithapukur Post Office মিঠাপুকুর ডাকঘর,Mithapukur Post Office মিঠাপুকুর ডাকঘর,,,,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.574083,89.273850,coordinates,https://www.openstreetmap.org/node/5195461693
+7462,post_office,Post Office 5460,,,,,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.540096,89.282801,coordinates,https://www.openstreetmap.org/node/5195421086
+7463,post_office,"Rangpur Head Post Office, Post office",,,,,,,,,,25.754510,89.244954,coordinates,https://www.openstreetmap.org/node/13075749929
+7464,post_office,Rangpur Post Office,,,,,,,,,,25.754815,89.244799,coordinates,https://www.openstreetmap.org/way/181158892
+7465,post_office,Thana Post Office,,,,,,Taraganj,তারাগঞ্জ,Kurshatara,কুর্শা,25.811020,89.018181,coordinates,https://www.openstreetmap.org/node/5199505626
+7466,post_office,"Upazila Post Office, Mithapukur, Post office",,,,,,Mithapukur,মিঠাপুকুর,Durgapur,দূর্গাপুর,25.574008,89.274298,coordinates,https://www.openstreetmap.org/node/13045402786
+7467,post_office,"বাংলাদেশ ডাক বিভাগ, রংপুর","বাংলাদেশ ডাক বিভাগ, রংপুর",,,https://post.rangpur.gov.bd/,,,,,,,,source,https://post.rangpur.gov.bd/
+7468,telecom_office,Rangpur Teletalk Customer Experience & Sales Center,,,,https://teletalk.com.bd/,Kacharibazar Road,,,,,25.754650,89.245118,coordinates,https://www.openstreetmap.org/node/9003403858
+7469,telecom_office,"বিটিসিএল, রংপুর","বিটিসিএল, রংপুর",,,https://btcl.rangpur.gov.bd/,,,,,,,,source,https://btcl.rangpur.gov.bd/
+7470,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, রংপুর","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, রংপুর",+8802588809133,ee.rangpur@dphe.gov.bd,https://dphe.rangpur.gov.bd/,,,,,,,,source,https://dphe.rangpur.gov.bd/pages/static-pages/69773945c4774958d7c10730

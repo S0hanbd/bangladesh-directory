@@ -1,0 +1,22 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1119,bus_terminal,"Amgram Bridge Bus Station, Dhaka - Barisal Highway",,Rajoir,রাজৈর,Amgram,আমগ্রাম,23.198829,90.067170,coordinates,https://www.openstreetmap.org/node/11907011568
+1120,bus_terminal,"Khakdi Bus Stand, Khakdi, Charmuguria, Madaripur",,Madaripur Sadar,মাদারীপুর সদর,,,23.159244,90.168224,coordinates,https://www.openstreetmap.org/node/11903833569
+1121,bus_terminal,"Kolabari Bus Stand, Bus ticket agency, Dhaka - Barisal Highway",,Madaripur Sadar,মাদারীপুর সদর,Kandua,কেন্দুয়া,23.175725,90.112637,coordinates,https://www.openstreetmap.org/node/11906917621
+1122,bus_terminal,"Madaripur Bus Terminal, Bus station, Madaripur",,Madaripur Sadar,মাদারীপুর সদর,Ghatmajhi,ঘটমাঝি,23.162259,90.180866,coordinates,https://www.openstreetmap.org/node/11903821769
+1123,bus_terminal,"Samaddar Bridge Bus Station, Samaddar Bus Station, Madaripur",,Madaripur Sadar,মাদারীপুর সদর,Kandua,কেন্দুয়া,23.179478,90.098629,coordinates,https://www.openstreetmap.org/node/11906965049
+1124,bus_terminal,"Shariotpur & Kathalbari Ghat Bus Stand, Shariatpur Ghat, Shariatpur Road, Shariatpur",,Shibchar,শিবচর,Kathalbari,কাঁঠালবাড়ী,23.418484,90.220168,coordinates,https://www.openstreetmap.org/node/11597389977
+1125,ferry_ghat,"Bangla Bazar Ferry Terminal, Bangla Bazar Ghat Street, Padma Brg Rd",,Shibchar,শিবচর,Kathalbari,কাঁঠালবাড়ী,23.415421,90.212566,coordinates,https://www.openstreetmap.org/way/1247116642
+1126,ferry_ghat,KathalBari Spee Boat Ghat,কাঠালবাড়ি স্পিড বোট ঘাট,Shibchar,শিবচর,Kathalbari,কাঁঠালবাড়ী,23.413104,90.184109,coordinates,https://www.openstreetmap.org/node/5736601600
+1127,ferry_ghat,Khathal Bari Ghat,,Shibchar,শিবচর,Madbarerchar,মাদবরেরচর,23.413991,90.179711,coordinates,https://www.openstreetmap.org/node/4529174019
+1128,ferry_ghat,"New Kathalbari Feri Ghat, Bangla Bazar Ghat Street, Padma Brg Rd",,Shibchar,শিবচর,Kathalbari,কাঁঠালবাড়ী,23.414494,90.213163,coordinates,https://www.openstreetmap.org/node/11594016015
+1129,ferry_ghat,Shariatpur Ghat,শরীয়তপুর ঘাট,Shibchar,শিবচর,Kathalbari,কাঁঠালবাড়ী,23.419809,90.220737,coordinates,https://www.openstreetmap.org/node/3711521655
+1130,ferry_ghat,"Shariatpur Ghat, Ferry terminal, Kathalbari",,Shibchar,শিবচর,Kathalbari,কাঁঠালবাড়ী,23.419198,90.220470,coordinates,https://www.openstreetmap.org/node/11597367966
+1131,ferry_ghat,কেওড়াকান্দি লঞ্চ ঘাট,কেওড়াকান্দি লঞ্চ ঘাট,Shibchar,শিবচর,Madbarerchar,মাদবরেরচর,23.414641,90.178411,coordinates,https://www.openstreetmap.org/node/5181308075
+1132,other,"Iter Pool Bridge Bus Stop, Iterpool, Madaripur",,Madaripur Sadar,মাদারীপুর সদর,,,23.167289,90.194920,coordinates,https://www.openstreetmap.org/node/11903781961
+1133,other,"Kamaldi Bus Stop, Bhanga - Barisal Hwy",,Rajoir,রাজৈর,Bajitpur,বাজিতপুর,23.192725,90.078611,coordinates,https://www.openstreetmap.org/node/11906994920
+1134,other,"Puran Court Bus Stop, Dhaka Highway, Madaripur",,Madaripur Sadar,মাদারীপুর সদর,,,23.167899,90.210608,coordinates,https://www.openstreetmap.org/node/11900982644
+1135,other,"Rajoir Bus Stop, Bhanga - Barisal Hwy, Rajoir",,Rajoir,রাজৈর,Rajoir,রাজৈর,23.202746,90.047472,coordinates,https://www.openstreetmap.org/node/11907013523
+1136,other,"Sadur Bridge Bus Stop, Bhanga - Barisal Hwy",,Rajoir,রাজৈর,Bajitpur,বাজিতপুর,23.185882,90.088806,coordinates,https://www.openstreetmap.org/node/11906965513
+1137,other,"Somaddar Bazar Bus Stop, Bhanga - Barisal Hwy",,Madaripur Sadar,মাদারীপুর সদর,Kandua,কেন্দুয়া,23.179657,90.099268,coordinates,https://www.openstreetmap.org/node/11906958075
+1138,railway_station,"Padma Railway Station, Padma Brg Rd, Shibchar",পদ্মা রেল স্টেশন,Shibchar,শিবচর,Kutubpur,কুতুবপুর,23.398367,90.218818,coordinates,https://www.openstreetmap.org/node/9822264805
+1139,railway_station,শিবচর,শিবচর,Shibchar,শিবচর,Sannasirchar,সন্যাসিরচর,23.386254,90.129962,coordinates,https://www.openstreetmap.org/node/8737664414

@@ -1,0 +1,32 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+241,bridge,Mitania Bridge,মিঠানিয়া সেতু,,Hajiganj,হাজীগঞ্জ,,,23.250703,90.840691,coordinates,https://www.openstreetmap.org/way/1537416603
+242,canal,Datea Shibpur East Canal,,,Hajiganj,হাজীগঞ্জ,Gandharbapur (South),গন্ধর্ব্যপুর (দক্ষিণ),23.169547,90.901893,coordinates,https://www.openstreetmap.org/way/1489288122
+243,canal,Datra Shibpur North Canal,,,Hajiganj,হাজীগঞ্জ,Gandharbapur (South),গন্ধর্ব্যপুর (দক্ষিণ),23.172353,90.898220,coordinates,https://www.openstreetmap.org/way/1489285686
+244,canal,Zamzamia Canal,জমজমিয়া খাল,,Chandpur Sadar,চাঁদপুর সদর,Rampur,রামপুর,23.239555,90.754759,coordinates,https://www.openstreetmap.org/way/960040449
+245,canal,Zamzamia Canal,,,Matlab Dakkhin,মতলব দক্ষিণ,Upadi (South),উপাদী (দক্ষিণ),23.263405,90.761713,coordinates,https://www.openstreetmap.org/way/961275190
+246,river,Boaljuri River,বোয়ালজুরি নদী,,Hajiganj,হাজীগঞ্জ,Hajiganj Sadar,হাজীগঞ্জ সদর,23.296043,90.841142,coordinates,https://www.openstreetmap.org/way/1031097048
+247,river,Dakatia River,ডাকাতিয়া নদী,,Hajiganj,হাজীগঞ্জ,Gandharbapur (North),গন্ধর্ব্যপুর (উত্তর),23.204348,90.876115,coordinates,https://www.openstreetmap.org/way/238211463
+248,river,Kochua River,কচুয়া নদী,,Hajiganj,হাজীগঞ্জ,Hatila (East),হাটিলা (পূর্ব),23.300339,90.880216,coordinates,https://www.openstreetmap.org/way/1031097909
+249,river,Meghna River,মেঘনা নদী,,Matlab Uttar,মতলব উত্তর,Kalakanda,কালাকান্দা,23.425475,90.612191,coordinates,https://www.openstreetmap.org/way/288284424
+250,river,ডাকাতিয়া নদী,ডাকাতিয়া নদী,,Chandpur Sadar,চাঁদপুর সদর,Maishadi,মৈশাদী,23.223688,90.705455,coordinates,https://www.openstreetmap.org/way/1285451972
+251,water_body,Bishwanather Dighi,বিশ্বনাথের দীঘি,,Faridganj,ফরিদগঞ্জ,Gupti (East),গুপ্তি (পূর্ব),23.153526,90.844883,coordinates,https://www.openstreetmap.org/way/961509774
+252,water_body,Chouwdhury_Bari_Dighi,,,Chandpur Sadar,চাঁদপুর সদর,Ibrahimpur,ইব্রাহীমপুর,23.215954,90.650223,coordinates,https://www.openstreetmap.org/way/1136351790
+253,water_body,College Pond,,,Chandpur Sadar,চাঁদপুর সদর,,,23.229484,90.660385,coordinates,https://www.openstreetmap.org/way/684930400
+254,water_body,Elevated Water Reservoir,,"Chandpur, puranbazar",Chandpur Sadar,চাঁদপুর সদর,,,23.219843,90.651415,coordinates,https://www.openstreetmap.org/way/441145038
+255,water_body,Jor Pukur,,Chandpur,Chandpur Sadar,চাঁদপুর সদর,,,23.224199,90.655946,coordinates,https://www.openstreetmap.org/way/441150136
+256,water_body,Miaji Bari pond,,,Hajiganj,হাজীগঞ্জ,Rajargaon (North),রাজারগাঁও (উত্তর),23.292267,90.775477,coordinates,https://www.openstreetmap.org/way/1210783767
+257,water_body,Nageshwar Dighi,নাগেশ্বর দীঘি,,Shahrasti,শাহরাস্তি,Chitoshi (East),চিতষী (পূর্ব),23.156241,91.005344,coordinates,https://www.openstreetmap.org/way/237229668
+258,water_body,Natural,,,Chandpur Sadar,চাঁদপুর সদর,Ashikati,আশিকাটি,23.287008,90.695532,coordinates,https://www.openstreetmap.org/way/1285469512
+259,water_body,Natural,,,Chandpur Sadar,চাঁদপুর সদর,Bishnapur,বিষ্ণপুর,23.289295,90.693079,coordinates,https://www.openstreetmap.org/way/1285469513
+260,water_body,Natural,,,Chandpur Sadar,চাঁদপুর সদর,Bishnapur,বিষ্ণপুর,23.288204,90.693571,coordinates,https://www.openstreetmap.org/way/1285469516
+261,water_body,Natural,,,Chandpur Sadar,চাঁদপুর সদর,Bishnapur,বিষ্ণপুর,23.287860,90.693633,coordinates,https://www.openstreetmap.org/way/1285469517
+262,water_body,Railway Lake,রেলওয়ে লেক,,Chandpur Sadar,চাঁদপুর সদর,,,23.227172,90.662232,coordinates,https://www.openstreetmap.org/way/260692275
+263,water_body,Rajargaon High School Pond,,,Hajiganj,হাজীগঞ্জ,Rajargaon (North),রাজারগাঁও (উত্তর),23.296074,90.768178,coordinates,https://www.openstreetmap.org/way/1235783953
+264,water_body,Shaheber Dighi,,,Shahrasti,শাহরাস্তি,Chitoshi (East),চিতষী (পূর্ব),23.164356,91.001706,coordinates,https://www.openstreetmap.org/way/1323780472
+265,water_body,Sher-e-Bangla Hostel 'pond',শের ই বাংলা হোস্টেল 'পুকুর',,Chandpur Sadar,চাঁদপুর সদর,Tarpurchandi,তরপুচন্ডী,23.234091,90.667036,coordinates,https://www.openstreetmap.org/way/1420307460
+266,water_body,water,,,Chandpur Sadar,চাঁদপুর সদর,Bishnapur,বিষ্ণপুর,23.287128,90.693704,coordinates,https://www.openstreetmap.org/way/1285469507
+267,water_body,ডাকাতিয়া নদী,ডাকাতিয়া নদী,,Chandpur Sadar,চাঁদপুর সদর,Balia,বালিয়া,23.209424,90.674265,coordinates,https://www.openstreetmap.org/way/230402148
+268,water_body,ডাকাতিয়া নদী,ডাকাতিয়া নদী,,Hajiganj,হাজীগঞ্জ,Hajiganj Sadar,হাজীগঞ্জ সদর,23.226908,90.801761,coordinates,https://www.openstreetmap.org/way/230402311
+269,water_body,ডাকাতিয়া নদী,ডাকাতিয়া নদী,,Chandpur Sadar,চাঁদপুর সদর,Baghadi,বাগাদী,23.212799,90.708354,coordinates,https://www.openstreetmap.org/way/1204903200
+270,water_body,পুকুর,পুকুর,,Chandpur Sadar,চাঁদপুর সদর,,,23.236436,90.658320,coordinates,https://www.openstreetmap.org/way/1420259366
+271,water_body,পুকুর,পুকুর,,Chandpur Sadar,চাঁদপুর সদর,,,23.237198,90.657360,coordinates,https://www.openstreetmap.org/way/1455807172

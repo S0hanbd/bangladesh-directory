@@ -1,0 +1,22 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1077,bus_terminal,Anarpura Bus Station,,,Gazaria,গজারিয়া,Vaberchar,ভবেরচর,23.573793,90.644008,coordinates,https://www.openstreetmap.org/node/5118763864
+1078,bus_terminal,"Khan Bari Bus Stands, Dhaka - Mawa Hwy, Mawa, Dhaka",,,Louhajang,লৌহজং,Medinimandal,মেদিনীমন্ডল,23.489188,90.268487,coordinates,https://www.openstreetmap.org/node/11621654658
+1079,bus_terminal,Mawa Bus Station,,,Louhajang,লৌহজং,Kumarbhog,কুমারভোগ,23.465661,90.288276,coordinates,https://www.openstreetmap.org/way/604637413
+1080,bus_terminal,Somospur Bus Stand,,,Sreenagar,শ্রীনগর,Kolapara,কুলাপাড়া,23.508051,90.275436,coordinates,https://www.openstreetmap.org/node/11621683339
+1081,ferry_ghat,Daudkandi Launch Terminal দাঊদকান্দি লঞ্চ টার্মিনাল,Daudkandi Launch Terminal দাঊদকান্দি লঞ্চ টার্মিনাল,,Gazaria,গজারিয়া,Baushia,বাউশিয়া,23.528211,90.696708,coordinates,https://www.openstreetmap.org/node/5118881645
+1082,ferry_ghat,Mawa Ferighat,,,Louhajang,লৌহজং,Kumarbhog,কুমারভোগ,23.464925,90.288393,coordinates,https://www.openstreetmap.org/node/5736586657
+1083,ferry_ghat,Mawa Speed Boat Ghat,,,Louhajang,লৌহজং,Kumarbhog,কুমারভোগ,23.466136,90.289842,coordinates,https://www.openstreetmap.org/node/5736586652
+1084,ferry_ghat,Muktarpur Launch Ghat,,,Munshiganj Sadar,মুন্সিগঞ্জ সদর,Panchashar,পঞ্চসার,23.566242,90.514563,coordinates,https://www.openstreetmap.org/node/4325623603
+1085,ferry_ghat,Padma Ferry Terminal,,,Louhajang,লৌহজং,Kumarbhog,কুমারভোগ,23.463388,90.286446,coordinates,https://www.openstreetmap.org/node/5736586656
+1086,other,"Bejgaon Bus stop, Sreenagar, Dhaka-Mawa Highway, Mawa",,,Sreenagar,শ্রীনগর,Patabhog,পাঢাভোগ,23.533686,90.290324,coordinates,https://www.openstreetmap.org/node/11621690543
+1087,other,Betka Chowrastha Bus Stop,বেতকা চৌরাস্তা বাস স্টপ,,Tongibari,টংগীবাড়ি,Betka,বেতকা,23.541297,90.459429,coordinates,https://www.openstreetmap.org/node/6061091563
+1088,other,Bhoberchar Bus Stop ভবেরচর বাস স্টপ,Bhoberchar Bus Stop ভবেরচর বাস স্টপ,,Gazaria,গজারিয়া,Vaberchar,ভবেরচর,23.559106,90.655577,coordinates,https://www.openstreetmap.org/way/526368380
+1089,other,Dogachi Bus Stop,,,Sreenagar,শ্রীনগর,Kolapara,কুলাপাড়া,23.498951,90.271491,coordinates,https://www.openstreetmap.org/node/11621600863
+1090,other,"Dogachi, Bus stop, Mawa Highway, Mawa",,,Louhajang,লৌহজং,Medinimandal,মেদিনীমন্ডল,23.498661,90.271515,coordinates,https://www.openstreetmap.org/node/11621684145
+1091,other,"Mawa Crossing, Bus stop, Launch Ghat Rd, Mawa",,,Louhajang,লৌহজং,Kumarbhog,কুমারভোগ,23.473231,90.265808,coordinates,https://www.openstreetmap.org/node/11612694912
+1092,other,"Mawa Crossing, Bus stop, Munshiganj Highway, Mawa",,,Louhajang,লৌহজং,Kumarbhog,কুমারভোগ,23.473298,90.266132,coordinates,https://www.openstreetmap.org/node/11612645629
+1093,other,"Sreenagar Bus stop, Sreenagar, Mawa",,,Sreenagar,শ্রীনগর,Patabhog,পাঢাভোগ,23.526971,90.287432,coordinates,https://www.openstreetmap.org/node/11621669538
+1094,railway_station,Sreenagar Railway Station,শ্রীনগর রেলওয়ে স্টেশন,Sreenagar,Sreenagar,শ্রীনগর,Patabhog,পাঢাভোগ,23.537405,90.291349,coordinates,https://www.openstreetmap.org/node/8737668775
+1095,railway_station,নিমতলা,নিমতলা,,Sirajdikhan,সিরাজদিখান,Keyain,কেয়াইন,23.610744,90.326732,coordinates,https://www.openstreetmap.org/node/8737635813
+1096,railway_station,মাওয়া,মাওয়া,,Sreenagar,শ্রীনগর,Kolapara,কুলাপাড়া,23.503729,90.274483,coordinates,https://www.openstreetmap.org/node/8737668782
+1097,river_port,Mirkadim River Port,মীরকাদিম (মুন্সিগঞ্জ) নদী বন্দর,,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

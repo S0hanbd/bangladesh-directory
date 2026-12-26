@@ -1,0 +1,57 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+842,bridge,Trimohoni Bridge,ত্রিমহনি ব্রিজ,,Gurudaspur,গুরুদাসপুর,Biaghat,বিয়াঘাট,24.401666,89.238872,coordinates,https://www.openstreetmap.org/way/1414471756
+843,bridge,বিলদহর ব্রিজ,বিলদহর ব্রিজ,,Singra,সিংড়া,Chamari,চামারী,24.437639,89.214782,coordinates,https://www.openstreetmap.org/way/1414351822
+844,canal,Sluice Gate Canal,সুইচগেইট ক্যানাল,,Gurudaspur,গুরুদাসপুর,Biaghat,বিয়াঘাট,24.398763,89.232272,coordinates,https://www.openstreetmap.org/way/1410598287
+845,canal,লাতুর জোলা,লাতুর জোলা,,Gurudaspur,গুরুদাসপুর,Khubjipur,খুবজীপুর,24.395852,89.253087,coordinates,https://www.openstreetmap.org/way/1414349769
+846,dam,Rubber Dam,রাবার ড্যাম,,Gurudaspur,গুরুদাসপুর,Biaghat,বিয়াঘাট,24.421923,89.225516,coordinates,https://www.openstreetmap.org/way/1414346110
+847,islet,Natore Rajbari,নাটোর রাজবাড়ী,,Natore Sadar,নাটোর সদর,,,24.419825,88.991574,coordinates,https://www.openstreetmap.org/way/1489422791
+848,islet,Uttara Ganabhobon,,,Natore Sadar,নাটোর সদর,Dighapatia,দিঘাপতিয়া,24.440033,89.010366,coordinates,https://www.openstreetmap.org/relation/9978489
+849,river,Atrai River,আত্রাই নদী,,Singra,সিংড়া,Sherkole,শেরকোল,24.507072,89.095050,coordinates,https://www.openstreetmap.org/way/198715293
+850,river,Bhadrabati River,ভদ্রবতি নদী,,Singra,সিংড়া,Dahia,ডাহিয়া,24.524861,89.309508,coordinates,https://www.openstreetmap.org/way/584374605
+851,river,Boral River,বড়াল নদী,Natore,Natore Sadar,নাটোর সদর,Luxmipurkholabaria,লক্ষীপুর খোলাবাড়িয়া,24.335654,89.041378,coordinates,https://www.openstreetmap.org/way/161860530
+852,river,Gumani River,,,Singra,সিংড়া,Kalam,কলম,24.455872,89.159031,coordinates,https://www.openstreetmap.org/way/1411085707
+853,river,Hoja River,,,Bagatipara,বাগাতিপাড়া,Jamnagor,জামনগর,24.327274,88.851748,coordinates,https://www.openstreetmap.org/way/1390735120
+854,river,Nagor River,নাগর নদী,,Singra,সিংড়া,Tajpur,তাজপুর,24.552800,89.119846,coordinates,https://www.openstreetmap.org/way/708246021
+855,river,Narad Nod,,,Natore Sadar,নাটোর সদর,,,24.409543,88.995068,coordinates,https://www.openstreetmap.org/way/583749092
+856,river,Narod Nod,,,Natore Sadar,নাটোর সদর,Barahorispur,বড়হরিশপুর,24.404844,89.015272,coordinates,https://www.openstreetmap.org/way/583749094
+857,river,Padma,পদ্মা,,Lalpur,লালপুর,Lalpur,লালপুর,24.129725,88.972732,coordinates,https://www.openstreetmap.org/way/288288167
+858,river,Smaal River,,,Lalpur,লালপুর,Arbab,আড়বাব,24.229508,88.918450,coordinates,https://www.openstreetmap.org/way/1192245123
+859,river,খুবজিপুর নদী (আত্রাইয়ের শাখা),খুবজিপুর নদী (আত্রাইয়ের শাখা),,Gurudaspur,গুরুদাসপুর,Khubjipur,খুবজীপুর,24.398668,89.255976,coordinates,https://www.openstreetmap.org/way/1410472261
+860,water_body,Amhati,,,Natore Sadar,নাটোর সদর,Chhatni,ছাতনী,24.427590,89.002780,coordinates,https://www.openstreetmap.org/way/530785580
+861,water_body,Andi Gari,,,Singra,সিংড়া,Dahia,ডাহিয়া,24.468125,89.267318,coordinates,https://www.openstreetmap.org/way/508242725
+862,water_body,Babur Pukur,,,Natore Sadar,নাটোর সদর,,,24.413182,88.991653,coordinates,https://www.openstreetmap.org/way/405262433
+863,water_body,Bagir Gari,,,Singra,সিংড়া,Dahia,ডাহিয়া,24.468709,89.272175,coordinates,https://www.openstreetmap.org/way/508243139
+864,water_body,Balal,,,Singra,সিংড়া,Ramanandakhajura,রামান্দখাজুরা,24.583329,89.160880,coordinates,https://www.openstreetmap.org/way/536984590
+865,water_body,Bhagha's Pond,,,Gurudaspur,গুরুদাসপুর,,,24.369319,89.227203,coordinates,https://www.openstreetmap.org/way/671786884
+866,water_body,Chowgram pond,,,Singra,সিংড়া,Chaugram,চৌগ্রাম,24.542736,89.182629,coordinates,https://www.openstreetmap.org/way/530947169
+867,water_body,Eid Gah Pond,,,Gurudaspur,গুরুদাসপুর,,,24.369429,89.230937,coordinates,https://www.openstreetmap.org/way/423555928
+868,water_body,Hat Singra,,,Singra,সিংড়া,,,24.503184,89.148840,coordinates,https://www.openstreetmap.org/way/530945925
+869,water_body,Hatisala,,,Singra,সিংড়া,Ramanandakhajura,রামান্দখাজুরা,24.572746,89.167534,coordinates,https://www.openstreetmap.org/way/536994449
+870,water_body,Joy Kali Bari Dighi,,,Natore Sadar,নাটোর সদর,,,24.417235,88.991540,coordinates,https://www.openstreetmap.org/way/400003238
+871,water_body,Kachari Pukur,কাচারী পুকুর,,Natore Sadar,নাটোর সদর,Barahorispur,বড়হরিশপুর,24.408956,88.984667,coordinates,https://www.openstreetmap.org/way/1493010294
+872,water_body,Kata Pukuria,,,Singra,সিংড়া,,,24.502925,89.149457,coordinates,https://www.openstreetmap.org/way/530945923
+873,water_body,Kata Pukuria,,,Singra,সিংড়া,,,24.504514,89.151088,coordinates,https://www.openstreetmap.org/way/530945924
+874,water_body,Lal Dighi,,,Natore Sadar,নাটোর সদর,,,24.415112,88.991051,coordinates,https://www.openstreetmap.org/way/400005852
+875,water_body,mondol pond,,,Lalpur,লালপুর,Oalia,ওয়ালিয়া,24.250920,89.046104,coordinates,https://www.openstreetmap.org/way/520997101
+876,water_body,Munshipukur,,,Singra,সিংড়া,Ramanandakhajura,রামান্দখাজুরা,24.576565,89.166626,coordinates,https://www.openstreetmap.org/way/536990164
+877,water_body,Natore Judge Court Pond,নাটোর জজ কোর্ট পুকুর,,Natore Sadar,নাটোর সদর,,,24.421812,89.000070,coordinates,https://www.openstreetmap.org/way/405262876
+878,water_body,paal's Pond,,,Lalpur,লালপুর,Oalia,ওয়ালিয়া,24.251712,89.046678,coordinates,https://www.openstreetmap.org/way/520995201
+879,water_body,Police Staion Pond,,,Gurudaspur,গুরুদাসপুর,,,24.368618,89.233604,coordinates,https://www.openstreetmap.org/way/423555922
+880,water_body,Rani Pukur,,,Singra,সিংড়া,Ramanandakhajura,রামান্দখাজুরা,24.578228,89.167951,coordinates,https://www.openstreetmap.org/way/536987802
+881,water_body,Sarder Pond,,,Lalpur,লালপুর,Oalia,ওয়ালিয়া,24.251735,89.045260,coordinates,https://www.openstreetmap.org/way/520995204
+882,water_body,Shianpukur,,,Singra,সিংড়া,Ramanandakhajura,রামান্দখাজুরা,24.577675,89.166686,coordinates,https://www.openstreetmap.org/way/536988091
+883,water_body,Singra,,,Singra,সিংড়া,,,24.499651,89.144043,coordinates,https://www.openstreetmap.org/way/513140067
+884,water_body,Soair Dighi,,,Singra,সিংড়া,Ramanandakhajura,রামান্দখাজুরা,24.580436,89.167595,coordinates,https://www.openstreetmap.org/way/536984771
+885,water_body,উপজেলা অফিস পুকুর,উপজেলা অফিস পুকুর,,Gurudaspur,গুরুদাসপুর,,,24.369120,89.235137,coordinates,https://www.openstreetmap.org/way/671790133
+886,water_body,খবির মহরির পুকুর,খবির মহরির পুকুর,,Gurudaspur,গুরুদাসপুর,Biaghat,বিয়াঘাট,24.400802,89.234418,coordinates,https://www.openstreetmap.org/way/1414472156
+887,water_body,গুপিনাথ পুকুর,গুপিনাথ পুকুর,,Natore Sadar,নাটোর সদর,,,24.421259,88.991571,coordinates,https://www.openstreetmap.org/way/400003755
+888,water_body,ছোট তরফ পুকুর,ছোট তরফ পুকুর,,Natore Sadar,নাটোর সদর,,,24.418985,88.990217,coordinates,https://www.openstreetmap.org/way/400003757
+889,water_body,জলটংগি পুকুর,জলটংগি পুকুর,,Natore Sadar,নাটোর সদর,,,24.420350,88.992644,coordinates,https://www.openstreetmap.org/way/400003753
+890,water_body,জ্ঞানদানগর মসজিদ পুকুর,জ্ঞানদানগর মসজিদ পুকুর,,Gurudaspur,গুরুদাসপুর,Biaghat,বিয়াঘাট,24.405437,89.233773,coordinates,https://www.openstreetmap.org/way/1419696189
+891,water_body,ডাক্তার বাবুর পুকুর,ডাক্তার বাবুর পুকুর,,Baraigram,বড়াইগ্রাম,Gopalpur,গোপালপুর,24.170284,89.141461,coordinates,https://www.openstreetmap.org/way/1171062067
+892,water_body,তারকেশ্বর পুকুর,তারকেশ্বর পুকুর,,Natore Sadar,নাটোর সদর,,,24.418603,88.991802,coordinates,https://www.openstreetmap.org/way/400003754
+893,water_body,দিঘাপতিয়া কালিপুকুর,দিঘাপতিয়া কালিপুকুর,,Natore Sadar,নাটোর সদর,Dighapatia,দিঘাপতিয়া,24.438665,89.012603,coordinates,https://www.openstreetmap.org/way/1173038918
+894,water_body,নজরুল মাস্টারের পুকুর,নজরুল মাস্টারের পুকুর,,Gurudaspur,গুরুদাসপুর,Biaghat,বিয়াঘাট,24.404650,89.234525,coordinates,https://www.openstreetmap.org/way/1414472154
+895,water_body,পরিখা,পরিখা,,Natore Sadar,নাটোর সদর,,,24.421702,88.990454,coordinates,https://www.openstreetmap.org/way/1489422790
+896,water_body,মহল পুকুর,মহল পুকুর,,Natore Sadar,নাটোর সদর,,,24.420376,88.990276,coordinates,https://www.openstreetmap.org/way/400003756
+897,wetland,Halti Beel,হালতি বিল,,Naldanga,নলডাঙ্গা,Piprul,পিপরুল,24.513698,89.008999,coordinates,https://www.openstreetmap.org/relation/1598639

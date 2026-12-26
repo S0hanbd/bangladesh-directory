@@ -1,0 +1,27 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+656,canal,Hura Sagor,,,Sirajganj Sadar,সিরাজগঞ্জ সদর,Soydabad,সয়দাবাদ,24.400806,89.707185,coordinates,https://www.openstreetmap.org/way/1329886664
+657,canal,Katakhal,কাটাখাল,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.451374,89.693874,coordinates,https://www.openstreetmap.org/way/249601237
+658,nature_reserve,Silanda-Nagdemra Dolphine Sanctuary,শিলন্দা নাগডেমড়া ডলফিন অভয়ারণ্য,,Shahjadpur,শাহজাদপুর,Potazia,পোতাজিয়া,24.131699,89.533297,coordinates,https://www.openstreetmap.org/way/1012210622
+659,river,Bank River Jamuna,যমুনা নদীর পাড়,,Chouhali,চৌহালি,Sadia Chandpur,সদিয়া চাঁদপুর,24.231986,89.734343,coordinates,https://www.openstreetmap.org/way/517238633
+660,river,Boral River,বড়াল নদী,,Shahjadpur,শাহজাদপুর,Rupbati,রূপবাটি,24.116473,89.560126,coordinates,https://www.openstreetmap.org/way/62113458
+661,river,Hurasagor River,হুরাসাগর নদী,,Kamarkhanda,কামারখন্দ,Roydaulatpur,রায়দৌলতপুর,24.296819,89.647392,coordinates,https://www.openstreetmap.org/way/347676470
+662,river,Jamuna River,যমুনা নদী,,Sirajganj Sadar,সিরাজগঞ্জ সদর,Khokshabari,খোকশাবাড়ী,24.495670,89.698284,coordinates,https://www.openstreetmap.org/way/232252697
+663,river,Karotoya River,করতোয়া নদী,,Ullapara,উল্লাপাড়া,Hatikumrul,হটিকুমরুল,24.377138,89.562215,coordinates,https://www.openstreetmap.org/way/234291266
+664,water_body,Boral River,বড়াল নদী,,Shahjadpur,শাহজাদপুর,Rupbati,রূপবাটি,24.102443,89.612421,coordinates,https://www.openstreetmap.org/relation/7490075
+665,water_body,Borobari Pukur,,,Sirajganj Sadar,সিরাজগঞ্জ সদর,Songacha,ছোনগাছা,24.504794,89.666999,coordinates,https://www.openstreetmap.org/way/440444549
+666,water_body,Circute House Pond,,Sirajganj,Sirajganj Sadar,সিরাজগঞ্জ সদর,Sheyalkol,শিয়ালকোল,24.455214,89.685751,coordinates,https://www.openstreetmap.org/way/432981104
+667,water_body,College pond,,,Ullapara,উল্লাপাড়া,Durga Nagar,দুর্গা নগর,24.291901,89.574511,coordinates,https://www.openstreetmap.org/way/530178273
+668,water_body,dearbodonath,,sirajgonj,Sirajganj Sadar,সিরাজগঞ্জ সদর,Sheyalkol,শিয়ালকোল,24.452399,89.682610,coordinates,https://www.openstreetmap.org/way/432979301
+669,water_body,Dholapara Sadhu pukur,,,Tarash,তাড়াশ,Deshigram,দেশীগ্রাম,24.488442,89.366404,coordinates,https://www.openstreetmap.org/way/441392278
+670,water_body,Dighy,,,Tarash,তাড়াশ,Deshigram,দেশীগ্রাম,24.489631,89.369136,coordinates,https://www.openstreetmap.org/way/441392516
+671,water_body,dottobari pond,,"sirajganj, Sirajganj",Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.471137,89.711195,coordinates,https://www.openstreetmap.org/way/458018532
+672,water_body,Gurpipul Boro pukur,,,Tarash,তাড়াশ,Deshigram,দেশীগ্রাম,24.495346,89.376081,coordinates,https://www.openstreetmap.org/way/441393613
+673,water_body,Poddo Pukur,পদ্ম পুকুর,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.455645,89.703497,coordinates,https://www.openstreetmap.org/way/249658139
+674,water_body,pond .youth devolopment center,,"dearbodonath, sirajganj",Sirajganj Sadar,সিরাজগঞ্জ সদর,Sheyalkol,শিয়ালকোল,24.452501,89.680358,coordinates,https://www.openstreetmap.org/way/432977495
+675,water_body,Protap dighi,প্রতাপ দিঘি,"Raiganj, Sirajganj",Rayganj,রায়গঞ্জ,Dhamainagar,ধামাইনগর,24.515431,89.456894,coordinates,https://www.openstreetmap.org/way/495817012
+676,water_body,Shahangasa DOHO,,,Sirajganj Sadar,সিরাজগঞ্জ সদর,Songacha,ছোনগাছা,24.505708,89.662928,coordinates,https://www.openstreetmap.org/way/440444174
+677,water_body,Siraj Khan,,,Sirajganj Sadar,সিরাজগঞ্জ সদর,,,24.468611,89.695701,coordinates,https://www.openstreetmap.org/way/248615817
+678,water_body,Suborno Sara-Nishi Para Khal,,,Belkuchi,বেলকুচি,Bhangabari,ভাঙ্গাবাড়ী,24.310459,89.690020,coordinates,https://www.openstreetmap.org/way/343743002
+679,water_body,Vodai khal,,,Tarash,তাড়াশ,Tarash Sadar,তাড়াশ সদর,24.418476,89.367154,coordinates,https://www.openstreetmap.org/way/1279595267
+680,water_body,বারুহাস দীঘি,বারুহাস দীঘি,,Tarash,তাড়াশ,Baruhas,বারুহাস,24.467557,89.288138,coordinates,https://www.openstreetmap.org/way/539238572
+681,water_body,মাদ্রাসা পুকুর,মাদ্রাসা পুকুর,,Ullapara,উল্লাপাড়া,Udhunia,উধুনিয়া,24.305070,89.423680,coordinates,https://www.openstreetmap.org/way/1347745400

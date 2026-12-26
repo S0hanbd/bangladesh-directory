@@ -1,0 +1,81 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+6451,digital_centre,Bahadurpur Union Digital Centre,বাহাদুরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Bahadurpur,বাহাদুরপুর,,,source,https://bahadurpurup.madaripur.gov.bd/
+6452,digital_centre,Chilarchar Union Digital Centre,ছিলারচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Chilarchar,ছিলারচর,,,source,https://chilarcharup.madaripur.gov.bd/
+6453,digital_centre,Dhurail Union Digital Centre,ধুরাইল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Dhurail,ধুরাইল,,,source,https://dhurailup.madaripur.gov.bd/
+6454,digital_centre,Dudkhali Union Digital Centre,দুধখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Dudkhali,দুধখালী,,,source,https://dudkhaliup.madaripur.gov.bd/
+6455,digital_centre,Ghatmajhi Union Digital Centre,ঘটমাঝি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Ghatmajhi,ঘটমাঝি,,,source,https://ghatmajhiup.madaripur.gov.bd/
+6456,digital_centre,Jhaoudi Union Digital Centre,ঝাউদী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Jhaoudi,ঝাউদী,,,source,https://jhaoudiup.madaripur.gov.bd/
+6457,digital_centre,Kalikapur Union Digital Centre,কালিকাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Kalikapur,কালিকাপুর,,,source,https://kalikapurup.madaripur.gov.bd/
+6458,digital_centre,Kandua Union Digital Centre,কেন্দুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Kandua,কেন্দুয়া,,,source,https://kanduaup.madaripur.gov.bd/
+6459,digital_centre,Khoajpur Union Digital Centre,খোয়াজপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Khoajpur,খোয়াজপুর,,,source,https://khoajpurup.madaripur.gov.bd/
+6460,digital_centre,Kunia Union Digital Centre,কুনিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Kunia,কুনিয়া,,,source,https://kuniaup.madaripur.gov.bd/
+6461,digital_centre,Mastofapur Union Digital Centre,মস্তফাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Mastofapur,মস্তফাপুর,,,source,https://mastofapurup.madaripur.gov.bd/
+6462,digital_centre,Panchkhola Union Digital Centre,পাঁচখোলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Panchkhola,পাঁচখোলা,,,source,https://panchkholaup.madaripur.gov.bd/
+6463,digital_centre,Peyarpur Union Digital Centre,পেয়ারপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Peyarpur,পেয়ারপুর,,,source,https://peyarpurup.madaripur.gov.bd/
+6464,digital_centre,Rasti Union Digital Centre,রাস্তি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Rasti,রাস্তি,,,source,https://rastiup.madaripur.gov.bd/
+6465,digital_centre,Sirkhara Union Digital Centre,শিড়খাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Madaripur Sadar,মাদারীপুর সদর,Sirkhara,শিড়খাড়া,,,source,https://sirkharaup.madaripur.gov.bd/
+6466,post_office,Bahadurpur,,,,,,Madaripur Sadar,মাদারীপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6467,post_office,Charmugria,,,,,,Madaripur Sadar,মাদারীপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6468,post_office,Habiganj,,,,,,Madaripur Sadar,মাদারীপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6469,post_office,Kulpaddi,,,,,,Madaripur Sadar,মাদারীপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6470,post_office,Madaripur Sadar,,,,,,Madaripur Sadar,মাদারীপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6471,post_office,Mustafapur,,,,,,Madaripur Sadar,মাদারীপুর সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6472,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.sadar.madaripur.gov.bd/,,Madaripur Sadar,মাদারীপুর সদর,,,,,source,https://dphe.sadar.madaripur.gov.bd/
+6473,digital_centre,Baheratala North Union Digital Centre,বহেরাতলা উত্তর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Baheratala North,বহেরাতলা উত্তর,,,source,https://baheratalanorthup.madaripur.gov.bd/
+6474,digital_centre,Bandarkhola Union Digital Centre,বন্দরখোলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Bandarkhola,বন্দরখোলা,,,source,https://bandarkholaup.madaripur.gov.bd/
+6475,digital_centre,Baskandi Union Digital Centre,বাঁশকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Baskandi,বাঁশকান্দি,,,source,https://baskandiup.madaripur.gov.bd/
+6476,digital_centre,Dattapara Union Digital Centre,দত্তপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Dattapara,দত্তপাড়া,,,source,https://dattaparaup.madaripur.gov.bd/
+6477,digital_centre,Ditiyakhando Union Digital Centre,দ্বিতীয়খন্ড ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Ditiyakhando,দ্বিতীয়খন্ড,,,source,https://ditiyakhandoup.madaripur.gov.bd/
+6478,digital_centre,Kadirpur Union Digital Centre,কাদিরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Kadirpur,কাদিরপুর,,,source,https://kadirpurup.madaripur.gov.bd/
+6479,digital_centre,Kathalbari Union Digital Centre,কাঁঠালবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Kathalbari,কাঁঠালবাড়ী,,,source,https://kathalbariup.madaripur.gov.bd/
+6480,digital_centre,Madbarerchar Union Digital Centre,মাদবরেরচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Madbarerchar,মাদবরেরচর,,,source,https://madbarercharup.madaripur.gov.bd/
+6481,digital_centre,Sannasirchar Union Digital Centre,সন্যাসিরচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Sannasirchar,সন্যাসিরচর,,,source,https://sannasircharup.madaripur.gov.bd/
+6482,digital_centre,Umedpur Union Digital Centre,উমেদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Umedpur,উমেদপুর,,,source,https://umedpurup.madaripur.gov.bd/
+6483,digital_centre,Vhadrasion Union Digital Centre,ভদ্রাসন ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Vhadrasion,ভদ্রাসন,,,source,https://vhadrasionup.madaripur.gov.bd/
+6484,digital_centre,Vhandarikandi Union Digital Centre,ভান্ডারীকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibchar,শিবচর,Vhandarikandi,ভান্ডারীকান্দি,,,source,https://vhandarikandiup.madaripur.gov.bd/
+6485,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.shibchar.madaripur.gov.bd/,,Shibchar,শিবচর,,,,,source,https://pbs.shibchar.madaripur.gov.bd/
+6486,post_office,Barhamganj,,,,,,Shibchar,শিবচর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6487,post_office,Nilaksmibandar,,,,,,Shibchar,শিবচর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6488,post_office,Umedpur,,,,,,Shibchar,শিবচর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6489,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,sae.mad.shi@dphe.gov.bd,https://dphe.shibchar.madaripur.gov.bd/,,Shibchar,শিবচর,,,,,source,https://dphe.shibchar.madaripur.gov.bd/pages/static-pages/6995c8b235ce18e1c07a4e80
+6490,digital_centre,Alinagar Union Digital Centre,আলীনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalkini,কালকিনি,Alinagar,আলীনগর,,,source,https://alinagarup.madaripur.gov.bd/
+6491,digital_centre,Baligram Union Digital Centre,বালীগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dasar,ডাসার,Baligram,বালীগ্রাম,,,source,https://baligramup.madaripur.gov.bd/
+6492,digital_centre,Basgari Union Digital Centre,বাঁশগাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalkini,কালকিনি,Basgari,বাঁশগাড়ী,,,source,https://basgariup.madaripur.gov.bd/
+6493,digital_centre,Chardoulatkhan Union Digital Centre,চরদৌলতখান ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalkini,কালকিনি,Chardoulatkhan,চরদৌলতখান,,,source,https://chardoulatkhanup.madaripur.gov.bd/
+6494,digital_centre,Dashar Union Digital Centre,ডাসার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dasar,ডাসার,Dashar,ডাসার,,,source,https://dasharup.madaripur.gov.bd/
+6495,digital_centre,Enayetnagor Union Digital Centre,এনায়েতনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalkini,কালকিনি,Enayetnagor,এনায়েতনগর,,,source,https://enayetnagorup.madaripur.gov.bd/
+6496,digital_centre,Gopalpur Union Digital Centre,গোপালপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dasar,ডাসার,Gopalpur,গোপালপুর,,,source,https://gopalpurup.madaripur.gov.bd/
+6497,digital_centre,Kazibakai Union Digital Centre,কাজীবাকাই ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dasar,ডাসার,Kazibakai,কাজীবাকাই,,,source,https://kazibakaiup.madaripur.gov.bd/
+6498,digital_centre,Koyaria Union Digital Centre,কয়ারিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalkini,কালকিনি,Koyaria,কয়ারিয়া,,,source,https://koyariaup.madaripur.gov.bd/
+6499,digital_centre,Nabogram Union Digital Centre,নবগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Dasar,ডাসার,Nabogram,নবগ্রাম,,,source,https://nabogramup.madaripur.gov.bd/
+6500,digital_centre,Ramjanpur Union Digital Centre,রমজানপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalkini,কালকিনি,Ramjanpur,রমজানপুর,,,source,https://ramjanpurup.madaripur.gov.bd/
+6501,digital_centre,Shahebrampur Union Digital Centre,সাহেবরামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalkini,কালকিনি,Shahebrampur,সাহেবরামপুর,,,source,https://shahebrampurup.madaripur.gov.bd/
+6502,digital_centre,Shikarmongol Union Digital Centre,শিকারমঙ্গল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kalkini,কালকিনি,Shikarmongol,শিকারমঙ্গল,,,source,https://shikarmongolup.madaripur.gov.bd/
+6503,post_office,Kalkini,,,,,,Kalkini,কালকিনি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6504,post_office,Sahabrampur,,,,,,Kalkini,কালকিনি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6505,post_office,উপজেলা পোষ্ট অফিস,উপজেলা পোষ্ট অফিস,,,https://post.kalkini.madaripur.gov.bd/,,Kalkini,কালকিনি,,,,,source,https://post.kalkini.madaripur.gov.bd/
+6506,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.kalkini.madaripur.gov.bd/,,Kalkini,কালকিনি,,,,,source,https://dphe.kalkini.madaripur.gov.bd/
+6507,digital_centre,Amgram Union Digital Centre,আমগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Amgram,আমগ্রাম,,,source,https://amgramup.madaripur.gov.bd/
+6508,digital_centre,Badarpasa Union Digital Centre,বদরপাশা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Badarpasa,বদরপাশা,,,source,https://badarpasaup.madaripur.gov.bd/
+6509,digital_centre,Bajitpur Union Digital Centre,বাজিতপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Bajitpur,বাজিতপুর,,,source,https://bajitpurup.madaripur.gov.bd/
+6510,digital_centre,Haridasdi-Mahendrodi Union Digital Centre,হরিদাসদী-মহেন্দ্রদী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Haridasdi-Mahendrodi,হরিদাসদী-মহেন্দ্রদী,,,source,https://haridasdi-mahendrodiup.madaripur.gov.bd/
+6511,digital_centre,Hosenpur Union Digital Centre,হোসেনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Hosenpur,হোসেনপুর,,,source,https://hosenpurup.madaripur.gov.bd/
+6512,digital_centre,Ishibpur Union Digital Centre,ইশিবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Ishibpur,ইশিবপুর,,,source,https://ishibpurup.madaripur.gov.bd/
+6513,digital_centre,Kabirajpur Union Digital Centre,কবিরাজপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Kabirajpur,কবিরাজপুর,,,source,https://kabirajpurup.madaripur.gov.bd/
+6514,digital_centre,Kadambari Union Digital Centre,কদমবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Kadambari,কদমবাড়ী,,,source,https://kadambariup.madaripur.gov.bd/
+6515,digital_centre,Khaliya Union Digital Centre,খালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Khaliya,খালিয়া,,,source,https://khaliyaup.madaripur.gov.bd/
+6516,digital_centre,Paikpara Union Digital Centre,পাইকপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Paikpara,পাইকপাড়া,,,source,https://paikparaup.madaripur.gov.bd/
+6517,digital_centre,Rajoir Union Digital Centre,রাজৈর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajoir,রাজৈর,Rajoir,রাজৈর,,,source,https://rajoirup.madaripur.gov.bd/
+6518,post_office,Khalia,,,,,,Rajoir,রাজৈর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6519,post_office,Rajoir,,,,,,Rajoir,রাজৈর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+6520,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.rajoir.madaripur.gov.bd/,,Rajoir,রাজৈর,,,,,source,https://post.rajoir.madaripur.gov.bd/
+6521,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.rajoir.madaripur.gov.bd/,,Rajoir,রাজৈর,,,,,source,https://dphe.rajoir.madaripur.gov.bd/
+6522,electricity_office,Madaripur PBS,মাদারীপুর পল্লী বিদ্যুৎ সমিতি,0661-61512,gm.madaripurpbs@gmail.com,https://pbs.madaripur.gov.bd/,pbs.madaripur.gov.bd,,,,,,,source,https://pbs.madaripur.gov.bd/pages/static-pages/6995a69335ce18e1c07920de
+6523,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - বিক্রয় ও বিতরণ বিভাগ, মাদারীপুর","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - বিক্রয় ও বিতরণ বিভাগ, মাদারীপুর","01700709900, +880-247-881-1407",xen.madaripur@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,,,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+6524,post_office,"Char Dhurail Khalasikandi Post Office, Federal government office, Shibchar",,,,,,Madaripur Sadar,মাদারীপুর সদর,Dhurail,ধুরাইল,23.257299,90.144926,coordinates,https://www.openstreetmap.org/node/11854133056
+6525,post_office,"Head Post Office, Lake View Rd, Madaripur",,,,,,Madaripur Sadar,মাদারীপুর সদর,,,23.167029,90.210669,coordinates,https://www.openstreetmap.org/node/11900966292
+6526,post_office,"Rajoir Post Office, Bhanga - Barisal Hwy, Rajoir",,,,,,Rajoir,রাজৈর,Rajoir,রাজৈর,23.203412,90.047071,coordinates,https://www.openstreetmap.org/node/11907013524
+6527,post_office,"Vacant Sub-Post Office, Post office, Dhaka - Barisal Hwy, Tekerhat",,,,,,Rajoir,রাজৈর,Khaliya,খালিয়া,23.229059,90.023138,coordinates,https://www.openstreetmap.org/node/11909685099
+6528,post_office,মাদারীপুর প্রধান ডাকঘর,মাদারীপুর প্রধান ডাকঘর,,,https://post.madaripur.gov.bd/,,,,,,,,source,https://post.madaripur.gov.bd/
+6529,telecom_office,"বিটিসিএল, মাদারীপুর","বিটিসিএল, মাদারীপুর",,amtelecommadaripur@gmail.com,https://btcl.madaripur.gov.bd/,,,,,,,,source,https://btcl.madaripur.gov.bd/pages/static-pages/online-jogajog-15-online-communication-2e4828-6b29ffa91d92000e8ab9806c
+6530,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, মাদারীপুর","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, মাদারীপুর",066161587,ee.madaripur@dphe.gov.bd,https://dphe.madaripur.gov.bd/,,,,,,,,source,https://dphe.madaripur.gov.bd/pages/static-pages/6995a69435ce18e1c0792182

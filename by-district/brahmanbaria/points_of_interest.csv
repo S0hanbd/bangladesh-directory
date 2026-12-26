@@ -1,0 +1,166 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1037,cafe,Apscl Club,Apscl ক্লাব,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.039033,91.009882,coordinates,https://www.openstreetmap.org/way/440157496
+1038,cinema,AFCCL Auditorium,,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.015812,90.985768,coordinates,https://www.openstreetmap.org/way/677840150
+1039,cinema,Meghna Cinema Hall মেঘনা সিনেমা হল,মেঘনা সিনেমা হল,,,,"Dhaka - Sylhet Hwy, Ashuganj",Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.041103,91.000676,coordinates,https://www.openstreetmap.org/node/5174149521
+1040,community_centre,APSCL Community Center,কমিউনিটি সেন্টার,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.040768,91.014163,coordinates,https://www.openstreetmap.org/node/6068395674
+1041,factory,Brick Field ইটভাটা,Brick Field ইটভাটা,,,,Dhaka - Sylhet Hwy,Bijoynagar,বিজয়নগর,Bhudanty,বুধন্তি,24.062250,91.245193,coordinates,https://www.openstreetmap.org/way/533297901
+1042,factory,Brick Field ইটভাটা,Brick Field ইটভাটা,,,,Dhaka - Sylhet Hwy,Bijoynagar,বিজয়নগর,Bhudanty,বুধন্তি,24.053570,91.243094,coordinates,https://www.openstreetmap.org/way/533298026
+1043,factory,Brick Field ইটভাটা,Brick Field ইটভাটা,,,,Dhaka - Sylhet Hwy,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.049545,91.240194,coordinates,https://www.openstreetmap.org/way/533298181
+1044,factory,Brick Field ইটভাটা,Brick Field ইটভাটা,,,,Dhaka - Sylhet Hwy,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.042945,91.205690,coordinates,https://www.openstreetmap.org/way/533298630
+1045,factory,Brick Field ইটভাটা,Brick Field ইটভাটা,,,,"Near Titas Bridge, Shahbazpur Town Brick Fields Area, Titas Bridge, Shahbazpur Town",Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.043744,91.178897,coordinates,https://www.openstreetmap.org/way/533298887
+1046,factory,Conquest Beverage Ltd,,,,,,Bijoynagar,বিজয়নগর,Bhudanty,বুধন্তি,24.080129,91.269715,coordinates,https://www.openstreetmap.org/way/1291642204
+1047,factory,Glycol Type Gas Process Plant,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.948471,91.112843,coordinates,https://www.openstreetmap.org/node/7125760772
+1048,factory,Union Bricks Limited,,,,,Dhaka - Sylhet Hwy,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.043765,91.207250,coordinates,https://www.openstreetmap.org/node/5174056932
+1049,fast_food,APSCL Canteen,APSCL ক্যান্টিন,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.041412,91.012005,coordinates,https://www.openstreetmap.org/node/6068395630
+1050,fuel_station,Chandura Petrol Pump,,,,,Chandura,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.046028,91.231532,coordinates,https://www.openstreetmap.org/node/5174053085
+1051,fuel_station,CNG Station সিএনজি স্টেশন,CNG Station সিএনজি স্টেশন,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.051586,91.115019,coordinates,https://www.openstreetmap.org/node/5174082810
+1052,fuel_station,Fahad Filling and CNG,,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.050425,91.112140,coordinates,https://www.openstreetmap.org/node/5174116628
+1053,fuel_station,Garib E Newaz CNG Refueling Station সিএনজি স্টেশন,Garib E Newaz CNG Refueling Station সিএনজি স্টেশন,,,,Dhaka - Sylhet Hwy,Sarail,সরাইল,Sarail,সরাইল সদর,24.054946,91.114199,coordinates,https://www.openstreetmap.org/node/5174080186
+1054,fuel_station,Gas Station,,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.051876,91.114364,coordinates,https://www.openstreetmap.org/node/5174080564
+1055,fuel_station,Haji Rahman Filling Station,,,,,,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.045657,91.224983,coordinates,https://www.openstreetmap.org/way/1291641315
+1056,fuel_station,Islamia Filling Station,,,,,"Dhaka - Sylhet Hwy, Madhabpur",Bijoynagar,বিজয়নগর,Bhudanty,বুধন্তি,24.093519,91.289136,coordinates,https://www.openstreetmap.org/node/5172688836
+1057,fuel_station,Safco CNG Filling Station,,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.050610,91.113642,coordinates,https://www.openstreetmap.org/node/5174106890
+1058,fuel_station,Titas Gas Field Location A,,,,,"Cumilla-Sylhet Highway, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.996269,91.112888,coordinates,https://www.openstreetmap.org/way/745119872
+1059,fuel_station,Zilani Filling Station জিলানী ফিলিং স্টেশন,Zilani Filling Station জিলানী ফিলিং স্টেশন,,,,"Dhaka - Sylhet Hwy, Shahbazpur Town",Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.052419,91.163628,coordinates,https://www.openstreetmap.org/node/5174067040
+1060,fuel_station,Zillur Rahman Refuelling Station,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.997505,91.109669,coordinates,https://www.openstreetmap.org/way/1291639482
+1061,graveyard,Bhaturia Cemetery,ভাতুরিয়া কবরস্থান,,,,"Bhaturia, Bitghar - 3417, Nabinagar, Brahmanbaria",Nabinagar,নবীনগর,Bitghar,বিটঘর,23.861240,91.057160,coordinates,https://www.openstreetmap.org/way/1563796431
+1062,graveyard,Bot Bari Cemetry,বট বাড়ি কবরস্থান,,,,,Nabinagar,নবীনগর,Sreerampur,শ্রীরামপুর,23.860829,90.936289,coordinates,https://www.openstreetmap.org/way/1187533817
+1063,guest_house,apscl rest house,,,,,,Ashuganj,আশুগঞ্জ,Durgapur,দুর্গাপুর,24.046824,91.020008,coordinates,https://www.openstreetmap.org/node/4682641795
+1064,guest_house,b-type colony,,,,,,Ashuganj,আশুগঞ্জ,Durgapur,দুর্গাপুর,24.048884,91.021805,coordinates,https://www.openstreetmap.org/node/4682642105
+1065,guest_house,Nasirnagar Duk Bunglow,,,,,,Nasirnagar,নাসিরনগর,Nasirnagar,নাসিরনগর,24.198474,91.192642,coordinates,https://www.openstreetmap.org/node/4761671904
+1066,hostel,Al khalek Hostel,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,24.001955,91.112182,coordinates,https://www.openstreetmap.org/node/6158278128
+1067,hostel,Apscl Training Center Boys Hall,প্রশিক্ষণ কেন্দ্র বালক হল,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.041621,91.012342,coordinates,https://www.openstreetmap.org/node/6068395608
+1068,hotel,Hazi Sultan Hotel,,,,,Dhaka - Sylhet Hwy,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.035263,91.014075,coordinates,https://www.openstreetmap.org/node/5174130078
+1069,hotel,Hotel Ahana,হোটেল অহনা,,,,Ashuganj,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.041572,90.999960,coordinates,https://www.openstreetmap.org/node/5174143922
+1070,hotel,Hotel Ujan Vati & Resort উজান ভাটি রিসোর্ট,Hotel Ujan Vati & Resort উজান ভাটি রিসোর্ট,,,,Dhaka - Sylhet Hwy,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.036995,91.009961,coordinates,https://www.openstreetmap.org/node/5174131972
+1071,industrial_area,Ashuganj Industrial Area,,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.041278,91.012506,coordinates,https://www.openstreetmap.org/relation/14499372
+1072,industrial_area,Cold Storage,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.968495,91.115820,coordinates,https://www.openstreetmap.org/way/232197557
+1073,industrial_area,Habib Ricemil,,,,,"Gokarnaghat, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.955946,91.083762,coordinates,https://www.openstreetmap.org/way/653917524
+1074,industrial_area,Hanif Brickfield,,,,,,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.034167,91.202243,coordinates,https://www.openstreetmap.org/way/1291640704
+1075,industrial_area,M/S T&C BRICKS (UNIT 1),,,,,,Bijoynagar,বিজয়নগর,Bhudanty,বুধন্তি,24.061850,91.247355,coordinates,https://www.openstreetmap.org/way/1291642015
+1076,industrial_area,New Prince Bakery,,,,,"Gokarnaghat, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.957679,91.085678,coordinates,https://www.openstreetmap.org/way/653917525
+1077,industrial_area,Titas Gas Field,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.048905,91.116411,coordinates,https://www.openstreetmap.org/way/236075855
+1078,industrial_area,মেসার্স জাপান ব্রিকস্,মেসার্স জাপান ব্রিকস্,,,,,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.046247,91.237643,coordinates,https://www.openstreetmap.org/way/1291641646
+1079,industrial_area,মেসার্স জিহাদ ব্রিকস,মেসার্স জিহাদ ব্রিকস,,,,,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.038876,91.221291,coordinates,https://www.openstreetmap.org/way/1291640827
+1080,marketplace,Aruail Bazar,,,,,,Sarail,সরাইল,Auraol,অরুয়াইল,24.161668,91.042841,coordinates,https://www.openstreetmap.org/way/483453883
+1081,marketplace,Bangora Bazar,,,,,,Nabinagar,নবীনগর,Jinudpur,জিনোদপুর,23.787063,90.992692,coordinates,https://www.openstreetmap.org/node/2887192457
+1082,marketplace,Bhalakut Market,,,,,Bhalakut Rd,Nasirnagar,নাসিরনগর,Bhalakut,ভলাকুট,24.204486,91.139245,coordinates,https://www.openstreetmap.org/node/4773448912
+1083,marketplace,Bhaturia Chak Bazar,ভাতুরিয়া চক বাজার,,,,"ভাতুরিয়া, Brahmanbaria",Nabinagar,নবীনগর,Bitghar,বিটঘর,23.861994,91.059359,coordinates,https://www.openstreetmap.org/way/1563970711
+1084,marketplace,Chatalpar Bazar,,,,,,Nasirnagar,নাসিরনগর,Chatalpar,চাতলপাড়,24.211197,91.076738,coordinates,https://www.openstreetmap.org/way/483431440
+1085,marketplace,Chowk Bazar,,,,,,Nasirnagar,নাসিরনগর,Bhalakut,ভলাকুট,24.209374,91.087280,coordinates,https://www.openstreetmap.org/node/4773449144
+1086,marketplace,Chowk Bazar,,,,,,Nasirnagar,নাসিরনগর,Bhalakut,ভলাকুট,24.208848,91.087699,coordinates,https://www.openstreetmap.org/way/484594596
+1087,marketplace,Goalnagar Bazar,,,,,,Nasirnagar,নাসিরনগর,Goalnagar,গোয়ালনগর,24.243740,91.145984,coordinates,https://www.openstreetmap.org/node/4773449233
+1088,marketplace,Gokarnaghat Bazar,,,,,"Gokarnaghat, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.954320,91.083965,coordinates,https://www.openstreetmap.org/way/653917523
+1089,marketplace,Harinber Bazar,,,,,Haripur Rd,Nasirnagar,নাসিরনগর,Haripur,হরিপুর,24.113224,91.256567,coordinates,https://www.openstreetmap.org/node/4770917149
+1090,marketplace,Hut-Bazar,হাট বাজার,,,,"Ashuganj Toll Plaza, Ashuganj",Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.039097,91.002716,coordinates,https://www.openstreetmap.org/way/533309174
+1091,marketplace,Islampur Bazar ইসলামপুর বাজার,Islampur Bazar ইসলামপুর বাজার,,,,Dhaka - Sylhet Hwy,Bijoynagar,বিজয়নগর,Bhudanty,বুধন্তি,24.073666,91.262471,coordinates,https://www.openstreetmap.org/node/5174048246
+1092,marketplace,Kalikaccha Bazar,,,,,,Sarail,সরাইল,Kalikaccha,কালীকচ্ছ,24.094634,91.119968,coordinates,https://www.openstreetmap.org/node/4710197195
+1093,marketplace,Kandipara Bazar,,,,,,Nasirnagar,নাসিরনগর,Bhalakut,ভলাকুট,24.220734,91.125198,coordinates,https://www.openstreetmap.org/node/4773448958
+1094,marketplace,Majiara Bazar,,,,,,Nabinagar,নবীনগর,Shamogram,শ্যামগ্রাম,23.810315,90.885253,coordinates,https://www.openstreetmap.org/node/2887184045
+1095,marketplace,Mon Miah Super Market,,,,,Shahbazpur Town,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.051322,91.172982,coordinates,https://www.openstreetmap.org/node/5174061560
+1096,marketplace,Nasirnagar Bazar,,,,,,Nasirnagar,নাসিরনগর,Nasirnagar,নাসিরনগর,24.199888,91.195675,coordinates,https://www.openstreetmap.org/node/7093070041
+1097,marketplace,Pakshimul,,,,,,Sarail,সরাইল,Pakshimuul,পাকশিমুল,24.162103,91.046274,coordinates,https://www.openstreetmap.org/node/4761892305
+1098,marketplace,Rampur Bazar,,,,,Dhaka-sylhet Hwy,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.039865,91.208781,coordinates,https://www.openstreetmap.org/node/5174053090
+1099,marketplace,Sarail Bazar,,,,,,Sarail,সরাইল,Sarail,সরাইল সদর,24.073983,91.112369,coordinates,https://www.openstreetmap.org/node/4669613829
+1100,marketplace,Shyampur Bazar,,,,,,Nasirnagar,নাসিরনগর,Purbabhag,পূর্বভাগ,24.131328,91.225645,coordinates,https://www.openstreetmap.org/way/484348097
+1101,marketplace,Tinlakhpir Bazaar,,,,,,Kasba,কসবা,Benauty,বিনাউটি,23.804851,91.150502,coordinates,https://www.openstreetmap.org/way/606919389
+1102,marketplace,কর্মমঠ বাজার,কর্মমঠ বাজার,,,,,Akhaura,আখাউড়া,Monionda,মনিয়ন্দ,23.795866,91.214676,coordinates,https://www.openstreetmap.org/way/1583110431
+1103,marketplace,মালীহাতা নতুন বাজার Malihata Notun Bazar,মালীহাতা নতুন বাজার Malihata Notun Bazar,,,,Dhaka - Sylhet Hwy,Sarail,সরাইল,Sarail,সরাইল সদর,24.048799,91.103264,coordinates,https://www.openstreetmap.org/node/5174119228
+1104,office,Allied Pharmaceuticals Ltd. মিত্রশক্তির ফার্মাসিউটিক্যালস লিমিটেড,Allied Pharmaceuticals Ltd. মিত্রশক্তির ফার্মাসিউটিক্যালস লিমিটেড,,,,Bogair Ashuganj Upazila,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Talsahar,তালশহর,24.043737,91.065433,coordinates,https://www.openstreetmap.org/way/533305907
+1105,office,Austagram High School,অষ্টগ্রাম উচ্চ বিদ্যালয়,,,,"Austagram, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Talsahar,তালশহর,24.011180,91.084589,coordinates,https://www.openstreetmap.org/node/12482425267
+1106,office,Bangladesh Gas Fields Company Limited,বাংলাদেশ গ্যাস ফিল্ডস কোম্পানি লিমিটেড,,,,"Birashar Rd, Brahmanbaria, Bangladesh Gas Fields Company Limited, Birashar, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.983199,91.099566,coordinates,https://www.openstreetmap.org/node/6821829485
+1107,office,Bank,ব্যাংক,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.016670,90.986789,coordinates,https://www.openstreetmap.org/way/679997530
+1108,office,Bhaturia Noorani Hafiziya Madrasa,ভাতুরিয়া নূরানী হাফিজিয়া মাদ্রাসা,,,,"ভাতুরিয়া, Brahmanbaria",Nabinagar,নবীনগর,Bitghar,বিটঘর,23.861337,91.057621,coordinates,https://www.openstreetmap.org/way/1563796429
+1109,office,Daribd,,,,https://daribd.com,"707, Horinadi Village Rd, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,24.003229,91.106593,coordinates,https://www.openstreetmap.org/node/12202389620
+1110,office,Deora Adorsha High School,,,,,,Sarail,সরাইল,Shahajadapur,শাহজাদাপুর,24.067180,91.180272,coordinates,https://www.openstreetmap.org/node/9706979017
+1111,office,Gokarnaghat High School,,,,,Brahmanbaria,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.953264,91.083806,coordinates,https://www.openstreetmap.org/way/653886234
+1112,office,Gowtompara Ghatura Bangabandhu High School,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,24.005004,91.108046,coordinates,https://www.openstreetmap.org/node/9706960835
+1113,office,Institute of Livestock Science and Technology,,,,,,Nasirnagar,নাসিরনগর,Nasirnagar,নাসিরনগর,24.191491,91.191772,coordinates,https://www.openstreetmap.org/node/7093054281
+1114,office,Janani Courier Service,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.971938,91.112006,coordinates,https://www.openstreetmap.org/node/8663751520
+1115,office,Quantum Corporation Ltd,,,,,,Bijoynagar,বিজয়নগর,Bhudanty,বুধন্তি,24.081383,91.268426,coordinates,https://www.openstreetmap.org/way/1291642183
+1116,office,Shahjada Pur High School,,,,,,Sarail,সরাইল,Shahajadapur,শাহজাদাপুর,24.087801,91.211989,coordinates,https://www.openstreetmap.org/node/9706971156
+1117,office,Shalgaon Kalishima High School and College,,,,,"Shalgaon, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Natai,নাটাই (দক্ষিন),23.957307,91.075068,coordinates,https://www.openstreetmap.org/way/653917527
+1118,office,Sundarban courier service,,,,,Power house road,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.969562,91.112737,coordinates,https://www.openstreetmap.org/node/10700783205
+1119,office,Talim ul Quran,,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.015032,90.988853,coordinates,https://www.openstreetmap.org/way/547687704
+1120,office,আইয়ুব নগর বৃদ্ধাশ্রম,আইয়ুব নগর বৃদ্ধাশ্রম,,,,,Banchharampur,বাঞ্ছারামপুর,Bancharampur,বাঞ্ছারামপুর,23.784644,90.802282,coordinates,https://www.openstreetmap.org/way/1291638147
+1121,pharmacy,ACME Brahmanbaria Sales Center,,,,,"Horinadi-Ghatura, Brahmanbaria, Cumilla-Sylhet Highway, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,24.004294,91.108046,coordinates,https://www.openstreetmap.org/node/6309728975
+1122,pitch,afccl tennis ground,,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.016035,90.986280,coordinates,https://www.openstreetmap.org/way/680032209
+1123,pitch,Chandura Stadium,,,,,,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.045772,91.232383,coordinates,https://www.openstreetmap.org/way/1291641609
+1124,playground,Annada School Field,,,,,,Sarail,সরাইল,Sarail,সরাইল সদর,24.070337,91.112627,coordinates,https://www.openstreetmap.org/node/4669613828
+1125,playground,APSCL Club Field,এপিএসসিএল ক্লাব মাঠ,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.039080,91.010412,coordinates,https://www.openstreetmap.org/way/333355295
+1126,playground,APSCL Field,এপিএসসিএল মাঠ,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.040444,91.013578,coordinates,https://www.openstreetmap.org/way/645607658
+1127,playground,Bhaturia Playground,ভাতুরিয়া মাঠ,,,,,Nabinagar,নবীনগর,Bitghar,বিটঘর,23.862111,91.059725,coordinates,https://www.openstreetmap.org/way/1563847494
+1128,playground,BMCH Playground,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,24.003049,91.112062,coordinates,https://www.openstreetmap.org/way/657532033
+1129,playground,School Playground,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.969097,91.110435,coordinates,https://www.openstreetmap.org/node/12049477805
+1130,playground,Shahbazpur Playground শাহবাজপুর খেলার মাঠ,Shahbazpur Playground শাহবাজপুর খেলার মাঠ,,,,,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.052197,91.172832,coordinates,https://www.openstreetmap.org/way/533299382
+1131,playground,Shishu park,,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.015129,90.987276,coordinates,https://www.openstreetmap.org/way/680143517
+1132,playground,ডিএনটি খেলার মাঠ,ডিএনটি খেলার মাঠ,,,,,Akhaura,আখাউড়া,Monionda,মনিয়ন্দ,23.795721,91.215288,coordinates,https://www.openstreetmap.org/way/1583106670
+1133,power_plant,Ashuganj 50 MW Gas Engine Power Plant,,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.043639,91.018447,coordinates,https://www.openstreetmap.org/way/1307560517
+1134,power_plant,Ashuganj East Power Station,,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.043124,91.016313,coordinates,https://www.openstreetmap.org/way/333355788
+1135,power_plant,Ashuganj Modular power plant,,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.042088,91.011247,coordinates,https://www.openstreetmap.org/way/1041851997
+1136,power_plant,Ashuganj North and South combined cycle power plant,,,,,আশুগঞ্জ বিদ্যুৎ কেন্দ্র সড়ক,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.038477,91.008253,coordinates,https://www.openstreetmap.org/way/908146370
+1137,power_plant,Ashuganj Precision Energy power station,,,,,,Ashuganj,আশুগঞ্জ,Durgapur,দুর্গাপুর,24.045150,91.018655,coordinates,https://www.openstreetmap.org/way/1041851995
+1138,power_plant,Ashuganj United 50 MW Power Plant,,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.040817,91.004636,coordinates,https://www.openstreetmap.org/way/1041851996
+1139,power_plant,Midland Ashuganj Power station,,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.027843,90.988372,coordinates,https://www.openstreetmap.org/way/1500315334
+1140,power_plant,Midland East Power,,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.027078,90.988806,coordinates,https://www.openstreetmap.org/way/966801880
+1141,power_plant,"Padma Oil Company Limited, Brahmanbaria",,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.998066,91.109694,coordinates,https://www.openstreetmap.org/way/1291639526
+1142,power_substation,Ashuganj,,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.042268,91.016285,coordinates,https://www.openstreetmap.org/way/354114035
+1143,power_substation,B Baria,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.959138,91.107098,coordinates,https://www.openstreetmap.org/way/316539665
+1144,restaurant,Ayubali Chotpiti,আইয়ুব আলী চটপটি,,,,"Station Road, Ashuganj",Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.039431,91.002206,coordinates,https://www.openstreetmap.org/node/5174152775
+1145,restaurant,Cafe Sonia Hotel And Restaurant,,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.050155,91.113893,coordinates,https://www.openstreetmap.org/node/5174101418
+1146,restaurant,Cafe Zilani Hotel & Restaurant,,,,,"Dhaka - Sylhet Hwy, Shahbazpur Town",Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.052010,91.163910,coordinates,https://www.openstreetmap.org/way/533299588
+1147,restaurant,Coffee Shop Hotel & Restaurant কফি সপ হোটেল এন্ড রেস্টুরেন্ট,Coffee Shop Hotel & Restaurant কফি সপ হোটেল এন্ড রেস্টুরেন্ট,,,,"Baten Tower (2nd Gate Main Town Area), Dhaka - Sylhet Hwy, Shahbazpur Town 3431",Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.050111,91.174175,coordinates,https://www.openstreetmap.org/node/5174059059
+1148,restaurant,Darbar Shah Hotel & Restaurant,,,,,Shahbazpur Town,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.050099,91.173584,coordinates,https://www.openstreetmap.org/node/5174059322
+1149,restaurant,fdhg,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.959619,91.096056,coordinates,https://www.openstreetmap.org/node/6583188413
+1150,restaurant,Hotel Dilmon and Restaurent,,,,,,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.047300,91.235062,coordinates,https://www.openstreetmap.org/way/1291641821
+1151,restaurant,Hotel Razmoni,,,,,Dhaka - Sylhet Hwy,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.036870,91.014024,coordinates,https://www.openstreetmap.org/node/5174130555
+1152,restaurant,Indian Spicy ভারতীয় মসলা,Indian Spicy ভারতীয় মসলা,,,,Shahbazpur Town,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.049795,91.174131,coordinates,https://www.openstreetmap.org/node/5174058176
+1153,restaurant,Kari Chinese,,085158540,,,Masjid road,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.974270,91.112554,coordinates,https://www.openstreetmap.org/node/10861955005
+1154,restaurant,Kautoli Bus Stand,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.957252,91.115351,coordinates,https://www.openstreetmap.org/node/6158222499
+1155,restaurant,Lal Shalok Hotel & Restaurent,,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.050751,91.112910,coordinates,https://www.openstreetmap.org/way/533305038
+1156,restaurant,Nure Modina Hotel,,,,,Dhaka - Sylhet Hwy,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.051179,91.240407,coordinates,https://www.openstreetmap.org/node/5174053240
+1157,restaurant,Restaurant Al Saladia,,,,,Dhaka - Sylhet Hwy,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.052721,91.241085,coordinates,https://www.openstreetmap.org/node/5174053183
+1158,restaurant,Shohel Hotel and Restaurant,সোহেল হোটেল রেস্টুরেন্টে,,,,"Dhaka - Sylhet Hwy, Chandura",Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.047712,91.236779,coordinates,https://www.openstreetmap.org/node/5174054547
+1159,restaurant,Surma Inn Ltd. সুরমা ইন লিঃ,Surma Inn Ltd. সুরমা ইন লিঃ,,,,Bogair Ashuganj Upazila,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Talsahar,তালশহর,24.043721,91.065796,coordinates,https://www.openstreetmap.org/node/5174122337
+1160,restaurant,Ujan-Vati,উজান-ভাটি,,,,Dhaka-Sylhet Highway,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.036922,91.010643,coordinates,https://www.openstreetmap.org/node/4302282289
+1161,restaurant,মেজবান,মেজবান,,bemezban@gmail.com,,"T A Road, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.973171,91.111169,coordinates,https://www.openstreetmap.org/node/9847910104
+1162,shelter,Asembly place,,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.015237,90.990331,coordinates,https://www.openstreetmap.org/way/547687714
+1163,shelter,Makko Miahr Bari(Chowdhury Bari),,,,,,Nabinagar,নবীনগর,Laurfatehpur,লাউরফতেপুর,23.816404,91.017549,coordinates,https://www.openstreetmap.org/node/4405821693
+1164,shop,Abul Hossan Shopping Mall,,,,,"Dhaka - Sylhet Hwy, Bariura",Sarail,সরাইল,Noagoun,নোয়াগাঁও,24.054503,91.148135,coordinates,https://www.openstreetmap.org/node/5174075686
+1165,shop,apscl MAKKET,আশুগঞ্জ বিদ্যুৎ কেন্দ্র মার্কেট,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.041741,91.011947,coordinates,https://www.openstreetmap.org/way/645607642
+1166,shop,Ashiq Tea Stall,,,,,Shahbazpur Town,Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.050285,91.172551,coordinates,https://www.openstreetmap.org/node/5174059323
+1167,shop,Baten Tower বাতেন টাওয়ার,Baten Tower বাতেন টাওয়ার,,,,"2nd Gate Main Town Area, Shahbazpur Town Rd, Shahbazpur Town 3431",Sarail,সরাইল,Shahbazpur,শাহবাজপুর,24.049923,91.174152,coordinates,https://www.openstreetmap.org/way/533299155
+1168,shop,"bKash Plus- Sarail, Brahmonbaria বিকাশ লিমিটেড","bKash Plus- Sarail, Brahmonbaria বিকাশ লিমিটেড",,,,Dhaka - Sylhet Hwy,Sarail,সরাইল,Sarail,সরাইল সদর,24.049030,91.104407,coordinates,https://www.openstreetmap.org/node/5174117308
+1169,shop,Chile Cafe চিলি ক্যাফে,Chile Cafe চিলি ক্যাফে,,,,Dhaka - Sylhet Hwy,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.036473,91.011662,coordinates,https://www.openstreetmap.org/node/5174131214
+1170,shop,co oparative store,,,,,,Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.015510,90.986375,coordinates,https://www.openstreetmap.org/way/677840149
+1171,shop,Diya Electronic,,,,,Dhaka-sylhet Hwy,Bijoynagar,বিজয়নগর,Chandura,চান্দুরা,24.040297,91.208513,coordinates,https://www.openstreetmap.org/node/5174054979
+1172,shop,Doinik Taza Bazar,দৈনিক তাজা বাজার,,,https://doiniktazabazar.com,"Jubilee Road, Haldar Para, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.975734,91.107072,coordinates,https://www.openstreetmap.org/node/14373657978
+1173,shop,Falcon Fly,,,hello@falconfly.net,https://falconfly.net,"140, Kalibarirmor, T A Road, ব্রাহ্মণবাড়িয়া",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.969642,91.111236,coordinates,https://www.openstreetmap.org/node/13505200722
+1174,shop,M/s H A R Entarfrij,,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.049998,91.112954,coordinates,https://www.openstreetmap.org/way/533305073
+1175,shop,M/s.monir Motors,,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.052642,91.114225,coordinates,https://www.openstreetmap.org/way/533301281
+1176,shop,Madumita Digital Studio,মধুমিতা ডিজিটাল স্টুডিও,,,,"Champaknagar Road, Bijoynagar, Brahmanbaria",Bijoynagar,বিজয়নগর,Champaknagar,চম্পকনগর,23.965579,91.214355,coordinates,https://www.openstreetmap.org/way/537905096
+1177,shop,Marjia Motors মারজিয়া,Marjia Motors মারজিয়া,,,,Dhaka - Sylhet Hwy,Sarail,সরাইল,Sarail,সরাইল সদর,24.057058,91.115653,coordinates,https://www.openstreetmap.org/node/5174080057
+1178,shop,Modina Bakery,,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.050132,91.113307,coordinates,https://www.openstreetmap.org/node/5174109037
+1179,shop,Monir Traders,,,,,"kabarstan road, bagdhar",Nabinagar,নবীনগর,Nabinagare,নবীনগর (পূর্ব),23.893939,90.985615,coordinates,https://www.openstreetmap.org/way/1436724678
+1180,shop,Poura Adhunik Super Market,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.974703,91.110204,coordinates,https://www.openstreetmap.org/node/8663758926
+1181,shop,Rashid Super Market,,,,,"Cumilla-Sylhet Highway, Brahmanbaria",Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.049382,91.114604,coordinates,https://www.openstreetmap.org/way/745110810
+1182,shop,Ratan Wood Craft,রতন কাঠ,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.041853,91.011869,coordinates,https://www.openstreetmap.org/node/6069914494
+1183,shop,Rejaul Cycle Store,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.962854,91.109990,coordinates,https://www.openstreetmap.org/node/5808335955
+1184,shop,Rifat Store,রিফাত স্টোর,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.041566,91.012067,coordinates,https://www.openstreetmap.org/node/6069898786
+1185,shop,Sagar Food Products সাগর খাদ্য পণ্য,Sagar Food Products সাগর খাদ্য পণ্য,,,,Dhaka - Sylhet Hwy,Ashuganj,আশুগঞ্জ,Durgapur,দুর্গাপুর,24.040328,91.035248,coordinates,https://www.openstreetmap.org/node/5174124757
+1186,shop,Sokal Sondha Shopping Mall,সকাল সন্ধা শপিং মল,,,,"Station Road, Ashuganj",Ashuganj,আশুগঞ্জ,Charchartala,চরচারতলা,24.039373,91.002374,coordinates,https://www.openstreetmap.org/node/5174155019
+1187,shop,Sri Loknath Mistanno Vandar,,,,,Brahmanbaria,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.050239,91.114557,coordinates,https://www.openstreetmap.org/node/5174106458
+1188,shop,Suman Electronic Store,,,,,"বাল্লাকানদি বাজার রোড, Rupasdi",Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.788784,90.855449,coordinates,https://www.openstreetmap.org/node/5168324351
+1189,shop,vxcb,,,,,,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,,,23.959581,91.095993,coordinates,https://www.openstreetmap.org/node/6583188408
+1190,shop,Walton ওয়ালটন প্লাজা বিশ্বরোড,Walton ওয়ালটন প্লাজা বিশ্বরোড,,,,Dhaka - Sylhet Hwy,Brahmanbaria Sadar,ব্রাহ্মণবাড়িয়া সদর,Bodhal,বুধল,24.052001,91.114335,coordinates,https://www.openstreetmap.org/node/5174082189
+1191,shop,আল-আমিন এন্টারপ্রাইজ,আল-আমিন এন্টারপ্রাইজ,,,,"Soltan Al Atif Rd, Bancharampur - Nabinagar Rd",Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.789582,90.856515,coordinates,https://www.openstreetmap.org/node/5168326772
+1192,shop,বন্ধু এয়ার ট্রাভেলস্,বন্ধু এয়ার ট্রাভেলস্,,,,Rupasdi,Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.788412,90.855110,coordinates,https://www.openstreetmap.org/node/5168328834
+1193,shop,মেসার্স নদীয়া ইলেকট্রনিক্স,মেসার্স নদীয়া ইলেকট্রনিক্স,,,,"বাল্লাকানদি বাজার রোড, Rupasdi",Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.788197,90.855747,coordinates,https://www.openstreetmap.org/node/5168318929
+1194,shop,মেসার্স নদীয়া ফ্রিজ টিভি শো-রুম,মেসার্স নদীয়া ফ্রিজ টিভি শো-রুম,,,,"বাল্লাকানদি বাজার রোড, Rupasdi",Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.788942,90.856666,coordinates,https://www.openstreetmap.org/node/5168325815
+1195,shop,মেসার্স নদীয়া বস্ত্র বিতান,মেসার্স নদীয়া বস্ত্র বিতান,,,,"বাল্লাকানদি বাজার রোড, Rupasdi",Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.788695,90.855864,coordinates,https://www.openstreetmap.org/node/5168323313
+1196,shop,মেসার্স নরসিংদী বস্ত্রালয় এন্ড ভূইয়া ট্টেডার্স,মেসার্স নরসিংদী বস্ত্রালয় এন্ড ভূইয়া ট্টেডার্স,,,,Chittagong,Akhaura,আখাউড়া,Dharkhar,ধরখার,23.825485,91.154096,coordinates,https://www.openstreetmap.org/node/5250637400
+1197,shop,রূপসদী উত্তর বাজার,রূপসদী উত্তর বাজার,,,,"Rupasdi Uttar Bazar, Rupasdi",Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.787979,90.855920,coordinates,https://www.openstreetmap.org/node/5168318928
+1198,shop,"সায়মন প্লাজা, রূপসদী উত্তর বজার","সায়মন প্লাজা, রূপসদী উত্তর বজার",,,,"Rupsdi Market Rd, Rupasdi",Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.788775,90.855325,coordinates,https://www.openstreetmap.org/node/5168325518
+1199,shop,হাজী মল্লুক হোসেন,হাজী মল্লুক হোসেন,,,,Dhaka - Sylhet Hwy,Sarail,সরাইল,Sarail,সরাইল সদর,24.049778,91.111789,coordinates,https://www.openstreetmap.org/node/5174117603
+1200,shop,হুমায়ুন কবির এন্টারপ্রাইজ,হুমায়ুন কবির এন্টারপ্রাইজ,,,,"বাল্লাকানদি বাজার রোড, Rupasdi",Banchharampur,বাঞ্ছারামপুর,Rupushdi,রুপসদী পশ্চিম,23.788648,90.854945,coordinates,https://www.openstreetmap.org/node/5168330220
+1201,townhall,Ashuganj Upozila Complex,,,,,,Ashuganj,আশুগঞ্জ,Ashuganj,আশুগঞ্জ সদর,24.029008,91.005458,coordinates,https://www.openstreetmap.org/node/7074302115

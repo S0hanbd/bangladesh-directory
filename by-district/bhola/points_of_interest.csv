@@ -1,0 +1,636 @@
+﻿source_id,category,name,bn_name,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+17565,atm,Dutch-Bangla Bank Limited Fast Track,,,Bhola Sadar,ভোলা সদর,,,22.681143,90.647786,coordinates,https://www.openstreetmap.org/node/12164736274
+17566,cinema,Beauty Cinema Hall,,Daulatkhan,Daulatkhan,দৌলতখান,,,22.602536,90.747632,coordinates,https://www.openstreetmap.org/node/2682141471
+17567,community_centre,EPI Center,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.432882,90.691136,coordinates,https://www.openstreetmap.org/node/6106909721
+17568,community_centre,Polli bidyut somity,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.583976,90.659292,coordinates,https://www.openstreetmap.org/node/6101884845
+17569,community_centre,Youth training centre,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.582646,90.659821,coordinates,https://www.openstreetmap.org/node/6101884843
+17570,drinking_water,Baliarhat Mosque Tube well,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.598165,90.641162,coordinates,https://www.openstreetmap.org/node/6102283510
+17571,drinking_water,Deep tubwell of char titia govt primary school,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.421115,90.716183,coordinates,https://www.openstreetmap.org/node/6104933866
+17572,drinking_water,Tube well beside Jonota treding at Bottola bazaar,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.592379,90.640436,coordinates,https://www.openstreetmap.org/node/6102283582
+17573,factory,Balu mohol beside Bagmara bazaar,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.589389,90.620447,coordinates,https://www.openstreetmap.org/node/6097699673
+17574,factory,Howladar Ice Factory,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.569711,90.643237,coordinates,https://www.openstreetmap.org/node/6109414731
+17575,factory,Rice mill beside Napit Kopul Mosque,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.606818,90.635293,coordinates,https://www.openstreetmap.org/node/6097699679
+17576,factory,Rice Mill in the back side of Hanif member house,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.581299,90.659805,coordinates,https://www.openstreetmap.org/node/6097704086
+17577,factory,Rice Mill of Abdul Ali Patowari,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.443917,90.717180,coordinates,https://www.openstreetmap.org/node/6103867629
+17578,factory,Rice mill of Anowar Quazi,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.456284,90.704289,coordinates,https://www.openstreetmap.org/node/6103867249
+17579,factory,Rice Mill Of Babul Jomader,,,Lalmohan,লালমোহন,Kalma,কালমা,22.416893,90.728107,coordinates,https://www.openstreetmap.org/node/6103867843
+17580,factory,Rice Mill of Basu Jinnah,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.442001,90.724191,coordinates,https://www.openstreetmap.org/node/6103867642
+17581,factory,Rice mill of Hanif Member,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.581126,90.659716,coordinates,https://www.openstreetmap.org/node/6019714009
+17582,factory,Rice mill of Kashem,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.553663,90.668610,coordinates,https://www.openstreetmap.org/node/6019713854
+17583,factory,Rice Mill of Nirob Mia,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.433200,90.713009,coordinates,https://www.openstreetmap.org/node/6103867641
+17584,factory,Rice Mill of Olu Member,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.415997,90.699607,coordinates,https://www.openstreetmap.org/node/6103867891
+17585,factory,Rice mill of Salim Hawladar,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.458203,90.716501,coordinates,https://www.openstreetmap.org/node/6103867604
+17586,factory,Saw Mill,,,Daulatkhan,দৌলতখান,,,22.598363,90.746553,coordinates,https://www.openstreetmap.org/node/9529223899
+17587,factory,Saw mill of Abdul Hashem,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.542679,90.673910,coordinates,https://www.openstreetmap.org/node/6019713824
+17588,factory,Saw mill of Fajlul Haque Hawladar,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.544871,90.689194,coordinates,https://www.openstreetmap.org/node/6018919445
+17589,factory,Saw mill of Hanif Member,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.582003,90.660666,coordinates,https://www.openstreetmap.org/node/6019714007
+17590,factory,Saw mill of Khokan Mia,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.566800,90.715141,coordinates,https://www.openstreetmap.org/node/6019713546
+17591,factory,Saw mill of Misir Hawladar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.574375,90.671030,coordinates,https://www.openstreetmap.org/node/6019714025
+17592,factory,Saw mill of Mostafiz Mia,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.564636,90.714884,coordinates,https://www.openstreetmap.org/node/6019713549
+17593,factory,Saw mill of Nizam Mia,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.564755,90.714932,coordinates,https://www.openstreetmap.org/node/6019713548
+17594,factory,Shakil Bread & Biscuts Factory,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.566528,90.715662,coordinates,https://www.openstreetmap.org/node/6019713547
+17595,factory,Stagnant sand (Balu mahal) in the northern side of Moulobi bari,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.593798,90.646002,coordinates,https://www.openstreetmap.org/node/6097699676
+17596,factory,Timber Mill Of Mannan Rari,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.417275,90.714406,coordinates,https://www.openstreetmap.org/node/6103867867
+17597,factory,Timber Mill of Mimu Bricks,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.432699,90.736977,coordinates,https://www.openstreetmap.org/node/6103867802
+17598,factory,Work shop of Dilip Chandra Teli,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.578873,90.748796,coordinates,https://www.openstreetmap.org/node/6097835044
+17599,graveyard,Batapar public kobor astan,,,Borhanuddin,বোরহান উদ্দিন,Pakshia,পক্ষিয়া,22.518222,90.730775,coordinates,https://www.openstreetmap.org/node/6105743452
+17600,graveyard,Grave yard of 8 n. ward Char Suvi,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.568175,90.741742,coordinates,https://www.openstreetmap.org/way/650270339
+17601,graveyard,Graveyard of Bepari bari,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.581108,90.636247,coordinates,https://www.openstreetmap.org/node/6111493921
+17602,graveyard,Graveyard of Munshi bari,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.587089,90.629211,coordinates,https://www.openstreetmap.org/node/6112243421
+17603,guest_house,Daulatkhan Dak Banglo,,"College Road, Daulatkhan",Daulatkhan,দৌলতখান,,,22.595939,90.747284,coordinates,https://www.openstreetmap.org/node/2684717545
+17604,guest_house,My village home,,"Bhola, Chorfation, kasamgong.",Charfasson,চরফ্যাশন,Awajpur,আওয়াজপুর,22.139598,90.740018,coordinates,https://www.openstreetmap.org/node/5862512285
+17605,guest_house,Polli bidyut rest house.,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.584359,90.659253,coordinates,https://www.openstreetmap.org/node/6101884844
+17606,hotel,Hotel Papillon,,Sador Road,Bhola Sadar,ভোলা সদর,,,22.680915,90.647813,coordinates,https://www.openstreetmap.org/node/5924129570
+17607,industrial_area,CHP Bricks,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.438421,90.733581,coordinates,https://www.openstreetmap.org/way/602200019
+17608,industrial_area,Mimu Bricks,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.432603,90.735455,coordinates,https://www.openstreetmap.org/way/650728176
+17609,industrial_area,Rice mil of Md. Faruk,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.593880,90.658733,coordinates,https://www.openstreetmap.org/way/650919468
+17610,industrial_area,Rice mil of Monowar hossen,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.593610,90.658754,coordinates,https://www.openstreetmap.org/way/650919467
+17611,industrial_area,Rice mil of Monsur ahmed,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.593508,90.659449,coordinates,https://www.openstreetmap.org/way/650919466
+17612,industrial_area,Rice mill and Paddy drying ground beside Chayolta Toli Bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.594327,90.683004,coordinates,https://www.openstreetmap.org/way/650919457
+17613,industrial_area,Rice Mill of Joynal Mia,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.584364,90.660235,coordinates,https://www.openstreetmap.org/way/650919465
+17614,industrial_area,Rice mill of Monju Hawlader,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.561573,90.694310,coordinates,https://www.openstreetmap.org/way/650919447
+17615,marketplace,1 n. Moor Community bazar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574734,90.734652,coordinates,https://www.openstreetmap.org/node/6097834781
+17616,marketplace,314 Market on the east side of Haji Munshi house,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.553990,90.730503,coordinates,https://www.openstreetmap.org/node/6102431657
+17617,marketplace,315 Rabid Shop infont calvirt,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.554227,90.730445,coordinates,https://www.openstreetmap.org/node/6102431656
+17618,marketplace,359 Adirso market,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561787,90.738340,coordinates,https://www.openstreetmap.org/node/6102431686
+17619,marketplace,362 Aacak Road Market,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561808,90.742586,coordinates,https://www.openstreetmap.org/node/6102431687
+17620,marketplace,363 Aichak mor market beside pond,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561678,90.742613,coordinates,https://www.openstreetmap.org/node/6102431688
+17621,marketplace,A part of Bot tola bazar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.561128,90.664450,coordinates,https://www.openstreetmap.org/node/6109414744
+17622,marketplace,A part of Khayer hat bazar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.542986,90.673715,coordinates,https://www.openstreetmap.org/node/6109414747
+17623,marketplace,A part of Shapla Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.689519,90.674099,coordinates,https://www.openstreetmap.org/node/5798216687
+17624,marketplace,A part of Shapla Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.679687,90.673014,coordinates,https://www.openstreetmap.org/node/5798457134
+17625,marketplace,Aacak Mor Market,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542785,90.736854,coordinates,https://www.openstreetmap.org/node/6102431624
+17626,marketplace,Abdul Gafur Patwari Hat,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.531881,90.718931,coordinates,https://www.openstreetmap.org/node/6102431474
+17627,marketplace,Abu Kalam ar shop,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,22.748785,90.596423,coordinates,https://www.openstreetmap.org/node/6127640719
+17628,marketplace,Abu mestori mill ar samne bazar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.762708,90.601424,coordinates,https://www.openstreetmap.org/node/6127640698
+17629,marketplace,Adrosho bazaar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561758,90.738396,coordinates,https://www.openstreetmap.org/node/6097834710
+17630,marketplace,Akter Bazaar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.566887,90.737886,coordinates,https://www.openstreetmap.org/node/6097834993
+17631,marketplace,Algee Te Matha Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.685202,90.664795,coordinates,https://www.openstreetmap.org/node/5798355814
+17632,marketplace,Ali Moddi bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.537657,90.743880,coordinates,https://www.openstreetmap.org/node/6102431419
+17633,marketplace,Anondo Bazar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.783379,90.583119,coordinates,https://www.openstreetmap.org/way/653872522
+17634,marketplace,Askor Patwary bazar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579476,90.729998,coordinates,https://www.openstreetmap.org/node/6097834715
+17635,marketplace,Azimuddin bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.588678,90.701449,coordinates,https://www.openstreetmap.org/node/6105156557
+17636,marketplace,Azimuddir bazar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.566305,90.676796,coordinates,https://www.openstreetmap.org/node/6019714047
+17637,marketplace,Bangla bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.588684,90.659131,coordinates,https://www.openstreetmap.org/node/6019713991
+17638,marketplace,Bangla bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.525551,90.749404,coordinates,https://www.openstreetmap.org/node/6102431406
+17639,marketplace,Bangla Bazar,,,Monpura,মনপুরা,North Sakuchia,উত্তর সাকুচিয়া,22.180368,90.938838,coordinates,https://www.openstreetmap.org/node/9152869032
+17640,marketplace,Bangla Bazar Jame Masjid Market,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.589655,90.658952,coordinates,https://www.openstreetmap.org/node/6105156700
+17641,marketplace,Bangla bazar lonch gat,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.526432,90.751415,coordinates,https://www.openstreetmap.org/node/6102431408
+17642,marketplace,Bangla Bazar(Partical),,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.589925,90.659094,coordinates,https://www.openstreetmap.org/node/6105156701
+17643,marketplace,Bangla bazer old age,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.587169,90.659373,coordinates,https://www.openstreetmap.org/node/6019713992
+17644,marketplace,Bapta Arker Shamner Market,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.698798,90.654694,coordinates,https://www.openstreetmap.org/node/5797873498
+17645,marketplace,Bashtola Bazar of Nabipur,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.680751,90.669918,coordinates,https://www.openstreetmap.org/node/5803140849
+17646,marketplace,Basiruddin's home market,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.535373,90.726124,coordinates,https://www.openstreetmap.org/node/6102431450
+17647,marketplace,Bazar attached with Niamatpur High school,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.581314,90.632972,coordinates,https://www.openstreetmap.org/node/6112243282
+17648,marketplace,Bazar beside Shirajul Haque Master bridge,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574455,90.730746,coordinates,https://www.openstreetmap.org/node/6097834783
+17649,marketplace,Bazar in front of Livestock Hospital,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.597465,90.742865,coordinates,https://www.openstreetmap.org/node/6281066114
+17650,marketplace,Bazar in front of Reba Rahhman College,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.632018,90.662232,coordinates,https://www.openstreetmap.org/node/6105156848
+17651,marketplace,Bazar in front of Sakir Mia's Shop,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.727305,90.665263,coordinates,https://www.openstreetmap.org/node/5983397359
+17652,marketplace,Bazar in the end of Balia hat road,,,Bhola Sadar,ভোলা সদর,North Digholdi,উত্তর দিঘলদী,22.597946,90.656780,coordinates,https://www.openstreetmap.org/node/6105156805
+17653,marketplace,Bazar in the Southern side of Shanti Hat bridge,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.569783,90.642445,coordinates,https://www.openstreetmap.org/node/6111493364
+17654,marketplace,Bazar of Rari Jangal,,,Daulatkhan,দৌলতখান,,,22.589536,90.745477,coordinates,https://www.openstreetmap.org/node/6281066304
+17655,marketplace,Bhuier Hat,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.232919,90.991623,coordinates,https://www.openstreetmap.org/node/9152839411
+17656,marketplace,BNP bazaar . 5 n.ward,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.576831,90.749412,coordinates,https://www.openstreetmap.org/node/6097835037
+17657,marketplace,BNP bazaar . 6 n.ward,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.577034,90.749338,coordinates,https://www.openstreetmap.org/node/6097835038
+17658,marketplace,Bokso Ali Bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.573428,90.674718,coordinates,https://www.openstreetmap.org/node/6105156508
+17659,marketplace,Bot tola bazar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.560688,90.664380,coordinates,https://www.openstreetmap.org/node/6019713855
+17660,marketplace,Bottol Bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.520007,90.735865,coordinates,https://www.openstreetmap.org/node/6102431410
+17661,marketplace,Bottola Bazar,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.593023,90.641410,coordinates,https://www.openstreetmap.org/node/6097699683
+17662,marketplace,Bottola Bazar,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.620478,90.666567,coordinates,https://www.openstreetmap.org/node/6105156845
+17663,marketplace,Bottola bazar,,,Bhola Sadar,ভোলা সদর,Shibpur,শিবপুর,22.643630,90.666220,coordinates,https://www.openstreetmap.org/node/6105156853
+17664,marketplace,Box e Ali bazar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.556994,90.685185,coordinates,https://www.openstreetmap.org/node/6018917732
+17665,marketplace,Center bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542065,90.741978,coordinates,https://www.openstreetmap.org/node/6102431436
+17666,marketplace,Chairman bazar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.551339,90.679570,coordinates,https://www.openstreetmap.org/node/6019713802
+17667,marketplace,Chaltatola bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.594229,90.681938,coordinates,https://www.openstreetmap.org/node/6105156622
+17668,marketplace,Chan Miar Hat,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.443198,90.727603,coordinates,https://www.openstreetmap.org/node/6103867658
+17669,marketplace,Chander Hat Bazar,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.443503,90.727717,coordinates,https://www.openstreetmap.org/node/6103867657
+17670,marketplace,Chayolta Toli Bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.594070,90.682102,coordinates,https://www.openstreetmap.org/node/6105156621
+17671,marketplace,Chayolta Toli Bazar Growth Centre,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.594256,90.682757,coordinates,https://www.openstreetmap.org/node/6105156620
+17672,marketplace,clenic ar pase local market,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.764526,90.594673,coordinates,https://www.openstreetmap.org/node/6127640696
+17673,marketplace,Column house market,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.533139,90.724545,coordinates,https://www.openstreetmap.org/node/6102431445
+17674,marketplace,Community market Gabtola,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.590041,90.629493,coordinates,https://www.openstreetmap.org/node/6097699677
+17675,marketplace,Cyclone Shelter Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.675761,90.673852,coordinates,https://www.openstreetmap.org/node/5798503930
+17676,marketplace,Daiya local market,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.779978,90.570262,coordinates,https://www.openstreetmap.org/node/6127640074
+17677,marketplace,Dalal bazar,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.582935,90.725517,coordinates,https://www.openstreetmap.org/node/6097834731
+17678,marketplace,Dargar hat community market,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.540410,90.708591,coordinates,https://www.openstreetmap.org/node/6102431619
+17679,marketplace,Darogar khal bazaar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.784577,90.616188,coordinates,https://www.openstreetmap.org/way/653872513
+17680,marketplace,East side of Khayer Hat Bazaar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.541881,90.674962,coordinates,https://www.openstreetmap.org/node/6019713826
+17681,marketplace,Fish Market beside Bangla Bazar Kaccha Market,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.591193,90.659735,coordinates,https://www.openstreetmap.org/node/6105156703
+17682,marketplace,Gari gada bazar,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.554312,90.668160,coordinates,https://www.openstreetmap.org/node/6019713852
+17683,marketplace,Gari ghata bazar,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.554800,90.667747,coordinates,https://www.openstreetmap.org/node/6109414745
+17684,marketplace,Ghosher hat 5 n. ward,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.578419,90.748806,coordinates,https://www.openstreetmap.org/node/6097835041
+17685,marketplace,Ghosher hat 6 n. ward,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.578795,90.748666,coordinates,https://www.openstreetmap.org/node/6097835046
+17686,marketplace,Ghuingar hat bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.625454,90.661934,coordinates,https://www.openstreetmap.org/node/6105156851
+17687,marketplace,Gofurgonj Bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.536997,90.716226,coordinates,https://www.openstreetmap.org/node/6102431448
+17688,marketplace,Guhor sikdar bazar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.582017,90.660301,coordinates,https://www.openstreetmap.org/node/6019714006
+17689,marketplace,Gulgulla bazar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.779802,90.572308,coordinates,https://www.openstreetmap.org/node/6127640073
+17690,marketplace,Hajir Hat Bazer,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.431876,90.732538,coordinates,https://www.openstreetmap.org/node/6103867812
+17691,marketplace,Harun Hat beside Pan Baraj,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542510,90.737742,coordinates,https://www.openstreetmap.org/node/6102431622
+17692,marketplace,Harun's hat,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.550291,90.733575,coordinates,https://www.openstreetmap.org/node/6102431629
+17693,marketplace,Hazir Hat Bazar,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.443745,90.717152,coordinates,https://www.openstreetmap.org/node/6103867630
+17694,marketplace,Hazirhat Bazar,হাজীরহাট বাজার,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.258652,90.964436,coordinates,https://www.openstreetmap.org/node/3596143772
+17695,marketplace,Howladar hat,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.577753,90.719250,coordinates,https://www.openstreetmap.org/node/6019713535
+17696,marketplace,Howladar Market,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,22.738273,90.590950,coordinates,https://www.openstreetmap.org/node/4390167232
+17697,marketplace,Ismial Forajy's shop,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.577515,90.660928,coordinates,https://www.openstreetmap.org/node/6019713878
+17698,marketplace,Janata bazaar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.781924,90.600713,coordinates,https://www.openstreetmap.org/way/653872521
+17699,marketplace,Janata bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.605065,90.666255,coordinates,https://www.openstreetmap.org/node/6105156807
+17700,marketplace,Janata Bazar,,,Monpura,মনপুরা,South Sakuchia,দক্ষিন সাকুচিয়া,22.171232,90.923839,coordinates,https://www.openstreetmap.org/node/9152839404
+17701,marketplace,Jomidar Hat,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.530317,90.716853,coordinates,https://www.openstreetmap.org/node/6102431475
+17702,marketplace,Jor khal bazaar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.792752,90.624705,coordinates,https://www.openstreetmap.org/node/6127640014
+17703,marketplace,Kalikirti Pole Gore Bazar,,,Bhola Sadar,ভোলা সদর,Shibpur,শিবপুর,22.680058,90.680814,coordinates,https://www.openstreetmap.org/node/5798503929
+17704,marketplace,Kalu hawlader bazar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.575910,90.661218,coordinates,https://www.openstreetmap.org/node/6019713985
+17705,marketplace,Karamatgonj Bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.520347,90.704863,coordinates,https://www.openstreetmap.org/node/6102431609
+17706,marketplace,Khokhn bazar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564581,90.728225,coordinates,https://www.openstreetmap.org/node/6097835002
+17707,marketplace,Khorki Kharhir Matha Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.722113,90.656044,coordinates,https://www.openstreetmap.org/node/5799463368
+17708,marketplace,Komoruddin bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.613488,90.657713,coordinates,https://www.openstreetmap.org/node/6105156844
+17709,marketplace,Koralia bazar,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.568874,90.655695,coordinates,https://www.openstreetmap.org/node/6109414735
+17710,marketplace,Koralia fish ghat beside river,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.569137,90.655891,coordinates,https://www.openstreetmap.org/node/6109414734
+17711,marketplace,Korar Hat,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.698012,90.676238,coordinates,https://www.openstreetmap.org/node/5803143554
+17712,marketplace,Korar Hat Mas Ghat Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.699239,90.678591,coordinates,https://www.openstreetmap.org/node/5803143555
+17713,marketplace,Lahari Jangal Bazar (a part of ward no 4),,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.583275,90.749562,coordinates,https://www.openstreetmap.org/node/6097835060
+17714,marketplace,Lahari Jangal Bazar (a part of ward no 4),,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.587685,90.744516,coordinates,https://www.openstreetmap.org/node/6097835061
+17715,marketplace,Local market at Liton Store,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.765203,90.602942,coordinates,https://www.openstreetmap.org/node/6127640697
+17716,marketplace,Local market beside Fona House,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.588201,90.679830,coordinates,https://www.openstreetmap.org/node/6105156662
+17717,marketplace,Local market beside Husainiya mosjid,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.756968,90.590089,coordinates,https://www.openstreetmap.org/node/6127640707
+17718,marketplace,Local Market beside Molla House,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.577277,90.677236,coordinates,https://www.openstreetmap.org/node/6105156497
+17719,marketplace,Local Market beside Tajob Ali Jame Masjid,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.578025,90.672837,coordinates,https://www.openstreetmap.org/node/6105156509
+17720,marketplace,Local market in front of Baitul Aman Jame Mosque,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.595831,90.741668,coordinates,https://www.openstreetmap.org/node/6281066174
+17721,marketplace,Local Market in front of Boyati Bari,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.551409,90.718047,coordinates,https://www.openstreetmap.org/node/6102431658
+17722,marketplace,Local market in front of Miji house,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.770209,90.576128,coordinates,https://www.openstreetmap.org/node/6127640078
+17723,marketplace,Local market in front of Shajahan Bepari house,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.759438,90.593417,coordinates,https://www.openstreetmap.org/node/6127640706
+17724,marketplace,Local market in front of Shampur Tulatuli More,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.762465,90.584936,coordinates,https://www.openstreetmap.org/node/6127640693
+17725,marketplace,Local Market infront of Boyati House,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.585967,90.663452,coordinates,https://www.openstreetmap.org/node/6105156698
+17726,marketplace,Local market infront of Haowlader House,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.573874,90.672481,coordinates,https://www.openstreetmap.org/node/6109517832
+17727,marketplace,Local Market infront of Maddar House,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.578912,90.682990,coordinates,https://www.openstreetmap.org/node/6105154377
+17728,marketplace,Local Market infront of Sordar House,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.582104,90.679916,coordinates,https://www.openstreetmap.org/node/6105156498
+17729,marketplace,Local market of Abu malek,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.766769,90.574734,coordinates,https://www.openstreetmap.org/node/6127640081
+17730,marketplace,Local Market of Abu Musha,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.571821,90.694655,coordinates,https://www.openstreetmap.org/node/6105156487
+17731,marketplace,Local market of Al amin,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.760039,90.576957,coordinates,https://www.openstreetmap.org/node/6127640082
+17732,marketplace,Local Market of Jafor Mia,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.569649,90.698066,coordinates,https://www.openstreetmap.org/node/6105156493
+17733,marketplace,Local Market of Kousar Folfan,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.574548,90.694038,coordinates,https://www.openstreetmap.org/node/6105154370
+17734,marketplace,Local Market of Liton Mia,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.588952,90.661894,coordinates,https://www.openstreetmap.org/node/6105156699
+17735,marketplace,Local market of Md. Abu Said,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.576237,90.692406,coordinates,https://www.openstreetmap.org/node/6105154369
+17736,marketplace,Local Market of Milan Mia,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.570154,90.698581,coordinates,https://www.openstreetmap.org/node/6105156494
+17737,marketplace,Local Market of Miraz,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.579281,90.690629,coordinates,https://www.openstreetmap.org/node/6105156486
+17738,marketplace,Local Market of Nannu Maal,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.573998,90.683843,coordinates,https://www.openstreetmap.org/node/6105156495
+17739,marketplace,Local Market of Noor Uddin,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.596373,90.664263,coordinates,https://www.openstreetmap.org/node/6105156804
+17740,marketplace,Local market of Parvaj,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.544799,90.702967,coordinates,https://www.openstreetmap.org/node/6102431655
+17741,marketplace,Local Market of Rajib Mia,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.576413,90.692115,coordinates,https://www.openstreetmap.org/node/6105154371
+17742,marketplace,Local market of Selim Mia,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.592461,90.689033,coordinates,https://www.openstreetmap.org/node/6105156806
+17743,marketplace,Local market/Rice mill of Amir Hossain,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.583964,90.681522,coordinates,https://www.openstreetmap.org/node/6105156499
+17744,marketplace,Mach ghat bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.533862,90.744772,coordinates,https://www.openstreetmap.org/node/6102431418
+17745,marketplace,Madrassa Bazar 1,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.691315,90.669265,coordinates,https://www.openstreetmap.org/node/5803140852
+17746,marketplace,Madrassa Bazar 2,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.690912,90.667541,coordinates,https://www.openstreetmap.org/node/5803143553
+17747,marketplace,Mahedi Market,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.699191,90.654802,coordinates,https://www.openstreetmap.org/node/5797873499
+17748,marketplace,Majirhat Salauddin shop,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571611,90.750085,coordinates,https://www.openstreetmap.org/node/6097835034
+17749,marketplace,Manikar Hat,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.523568,90.700952,coordinates,https://www.openstreetmap.org/node/6102431613
+17750,marketplace,Market beside Bagmara bridge,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.589380,90.620238,coordinates,https://www.openstreetmap.org/node/6097699674
+17751,marketplace,Market beside Tulatuli Embankment,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.718039,90.676609,coordinates,https://www.openstreetmap.org/node/5799463364
+17752,marketplace,Market in the eastern side of Halima Khatun College,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.590598,90.668846,coordinates,https://www.openstreetmap.org/node/6105156684
+17753,marketplace,Market infront of Bhola Polli Biddut Office,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.584687,90.659842,coordinates,https://www.openstreetmap.org/node/6105156693
+17754,marketplace,Market of Forid chairman,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.565037,90.691130,coordinates,https://www.openstreetmap.org/node/6105156520
+17755,marketplace,Market of Gura Mia Hawladar bari,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.574290,90.683309,coordinates,https://www.openstreetmap.org/node/6105156496
+17756,marketplace,Market of Samsu Mia,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.572779,90.717292,coordinates,https://www.openstreetmap.org/node/6019713536
+17757,marketplace,Market sorkari digir per.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564073,90.746518,coordinates,https://www.openstreetmap.org/node/6097834991
+17758,marketplace,Master Hat,,,Monpura,মনপুরা,North Sakuchia,উত্তর সাকুচিয়া,22.217544,90.952184,coordinates,https://www.openstreetmap.org/node/9152869031
+17759,marketplace,Mejer hat,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.565233,90.735175,coordinates,https://www.openstreetmap.org/node/6097834995
+17760,marketplace,Miar hat bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.595784,90.688928,coordinates,https://www.openstreetmap.org/node/6105156580
+17761,marketplace,Mijirhat,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564969,90.735584,coordinates,https://www.openstreetmap.org/node/6097834994
+17762,marketplace,Milan market,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.551653,90.734748,coordinates,https://www.openstreetmap.org/node/6102431630
+17763,marketplace,Mill Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.686604,90.678199,coordinates,https://www.openstreetmap.org/node/5798503927
+17764,marketplace,Miyar Hat Bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.595214,90.689577,coordinates,https://www.openstreetmap.org/node/6105156579
+17765,marketplace,moddo sampur local market,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.768362,90.588916,coordinates,https://www.openstreetmap.org/node/6127640694
+17766,marketplace,Molla Hat,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.530470,90.730789,coordinates,https://www.openstreetmap.org/node/6102431442
+17767,marketplace,Mollar Hat Market,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.530688,90.731025,coordinates,https://www.openstreetmap.org/node/6102431443
+17768,marketplace,Monir Store,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.756924,90.590031,coordinates,https://www.openstreetmap.org/node/6127640708
+17769,marketplace,Mozom Hat bazar,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.422003,90.698701,coordinates,https://www.openstreetmap.org/node/6103867892
+17770,marketplace,Munaf Bapari bazar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.587349,90.733104,coordinates,https://www.openstreetmap.org/node/6097830473
+17771,marketplace,Munsir hat bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.585172,90.698206,coordinates,https://www.openstreetmap.org/node/6105156556
+17772,marketplace,Nasir Majhi Bazar Uttor,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.689781,90.673754,coordinates,https://www.openstreetmap.org/node/5803140851
+17773,marketplace,new market,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542800,90.737412,coordinates,https://www.openstreetmap.org/node/6102431625
+17774,marketplace,new market from Ardesh Bazar road,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542897,90.736741,coordinates,https://www.openstreetmap.org/node/6102431623
+17775,marketplace,Notun hat bazar,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.599010,90.625538,coordinates,https://www.openstreetmap.org/node/6097699678
+17776,marketplace,Nour Miyar Hats,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.545017,90.717188,coordinates,https://www.openstreetmap.org/node/6102431638
+17777,marketplace,Nur Mia Hat,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563697,90.714773,coordinates,https://www.openstreetmap.org/node/6102431684
+17778,marketplace,Nur Miar hat bazar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564467,90.714857,coordinates,https://www.openstreetmap.org/node/6019713550
+17779,marketplace,Nurmiyar hat,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563727,90.715283,coordinates,https://www.openstreetmap.org/node/6097835018
+17780,marketplace,Old majirhat bazaar.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.570630,90.749786,coordinates,https://www.openstreetmap.org/node/6097835033
+17781,marketplace,Otor uddin bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.583320,90.690572,coordinates,https://www.openstreetmap.org/node/6105156558
+17782,marketplace,Pakar Matha Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.702516,90.669077,coordinates,https://www.openstreetmap.org/node/5803143558
+17783,marketplace,Patoary Hat,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.536961,90.716572,coordinates,https://www.openstreetmap.org/node/6102431449
+17784,marketplace,Pirgonj bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.527064,90.731635,coordinates,https://www.openstreetmap.org/node/6102431440
+17785,marketplace,Porangonj Kacha Bazar,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.725029,90.638967,coordinates,https://www.openstreetmap.org/node/5909301181
+17786,marketplace,Porir Hat Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.714809,90.665943,coordinates,https://www.openstreetmap.org/node/5799463367
+17787,marketplace,Public toilet Isahaque mor market,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561886,90.744495,coordinates,https://www.openstreetmap.org/node/6100699434
+17788,marketplace,Pulghata Bazar,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.607132,90.634316,coordinates,https://www.openstreetmap.org/node/6097699680
+17789,marketplace,Rashid khar bazar,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.569819,90.661162,coordinates,https://www.openstreetmap.org/node/6109414743
+17790,marketplace,Samsu Mia's bazar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571737,90.718070,coordinates,https://www.openstreetmap.org/node/6097834711
+17791,marketplace,Santir Hat,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.545499,90.710413,coordinates,https://www.openstreetmap.org/node/6102431640
+17792,marketplace,Santir Hat Bazar,,,Lalmohan,লালমোহন,Kalma,কালমা,22.425908,90.731878,coordinates,https://www.openstreetmap.org/node/6103867818
+17793,marketplace,Santir hat bazar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.761290,90.597992,coordinates,https://www.openstreetmap.org/way/653872524
+17794,marketplace,Santir hat bazar shops,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.569857,90.643052,coordinates,https://www.openstreetmap.org/node/6109414732
+17795,marketplace,Santir Hat(8 no Ward Part),,,Lalmohan,লালমোহন,Kalma,কালমা,22.425459,90.731012,coordinates,https://www.openstreetmap.org/node/6103867819
+17796,marketplace,Saru master bazar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574626,90.730752,coordinates,https://www.openstreetmap.org/node/6097834784
+17797,marketplace,Saydpur BNP Bazaar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.576668,90.749463,coordinates,https://www.openstreetmap.org/node/6097835036
+17798,marketplace,school ar pase local market,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.765470,90.595142,coordinates,https://www.openstreetmap.org/node/6127640695
+17799,marketplace,Senior Alim Madrsha at Ahmader hat,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.551765,90.705614,coordinates,https://www.openstreetmap.org/node/6018837971
+17800,marketplace,Shampur Tulatuli bazar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.761167,90.585175,coordinates,https://www.openstreetmap.org/node/6127640691
+17801,marketplace,Shapur bazar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574573,90.725806,coordinates,https://www.openstreetmap.org/node/6097834987
+17802,marketplace,Shop beside Modho Joynagar Eid gah math.,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.578208,90.692176,coordinates,https://www.openstreetmap.org/node/6105154372
+17803,marketplace,Shop in front of Ronju Fokir bari,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.563851,90.695658,coordinates,https://www.openstreetmap.org/node/6105156515
+17804,marketplace,Shop of Madrasa bazar,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,22.754728,90.601265,coordinates,https://www.openstreetmap.org/node/6127640718
+17805,marketplace,Sluich Gate Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.706260,90.674518,coordinates,https://www.openstreetmap.org/node/5803143561
+17806,marketplace,Sordar Hat Bazar-Consit with 3 Wards,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.563236,90.701036,coordinates,https://www.openstreetmap.org/node/6105156510
+17807,marketplace,South Joynagar bazaar,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.544601,90.690186,coordinates,https://www.openstreetmap.org/node/6018919449
+17808,marketplace,South Rajapur Miji bazar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.788289,90.629407,coordinates,https://www.openstreetmap.org/node/6127640013
+17809,marketplace,Taltola bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.524981,90.743993,coordinates,https://www.openstreetmap.org/node/6102431416
+17810,marketplace,Talukdar Hut Bazaar,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.457234,90.716751,coordinates,https://www.openstreetmap.org/node/6103867602
+17811,marketplace,Thakur bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.577928,90.701760,coordinates,https://www.openstreetmap.org/node/6105156555
+17812,marketplace,The sawmiill of million,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.561383,90.734912,coordinates,https://www.openstreetmap.org/node/6102431685
+17813,marketplace,Tulatuli bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.716169,90.676499,coordinates,https://www.openstreetmap.org/node/5794957836
+17814,marketplace,Tulatuli Bazar,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.715881,90.674408,coordinates,https://www.openstreetmap.org/node/5799463366
+17815,marketplace,Tulatuli Ghat Market,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.718579,90.675635,coordinates,https://www.openstreetmap.org/node/5799463365
+17816,marketplace,Uttar Char-Shahajalal Boyati Bazar,,,Charfasson,চরফ্যাশন,Nilkomol,নীলকমল,22.190001,90.589999,coordinates,https://www.openstreetmap.org/node/6087696986
+17817,marketplace,Uttor Joynagor Khaser hat bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.593662,90.658431,coordinates,https://www.openstreetmap.org/node/6105156718
+17818,marketplace,West head Isahaque mor market,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.562197,90.746035,coordinates,https://www.openstreetmap.org/node/6097834989
+17819,marketplace,জমির শাহ মার্কেট,জমির শাহ মার্কেট,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.279836,90.981272,coordinates,https://www.openstreetmap.org/node/9152869024
+17820,marketplace,ফকির হাট বাজার,ফকির হাট বাজার,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.222479,90.980117,coordinates,https://www.openstreetmap.org/node/9152839412
+17821,motel,Daulatkhan Dak Banglo,,"college Road, Daulatkhan",Daulatkhan,দৌলতখান,,,22.596034,90.747417,coordinates,https://www.openstreetmap.org/way/262813549
+17822,office,11NO. KACHU KHALI GOVT. PRIMARY SCHOOL,,,Charfasson,চরফ্যাশন,Aminabad,আমিনাবাদ,22.178988,90.720964,coordinates,https://www.openstreetmap.org/node/9527948926
+17823,office,Abdul Jabbar College,,Burhanuddin,Borhanuddin,বোরহান উদ্দিন,,,22.494288,90.719305,coordinates,https://www.openstreetmap.org/way/851328321
+17824,office,ABDUL MANNAN MIA HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,North Digholdi,উত্তর দিঘলদী,22.633928,90.636096,coordinates,https://www.openstreetmap.org/node/9528014022
+17825,office,ABU BAKAR PUR JUNIOR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Nurabad,নুরাবাদ,22.190843,90.693602,coordinates,https://www.openstreetmap.org/way/1034259901
+17826,office,ADDHAKHA NAZRUL NOGOR JUNIOR SCHOOL,,,Charfasson,চরফ্যাশন,Nazrulnagar,নজরুল নগর,22.034149,90.634317,coordinates,https://www.openstreetmap.org/way/1033583842
+17827,office,Agroni Bank Bangla Bazar Baranch,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.590238,90.660721,coordinates,https://www.openstreetmap.org/node/6105800549
+17828,office,Ajahar Ali Mohommadiya Hafizia Madrassa,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.551485,90.679583,coordinates,https://www.openstreetmap.org/node/6018837983
+17829,office,Alhaj Abdul Kader Khan Hafizia Madrasa,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.571610,90.661578,coordinates,https://www.openstreetmap.org/node/6018837975
+17830,office,AMINABAD HAZIRHAT HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Aminabad,আমিনাবাদ,22.169723,90.725502,coordinates,https://www.openstreetmap.org/way/1034259900
+17831,office,AMINABAD HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Aminabad,আমিনাবাদ,22.189880,90.712686,coordinates,https://www.openstreetmap.org/node/9527948929
+17832,office,AMINABAD MANAWARA BEGUM JUNIOR GIRL'S HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Aminabad,আমিনাবাদ,22.164335,90.723117,coordinates,https://www.openstreetmap.org/node/9527948921
+17833,office,ANJUR HAT SECONDARY SCHOOL,,,Charfasson,চরফ্যাশন,Charkolmi,চরকলমী,22.109949,90.640487,coordinates,https://www.openstreetmap.org/way/1034130203
+17834,office,Bangla Bazar Freedom Fighter Sangotonik Office,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.590285,90.660391,coordinates,https://www.openstreetmap.org/node/6105800547
+17835,office,BEER SHARESTA MOSTAFA KAMAL JR HIGH SCHOOL,,,Daulatkhan,দৌলতখান,,,22.603839,90.744235,coordinates,https://www.openstreetmap.org/node/9527996716
+17836,office,BHOLA GOVT GIRLS HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,,,22.684343,90.647610,coordinates,https://www.openstreetmap.org/node/9527996680
+17837,office,BHOLA NIGHT JUNIOR HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,,,22.683199,90.643886,coordinates,https://www.openstreetmap.org/node/9527996681
+17838,office,Bhola Palli Biddut samiti,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.552875,90.669882,coordinates,https://www.openstreetmap.org/node/6019713851
+17839,office,BHOLA POURA SECONDARY GIRLS SCHOOL,,,Bhola Sadar,ভোলা সদর,,,22.674527,90.653644,coordinates,https://www.openstreetmap.org/node/9527996685
+17840,office,BHOLA TOWN SECONDARY SCHOOL,,,Bhola Sadar,ভোলা সদর,,,22.677145,90.650281,coordinates,https://www.openstreetmap.org/node/9527996683
+17841,office,BRAC Health Service Center,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.723564,90.638500,coordinates,https://www.openstreetmap.org/node/5909299469
+17842,office,CHAIRMAN BAZAR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Hazarigonj,হাজারীগঞ্জ,22.110266,90.763190,coordinates,https://www.openstreetmap.org/way/1034145372
+17843,office,CHANDRO PROSAD COOPERATIVE HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,Vhelumia,ভেলুমিয়া,22.615704,90.589113,coordinates,https://www.openstreetmap.org/node/9528014020
+17844,office,CHAR AICHA HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Charmanika,চরমানিকা,22.028546,90.683358,coordinates,https://www.openstreetmap.org/node/9526830761
+17845,office,CHAR ILISHA JUNIOR SCHOOL,,,Bhola Sadar,ভোলা সদর,Ilisha,ইলিশা,22.725477,90.615720,coordinates,https://www.openstreetmap.org/node/9527996673
+17846,office,CHAR KALMI HIGH SCHLOOL,,,Charfasson,চরফ্যাশন,Nazrulnagar,নজরুল নগর,22.036801,90.610195,coordinates,https://www.openstreetmap.org/node/9522376303
+17847,office,Char Khalek Junior High School,,,Tazumuddin,তজুমদ্দিন,Sonapur,সোনাপুর,22.397830,90.970313,coordinates,https://www.openstreetmap.org/node/9526190234
+17848,office,CHAR KHALIFA HIGH SCHOOL,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.600996,90.704304,coordinates,https://www.openstreetmap.org/node/9527996712
+17849,office,CHAR LULIN BANGALA BAZAR JUNIOR SCHOOL,,,Charfasson,চরফ্যাশন,Mujibnagar,মুজিব নগর,22.117165,90.596254,coordinates,https://www.openstreetmap.org/way/1034130202
+17850,office,CHAR MOLLAGJI JUNIOR HIGH SCHOOL,,,Lalmohan,লালমোহন,Lord Hardinge,লর্ড হার্ডিঞ্জ,22.282290,90.815023,coordinates,https://www.openstreetmap.org/node/9527948959
+17851,office,CHAR NAZIM UDDIN SECONDARY SCHOOL,,,Charfasson,চরফ্যাশন,Charmadraj,চরমাদ্রাজ,22.145748,90.775821,coordinates,https://www.openstreetmap.org/way/1034209831
+17852,office,CHAR PANGASIA JUNIOR SCHOOL,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,22.749741,90.600588,coordinates,https://www.openstreetmap.org/node/9527996671
+17853,office,CHAR SHAMYAD BANDHUJAN HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,Charshamya,চরসামাইয়া,22.668657,90.628812,coordinates,https://www.openstreetmap.org/node/9527996689
+17854,office,CHARNOABAD MUSLIM HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,Bapta,বাপ্তা,22.685956,90.618128,coordinates,https://www.openstreetmap.org/node/9527996687
+17855,office,CHARPATA SECONDARY SCHOOL,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.618733,90.695813,coordinates,https://www.openstreetmap.org/node/9527996711
+17856,office,Child Manifestation center,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.781043,90.617557,coordinates,https://www.openstreetmap.org/node/6128140074
+17857,office,Child manifestation center (Jamadar house) (Shishu Bikash Kendra),,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.788336,90.615419,coordinates,https://www.openstreetmap.org/node/6128143487
+17858,office,COMMON ROOM,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,22.724401,90.591124,coordinates,https://www.openstreetmap.org/node/5031040331
+17859,office,Dakkhin Joynagar Rohima Begum Islamia Dakhil Madrsha,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.572542,90.705019,coordinates,https://www.openstreetmap.org/node/6018837958
+17860,office,Dakkhin Paschim Balia Darum Ulum Qawmi Madrassa,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.575615,90.632773,coordinates,https://www.openstreetmap.org/node/6112243202
+17861,office,DAKKHIN SAKUCIA GOVT. PRIMARY SCHOOL,,,Monpura,মনপুরা,South Sakuchia,দক্ষিন সাকুচিয়া,22.144951,90.927958,coordinates,https://www.openstreetmap.org/way/1034123910
+17862,office,DAKSHHIN CHORNOWABAD JINIOR HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,Bapta,বাপ্তা,22.678582,90.637161,coordinates,https://www.openstreetmap.org/node/9527996686
+17863,office,DASKANDI SECONDARY SCHOOL,,,Charfasson,চরফ্যাশন,,,22.168536,90.740793,coordinates,https://www.openstreetmap.org/way/1034259899
+17864,office,DAULATKHAN GOVT. HIGH SCHOOL,,,Daulatkhan,দৌলতখান,,,22.591808,90.748026,coordinates,https://www.openstreetmap.org/node/9528014017
+17865,office,DHAKHIN MADRAZ JUNIOR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Awajpur,আওয়াজপুর,22.116778,90.733189,coordinates,https://www.openstreetmap.org/node/9527554351
+17866,office,DOWLAT GONJ JUNIOR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Awajpur,আওয়াজপুর,22.124930,90.688539,coordinates,https://www.openstreetmap.org/way/1034208770
+17867,office,DULAR HAT GIRLS JUNIOR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Nilkomol,নীলকমল,22.191751,90.675352,coordinates,https://www.openstreetmap.org/node/9527948935
+17868,office,East Hajir Hat Ideal Moon Academy,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.432109,90.732493,coordinates,https://www.openstreetmap.org/node/6104933860
+17869,office,Ekota Shamobay Samity,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.577693,90.661079,coordinates,https://www.openstreetmap.org/node/6019713877
+17870,office,Ex-Soilder Welfare Organization-Freedom Fighter Songsad Office,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.591194,90.658384,coordinates,https://www.openstreetmap.org/node/6105800539
+17871,office,FAIZUDDIN HIGH SCHOOL,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.227199,90.980332,coordinates,https://www.openstreetmap.org/way/1034123906
+17872,office,Far-East Islami Life Insurance office beside Bangla Bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.590191,90.660549,coordinates,https://www.openstreetmap.org/node/6105800548
+17873,office,FARIDABAD JUNIOR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Nurabad,নুরাবাদ,22.148601,90.667100,coordinates,https://www.openstreetmap.org/node/9527554366
+17874,office,Fatahatul Quaran nurani hafazia madrasha in front of Sikdar bari,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.563432,90.653075,coordinates,https://www.openstreetmap.org/node/6109436298
+17875,office,FATIMA KHANOM JUNIOR SECONDARY SCHOOL,,,Bhola Sadar,ভোলা সদর,Vheduria,ভেদুরিয়া,22.632676,90.564164,coordinates,https://www.openstreetmap.org/node/9528014021
+17876,office,Forkania Madrassa at Goni Howladar house,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.574543,90.717378,coordinates,https://www.openstreetmap.org/node/6018837962
+17877,office,G. M. JUNIOR HIGH SCHOOL,,,Lalmohan,লালমোহন,Lord Hardinge,লর্ড হার্ডিঞ্জ,22.242265,90.813473,coordinates,https://www.openstreetmap.org/node/9527948951
+17878,office,GAFURPUR JUNIOR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Charmadraj,চরমাদ্রাজ,22.169588,90.808521,coordinates,https://www.openstreetmap.org/node/9527873924
+17879,office,GAZARIA SECONDARY SCHOOL,,,Lalmohan,লালমোহন,Paschim Char Umed,পশ্চিম চর উমেদ,22.267180,90.709188,coordinates,https://www.openstreetmap.org/node/9527948955
+17880,office,Global Money transfer & Podokkep Office beside UP complex,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.590206,90.664665,coordinates,https://www.openstreetmap.org/node/6105800570
+17881,office,GUINGER HAT HIGH SCHOOL,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.627895,90.661398,coordinates,https://www.openstreetmap.org/node/9527996709
+17882,office,Hafizia Madrassa,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.563353,90.671807,coordinates,https://www.openstreetmap.org/node/6018837977
+17883,office,HALIMA KHATUN GIRLS HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,Ilisha,ইলিশা,22.725989,90.633516,coordinates,https://www.openstreetmap.org/node/9527996674
+17884,office,HAMIDPUR GIRLS HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Charmadraj,চরমাদ্রাজ,22.162801,90.805158,coordinates,https://www.openstreetmap.org/way/1034254102
+17885,office,HASANGANJ ISLAMIA HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Abubakarpur,আবুবকরপুর,22.218726,90.690025,coordinates,https://www.openstreetmap.org/node/9527948939
+17886,office,HASINA NIZAM LAMCHI PATA JUNIOR SCHOOL,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.639549,90.682754,coordinates,https://www.openstreetmap.org/way/1034267561
+17887,office,Hawlader house ar samne Shishu shikhon Kendro,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.760153,90.578389,coordinates,https://www.openstreetmap.org/node/6128143807
+17888,office,HAZARIGONGJ HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Hazarigonj,হাজারীগঞ্জ,22.116195,90.780429,coordinates,https://www.openstreetmap.org/way/1034145371
+17889,office,HAZIR HAT GIRLS JUNIOR SCHOOL,,,Charfasson,চরফ্যাশন,Charmadraj,চরমাদ্রাজ,22.150700,90.800061,coordinates,https://www.openstreetmap.org/way/1034210374
+17890,office,HAZIRHAT GOVT. MODEL SECONDARY SCHOOL,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.257572,90.964920,coordinates,https://www.openstreetmap.org/way/1034122968
+17891,office,HAZIRHAT MODEL GOVT. PRIMARY SCHOOL,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.261374,90.971723,coordinates,https://www.openstreetmap.org/way/1034123155
+17892,office,Howladar hat Forkania Madrassa,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.577599,90.719073,coordinates,https://www.openstreetmap.org/node/6018837961
+17893,office,Islamia Bank Ltd,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.589394,90.659012,coordinates,https://www.openstreetmap.org/node/6105800536
+17894,office,JAHANPUR SHER-E-BANGLA HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Jahanpur,জাহানপুর,22.077779,90.734584,coordinates,https://www.openstreetmap.org/way/1034130205
+17895,office,Jolilia dakhil madrasha,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.570070,90.717287,coordinates,https://www.openstreetmap.org/node/6018837963
+17896,office,KABI MOZZAMMEL HOQ. KHARKI ISLAMIA HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,Bapta,বাপ্তা,22.706950,90.650392,coordinates,https://www.openstreetmap.org/node/9527996678
+17897,office,KACHIA SHAHAMOTHER SECONDARY SCHOOL,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.734645,90.646084,coordinates,https://www.openstreetmap.org/node/9527996676
+17898,office,KACHUA KHALI HIGH SCHOOL,,,Lalmohan,লালমোহন,Paschim Char Umed,পশ্চিম চর উমেদ,22.275057,90.683265,coordinates,https://www.openstreetmap.org/node/9527948956
+17899,office,Kasamiya Hafiza Madrasa,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.549362,90.686925,coordinates,https://www.openstreetmap.org/node/6018837984
+17900,office,KERAMAT GONJ SECOUNDARY SCHOOL,,,Charfasson,চরফ্যাশন,Charmadraj,চরমাদ্রাজ,22.163251,90.790293,coordinates,https://www.openstreetmap.org/way/1034254464
+17901,office,KHADIJA KHANOM JUNIOR HIGH SCHOOL,,,Lalmohan,লালমোহন,Dholigour Nagar,ধলীগৌর নগর,22.290014,90.827702,coordinates,https://www.openstreetmap.org/node/9527948958
+17902,office,KHADIZA KHANAM HIGH SCOOL,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.605345,90.715661,coordinates,https://www.openstreetmap.org/node/9527996713
+17903,office,KHALEDA KHANAM GIRLS HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,Vhelumia,ভেলুমিয়া,22.614244,90.584913,coordinates,https://www.openstreetmap.org/node/9528014019
+17904,office,KUKURI MUKARI SECONDARY SCHOOL,,,Charfasson,চরফ্যাশন,Kukrimukri,কুকরীমূকরী,21.932169,90.645564,coordinates,https://www.openstreetmap.org/way/1033583316
+17905,office,"Kuralia Social Welfare Association, near Harun Bazar",,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542666,90.737438,coordinates,https://www.openstreetmap.org/node/6106623870
+17906,office,Kutuba Secondary High School,,Burhanuddin,Borhanuddin,বোরহান উদ্দিন,,,22.493818,90.712641,coordinates,https://www.openstreetmap.org/way/851329005
+17907,office,KUTUBGONJ HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Zinnagor,জিন্নাগড়,22.166078,90.758510,coordinates,https://www.openstreetmap.org/way/1034259898
+17908,office,LUTFOR RAHMAN JUNIOR HIGH SCHOOL,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.606916,90.724066,coordinates,https://www.openstreetmap.org/node/9527996714
+17909,office,madrasa office,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,22.724259,90.591391,coordinates,https://www.openstreetmap.org/node/5030975068
+17910,office,Maktab of Hanif Hazi house,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.540197,90.679312,coordinates,https://www.openstreetmap.org/node/6018839685
+17911,office,Maktab of Rustam Ali house,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.585849,90.637246,coordinates,https://www.openstreetmap.org/node/6111493970
+17912,office,MANEZA KHATUN SECONDARY GIRLS SCHOOL,,,Bhola Sadar,ভোলা সদর,,,22.677848,90.647818,coordinates,https://www.openstreetmap.org/node/9527996684
+17913,office,MASUMA KHANAM GIRLS HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,,,22.682994,90.645837,coordinates,https://www.openstreetmap.org/node/9527996679
+17914,office,MAZIR HAT JUNIOR GIRLS HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Aminabad,আমিনাবাদ,22.191307,90.712112,coordinates,https://www.openstreetmap.org/node/9527948930
+17915,office,MEDUA JUNIOR HIGH SCHOOL,,,Daulatkhan,দৌলতখান,Madua,মেদুয়া,22.661384,90.689962,coordinates,https://www.openstreetmap.org/node/9527996696
+17916,office,MINA BAZAR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Abdullahpur,আবদুল্লাহ,22.147518,90.713431,coordinates,https://www.openstreetmap.org/way/1034208773
+17917,office,Miyar Hat Jano Unnayon Songstha beside Shantir Hat bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.595754,90.688456,coordinates,https://www.openstreetmap.org/node/6105800245
+17918,office,MODDO ALIGAOU JUNIOR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Aslampur,আছলামপুর,22.235486,90.760095,coordinates,https://www.openstreetmap.org/node/9527948949
+17919,office,MOFIZABAD F.H SECONDARY SCHOOL,,,Charfasson,চরফ্যাশন,Charmadraj,চরমাদ্রাজ,22.151646,90.802286,coordinates,https://www.openstreetmap.org/node/9527516158
+17920,office,Mohammodia Hafizia Madrassa,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.556056,90.708581,coordinates,https://www.openstreetmap.org/node/6018837970
+17921,office,Moktab & Eid gha at Hashim Gosh house,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.567628,90.699863,coordinates,https://www.openstreetmap.org/node/6018837955
+17922,office,Mosjid & moktab at Altaf Hossen Pondit house,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.569456,90.706800,coordinates,https://www.openstreetmap.org/node/6018837957
+17923,office,Munsi house moktob,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.555367,90.675284,coordinates,https://www.openstreetmap.org/node/6018837979
+17924,office,NALGORA SHORIF BARI HIGH SCHOOL,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.605981,90.677187,coordinates,https://www.openstreetmap.org/node/9527996710
+17925,office,NILKAMAL JUNIOR GIRLS HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Nilkomol,নীলকমল,22.209228,90.664418,coordinates,https://www.openstreetmap.org/node/9527948938
+17926,office,NILKOMOL HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Nilkomol,নীলকমল,22.193867,90.644013,coordinates,https://www.openstreetmap.org/node/9527948937
+17927,office,NORTH AICHA HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Rasulpur,রসুলপুর,22.068906,90.688810,coordinates,https://www.openstreetmap.org/way/1034130204
+17928,office,NURABAD ISLAMIA JUNIOR SCHOOL,,,Charfasson,চরফ্যাশন,Nurabad,নুরাবাদ,22.170817,90.674892,coordinates,https://www.openstreetmap.org/node/9527948927
+17929,office,NURABAD JUNIOR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Nilkomol,নীলকমল,22.183799,90.649921,coordinates,https://www.openstreetmap.org/node/9527948936
+17930,office,OBAIDUL HAQUE BABUL MOLLA SECONDARY GIRLS SCHOOL,,,Bhola Sadar,ভোলা সদর,Bapta,বাপ্তা,22.685734,90.620258,coordinates,https://www.openstreetmap.org/node/9527996688
+17931,office,OSMANGONJ HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Osmangonj,ওসমানগঞ্জ,22.237122,90.704397,coordinates,https://www.openstreetmap.org/node/9527948941
+17932,office,OSMANGONJ IDIAL HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Osmangonj,ওসমানগঞ্জ,22.230144,90.713245,coordinates,https://www.openstreetmap.org/node/9527948940
+17933,office,Otorowdi Madrasah,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.572616,90.672119,coordinates,https://www.openstreetmap.org/node/6018837976
+17934,office,PARANGONJ HIGH SCHOOL,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.725967,90.634573,coordinates,https://www.openstreetmap.org/node/9527996675
+17935,office,PASCHIM CHAR UMED MODEL JUNIOR HIGH SCHOOL,,,Lalmohan,লালমোহন,Paschim Char Umed,পশ্চিম চর উমেদ,22.262238,90.728435,coordinates,https://www.openstreetmap.org/node/9527948954
+17936,office,PASCHIM RUHETA SECONDARY SCHOOL,,,Bhola Sadar,ভোলা সদর,Alinagor,আলীনগর,22.648644,90.633710,coordinates,https://www.openstreetmap.org/node/9527996691
+17937,office,Porangonj Awameligue Party Office,,ward 1,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.723510,90.638655,coordinates,https://www.openstreetmap.org/node/5909299470
+17938,office,Porangonj Awameligue Party Office,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.723493,90.638677,coordinates,https://www.openstreetmap.org/node/5983449613
+17939,office,Porangonj Kazi Office,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.727176,90.639246,coordinates,https://www.openstreetmap.org/node/5909299463
+17940,office,Poribar Unnoyon Sangstha beside Bangla Bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.590175,90.662535,coordinates,https://www.openstreetmap.org/node/6105800551
+17941,office,Pre Primary Islamic Foundation,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.726058,90.644014,coordinates,https://www.openstreetmap.org/node/5909299465
+17942,office,Prottoy Samajik & Manobik Unnoyon Kendro,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.582570,90.660482,coordinates,https://www.openstreetmap.org/node/6105800486
+17943,office,PURBA OSMANGONJ HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Osmangonj,ওসমানগঞ্জ,22.234518,90.745792,coordinates,https://www.openstreetmap.org/way/1034259902
+17944,office,PURBO RAMAGONJ SECONDARY SCHOOL,,,Charfasson,চরফ্যাশন,Aslampur,আছলামপুর,22.267041,90.760492,coordinates,https://www.openstreetmap.org/node/9527948953
+17945,office,Qawmi Madrasa in front of Poran?s house,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.579102,90.637212,coordinates,https://www.openstreetmap.org/node/6111493894
+17946,office,RASULPUR ADARSA HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Rasulpur,রসুলপুর,22.085321,90.680049,coordinates,https://www.openstreetmap.org/way/1034130206
+17947,office,ROYCHAND UDOY CHANDRA SECONDARY SCHOOL,,,Lalmohan,লালমোহন,Lord Hardinge,লর্ড হার্ডিঞ্জ,22.267346,90.785426,coordinates,https://www.openstreetmap.org/node/9527948952
+17948,office,SAKINA ADARSHA ACADEMY,,,Daulatkhan,দৌলতখান,,,22.593490,90.743924,coordinates,https://www.openstreetmap.org/node/9528014018
+17949,office,SAKUCHIA JUNIOR GIRLS SCHOOL,,,Monpura,মনপুরা,South Sakuchia,দক্ষিন সাকুচিয়া,22.156610,90.938491,coordinates,https://www.openstreetmap.org/way/1034123909
+17950,office,SAKUCHIA SECONDARY SCHOOL,,,Monpura,মনপুরা,South Sakuchia,দক্ষিন সাকুচিয়া,22.161883,90.939303,coordinates,https://www.openstreetmap.org/way/1034123908
+17951,office,Shampur Tulatoli Shishu Bikash Kendra,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.761661,90.585695,coordinates,https://www.openstreetmap.org/node/6128143818
+17952,office,Shampur Tulatuli Satro Shongo,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.761199,90.585183,coordinates,https://www.openstreetmap.org/node/6128143822
+17953,office,SHASHI BHUSION HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Rasulpur,রসুলপুর,22.103628,90.708240,coordinates,https://www.openstreetmap.org/node/9527004592
+17954,office,SHASIVUSSON JUNIOR GIRLS HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Awajpur,আওয়াজপুর,22.105114,90.712538,coordinates,https://www.openstreetmap.org/way/1034145373
+17955,office,SHIBARHAT ADARSHA HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Nurabad,নুরাবাদ,22.174017,90.690822,coordinates,https://www.openstreetmap.org/node/9527948928
+17956,office,Shishu Bikas Kendro,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.763222,90.595284,coordinates,https://www.openstreetmap.org/node/6128143581
+17957,office,SHOWKAT ARA CHOWDHURY GIRL'S HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Charmanika,চরমানিকা,22.028609,90.677068,coordinates,https://www.openstreetmap.org/node/9526830760
+17958,office,SIKDAR HAT ADORSA JR SCHOOL,,,Lalmohan,লালমোহন,Paschim Char Umed,পশ্চিম চর উমেদ,22.288919,90.684459,coordinates,https://www.openstreetmap.org/node/9527948957
+17959,office,SOUTH ALI NAGAR SECENDARY SCHOOL,,,Bhola Sadar,ভোলা সদর,Alinagor,আলীনগর,22.654910,90.649560,coordinates,https://www.openstreetmap.org/way/1034267560
+17960,office,SOUTH CHARPATA SECONDARY SCHOOL,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,22.730428,90.605389,coordinates,https://www.openstreetmap.org/node/9527996672
+17961,office,SOUTH SHIBA HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Abdullahpur,আবদুল্লাহ,22.146453,90.695049,coordinates,https://www.openstreetmap.org/way/1034208772
+17962,office,SUKDEB MODAN MOHAN SECONDRY SCHOOL,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.606932,90.739485,coordinates,https://www.openstreetmap.org/node/9527996715
+17963,office,SULTAN AHMED PREPARETORY AND GIRLS SCHOOL,,,Charfasson,চরফ্যাশন,,,22.146490,90.741948,coordinates,https://www.openstreetmap.org/node/9527516153
+17964,office,TABGI SECONDARY SCHOOL,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.722065,90.653408,coordinates,https://www.openstreetmap.org/node/9527996677
+17965,office,Tazal member house Forkania Madrassa,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.565339,90.710211,coordinates,https://www.openstreetmap.org/node/6018837965
+17966,office,Temporary office of Grameen Jono Unnoyan Songstha and Bank Asia,গ্রামীন জন উন্নয়ন সংস্থা ও ব্যাংক এশিয়ার অস্থায়ী অফিস,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.624770,90.663392,coordinates,https://www.openstreetmap.org/node/6104268706
+17967,office,Toyaba Khatun Model Academy,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.776526,90.580862,coordinates,https://www.openstreetmap.org/node/9414932159
+17968,office,Union Health Family Planning Center,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.724665,90.643271,coordinates,https://www.openstreetmap.org/node/5909299467
+17969,office,UTTAR FASSON MODEL HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Osmangonj,ওসমানগঞ্জ,22.234603,90.729596,coordinates,https://www.openstreetmap.org/node/9527948942
+17970,office,UTTAR SAKUCHIA SECONDARY SCHOOL,,,Monpura,মনপুরা,North Sakuchia,উত্তর সাকুচিয়া,22.207483,90.946822,coordinates,https://www.openstreetmap.org/way/1034123907
+17971,office,UTTER CHAR MONGOL JUNIOR HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Charkolmi,চরকলমী,22.129121,90.669609,coordinates,https://www.openstreetmap.org/way/1034208771
+17972,office,YEAKUB HIGH SCHOOL,,,Charfasson,চরফ্যাশন,Aslampur,আছলামপুর,22.238799,90.786103,coordinates,https://www.openstreetmap.org/node/9527948950
+17973,pharmacy,Sujon Medical Hall,,,Monpura,মনপুরা,Monpura,মনপুরা,22.323282,90.980207,coordinates,https://www.openstreetmap.org/node/9152839414
+17974,pitch,Collage Field,,,Daulatkhan,দৌলতখান,,,22.590787,90.748237,coordinates,https://www.openstreetmap.org/way/1089858878
+17975,playground,Charfasson Girls High School,,"Girls School Road, Charfasson",Charfasson,চরফ্যাশন,,,22.188789,90.758054,coordinates,https://www.openstreetmap.org/way/731843837
+17976,playground,Charfasson Stadium,চরফ্যাশন স্টেডিয়াম,,Charfasson,চরফ্যাশন,,,22.185995,90.757353,coordinates,https://www.openstreetmap.org/way/731843843
+17977,playground,Charfasson T. B School Playground,,,Charfasson,চরফ্যাশন,,,22.188600,90.759619,coordinates,https://www.openstreetmap.org/way/1424709395
+17978,playground,Charfasson Twon High School,,,Charfasson,চরফ্যাশন,Zinnagor,জিন্নাগড়,22.184508,90.771843,coordinates,https://www.openstreetmap.org/way/731870273
+17979,playground,School Playground,,,Bhola Sadar,ভোলা সদর,,,22.689366,90.642484,coordinates,https://www.openstreetmap.org/way/602210098
+17980,playground,Town School Playground,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.678368,90.652918,coordinates,https://www.openstreetmap.org/way/601788022
+17981,power_plant,Aggreko Bhola Quick Rental Power Plant,,,Borhanuddin,বোরহান উদ্দিন,,,22.475902,90.712275,coordinates,https://www.openstreetmap.org/way/1041852024
+17982,power_plant,Bhola BPDB Power Plant,,,Borhanuddin,বোরহান উদ্দিন,,,22.478722,90.710679,coordinates,https://www.openstreetmap.org/way/369546489
+17983,power_plant,Bhola Power Plant,,,Bhola Sadar,ভোলা সদর,Charshamya,চরসামাইয়া,22.673861,90.611578,coordinates,https://www.openstreetmap.org/way/602205070
+17984,power_plant,Nutan Bidyut Bangladesh Limited,,,Borhanuddin,বোরহান উদ্দিন,,,22.478783,90.709058,coordinates,https://www.openstreetmap.org/way/1041852021
+17985,power_substation,Burhanuddin,,,Borhanuddin,বোরহান উদ্দিন,,,22.479637,90.709855,coordinates,https://www.openstreetmap.org/way/719475018
+17986,restaurant,Star Garden Chinese Restaurant,,,Bhola Sadar,ভোলা সদর,,,22.684889,90.646683,coordinates,https://www.openstreetmap.org/node/5924129571
+17987,restaurant,জুয়েল হোটেল,জুয়েল হোটেল,,Monpura,মনপুরা,South Sakuchia,দক্ষিন সাকুচিয়া,22.126438,90.939451,coordinates,https://www.openstreetmap.org/node/9152869033
+17988,restaurant,"লেকের পাড়, হোটেল","লেকের পাড়, হোটেল",,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.255385,90.967225,coordinates,https://www.openstreetmap.org/node/9152869028
+17989,shelter,3 no rajapur Govt. Primary school & cyclone shelter,,,Bhola Sadar,ভোলা সদর,Ilisha,ইলিশা,22.783628,90.631566,coordinates,https://www.openstreetmap.org/node/6128140038
+17990,shelter,63 No. Char Shitaram Government Primary School & Cyclone Shelter,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.790042,90.609207,coordinates,https://www.openstreetmap.org/node/6128143499
+17991,shelter,Choto Doli cyclon shelter,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.567293,90.731281,coordinates,https://www.openstreetmap.org/node/6100735550
+17992,shelter,Cyclone centre medel Borodholi GPS,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571098,90.750093,coordinates,https://www.openstreetmap.org/node/6100735548
+17993,shelter,Daiya Govt. Primary School & Cyclone shelter,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.779662,90.569310,coordinates,https://www.openstreetmap.org/node/6128143549
+17994,shelter,Uttar - Purba Govt Primary school & Cyclone Shelter,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.551678,90.717446,coordinates,https://www.openstreetmap.org/node/6103803786
+17995,shop,288 Pran Kumar Master Pan Baraj,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542473,90.726154,coordinates,https://www.openstreetmap.org/node/6102431632
+17996,shop,Abul Kalamer Vhanga chura Dokan,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.731783,90.648346,coordinates,https://www.openstreetmap.org/node/5909302304
+17997,shop,Banana farm of Malek Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.587466,90.738653,coordinates,https://www.openstreetmap.org/node/6097830471
+17998,shop,Banana farm of Nasir Fokir,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571402,90.731637,coordinates,https://www.openstreetmap.org/node/6097834709
+17999,shop,Banana garden infornt Sohidul house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.567901,90.746940,coordinates,https://www.openstreetmap.org/node/6100699014
+18000,shop,Banana garden of Bokter house,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.579585,90.726192,coordinates,https://www.openstreetmap.org/node/6100698985
+18001,shop,Belel nuts garden of Sidu Howladar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.573206,90.726561,coordinates,https://www.openstreetmap.org/node/6100699050
+18002,shop,Betel leaf garden Dulal house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571671,90.743657,coordinates,https://www.openstreetmap.org/node/6100698998
+18003,shop,Betel leaf garden Nur Islam house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.570144,90.737972,coordinates,https://www.openstreetmap.org/node/6100698990
+18004,shop,Betel leaf garden of Nitai,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.577634,90.747505,coordinates,https://www.openstreetmap.org/node/6100668246
+18005,shop,Betel leaf garden Susil Talukder house,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.573783,90.744160,coordinates,https://www.openstreetmap.org/node/6100668252
+18006,shop,Betel leaf garden Uzzol talukder house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.573366,90.747770,coordinates,https://www.openstreetmap.org/node/6100668250
+18007,shop,Betel nut garden Abdul ali house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571269,90.741963,coordinates,https://www.openstreetmap.org/node/6100668267
+18008,shop,Betel nut garden beside Rari house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.573142,90.746943,coordinates,https://www.openstreetmap.org/node/6100699012
+18009,shop,Betel nut garden beside Sultan maji house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.570325,90.748934,coordinates,https://www.openstreetmap.org/node/6100699013
+18010,shop,Betel nut garden Chan miea sikder house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574544,90.743286,coordinates,https://www.openstreetmap.org/node/6100668256
+18011,shop,Betel nut garden in front of Malek Mia house,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.578689,90.748103,coordinates,https://www.openstreetmap.org/node/6100668245
+18012,shop,Betel nut garden Kasem house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563727,90.735290,coordinates,https://www.openstreetmap.org/node/6100699448
+18013,shop,Betel nut garden Khorshed haowlader house,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574657,90.747792,coordinates,https://www.openstreetmap.org/node/6100668247
+18014,shop,Betel nut garden Meanudin house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564101,90.737023,coordinates,https://www.openstreetmap.org/node/6100699439
+18015,shop,Betel nut garden Moinuddin house,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571714,90.743860,coordinates,https://www.openstreetmap.org/node/6100698999
+18016,shop,Betel nut garden Nitai khalifa house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574984,90.747717,coordinates,https://www.openstreetmap.org/node/6100668248
+18017,shop,Betel nut garden of Abdul Malek,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579863,90.730754,coordinates,https://www.openstreetmap.org/node/6097834716
+18018,shop,Betel nut garden of Babul Member house,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.572762,90.731589,coordinates,https://www.openstreetmap.org/node/6100698987
+18019,shop,Betel nut garden of Dorbesh house,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.585801,90.745469,coordinates,https://www.openstreetmap.org/node/6100668216
+18020,shop,Betel nut garden of Dulal Hawladar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.576685,90.748902,coordinates,https://www.openstreetmap.org/node/6100668242
+18021,shop,Betel nut garden of Fazle Karim Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.586460,90.743055,coordinates,https://www.openstreetmap.org/node/6100668232
+18022,shop,Betel nut garden of Harun,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.580764,90.747422,coordinates,https://www.openstreetmap.org/node/6100668239
+18023,shop,Betel nut garden of Hasan member house,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.585963,90.745842,coordinates,https://www.openstreetmap.org/node/6100668215
+18024,shop,Betel nut garden of Hatem Bhuiya,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579635,90.731634,coordinates,https://www.openstreetmap.org/node/6100698973
+18025,shop,Betel nut garden of Hossen Vender,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.583360,90.746292,coordinates,https://www.openstreetmap.org/node/6100668238
+18026,shop,Betel nut garden of Ibrahim Chairman,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.586718,90.745799,coordinates,https://www.openstreetmap.org/node/6100668214
+18027,shop,Betel nut garden of Koysor Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.586616,90.743270,coordinates,https://www.openstreetmap.org/node/6100668233
+18028,shop,Betel nut garden of Nur Islam Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.587099,90.742658,coordinates,https://www.openstreetmap.org/node/6100668234
+18029,shop,Betel nut garden of Osman Shiali,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.587228,90.740209,coordinates,https://www.openstreetmap.org/node/6100668236
+18030,shop,Betel nut garden of Sahjahan,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.587978,90.741762,coordinates,https://www.openstreetmap.org/node/6100668235
+18031,shop,Betel nut garden of Sultan Hawladar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.585366,90.744670,coordinates,https://www.openstreetmap.org/node/6100668217
+18032,shop,Betel nut garden Sekander sikder house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574389,90.744500,coordinates,https://www.openstreetmap.org/node/6100668254
+18033,shop,Betel nut garden Shorab sikder house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574573,90.742926,coordinates,https://www.openstreetmap.org/node/6100668257
+18034,shop,Betel nut garden Sikder house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574319,90.744400,coordinates,https://www.openstreetmap.org/node/6100668255
+18035,shop,Betel nut garden Sikder house.2,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574420,90.744800,coordinates,https://www.openstreetmap.org/node/6100668253
+18036,shop,Betel nut garden Tajul house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563598,90.743012,coordinates,https://www.openstreetmap.org/node/6100699436
+18037,shop,Betel nuts garden of Aslam Forije,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.585628,90.729019,coordinates,https://www.openstreetmap.org/node/6100698946
+18038,shop,Betel nuts garden of Ayub Ali,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.562714,90.722619,coordinates,https://www.openstreetmap.org/node/6100699456
+18039,shop,Betel nuts garden of Mofiz master,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.583701,90.725752,coordinates,https://www.openstreetmap.org/node/6100698947
+18040,shop,Betel nuts garden of Nazimoddin Baperi,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564295,90.721097,coordinates,https://www.openstreetmap.org/node/6100699454
+18041,shop,Betel nuts garden of Sikdar house,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.573599,90.720533,coordinates,https://www.openstreetmap.org/node/6100699063
+18042,shop,Bhanga chura Dokan,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.724861,90.638334,coordinates,https://www.openstreetmap.org/node/5909301182
+18043,shop,Bisso Godown,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.422097,90.698694,coordinates,https://www.openstreetmap.org/node/6104933873
+18044,shop,Blacksmith shop of Nirmol Boiddo,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.578907,90.748816,coordinates,https://www.openstreetmap.org/node/6097835045
+18045,shop,Blacksmith shop of Ronojit Kamar,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579089,90.749905,coordinates,https://www.openstreetmap.org/node/6097835043
+18046,shop,Chicken farm in front of Altu Soddar house,,,Borhanuddin,বোরহান উদ্দিন,Pakshia,পক্ষিয়া,22.515550,90.741788,coordinates,https://www.openstreetmap.org/node/6102431413
+18047,shop,Chicken farm of Moklas,,,Borhanuddin,বোরহান উদ্দিন,,,22.519991,90.723004,coordinates,https://www.openstreetmap.org/node/6102431472
+18048,shop,Chicken farm of Nazrul Islam,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.613315,90.659408,coordinates,https://www.openstreetmap.org/node/6105156843
+18049,shop,Chicken farm of Nur Nobi,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.528518,90.722906,coordinates,https://www.openstreetmap.org/node/6102431441
+18050,shop,Chicken farm of Nurul Huk,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.577611,90.728346,coordinates,https://www.openstreetmap.org/node/6097834747
+18051,shop,Chicken farm of Rejvi Talukdar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.621934,90.665263,coordinates,https://www.openstreetmap.org/node/6105156846
+18052,shop,Chicken farm of ShAbuddin,,,Borhanuddin,বোরহান উদ্দিন,Pakshia,পক্ষিয়া,22.519101,90.743569,coordinates,https://www.openstreetmap.org/node/6102431411
+18053,shop,Chiken farm of Kalam Mia,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.536197,90.743571,coordinates,https://www.openstreetmap.org/node/6102431434
+18054,shop,Dairy farm of Anowar Mia,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.444098,90.703281,coordinates,https://www.openstreetmap.org/node/6103867284
+18055,shop,Dairy farm of Siraj,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.589941,90.681868,coordinates,https://www.openstreetmap.org/node/6105156559
+18056,shop,Dakkhin Shamandar Bazar,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.724178,90.648097,coordinates,https://www.openstreetmap.org/node/5909302303
+18057,shop,Duck farm of Awlat Hossain,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.527958,90.734901,coordinates,https://www.openstreetmap.org/node/6102431439
+18058,shop,Fish farm of Saha Alom,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.567893,90.717225,coordinates,https://www.openstreetmap.org/node/6097835026
+18059,shop,Fish Store isahaque mor market,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.562294,90.746029,coordinates,https://www.openstreetmap.org/node/6097834990
+18060,shop,Fish Store old majirhat.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.570446,90.749776,coordinates,https://www.openstreetmap.org/node/6097835031
+18061,shop,Garden in front of Kamal Quazi,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.574035,90.720645,coordinates,https://www.openstreetmap.org/node/6100699062
+18062,shop,Garden of Azizol Master,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579504,90.729488,coordinates,https://www.openstreetmap.org/node/6100698984
+18063,shop,Garden of Mothar Doctor,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.582889,90.743117,coordinates,https://www.openstreetmap.org/node/6100668237
+18064,shop,Humayun supermarket,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,22.638393,90.674534,coordinates,https://www.openstreetmap.org/node/4623319289
+18065,shop,Ismail Bakery,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.685700,90.662499,coordinates,https://www.openstreetmap.org/node/5798325519
+18066,shop,Jueil Poultry Farm,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.543722,90.727316,coordinates,https://www.openstreetmap.org/node/6102431633
+18067,shop,Mesers somota Khamar bari,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.554029,90.665314,coordinates,https://www.openstreetmap.org/node/6109414746
+18068,shop,Min Hawlader Gori bari Chowrasta,,,Bhola Sadar,ভোলা সদর,North Digholdi,উত্তর দিঘলদী,22.599209,90.650315,coordinates,https://www.openstreetmap.org/node/6097704085
+18069,shop,Momener poultry farms,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.541755,90.726699,coordinates,https://www.openstreetmap.org/node/6102431620
+18070,shop,Momin's Poultry Farm,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542233,90.724258,coordinates,https://www.openstreetmap.org/node/6102431621
+18071,shop,Nahid Store,,,Monpura,মনপুরা,Monpura,মনপুরা,22.322860,90.980885,coordinates,https://www.openstreetmap.org/node/9152839413
+18072,shop,Nionar chicken farms,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.532988,90.724449,coordinates,https://www.openstreetmap.org/node/6106623880
+18073,shop,Panar bor of Goutom,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.543059,90.739600,coordinates,https://www.openstreetmap.org/node/6102431438
+18074,shop,Poltry Farm beside Battle nut garden of Salauddin Hawladar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.521198,90.705542,coordinates,https://www.openstreetmap.org/node/6102431610
+18075,shop,Poltry Farm of Fajlu Hawladar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.521754,90.705790,coordinates,https://www.openstreetmap.org/node/6102431608
+18076,shop,Poltry farm of Fakrul Alam Master,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.537547,90.712186,coordinates,https://www.openstreetmap.org/node/6102431463
+18077,shop,Poltry farm of Lokman,,,Borhanuddin,বোরহান উদ্দিন,,,22.526484,90.718065,coordinates,https://www.openstreetmap.org/node/6102431476
+18078,shop,Poltry farm of Mahamud Patoary,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542500,90.715906,coordinates,https://www.openstreetmap.org/node/6102431639
+18079,shop,Porangonj Wood Market,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.723174,90.638725,coordinates,https://www.openstreetmap.org/node/5909301177
+18080,shop,Poultry Farm of Mojibal Haque Majhi,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.556593,90.717426,coordinates,https://www.openstreetmap.org/node/6102431659
+18081,shop,Poultry farm of Niaz Sharif,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574362,90.729462,coordinates,https://www.openstreetmap.org/node/6097834986
+18082,shop,Poultry farm of Nirob,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.568443,90.746915,coordinates,https://www.openstreetmap.org/node/6097835029
+18083,shop,Poutry farm of Monir Pattowarty,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.526962,90.740357,coordinates,https://www.openstreetmap.org/node/6102431409
+18084,shop,Samim Sikdar's bekary,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,22.769363,90.569838,coordinates,https://www.openstreetmap.org/node/6127640079
+18085,shop,Vegetable farm of Abdul Shukkur,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579382,90.734944,coordinates,https://www.openstreetmap.org/node/6097834712
+18086,shop,Vegetable farm of Alom Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.585899,90.751898,coordinates,https://www.openstreetmap.org/node/6097835074
+18087,shop,Vegetable farm of Amin Majhi,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.585759,90.751086,coordinates,https://www.openstreetmap.org/node/6097835073
+18088,shop,Vegetable farm of Malek,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.585868,90.747793,coordinates,https://www.openstreetmap.org/node/6097835072
+18089,shop,Vegetable farm of Shiraz Majhi,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574639,90.732560,coordinates,https://www.openstreetmap.org/node/6097834782
+18090,shop,Vegetable farm of Sofijl,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579320,90.732527,coordinates,https://www.openstreetmap.org/node/6097834714
+18091,shop,Vegetable farm of Sofu Matbor,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579174,90.733171,coordinates,https://www.openstreetmap.org/node/6097834713
+18092,shop,Vegetable garden Abu Taleb mea house,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.570753,90.738045,coordinates,https://www.openstreetmap.org/node/6100698989
+18093,shop,Vegetable garden Alomgir house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571823,90.743995,coordinates,https://www.openstreetmap.org/node/6100699000
+18094,shop,Vegetable garden beside new beri kacha road.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574488,90.748296,coordinates,https://www.openstreetmap.org/node/6100668249
+18095,shop,Vegetable garden Dulal house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571568,90.743557,coordinates,https://www.openstreetmap.org/node/6100698997
+18096,shop,Vegetable garden Montaj ali house.,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.571125,90.731489,coordinates,https://www.openstreetmap.org/node/6100698988
+18097,shop,Vegetables field of Afiroddi Forize,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564631,90.727356,coordinates,https://www.openstreetmap.org/node/6100699452
+18098,shop,Vhanga chura Dokan,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.725415,90.640452,coordinates,https://www.openstreetmap.org/node/5909301183
+18099,shop,Zame mosjider bazar,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.729203,90.643237,coordinates,https://www.openstreetmap.org/node/5909302285
+18100,shop,ঋত্বিক স্টোর,ঋত্বিক স্টোর,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,22.279709,90.972511,coordinates,https://www.openstreetmap.org/node/9152869023
+18101,shop,নাজমুল হাসান ভ্যারাইটিস ষ্টোর,নাজমুল হাসান ভ্যারাইটিস ষ্টোর,,Monpura,মনপুরা,Monpura,মনপুরা,22.317336,90.976343,coordinates,https://www.openstreetmap.org/node/9152839416
+18102,shop,ফাতেমা বস্র বিতান,ফাতেমা বস্র বিতান,,Monpura,মনপুরা,North Sakuchia,উত্তর সাকুচিয়া,22.200535,90.950149,coordinates,https://www.openstreetmap.org/node/9152839407
+18103,shop,ফাতেমা বস্র বিতান এন্ড টেইলর্স,ফাতেমা বস্র বিতান এন্ড টেইলর্স,,Monpura,মনপুরা,North Sakuchia,উত্তর সাকুচিয়া,22.183119,90.939087,coordinates,https://www.openstreetmap.org/node/9152839405
+18104,toilets,Abdur Rahman Munsi bari public toilet.,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.578686,90.690613,coordinates,https://www.openstreetmap.org/node/6104268704
+18105,toilets,Kader chairman bari toilet.,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.570721,90.697892,coordinates,https://www.openstreetmap.org/node/6105799798
+18106,toilets,Mosque's toilet of Babul's house,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.579130,90.701950,coordinates,https://www.openstreetmap.org/node/6105799845
+18107,toilets,Public toilet,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.573733,90.724060,coordinates,https://www.openstreetmap.org/node/6100699057
+18108,toilets,Public toilet,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563865,90.729875,coordinates,https://www.openstreetmap.org/node/6100699450
+18109,toilets,Public Toilet,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.431412,90.706950,coordinates,https://www.openstreetmap.org/node/6105692803
+18110,toilets,Public Toilet,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.428963,90.699979,coordinates,https://www.openstreetmap.org/node/6105692807
+18111,toilets,Public Toilet,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.430816,90.699016,coordinates,https://www.openstreetmap.org/node/6105692808
+18112,toilets,Public Toilet,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.425821,90.700030,coordinates,https://www.openstreetmap.org/node/6105692809
+18113,toilets,Public Toilet,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.424780,90.700389,coordinates,https://www.openstreetmap.org/node/6105692810
+18114,toilets,Public toilet beside Bridge,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.524440,90.700801,coordinates,https://www.openstreetmap.org/node/6106623866
+18115,toilets,Public Toilet biside Moddi howlader bari,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.575265,90.656303,coordinates,https://www.openstreetmap.org/node/6109581730
+18116,toilets,Public toilet Choto Doli,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.567402,90.731240,coordinates,https://www.openstreetmap.org/node/6100699048
+18117,toilets,Public Toilet in front of Haji house,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.428149,90.710429,coordinates,https://www.openstreetmap.org/node/6105692805
+18118,toilets,Public Toilet in front of Kort House,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.430802,90.712604,coordinates,https://www.openstreetmap.org/node/6105692804
+18119,toilets,Public Toilet in front of Mosarrof Master house,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.580923,90.632757,coordinates,https://www.openstreetmap.org/node/6112243275
+18120,toilets,Public toilet infront of Fokir House,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.592681,90.680509,coordinates,https://www.openstreetmap.org/node/6105800249
+18121,toilets,Public toilet near Shako,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.602930,90.672521,coordinates,https://www.openstreetmap.org/node/6105800640
+18122,toilets,Public Toilet of Chan Gazi Mosque,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.447154,90.725621,coordinates,https://www.openstreetmap.org/node/6105692801
+18123,toilets,Public Toilet Of Char Algi Jame Mosque,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.431102,90.720382,coordinates,https://www.openstreetmap.org/node/6106909695
+18124,toilets,Public toilet of Ghosher Hat bazaar jame mosque,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.579187,90.748672,coordinates,https://www.openstreetmap.org/node/6100668243
+18125,toilets,Public Toilet of Khaser hat bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.593548,90.658677,coordinates,https://www.openstreetmap.org/node/6105800618
+18126,toilets,Public toylet of Munaf Bapari bazar,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,22.587897,90.734501,coordinates,https://www.openstreetmap.org/node/6097830474
+18127,toilets,Salem kord barir toilet,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.563905,90.645104,coordinates,https://www.openstreetmap.org/node/6109584593
+18128,toilets,Santir hat bazar Public Toilet,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.570013,90.642896,coordinates,https://www.openstreetmap.org/node/6109581784
+18129,toilets,Toilet 86 no Borodholi GPS,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563846,90.735236,coordinates,https://www.openstreetmap.org/node/6100699447
+18130,toilets,Toilet of Guhor Sikder Jame Mosque,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.581700,90.660360,coordinates,https://www.openstreetmap.org/node/6019714008
+18131,toilets,Toilet Of Hawlader House Mosque,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.420991,90.717292,coordinates,https://www.openstreetmap.org/node/6106909704
+18132,toilets,Toilet of Jhitka Govt Primary School,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.433864,90.699761,coordinates,https://www.openstreetmap.org/node/6105692800
+18133,toilets,Toilet of Shampur Govt. Primary School,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.766769,90.574730,coordinates,https://www.openstreetmap.org/node/6128143799
+18134,toilets,Wash Block Male And Female,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542748,90.735140,coordinates,https://www.openstreetmap.org/node/6106623869
+18135,toilets,West Joynagar Jame Mosque toilet,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.576257,90.661352,coordinates,https://www.openstreetmap.org/node/6019713883
+18136,townhall,Brojo Gopal Town Hall,ব্রজো গোপাল টাউন হল,"College Road, Charfasson",Charfasson,চরফ্যাশন,,,22.185991,90.759549,coordinates,https://www.openstreetmap.org/way/731826232
+18137,townhall,Daulatkhan Town Hall,,"Upozila Road, Daulatkhan",Daulatkhan,দৌলতখান,,,22.597884,90.747272,coordinates,https://www.openstreetmap.org/node/2684707520
+18138,townhall,Daulatkhan Town Hall,,Daulatkhan,Daulatkhan,দৌলতখান,,,22.597633,90.747302,coordinates,https://www.openstreetmap.org/way/262812538
+18139,workshop,Abu mestori ar korat mill,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.762401,90.601399,coordinates,https://www.openstreetmap.org/node/6127640699
+18140,workshop,Abu Taher Sanetary at Azimuddin bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.589397,90.700735,coordinates,https://www.openstreetmap.org/node/6105800190
+18141,workshop,Alauddin Kha Saw mill,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.593769,90.642673,coordinates,https://www.openstreetmap.org/node/6097699681
+18142,workshop,Bangla Bazar(Partical),,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.587827,90.659257,coordinates,https://www.openstreetmap.org/node/6105156702
+18143,workshop,Faruk Miar Saw Mill,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,22.701197,90.668198,coordinates,https://www.openstreetmap.org/node/5803143557
+18144,workshop,Fishary of Juwel Sordar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.605543,90.663723,coordinates,https://www.openstreetmap.org/node/6105156808
+18145,workshop,Goni haji Saw mill,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.593456,90.652410,coordinates,https://www.openstreetmap.org/node/6097699684
+18146,workshop,Hussain's saw mill,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.549045,90.736873,coordinates,https://www.openstreetmap.org/node/6102431628
+18147,workshop,Ice mill of Mosarref Hossen,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.577592,90.749602,coordinates,https://www.openstreetmap.org/node/6097835040
+18148,workshop,Ice mill of Sahin Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563557,90.747273,coordinates,https://www.openstreetmap.org/node/6097835028
+18149,workshop,Ice mill of Sajahan Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.562228,90.746250,coordinates,https://www.openstreetmap.org/node/6097834988
+18150,workshop,Mamun Hawladar ar korat mill,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.780044,90.582308,coordinates,https://www.openstreetmap.org/node/6127640072
+18151,workshop,Mil of Sahabuddin,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.546452,90.733946,coordinates,https://www.openstreetmap.org/node/6102431631
+18152,workshop,Mill of Dulal Mia,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.785848,90.615823,coordinates,https://www.openstreetmap.org/node/6127640023
+18153,workshop,Mill of Kashem Boyati,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.784768,90.611619,coordinates,https://www.openstreetmap.org/node/6127640035
+18154,workshop,Mill of Moshu rari,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.788655,90.610913,coordinates,https://www.openstreetmap.org/node/6127640036
+18155,workshop,Monowara Saw Mill,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.625245,90.661823,coordinates,https://www.openstreetmap.org/node/6105156850
+18156,workshop,Old majirhat Saw mill,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.570450,90.749979,coordinates,https://www.openstreetmap.org/node/6097835032
+18157,workshop,Rice and flour mill of Mustafiz Manager,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.567051,90.737893,coordinates,https://www.openstreetmap.org/node/6097834992
+18158,workshop,Rice Mil of Milon Matabbar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.562176,90.714591,coordinates,https://www.openstreetmap.org/node/6102431682
+18159,workshop,Rice mill in front of Basa bari,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.576062,90.740915,coordinates,https://www.openstreetmap.org/node/6097834707
+18160,workshop,Rice mill of Lito,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.581138,90.745040,coordinates,https://www.openstreetmap.org/node/6097830475
+18161,workshop,Rice mill of Lito,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.577547,90.746609,coordinates,https://www.openstreetmap.org/node/6097835048
+18162,workshop,Ruhul Amin Mia's saw mill,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.575807,90.661127,coordinates,https://www.openstreetmap.org/node/6109414733
+18163,workshop,Sahabudin miya Ar korat mill,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.761993,90.600201,coordinates,https://www.openstreetmap.org/node/6127640700
+18164,workshop,Saw mil of Khokan Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.565210,90.716230,coordinates,https://www.openstreetmap.org/node/6097835015
+18165,workshop,Saw mil of Mostafiz master,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564242,90.715745,coordinates,https://www.openstreetmap.org/node/6097835017
+18166,workshop,saw mil of Nasu mia,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.530956,90.731133,coordinates,https://www.openstreetmap.org/node/6102431444
+18167,workshop,Saw mil of Nizam Member,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.564757,90.716313,coordinates,https://www.openstreetmap.org/node/6097835016
+18168,workshop,Saw mil of Nur Islam,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.533758,90.743651,coordinates,https://www.openstreetmap.org/node/6102431417
+18169,workshop,Saw Mill adjacent to Bottola bazar,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,22.592731,90.641871,coordinates,https://www.openstreetmap.org/node/6097699682
+18170,workshop,Saw mill beside Daiya canal/ bridge,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.779174,90.568931,coordinates,https://www.openstreetmap.org/node/6127640075
+18171,workshop,Saw Mill in front of Akhon house,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.628055,90.661981,coordinates,https://www.openstreetmap.org/node/6105156852
+18172,workshop,Saw mill in the northern side of Ghuingar hat bazar,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.624951,90.661704,coordinates,https://www.openstreetmap.org/node/6105156849
+18173,workshop,Saw mill of Abu mestory,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.761496,90.584992,coordinates,https://www.openstreetmap.org/node/6127640692
+18174,workshop,Saw mill of Abul kashem,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.623811,90.665429,coordinates,https://www.openstreetmap.org/node/6105156847
+18175,workshop,Saw Mill of Alom,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.723174,90.638945,coordinates,https://www.openstreetmap.org/node/5909301178
+18176,workshop,Saw mill of Iqbal Talukdar,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.458337,90.716603,coordinates,https://www.openstreetmap.org/node/6103867603
+18177,workshop,Saw mill of Joshim kari,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.767761,90.570002,coordinates,https://www.openstreetmap.org/node/6127640080
+18178,workshop,Saw mill of Kalam Sordar,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.760098,90.594702,coordinates,https://www.openstreetmap.org/node/6127640705
+18179,workshop,Saw mill of Kobir,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.595061,90.688510,coordinates,https://www.openstreetmap.org/node/6105156581
+18180,workshop,Saw mill of Kobir molla,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.612743,90.657943,coordinates,https://www.openstreetmap.org/node/6105156842
+18181,workshop,Saw Mill of Mamum,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.785974,90.608411,coordinates,https://www.openstreetmap.org/node/6127640037
+18182,workshop,Saw mill of Middha,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.783395,90.600111,coordinates,https://www.openstreetmap.org/node/6127640056
+18183,workshop,Saw mill of Mohammad Kabir,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.604879,90.657935,coordinates,https://www.openstreetmap.org/node/6105156809
+18184,workshop,Saw mill of Mosarref Hossen,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.577547,90.749600,coordinates,https://www.openstreetmap.org/node/6097835039
+18185,workshop,Saw mill of Mozom Bazar,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.424924,90.695454,coordinates,https://www.openstreetmap.org/node/6103867895
+18186,workshop,Saw mill of Nurul Amin,,,Daulatkhan,দৌলতখান,South Joy Nagar,দক্ষিন জয়নগর,22.576009,90.661202,coordinates,https://www.openstreetmap.org/node/6019713884
+18187,workshop,Saw Mill of Samsuddin Chairman,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.722793,90.640147,coordinates,https://www.openstreetmap.org/node/5983397334
+18188,workshop,Saw Mill of Shahjahan Master,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.728948,90.640447,coordinates,https://www.openstreetmap.org/node/5983397356
+18189,workshop,Saw Mill of Tulu Mia,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,22.784246,90.600080,coordinates,https://www.openstreetmap.org/node/6127640055
+18190,workshop,Saw Mill of Wabaidul Hak Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.574531,90.730521,coordinates,https://www.openstreetmap.org/node/6097834985
+18191,workshop,Shomrat Miar Mill,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,22.726073,90.644336,coordinates,https://www.openstreetmap.org/node/5909301184
+18192,workshop,Sow mil of Bangla bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.525238,90.750133,coordinates,https://www.openstreetmap.org/node/6102431407
+18193,workshop,Sow mil of Harun Mia,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.524848,90.744127,coordinates,https://www.openstreetmap.org/node/6102431415
+18194,workshop,Sow mil of Taltola bazar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.524924,90.743602,coordinates,https://www.openstreetmap.org/node/6102431414
+18195,workshop,Sowa mil of Siddik Bapri,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.542696,90.740673,coordinates,https://www.openstreetmap.org/node/6102431437
+18196,workshop,Teember mill of Rafiq Mia,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,22.563151,90.746982,coordinates,https://www.openstreetmap.org/node/6097835027
+18197,workshop,Woodcutter Mil of Milon Matabbar,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,22.562189,90.714905,coordinates,https://www.openstreetmap.org/node/6102431683
+18198,workshop,Woodcutter Mil of Shahin,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.523142,90.701508,coordinates,https://www.openstreetmap.org/node/6102431611
+18199,workshop,Woodcutter Mil of Yunus Mia,,,Borhanuddin,বোরহান উদ্দিন,Kutuba,কুতুবা,22.524356,90.700858,coordinates,https://www.openstreetmap.org/node/6102431612

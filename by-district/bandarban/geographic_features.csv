@@ -1,0 +1,33 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+624,forest,building,,Alikadam,আলীকদম,Chwekhyong,চৈক্ষ্যং,21.553308,92.381535,coordinates,https://www.openstreetmap.org/node/12868326142
+625,forest,building,,Alikadam,আলীকদম,Chwekhyong,চৈক্ষ্যং,21.553024,92.378946,coordinates,https://www.openstreetmap.org/node/12868326143
+626,forest,Sangu Matamuhuri Reserve Forest,সাঙ্গু মাতামুহুরী সংরক্ষিত বনাঞ্চল,Thanchi,থানচি,Remakre,রেমাক্রী,21.446879,92.544719,coordinates,https://www.openstreetmap.org/relation/14227653
+627,nature_reserve,Sangu Wildlife Sanctuary,সাঙ্গু বন্যপ্রাণী অভয়ারণ্য,Naikkhongchhari,নাইক্ষ্যংছড়ি,Baishari,বাইশারী,21.662427,92.196534,coordinates,https://www.openstreetmap.org/way/1012210606
+628,peak,Capital,কপিতাল,Ruma,রুমা,Ramakreprangsa,রেমাক্রীপ্রাংসা,21.901249,92.524068,coordinates,https://www.openstreetmap.org/node/2633861530
+629,peak,Chimbuk,চিম্বুক,Thanchi,থানচি,Balipara,বলিপাড়া,21.820305,92.379587,coordinates,https://www.openstreetmap.org/node/2633868683
+630,peak,Keokradong,কেওক্রাডং,Ruma,রুমা,Ramakreprangsa,রেমাক্রীপ্রাংসা,21.949876,92.514521,coordinates,https://www.openstreetmap.org/node/477229387
+631,peak,Khamchong Village,,Thanchi,থানচি,Tind,তিন্দু,21.669477,92.450493,coordinates,https://www.openstreetmap.org/node/13052067501
+632,peak,Kirs Taung / Kris Taung,ক্রিস তং,Thanchi,থানচি,Remakre,রেমাক্রী,21.658860,92.471698,coordinates,https://www.openstreetmap.org/node/2633858872
+633,peak,Lairampi,লাইরাম্পি,Ruma,রুমা,Ruma Sadar,রুমা সদর,22.046735,92.416236,coordinates,https://www.openstreetmap.org/node/477232249
+634,peak,Lakhudaung,লাখুডং,Ruma,রুমা,Ramakreprangsa,রেমাক্রীপ্রাংসা,21.875661,92.527363,coordinates,https://www.openstreetmap.org/node/2633861347
+635,peak,Saka Haphong,সাকা হাফং,Thanchi,থানচি,Tind,তিন্দু,21.786050,92.609545,coordinates,https://www.openstreetmap.org/node/2633862064
+636,peak,Tajing Daung,তাজিং ডং,Thanchi,থানচি,Thanchi Sadar,থানচি সদর,21.821586,92.536460,coordinates,https://www.openstreetmap.org/node/2633861348
+637,river,Bakkhali River,বাকখালী নদী,Naikkhongchhari,নাইক্ষ্যংছড়ি,Duwchari,দোছড়ি,21.556943,92.250365,coordinates,https://www.openstreetmap.org/way/791120078
+638,river,Matamuhuri River,মাতামুহুরী নদী,Alikadam,আলীকদম,Chwekhyong,চৈক্ষ্যং,21.509384,92.405303,coordinates,https://www.openstreetmap.org/way/279115903
+639,river,Remakri Canal,রেমাক্রি খাল,Thanchi,থানচি,Remakre,রেমাক্রী,21.710644,92.531911,coordinates,https://www.openstreetmap.org/way/257758107
+640,river,Sangu Nodi,,Thanchi,থানচি,Thanchi Sadar,থানচি সদর,21.850670,92.412122,coordinates,https://www.openstreetmap.org/way/257755668
+641,river,Sangu River,সাঙ্গু নদী,Rowangchhari,রোয়াংছড়ি,Taracha,তারাছা,22.059287,92.295341,coordinates,https://www.openstreetmap.org/way/126408661
+642,river,Twain Khal,,Lama,লামা,Lama Sadar,লামা সদর,21.725024,92.241628,coordinates,https://www.openstreetmap.org/way/711291394
+643,water_body,Boga lake,,Ruma,রুমা,Ramakreprangsa,রেমাক্রীপ্রাংসা,21.980336,92.469859,coordinates,https://www.openstreetmap.org/way/157655510
+644,water_body,Dewnjii Pukur,,Bandarban Sadar,বান্দরবান সদর,,,22.195965,92.219102,coordinates,https://www.openstreetmap.org/way/258464737
+645,water_body,Dhopar Pukur,,Bandarban Sadar,বান্দরবান সদর,,,22.196347,92.220274,coordinates,https://www.openstreetmap.org/way/258464616
+646,water_body,Pouroshova Pukur,,Bandarban Sadar,বান্দরবান সদর,,,22.193040,92.216698,coordinates,https://www.openstreetmap.org/way/258467321
+647,water_body,Prantik Lake,,Bandarban Sadar,বান্দরবান সদর,Suwalok,সুয়ালক,22.106641,92.170835,coordinates,https://www.openstreetmap.org/way/477438554
+648,water_body,Rajar Pukur,,Bandarban Sadar,বান্দরবান সদর,,,22.197397,92.221280,coordinates,https://www.openstreetmap.org/way/160614341
+649,waterfall,Amiakhum Waterfall,আমিয়াখুম জলপ্রপাত,Thanchi,থানচি,Tind,তিন্দু,21.776665,92.548684,coordinates,https://www.openstreetmap.org/node/6555490233
+650,waterfall,Jadipai Waterfall,জাদিপাই জলপ্রপাত,Ruma,রুমা,Ramakreprangsa,রেমাক্রীপ্রাংসা,21.929686,92.505378,coordinates,https://www.openstreetmap.org/node/11428532385
+651,waterfall,Kiaupung Chara,,Thanchi,থানচি,Thanchi Sadar,থানচি সদর,21.850968,92.477599,coordinates,https://www.openstreetmap.org/node/2638113503
+652,waterfall,Nafakhum Waterfall,নাফাখুম জলপ্রপাত,Thanchi,থানচি,Tind,তিন্দু,21.720157,92.533633,coordinates,https://www.openstreetmap.org/node/6555490244
+653,waterfall,Remakri Waterfall,রেমাক্রি ঝর্ণা,Thanchi,থানচি,Remakre,রেমাক্রী,21.681230,92.520504,coordinates,https://www.openstreetmap.org/node/9502069720
+654,waterfall,Shoylo Propat,,Rowangchhari,রোয়াংছড়ি,Taracha,তারাছা,22.150809,92.216594,coordinates,https://www.openstreetmap.org/node/2830479892
+655,waterfall,নাথাম্বা ঝর্না,নাথাম্বা ঝর্না,Thanchi,থানচি,Thanchi Sadar,থানচি সদর,21.868359,92.589375,coordinates,https://www.openstreetmap.org/node/11428587474

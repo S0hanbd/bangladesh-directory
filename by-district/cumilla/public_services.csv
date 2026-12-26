@@ -1,0 +1,302 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1,digital_centre,Barkamta Union Digital Centre,বরকামতা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,Barkamta,বরকামতা,,,source,https://barkamtaup.comilla.gov.bd/
+2,digital_centre,Dhampti Union Digital Centre,ধামতী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,Dhampti,ধামতী,,,source,https://dhamptiup.comilla.gov.bd/
+3,digital_centre,Elahabad Union Digital Centre,এলাহাবাদ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,Elahabad,এলাহাবাদ,,,source,https://elahabadup.comilla.gov.bd/
+4,digital_centre,Fatehabad Union Digital Centre,ফতেহাবাদ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,Fatehabad,ফতেহাবাদ,,,source,https://fatehabadup.comilla.gov.bd/
+5,digital_centre,Jafargonj Union Digital Centre,জাফরগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,Jafargonj,জাফরগঞ্জ,,,source,https://jafargonjup.comilla.gov.bd/
+6,digital_centre,Rajameher Union Digital Centre,রাজামেহার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,Rajameher,রাজামেহার,,,source,https://rajameherup.comilla.gov.bd/
+7,digital_centre,South Gunaighor Union Digital Centre,দক্ষিণ গুনাইঘর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,South Gunaighor,দক্ষিণ গুনাইঘর,,,source,https://gunaighorsouth.comilla.gov.bd/
+8,digital_centre,Subil Union Digital Centre,সুবিল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,Subil,সুবিল,,,source,https://subilup.comilla.gov.bd/
+9,digital_centre,Sultanpur Union Digital Centre,সুলতানপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,Sultanpur,সুলতানপুর,,,source,https://sultanpurup.comilla.gov.bd/
+10,digital_centre,Yousufpur Union Digital Centre,ইউসুফপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Debidwar,দেবিদ্বার,Yousufpur,ইউসুফপুর,,,source,https://yousufpurup.comilla.gov.bd/
+11,electricity_office,দেবিদ্বার জোনাল অফিস (পল্লী বিদ্যুৎ সমিতি কুমিল্লা-১),দেবিদ্বার জোনাল অফিস (পল্লী বিদ্যুৎ সমিতি কুমিল্লা-১),,,https://pbs1.debidwar.comilla.gov.bd/,,Debidwar,দেবিদ্বার,,,,,source,https://pbs1.debidwar.comilla.gov.bd/
+12,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - দেবিদ্বার জোনাল অফিস","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - দেবিদ্বার জোনাল অফিস",01769 400118,dzo.comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"দেবিদ্বার, কুমিল্লা",Debidwar,দেবিদ্বার,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6991040c35ce18e1c0736705
+13,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - দেবিদ্বার জোনাল অফিস গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - দেবিদ্বার জোনাল অফিস গ্রাহক সেবা কেন্দ্র",01769401010,,https://pbs1.comilla.gov.bd/,,Debidwar,দেবিদ্বার,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+14,post_office,Barashalghar,,,,,,Debidwar,দেবিদ্বার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+15,post_office,Davidhar,,,,,,Debidwar,দেবিদ্বার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+16,post_office,Dhamtee,,,,,,Debidwar,দেবিদ্বার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+17,post_office,Gangamandal,,,,,,Debidwar,দেবিদ্বার,,,,,source,https://github.com/nuhil/bangladesh-geocode
+18,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,,,https://dphe.debidwar.comilla.gov.bd/,,Debidwar,দেবিদ্বার,,,,,source,https://dphe.debidwar.comilla.gov.bd/
+19,digital_centre,Aganagar Union Digital Centre,আগানগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,Aganagar,আগানগর,,,source,https://aganagarup.comilla.gov.bd/
+20,digital_centre,Bhabanipur Union Digital Centre,ভবানীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,Bhabanipur,ভবানীপুর,,,source,https://bhabanipurup.comilla.gov.bd/
+21,digital_centre,Bhaukshar Union Digital Centre,ভাউকসার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,Bhaukshar,ভাউকসার,,,source,https://bhauksharup.comilla.gov.bd/
+22,digital_centre,Chitodda Union Digital Centre,চিতড্ডা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,Chitodda,চিতড্ডা,,,source,https://chitoddaup.comilla.gov.bd/
+23,digital_centre,Galimpur Union Digital Centre,গালিমপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,Galimpur,গালিমপুর,,,source,https://galimpurup.comilla.gov.bd/
+24,digital_centre,Jhalam Union Digital Centre,ঝলম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,Jhalam,ঝলম,,,source,https://jhalamup.comilla.gov.bd/
+25,digital_centre,North Khoshbas Union Digital Centre,উত্তর খোশবাস ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,North Khoshbas,উত্তর খোশবাস,,,source,https://khoshbasnorthup.comilla.gov.bd/
+26,digital_centre,North Shilmuri Union Digital Centre,উত্তর শিলমুড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,North Shilmuri,উত্তর শিলমুড়ি,,,source,https://shilmurinorthup.comilla.gov.bd/
+27,digital_centre,Payalgacha Union Digital Centre,পয়ালগাছা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,Payalgacha,পয়ালগাছা,,,source,https://payalgachaup.comilla.gov.bd/
+28,digital_centre,Shakpur Union Digital Centre,শাকপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,Shakpur,শাকপুর,,,source,https://shakpurup.comilla.gov.bd/
+29,digital_centre,South Shilmuri Union Digital Centre,দক্ষিন শিলমুড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barura,বরুড়া,South Shilmuri,দক্ষিন শিলমুড়ি,,,source,https://shilmurisouthup.comilla.gov.bd/
+30,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.barura.comilla.gov.bd/,,Barura,বরুড়া,,,,,source,https://pbs.barura.comilla.gov.bd/
+31,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বরুড়া জোনাল অফিস","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বরুড়া জোনাল অফিস",01769 400115,brzo.comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"বরুড়া, কুমিল্লা",Barura,বরুড়া,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6991040c35ce18e1c0736705
+32,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বরুড়া জোনাল অফিস গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বরুড়া জোনাল অফিস গ্রাহক সেবা কেন্দ্র",01769401007,,https://pbs1.comilla.gov.bd/,,Barura,বরুড়া,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+33,post_office,Barura,,,,,,Barura,বরুড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+34,post_office,Comilla Contoment,,,,,,Barura,বরুড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+35,post_office,Comilla Sadar,,,,,,Barura,বরুড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+36,post_office,Courtbari,,,,,,Barura,বরুড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+37,post_office,Halimanagar,,,,,,Barura,বরুড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+38,post_office,Murdafarganj,,,,,,Barura,বরুড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+39,post_office,Poyalgachha,,,,,,Barura,বরুড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+40,post_office,Suaganj,,,,,,Barura,বরুড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+41,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.barura.comilla.gov.bd/,,Barura,বরুড়া,,,,,source,https://post.barura.comilla.gov.bd/
+42,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.barura.comilla.gov.bd/,,Barura,বরুড়া,,,,,source,https://dphe.barura.comilla.gov.bd/
+43,digital_centre,Brahmanpara Sadar Union Digital Centre,ব্রাহ্মনপাড়া সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Brahmanpara,ব্রাহ্মণপাড়া,Brahmanpara Sadar,ব্রাহ্মনপাড়া সদর,,,source,https://brahmanparasadarup.comilla.gov.bd/
+44,digital_centre,Dulalpur Union Digital Centre,দুলালপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Brahmanpara,ব্রাহ্মণপাড়া,Dulalpur,দুলালপুর,,,source,https://dulalpurup2.comilla.gov.bd/
+45,digital_centre,Madhabpur Union Digital Centre,মাধবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Brahmanpara,ব্রাহ্মণপাড়া,Madhabpur,মাধবপুর,,,source,https://madhabpurup.comilla.gov.bd/
+46,digital_centre,Malapara Union Digital Centre,মালাপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Brahmanpara,ব্রাহ্মণপাড়া,Malapara,মালাপাড়া,,,source,https://malaparaup.comilla.gov.bd/
+47,digital_centre,Shidli Union Digital Centre,শিদলাই ইউনিয়ন ডিজিটাল সেন্টার,,,,,Brahmanpara,ব্রাহ্মণপাড়া,Shidli,শিদলাই,,,source,https://shidliup.comilla.gov.bd/
+48,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.brahmanpara.comilla.gov.bd/,,Brahmanpara,ব্রাহ্মণপাড়া,,,,,source,https://pbs.brahmanpara.comilla.gov.bd/
+49,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ব্রাহ্মণপাড়া জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ব্রাহ্মণপাড়া জোনাল অফিস",01769-401043,,https://pbs2.comilla.gov.bd/,,Brahmanpara,ব্রাহ্মণপাড়া,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+50,post_office,Brahmanpara,,,,,,Brahmanpara,ব্রাহ্মণপাড়া,,,,,source,https://github.com/nuhil/bangladesh-geocode
+51,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.brahmanpara.comilla.gov.bd/,,Brahmanpara,ব্রাহ্মণপাড়া,,,,,source,https://post.brahmanpara.comilla.gov.bd/
+52,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.brahmanpara.comilla.gov.bd/,,Brahmanpara,ব্রাহ্মণপাড়া,,,,,source,https://dphe.brahmanpara.comilla.gov.bd/
+53,digital_centre,Barera Union Digital Centre,বাড়েরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chandina,চান্দিনা,Barera,বাড়েরা,,,source,https://bareraup.comilla.gov.bd/
+54,digital_centre,Bataghashi Union Digital Centre,বাতাঘাসি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chandina,চান্দিনা,Bataghashi,বাতাঘাসি,,,source,https://bataghashiup.comilla.gov.bd/
+55,digital_centre,Borcoit Union Digital Centre,বরকইট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chandina,চান্দিনা,Borcoit,বরকইট,,,source,https://borcoitup.comilla.gov.bd/
+56,digital_centre,Dollai Nowabpur Union Digital Centre,দোল্লাই নবাবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chandina,চান্দিনা,Dollai Nowabpur,দোল্লাই নবাবপুর,,,source,https://dollainowabpurup.comilla.gov.bd/
+57,digital_centre,Etberpur Union Digital Centre,এতবারপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chandina,চান্দিনা,Etberpur,এতবারপুর,,,source,https://etberpurup.comilla.gov.bd/
+58,digital_centre,Gollai Union Digital Centre,গল্লাই ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chandina,চান্দিনা,Gollai,গল্লাই,,,source,https://gollaiup.comilla.gov.bd/
+59,digital_centre,Madhaiya Union Digital Centre,মাধাইয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chandina,চান্দিনা,Madhaiya,মাধাইয়া,,,source,https://madhaiyaup.comilla.gov.bd/
+60,digital_centre,Maijkhar Union Digital Centre,মাইজখার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chandina,চান্দিনা,Maijkhar,মাইজখার,,,source,https://maijkharup.comilla.gov.bd/
+61,digital_centre,Shuhilpur Union Digital Centre,সুহিলপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chandina,চান্দিনা,Shuhilpur,সুহিলপুর,,,source,https://shuhilpurup.comilla.gov.bd/
+62,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কুটুম্বপুর সাব জোনাল অফিস","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কুটুম্বপুর সাব জোনাল অফিস",01714105809,kzo.comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"কুটুম্বপুর বাজার, চান্দিনা, কুমিল্লা",Chandina,চান্দিনা,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6990f39735ce18e1c072f099
+63,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - নবাবপুর সাব জোনাল অফিস","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - নবাবপুর সাব জোনাল অফিস",01769 401016,nzo.comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"নবাবপুর বাজার, চান্দিনা, কুমিল্লা",Chandina,চান্দিনা,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6990f39735ce18e1c072f099
+64,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - সদর দপ্তর","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - সদর দপ্তর",01769 404016,comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"চান্দিনা, কুমিল্লা",Chandina,চান্দিনা,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6991040c35ce18e1c0736705
+65,post_office,Chandia,,,,,,Chandina,চান্দিনা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+66,post_office,Madhaiabazar,,,,,,Chandina,চান্দিনা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+67,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,উপজেলা জনস্বাস্থ্য প্রকৌশলীর কার্যালয়,,,https://dphe.chandina.comilla.gov.bd/,,Chandina,চান্দিনা,,,,,source,https://dphe.chandina.comilla.gov.bd/
+68,digital_centre,Alkara Union Digital Centre,আলকরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chauddagram,চৌদ্দগ্রাম,Alkara,আলকরা,,,source,https://alkaraup.comilla.gov.bd/
+69,digital_centre,Batisha Union Digital Centre,বাতিসা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chauddagram,চৌদ্দগ্রাম,Batisha,বাতিসা,,,source,https://batishaup.comilla.gov.bd/
+70,digital_centre,Jagannatdighi Union Digital Centre,জগন্নাথদিঘী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,,,source,https://jagannatdighiup.comilla.gov.bd/
+71,digital_centre,Kalikapur Union Digital Centre,কালিকাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chauddagram,চৌদ্দগ্রাম,Kalikapur,কালিকাপুর,,,source,https://kalikapurup.comilla.gov.bd/
+72,digital_centre,Kankapait Union Digital Centre,কনকাপৈত ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chauddagram,চৌদ্দগ্রাম,Kankapait,কনকাপৈত,,,source,https://kankapaitup.comilla.gov.bd/
+73,digital_centre,Kashinagar Union Digital Centre,কাশিনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chauddagram,চৌদ্দগ্রাম,Kashinagar,কাশিনগর,,,source,https://kashinagarup.comilla.gov.bd/
+74,digital_centre,Moonshirhat Union Digital Centre,মুন্সীরহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chauddagram,চৌদ্দগ্রাম,Moonshirhat,মুন্সীরহাট,,,source,https://moonshirhatup.comilla.gov.bd/
+75,digital_centre,Shuvapur Union Digital Centre,শুভপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chauddagram,চৌদ্দগ্রাম,Shuvapur,শুভপুর,,,source,https://shuvapurup.comilla.gov.bd/
+76,digital_centre,Sreepur Union Digital Centre,শ্রীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chauddagram,চৌদ্দগ্রাম,Sreepur,শ্রীপুর,,,source,https://sreepurup.comilla.gov.bd/
+77,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, চৌদ্দগ্রাম জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, চৌদ্দগ্রাম জোনাল অফিস",01769-401037,,https://pbs2.comilla.gov.bd/,,Chauddagram,চৌদ্দগ্রাম,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+78,post_office,Batisa,,,,,,Chauddagram,চৌদ্দগ্রাম,,,,,source,https://github.com/nuhil/bangladesh-geocode
+79,post_office,Chiora,,,,,,Chauddagram,চৌদ্দগ্রাম,,,,,source,https://github.com/nuhil/bangladesh-geocode
+80,post_office,Chouddagram,,,,,,Chauddagram,চৌদ্দগ্রাম,,,,,source,https://github.com/nuhil/bangladesh-geocode
+81,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.chauddagram.comilla.gov.bd/,,Chauddagram,চৌদ্দগ্রাম,,,,,source,https://dphe.chauddagram.comilla.gov.bd/
+82,digital_centre,Baropara Union Digital Centre,বারপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,Baropara,বারপাড়া,,,source,https://baroparaup2.comilla.gov.bd/
+83,digital_centre,Betessor Union Digital Centre,বিটেশ্বর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,Betessor,বিটেশ্বর,,,source,https://betessorup.comilla.gov.bd/
+84,digital_centre,Daudkandi Union Digital Centre,দাউদকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,Daudkandi,দাউদকান্দি,,,source,https://daudkandinorthup.comilla.gov.bd/
+85,digital_centre,Doulotpur Union Digital Centre,দৌলতপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,Doulotpur,দৌলতপুর,,,source,https://doulotpurup.comilla.gov.bd/
+86,digital_centre,Goalmari Union Digital Centre,গোয়ালমারী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,Goalmari,গোয়ালমারী,,,source,https://goalmariup.comilla.gov.bd/
+87,digital_centre,Gouripur Union Digital Centre,গৌরীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,,,source,https://gouripurup.comilla.gov.bd/
+88,digital_centre,Maruka Union Digital Centre,মারুকা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,Maruka,মারুকা,,,source,https://marukaup.comilla.gov.bd/
+89,digital_centre,North Eliotgonj Union Digital Centre,উত্তর ইলিয়টগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,,,source,https://eliotgonjnorthup.comilla.gov.bd/
+90,digital_centre,Podua Union Digital Centre,পদুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,Podua,পদুয়া,,,source,https://poduaup.comilla.gov.bd/
+91,digital_centre,South Eliotgonj Union Digital Centre,দক্ষিন ইলিয়টগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,South Eliotgonj,দক্ষিন ইলিয়টগঞ্জ,,,source,https://eliotgonjsouthup.comilla.gov.bd/
+92,digital_centre,Sundolpur Union Digital Centre,সুন্দলপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,Sundolpur,সুন্দলপুর,,,source,https://sundolpurup.comilla.gov.bd/
+93,digital_centre,West Mohammadpur Union Digital Centre,পশ্চিম মোহাম্মদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,West Mohammadpur,পশ্চিম মোহাম্মদপুর,,,source,https://mohammadpurwestup.comilla.gov.bd/
+94,digital_centre,West Passgacia Union Digital Centre,পশ্চিম পাচঁগাছিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daudkandi,দাউদকান্দি,West Passgacia,পশ্চিম পাচঁগাছিয়া,,,source,https://passgaciawestup.comilla.gov.bd/
+95,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.daudkandi.comilla.gov.bd/,,Daudkandi,দাউদকান্দি,,,,,source,https://pbs.daudkandi.comilla.gov.bd/
+96,post_office,Dashpara,,,,,,Daudkandi,দাউদকান্দি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+97,post_office,Daudkandi,,,,,,Daudkandi,দাউদকান্দি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+98,post_office,Eliotganj,,,,,,Daudkandi,দাউদকান্দি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+99,post_office,Gouripur,,,,,,Daudkandi,দাউদকান্দি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+100,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,ae.dphe.daudkandi@gmail.com,https://dphe.daudkandi.comilla.gov.bd/,"দাউদকান্দি উপজেলা পরিষদ, দাউদকান্দি, কুমিল্লা",Daudkandi,দাউদকান্দি,,,,,source,https://dphe.daudkandi.comilla.gov.bd/pages/static-pages/6991386f516a96d4de40d36f
+101,digital_centre,Asadpur Union Digital Centre,আছাদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Homna,হোমনা,Asadpur,আছাদপুর,,,source,https://asadpurup.comilla.gov.bd/
+102,digital_centre,Chanderchor Union Digital Centre,চান্দেরচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Homna,হোমনা,Chanderchor,চান্দেরচর,,,source,https://chanderchorup.comilla.gov.bd/
+103,digital_centre,Garmora Union Digital Centre,ঘারমোড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Homna,হোমনা,Garmora,ঘারমোড়া,,,source,https://garmoraup.comilla.gov.bd/
+104,digital_centre,Mathabanga Union Digital Centre,মাথাভাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Homna,হোমনা,Mathabanga,মাথাভাঙ্গা,,,source,https://mathabangaup.comilla.gov.bd/
+105,digital_centre,Nilokhi Union Digital Centre,নিলখী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Homna,হোমনা,Nilokhi,নিলখী,,,source,https://nilokhiup.comilla.gov.bd/
+106,post_office,Homna,,,,,,Homna,হোমনা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+107,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.homna.comilla.gov.bd/,,Homna,হোমনা,,,,,source,https://dphe.homna.comilla.gov.bd/
+108,digital_centre,Azgora Union Digital Centre,আজগরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Laksam,লাকসাম,Azgora,আজগরা,,,source,https://azgoraup.comilla.gov.bd/
+109,digital_centre,Bakoi Union Digital Centre,বাকই ইউনিয়ন ডিজিটাল সেন্টার,,,,,Laksam,লাকসাম,Bakoi,বাকই,,,source,https://bakoiup.comilla.gov.bd/
+110,digital_centre,Gobindapur Union Digital Centre,গোবিন্দপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Laksam,লাকসাম,Gobindapur,গোবিন্দপুর,,,source,https://gobindapurup.comilla.gov.bd/
+111,digital_centre,Kandirpar Union Digital Centre,কান্দিরপাড় ইউনিয়ন ডিজিটাল সেন্টার,,,,,Laksam,লাকসাম,Kandirpar,কান্দিরপাড়,,,source,https://kandirparup.comilla.gov.bd/
+112,digital_centre,Laksam Purba Union Digital Centre,লাকসাম পুর্ব ইউনিয়ন ডিজিটাল সেন্টার,,,,,Laksam,লাকসাম,Laksam Purba,লাকসাম পুর্ব,,,source,https://laksampurbaup.comilla.gov.bd/
+113,digital_centre,Uttarda Union Digital Centre,উত্তরদা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Laksam,লাকসাম,Uttarda,উত্তরদা,,,source,https://uttardaup.comilla.gov.bd/
+114,electricity_office,নির্বাহী প্রকৌশলী বিদ্যুৎ,নির্বাহী প্রকৌশলী বিদ্যুৎ,,,https://pdb.laksam.comilla.gov.bd/,,Laksam,লাকসাম,,,,,source,https://pdb.laksam.comilla.gov.bd/
+115,electricity_office,পল্লী বিদ্যুৎ অফিস,পল্লী বিদ্যুৎ অফিস,,,https://pbs.laksam.comilla.gov.bd/,,Laksam,লাকসাম,,,,,source,https://pbs.laksam.comilla.gov.bd/
+116,post_office,Bipulasar,,,,,,Laksam,লাকসাম,,,,,source,https://github.com/nuhil/bangladesh-geocode
+117,post_office,Laksam,,,,,,Laksam,লাকসাম,,,,,source,https://github.com/nuhil/bangladesh-geocode
+118,post_office,Lakshamanpur,,,,,,Laksam,লাকসাম,,,,,source,https://github.com/nuhil/bangladesh-geocode
+119,post_office,পোষ্ট অফিস,পোষ্ট অফিস,,,https://post.laksam.comilla.gov.bd/,,Laksam,লাকসাম,,,,,source,https://post.laksam.comilla.gov.bd/
+120,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.laksam.comilla.gov.bd/,,Laksam,লাকসাম,,,,,source,https://dphe.laksam.comilla.gov.bd/
+121,digital_centre,Andicot Union Digital Centre,আন্দিকোট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Andicot,আন্দিকোট,,,source,https://andicotup.comilla.gov.bd/
+122,digital_centre,Babutipara Union Digital Centre,বাবুটিপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Babutipara,বাবুটিপাড়া,,,source,https://babutiparaup.comilla.gov.bd/
+123,digital_centre,Bangara (East) Union Digital Centre,বাঙ্গরা (পূর্ব) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Bangara (East),বাঙ্গরা (পূর্ব),,,source,https://bangaraeastup.comilla.gov.bd/
+124,digital_centre,Bangara (West) Union Digital Centre,বাঙ্গরা (পশ্চিম) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Bangara (West),বাঙ্গরা (পশ্চিম),,,source,https://bangarawestup.comilla.gov.bd/
+125,digital_centre,Camalla Union Digital Centre,কামাল্লা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Camalla,কামাল্লা,,,source,https://camallaup.comilla.gov.bd/
+126,digital_centre,Chapitala Union Digital Centre,চাপিতলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Chapitala,চাপিতলা,,,source,https://chapitalaup.comilla.gov.bd/
+127,digital_centre,Damgar Union Digital Centre,ধামঘর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Damgar,ধামঘর,,,source,https://damgarup.comilla.gov.bd/
+128,digital_centre,Darura Union Digital Centre,দারোরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Darura,দারোরা,,,source,https://daruraup.comilla.gov.bd/
+129,digital_centre,Jatrapur Union Digital Centre,যাত্রাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Jatrapur,যাত্রাপুর,,,source,https://jatrapurup.comilla.gov.bd/
+130,digital_centre,Muradnagar Sadar Union Digital Centre,মুরাদনগর সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Muradnagar Sadar,মুরাদনগর সদর,,,source,https://muradnagarsadarup.comilla.gov.bd/
+131,digital_centre,Nobipur (East) Union Digital Centre,নবীপুর (পুর্ব) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Nobipur (East),নবীপুর (পুর্ব),,,source,https://nobipureastup.comilla.gov.bd/
+132,digital_centre,Nobipur (West) Union Digital Centre,নবীপুর (পশ্চিম) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),,,source,https://nobipurwestup.comilla.gov.bd/
+133,digital_centre,Purbadair (East) Union Digital Centre,পুর্বধৈইর (পুর্ব) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Purbadair (East),পুর্বধৈইর (পুর্ব),,,source,https://purbadaireastup.comilla.gov.bd/
+134,digital_centre,Purbadair (West) Union Digital Centre,পুর্বধৈইর (পশ্চিম) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Purbadair (West),পুর্বধৈইর (পশ্চিম),,,source,https://purbadairwestup.comilla.gov.bd/
+135,digital_centre,Ramachandrapur (South) Union Digital Centre,রামচন্দ্রপুর (দক্ষিন) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Ramachandrapur (South),রামচন্দ্রপুর (দক্ষিন),,,source,https://ramachandrapursouthup.comilla.gov.bd/
+136,digital_centre,Salikandi Union Digital Centre,ছালিয়াকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Salikandi,ছালিয়াকান্দি,,,source,https://salikandiup.comilla.gov.bd/
+137,digital_centre,Tanki Union Digital Centre,টনকী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Muradnagar,মুরাদনগর,Tanki,টনকী,,,source,https://tankiup.comilla.gov.bd/
+138,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কোম্পানীগঞ্জ জোনাল অফিস","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কোম্পানীগঞ্জ জোনাল অফিস",01769 400114,czo.comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"কোম্পানীগঞ্জ বাজার, মুরাদনগর, কুমিল্লা",Muradnagar,মুরাদনগর,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6991040c35ce18e1c0736705
+139,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বাঙ্গরা জোনাল অফিস","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বাঙ্গরা জোনাল অফিস",01769 407612,bnzo.comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"বাঙ্গরা বাজার, মুরাদনগর, কুমিল্লা",Muradnagar,মুরাদনগর,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6991040c35ce18e1c0736705
+140,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - মুরাদ নগর সাব জোনাল অফিস","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - মুরাদ নগর সাব জোনাল অফিস",01769407378,mzo.comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"মুরাদনগর, কুমিল্লা",Muradnagar,মুরাদনগর,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6990f39735ce18e1c072f099
+141,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - মুরাদনগর সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - মুরাদনগর সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র",01769401013,,https://pbs1.comilla.gov.bd/,,Muradnagar,মুরাদনগর,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+142,post_office,Bangra,,,,,,Muradnagar,মুরাদনগর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+143,post_office,Companyganj,,,,,,Muradnagar,মুরাদনগর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+144,post_office,Muradnagar,,,,,,Muradnagar,মুরাদনগর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+145,post_office,Pantibazar,,,,,,Muradnagar,মুরাদনগর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+146,post_office,Ramchandarpur,,,,,,Muradnagar,মুরাদনগর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+147,post_office,Sonakanda,,,,,,Muradnagar,মুরাদনগর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+148,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.muradnagar.comilla.gov.bd/,,Muradnagar,মুরাদনগর,,,,,source,https://dphe.muradnagar.comilla.gov.bd/
+149,digital_centre,Bangadda Union Digital Centre,বাঙ্গড্ডা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Bangadda,বাঙ্গড্ডা,,,source,https://bangadda.comilla.gov.bd/
+150,digital_centre,Boxgonj Union Digital Centre,বক্সগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Boxgonj,বক্সগঞ্জ,,,source,https://boxgonjup.comilla.gov.bd/
+151,digital_centre,Dhalua Union Digital Centre,ঢালুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Dhalua,ঢালুয়া,,,source,https://dhaluaup.comilla.gov.bd/
+152,digital_centre,Doulkha Union Digital Centre,দৌলখাঁড় ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Doulkha,দৌলখাঁড়,,,source,https://doulkhaup.comilla.gov.bd/
+153,digital_centre,Judda Union Digital Centre,জোড্ডা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Judda,জোড্ডা,,,source,https://juddaup.comilla.gov.bd/
+154,digital_centre,Makrabpur Union Digital Centre,মক্রবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Makrabpur,মক্রবপুর,,,source,https://makrabpurup.comilla.gov.bd/
+155,digital_centre,Mokara Union Digital Centre,মোকরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Mokara,মোকরা,,,source,https://mokaraup.comilla.gov.bd/
+156,digital_centre,Paria Union Digital Centre,পেরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Paria,পেরিয়া,,,source,https://pariaup.comilla.gov.bd/
+157,digital_centre,Raykot Union Digital Centre,রায়কোট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Raykot,রায়কোট,,,source,https://raykotup.comilla.gov.bd/
+158,digital_centre,Satbaria Union Digital Centre,সাতবাড়ীয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nangalkot,নাঙ্গলকোট,Satbaria,সাতবাড়ীয়া,,,source,https://satbariaup.comilla.gov.bd/
+159,post_office,Chhariabazar,,,,,,Nangalkot,নাঙ্গলকোট,,,,,source,https://github.com/nuhil/bangladesh-geocode
+160,post_office,Dhalua,,,,,,Nangalkot,নাঙ্গলকোট,,,,,source,https://github.com/nuhil/bangladesh-geocode
+161,post_office,Gunabati,,,,,,Nangalkot,নাঙ্গলকোট,,,,,source,https://github.com/nuhil/bangladesh-geocode
+162,post_office,Langalkot,,,,,,Nangalkot,নাঙ্গলকোট,,,,,source,https://github.com/nuhil/bangladesh-geocode
+163,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.nangalkot.comilla.gov.bd/,,Nangalkot,নাঙ্গলকোট,,,,,source,https://post.nangalkot.comilla.gov.bd/
+164,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.nangalkot.comilla.gov.bd/,,Nangalkot,নাঙ্গলকোট,,,,,source,https://dphe.nangalkot.comilla.gov.bd/
+165,digital_centre,Amratoli Union Digital Centre,আমড়াতলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,,,source,https://amratoliup.comilla.gov.bd/
+166,digital_centre,Jagannatpur Union Digital Centre,জগন্নাথপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,,,source,https://jagannatpurup.comilla.gov.bd/
+167,digital_centre,Kalirbazer Union Digital Centre,কালীর বাজার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Kalirbazer,কালীর বাজার,,,source,https://kalirbazerup.comilla.gov.bd/
+168,digital_centre,North Durgapur Union Digital Centre,উত্তর দুর্গাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,North Durgapur,উত্তর দুর্গাপুর,,,source,https://durgapurnorthup.comilla.gov.bd/
+169,digital_centre,Panchthubi Union Digital Centre,পাঁচথুবী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Panchthubi,পাঁচথুবী,,,source,https://panchthubiup.comilla.gov.bd/
+170,digital_centre,South Durgapur Union Digital Centre,দক্ষিন দুর্গাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,South Durgapur,দক্ষিন দুর্গাপুর,,,source,https://durgapursouthup.comilla.gov.bd/
+171,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.comillasadar.comilla.gov.bd/,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,,,source,https://dphe.comillasadar.comilla.gov.bd/
+172,digital_centre,Chalibanga Union Digital Centre,চালিভাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Meghna,মেঘনা,Chalibanga,চালিভাঙ্গা,,,source,https://chalibangaup.comilla.gov.bd/
+173,digital_centre,Chandanpur Union Digital Centre,চন্দনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Meghna,মেঘনা,Chandanpur,চন্দনপুর,,,source,https://chandanpurup.comilla.gov.bd/
+174,digital_centre,Govindapur Union Digital Centre,গোবিন্দপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Meghna,মেঘনা,Govindapur,গোবিন্দপুর,,,source,https://govindapurup1.comilla.gov.bd/
+175,digital_centre,Luterchar Union Digital Centre,লুটেরচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Meghna,মেঘনা,Luterchar,লুটেরচর,,,source,https://lutercharup.comilla.gov.bd/
+176,digital_centre,Manikarchar Union Digital Centre,মানিকারচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Meghna,মেঘনা,Manikarchar,মানিকারচর,,,source,https://manikarcharup.comilla.gov.bd/
+177,digital_centre,Radanagar Union Digital Centre,রাধানগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Meghna,মেঘনা,Radanagar,রাধানগর,,,source,https://radanagarup.comilla.gov.bd/
+178,water_office,জনস্বাস্থ্য প্রকৌশল,জনস্বাস্থ্য প্রকৌশল,,,https://dphe.meghna.comilla.gov.bd/,,Meghna,মেঘনা,,,,,source,https://dphe.meghna.comilla.gov.bd/
+179,digital_centre,Baishgaon Union Digital Centre,বাইশগাঁও ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Baishgaon,বাইশগাঁও,,,source,https://baishgaonup.comilla.gov.bd/
+180,digital_centre,Bipulashar Union Digital Centre,বিপুলাসার ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,,,source,https://bipulasharup.comilla.gov.bd/
+181,digital_centre,Hasnabad Union Digital Centre,হাসনাবাদ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Hasnabad,হাসনাবাদ,,,source,https://hasnabadup.comilla.gov.bd/
+182,digital_centre,Jholam (North) Union Digital Centre,ঝলম (উত্তর) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (North),ঝলম (উত্তর),,,source,https://jholamnorthup.comilla.gov.bd/
+183,digital_centre,Jholam (South) Union Digital Centre,ঝলম (দক্ষিন) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Jholam (South),ঝলম (দক্ষিন),,,source,https://jholamsouthup.comilla.gov.bd/
+184,digital_centre,Khela Union Digital Centre,খিলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,,,source,https://khelaup.comilla.gov.bd/
+185,digital_centre,Lokkhanpur Union Digital Centre,লক্ষনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Lokkhanpur,লক্ষনপুর,,,source,https://lokkhanpurup.comilla.gov.bd/
+186,digital_centre,Moishatua Union Digital Centre,মৈশাতুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Moishatua,মৈশাতুয়া,,,source,https://moishatuaup.comilla.gov.bd/
+187,digital_centre,Natherpetua Union Digital Centre,নাথেরপেটুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Natherpetua,নাথেরপেটুয়া,,,source,https://natherpetuaup.comilla.gov.bd/
+188,digital_centre,Shoroshpur Union Digital Centre,সরসপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Shoroshpur,সরসপুর,,,source,https://shoroshpurup.comilla.gov.bd/
+189,digital_centre,Uttarhowla Union Digital Centre,উত্তর হাওলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Manoharganj,মনোহরগঞ্জ,Uttarhowla,উত্তর হাওলা,,,source,https://uttarhowlaup.comilla.gov.bd/
+190,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.monohargonj.comilla.gov.bd/,,Manoharganj,মনোহরগঞ্জ,,,,,source,https://post.monohargonj.comilla.gov.bd/
+191,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.monohargonj.comilla.gov.bd/,,Manoharganj,মনোহরগঞ্জ,,,,,source,https://dphe.monohargonj.comilla.gov.bd/
+192,digital_centre,Baropara Union Digital Centre,বারপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sadar Dakkhin,সদর দক্ষিণ,Baropara,বারপাড়া,,,source,https://baroparaup1.comilla.gov.bd/
+193,digital_centre,Bijoypur Union Digital Centre,বিজয়পুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,,,source,https://bijoypurup.comilla.gov.bd/
+194,digital_centre,Chuwara Union Digital Centre,চৌয়ারা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sadar Dakkhin,সদর দক্ষিণ,Chuwara,চৌয়ারা,,,source,https://chuwaraup.comilla.gov.bd/
+195,digital_centre,Jorkanoneast Union Digital Centre,জোড়কানন (পুর্ব) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),,,source,https://jorkanoneastup.comilla.gov.bd/
+196,digital_centre,Jorkanonwest Union Digital Centre,জোড়কানন (পশ্চিম) ইউনিয়ন ডিজিটাল সেন্টার,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanonwest,জোড়কানন (পশ্চিম),,,source,https://jorkanonwestup.comilla.gov.bd/
+197,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.sadarsouth.comilla.gov.bd/,,Sadar Dakkhin,সদর দক্ষিণ,,,,,source,https://dphe.sadarsouth.comilla.gov.bd/
+198,digital_centre,Jagatpur Union Digital Centre,জগতপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Titas,তিতাস,Jagatpur,জগতপুর,,,source,https://jagatpurup.comilla.gov.bd/
+199,digital_centre,Kalakandi Union Digital Centre,কলাকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Titas,তিতাস,Kalakandi,কলাকান্দি,,,source,https://kalakandiup.comilla.gov.bd/
+200,digital_centre,Majidpur Union Digital Centre,মজিদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Titas,তিতাস,Majidpur,মজিদপুর,,,source,https://majidpurup.comilla.gov.bd/
+201,digital_centre,Narayandia Union Digital Centre,নারান্দিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Titas,তিতাস,Narayandia,নারান্দিয়া,,,source,https://narayandiaup.comilla.gov.bd/
+202,digital_centre,Satani Union Digital Centre,সাতানী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Titas,তিতাস,Satani,সাতানী,,,source,https://sataniup.comilla.gov.bd/
+203,digital_centre,Vitikandi Union Digital Centre,ভিটিকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Titas,তিতাস,Vitikandi,ভিটিকান্দি,,,source,https://vitikandiup.comilla.gov.bd/
+204,digital_centre,Zearkandi Union Digital Centre,জিয়ারকান্দি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Titas,তিতাস,Zearkandi,জিয়ারকান্দি,,,source,https://zearkandiup.comilla.gov.bd/
+205,electricity_office,"উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস, তিতাস, কুমিল্লা","উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস, তিতাস, কুমিল্লা",,,https://pbs.titas.comilla.gov.bd/,,Titas,তিতাস,,,,,source,https://pbs.titas.comilla.gov.bd/
+206,post_office,"উপজেলা পোস্ট অফিস, তিতাস, কুমিল্লা","উপজেলা পোস্ট অফিস, তিতাস, কুমিল্লা",,,https://post.titas.comilla.gov.bd/,,Titas,তিতাস,,,,,source,https://post.titas.comilla.gov.bd/
+207,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.titas.comilla.gov.bd/,,Titas,তিতাস,,,,,source,https://dphe.titas.comilla.gov.bd/
+208,digital_centre,Bakshimul Union Digital Centre,বাকশীমূল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Burichang,বুড়িচং,Bakshimul,বাকশীমূল,,,source,https://bakshimulup.comilla.gov.bd/
+209,digital_centre,Burichang Sadar Union Digital Centre,বুড়িচং সদর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Burichang,বুড়িচং,Burichang Sadar,বুড়িচং সদর,,,source,https://burichangsadarup.comilla.gov.bd/
+210,digital_centre,Mokam Union Digital Centre,মোকাম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Burichang,বুড়িচং,Mokam,মোকাম,,,source,https://mokamup.comilla.gov.bd/
+211,digital_centre,Rajapur Union Digital Centre,রাজাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Burichang,বুড়িচং,Rajapur,রাজাপুর,,,source,https://rajapurup.comilla.gov.bd/
+212,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.burichang.comilla.gov.bd/,,Burichang,বুড়িচং,,,,,source,https://pbs.burichang.comilla.gov.bd/
+213,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, বুড়িচং জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, বুড়িচং জোনাল অফিস",01769-401044,,https://pbs2.comilla.gov.bd/,,Burichang,বুড়িচং,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+214,post_office,Burichang,,,,,,Burichang,বুড়িচং,,,,,source,https://github.com/nuhil/bangladesh-geocode
+215,post_office,Maynamoti bazar,,,,,,Burichang,বুড়িচং,,,,,source,https://github.com/nuhil/bangladesh-geocode
+216,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.burichang.comilla.gov.bd/,,Burichang,বুড়িচং,,,,,source,https://post.burichang.comilla.gov.bd/
+217,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.burichang.comilla.gov.bd/,,Burichang,বুড়িচং,,,,,source,https://dphe.burichang.comilla.gov.bd/
+218,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, লালমাই","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, লালমাই",01769-403117,,https://pbs2.comilla.gov.bd/,,Lalmai,লালমাই,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+219,water_office,"জনস্বাস্থ্য প্রকৌশলী অধিদপ্তর, লালমাই, কুমিল্লা","জনস্বাস্থ্য প্রকৌশলী অধিদপ্তর, লালমাই, কুমিল্লা",,,https://dphe.lalmai.comilla.gov.bd/,,Lalmai,লালমাই,,,,,source,https://dphe.lalmai.comilla.gov.bd/
+220,electricity_office,Comilla PBS-1,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১","08022-56143, 01769 404016",comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/69913899516a96d4de40e6f6
+221,electricity_office,Comilla PBS-2,কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২,01769404017,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/
+222,electricity_office,Comilla PBS-3,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-৩",01769-400733,comillapbs3@gmail.com,https://pbs3.comilla.gov.bd/,,,,,,,,source,https://pbs3.comilla.gov.bd/pages/static-pages/postal-communication-47b11c-699133be516a96d4de40b241
+223,electricity_office,Comilla PBS-4,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-৪",01769-401034,,https://pbs4.comilla.gov.bd/,,,,,,,,source,https://pbs4.comilla.gov.bd/pages/static-pages/6990f80f35ce18e1c072f749
+224,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, কাদইর বাজার","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, কাদইর বাজার",01769-402568,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+225,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, কালিরবাজার","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, কালিরবাজার",01769-402565,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+226,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, গুণবতী জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, গুণবতী জোনাল অফিস",01769-401038,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+227,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, গৈয়ারভাঙ্গা","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, গৈয়ারভাঙ্গা",01769-675014,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+228,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, চান্দিশকরা","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, চান্দিশকরা",01769-401042,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+229,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, চৌমুহনি বাজার","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, চৌমুহনি বাজার",01769-401039,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+230,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ছয়গ্রাম","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ছয়গ্রাম",01769-401045,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+231,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ধোরকরা","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ধোরকরা",01769-401040,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+232,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, নিমসার","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, নিমসার",01769-401027,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+233,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, নুরপুর","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, নুরপুর",01769-403149,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+234,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, পাঁচথুবি","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, পাঁচথুবি",01769-407393,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+235,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, পারুয়ারা","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, পারুয়ারা",01769-407988,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+236,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, পিপুলিয়া","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, পিপুলিয়া",01769-407673,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+237,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, বড় ধুশিয়া","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, বড় ধুশিয়া",01769-407690,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+238,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, বাগমারা জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, বাগমারা জোনাল অফিস",01769-401029,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+239,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ভরসার বাজার","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ভরসার বাজার",01704-103800,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+240,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ভুটুয়া-শ্রীপুর এরিয়া অফিস এবং আদর্শ গ্রাহক সেবা কেন্দ্র","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ভুটুয়া-শ্রীপুর এরিয়া অফিস এবং আদর্শ গ্রাহক সেবা কেন্দ্র",01769-401028,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+241,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ভুশ্চি সাব জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ভুশ্চি সাব জোনাল অফিস",01769-401031,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+242,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ময়নামতি জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ময়নামতি জোনাল অফিস",01769-401026,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+243,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, মিয়াবাজার সাব-জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, মিয়াবাজার সাব-জোনাল অফিস",01704-100979,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+244,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, লালবাগ","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, লালবাগ",01769-403137,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+245,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, শশিদল","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, শশিদল",01769-403138,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+246,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, শিদলাই","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, শিদলাই",01769-407118,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+247,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ষাই্টশালা","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, ষাই্টশালা",01769-402746,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+248,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, সাদেকপুর","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-২ - পবিস গ্রাহক সেবা কেন্দ্র, সাদেকপুর",01769-401046,,https://pbs2.comilla.gov.bd/,,,,,,,,source,https://pbs2.comilla.gov.bd/pages/static-pages/6991215e516a96d4de402059
+249,electricity_office,"পল্লী বিদ্যুতায়ন বোর্ড, কুমিল্লা (উত্তর)","পল্লী বিদ্যুতায়ন বোর্ড, কুমিল্লা (উত্তর)",02-334400060,,https://rebnorth.comilla.gov.bd/,,,,,,,,source,https://rebnorth.comilla.gov.bd/pages/static-pages/69911a4c35ce18e1c073e6c9
+250,electricity_office,"পল্লী বিদ্যুতায়ন বোর্ড, কুমিল্লা (দক্ষিণ)","পল্লী বিদ্যুতায়ন বোর্ড, কুমিল্লা (দক্ষিণ)",,,https://rebsouth.comilla.gov.bd/,,,,,,,,source,https://rebsouth.comilla.gov.bd/
+251,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - আগানগর গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - আগানগর গ্রাহক সেবা কেন্দ্র",01704103469,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+252,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - আড্ডা বাজার গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - আড্ডা বাজার গ্রাহক সেবা কেন্দ্র",01769401022,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+253,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - আমড়াতলী গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - আমড়াতলী গ্রাহক সেবা কেন্দ্র",01704106698,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+254,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - উনঝুটি গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - উনঝুটি গ্রাহক সেবা কেন্দ্র",01704100857,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+255,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কাশিমপুর গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কাশিমপুর গ্রাহক সেবা কেন্দ্র",01769402095,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+256,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কুটুম্বপুর সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কুটুম্বপুর সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র",01769401014,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+257,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কোম্পানীগঞ্জ জোনাল অফিস গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - কোম্পানীগঞ্জ জোনাল অফিস গ্রাহক সেবা কেন্দ্র",01769401006,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+258,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - জাফরগঞ্জ গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - জাফরগঞ্জ গ্রাহক সেবা কেন্দ্র",01769401023,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+259,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - ধামতী গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - ধামতী গ্রাহক সেবা কেন্দ্র",01769403088,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+260,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - নবাবপুর সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - নবাবপুর সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র",01769401016,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+261,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পদ্মকোট গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পদ্মকোট গ্রাহক সেবা কেন্দ্র",01704109000,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+262,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পয়ালগাছা সাব জোনাল অফিস","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পয়ালগাছা সাব জোনাল অফিস",01769407401,pzo.comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"পয়ালগাছা বাজার, পয়ালগাছা, কুমিল্লা",,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6990f39735ce18e1c072f099
+263,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পয়ালগাছা সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পয়ালগাছা সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র",01769401012,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+264,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পাহাড়পুর গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পাহাড়পুর গ্রাহক সেবা কেন্দ্র",01704106697,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+265,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পীর কাশিমপুর গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - পীর কাশিমপুর গ্রাহক সেবা কেন্দ্র",01769401017,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+266,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বড়শালঘর গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বড়শালঘর গ্রাহক সেবা কেন্দ্র",01704106700,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+267,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বাখরাবাদ গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বাখরাবাদ গ্রাহক সেবা কেন্দ্র",01769407613,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+268,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বাঙ্গরা জোনাল অফিস গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বাঙ্গরা জোনাল অফিস গ্রাহক সেবা কেন্দ্র",01769402037,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+269,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বুড়ির পাড় গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - বুড়ির পাড় গ্রাহক সেবা কেন্দ্র",01704100856,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+270,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - ভাউকসার গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - ভাউকসার গ্রাহক সেবা কেন্দ্র",01769402027,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+271,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - মোহনপুর গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - মোহনপুর গ্রাহক সেবা কেন্দ্র",01704100920,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+272,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - রামচন্দ্রপুর গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - রামচন্দ্রপুর গ্রাহক সেবা কেন্দ্র",01769401019,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+273,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - রামমোহন সাব জোনাল অফিস","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - রামমোহন সাব জোনাল অফিস",01769407920,rzo.comillapbs01@gmail.com,https://pbs1.comilla.gov.bd/,"রামমোহন বাজার, কুমিল্লা",,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/6990f39735ce18e1c072f099
+274,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - রামমোহন সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - রামমোহন সাব-জোনাল অফিস গ্রাহক সেবা কেন্দ্র",01769407614,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+275,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - শ্রীকাইল গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - শ্রীকাইল গ্রাহক সেবা কেন্দ্র",01704100923,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+276,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - সদর দপ্তর গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - সদর দপ্তর গ্রাহক সেবা কেন্দ্র",01769401004,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+277,electricity_office,"পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - সিংআড্ডা গ্রাহক সেবা কেন্দ্র","পল্লী বিদ্যুৎ সমিতি, কুমিল্লা-১ - সিংআড্ডা গ্রাহক সেবা কেন্দ্র",01769402174,,https://pbs1.comilla.gov.bd/,,,,,,,,source,https://pbs1.comilla.gov.bd/pages/static-pages/699128fe516a96d4de406f12
+278,electricity_office,"বিদ্যুৎ উন্নয়ন বোর্ড(বিক্রয় ও বিতরণ বিভাগ-০১), কুমিল্লা","বিদ্যুৎ উন্নয়ন বোর্ড(বিক্রয় ও বিতরণ বিভাগ-০১), কুমিল্লা","023344-38800, 023344-65043",,https://eepdb1.comilla.gov.bd/,"বিউবো, শাসনগাছা, কুমিলস্না",,,,,,,source,https://eepdb1.comilla.gov.bd/pages/static-pages/699103be35ce18e1c0734469
+279,electricity_office,"বিদ্যুৎ উন্নয়ন বোর্ড(বিক্রয় ও বিতরণ বিভাগ-২), কুমিল্লা","বিদ্যুৎ উন্নয়ন বোর্ড(বিক্রয় ও বিতরণ বিভাগ-২), কুমিল্লা",,,https://eepdb2.comilla.gov.bd/,,,,,,,,source,https://eepdb2.comilla.gov.bd/
+280,gas_office,বাখরাবাদ গ্যাস ডিস্ট্রিবিউশন কোম্পানী লিমিটেড - কুমিল্লা অফিস,বাখরাবাদ গ্যাস ডিস্ট্রিবিউশন কোম্পানী লিমিটেড - কুমিল্লা অফিস,01770791434,"es_center@bgdcl.gov.bd, es_upazila@bgdcl.gov.bd",https://bgdcl.gov.bd/,চাঁপাপুর,,,,,,,source,https://bgdcl.gov.bd/pages/static-pages/6922e036933eb65569e26057
+281,post_office,"ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, কুমিল্লা বিভাগ, কুমিল্লা","ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, কুমিল্লা বিভাগ, কুমিল্লা",02334406238,,https://post.comilla.gov.bd/,,,,,,,,source,https://post.comilla.gov.bd/pages/static-pages/69912908516a96d4de4072fc
+282,telecom_office,"বিটিসিএল, কুমিল্লা","বিটিসিএল, কুমিল্লা",,detcomilla@gmail.com,https://btcl.comilla.gov.bd/,,,,,,,,source,https://btcl.comilla.gov.bd/pages/static-pages/699103be35ce18e1c0734436
+283,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, কুমিল্লা","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, কুমিল্লা",,,https://dphe.comilla.gov.bd/,,,,,,,,source,https://dphe.comilla.gov.bd/
+8208,electricity_office,Comilla Palli Bidyut Samity-1,কুমিল্লা পল্লী বিদ্যুৎ সমিতি-১,,,,,Chandina,চান্দিনা,,,23.489921,90.994056,coordinates,https://www.openstreetmap.org/way/375102709
+8227,electricity_office,Palli Bidyut Office,,,,https://www.comillapbs1.org,,Barura,বরুড়া,,,23.374486,91.053022,coordinates,https://www.openstreetmap.org/node/3738424025
+8240,electricity_office,"কুমিল্লা পল্লী বিদ্যুৎ সমিতি-৪, মনোহরগঞ্জ জোনাল অফিস","কুমিল্লা পল্লী বিদ্যুৎ সমিতি-৪, মনোহরগঞ্জ জোনাল অফিস",,,,,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.161630,91.058919,coordinates,https://www.openstreetmap.org/node/11222880680
+8318,post_office,Bardwin Post Office,,,,,,Chauddagram,চৌদ্দগ্রাম,Jagannatdighi,জগন্নাথদিঘী,23.121648,91.324204,coordinates,https://www.openstreetmap.org/way/527411867
+8320,post_office,Barura Post Office,,,,,,Barura,বরুড়া,,,23.376185,91.055759,coordinates,https://www.openstreetmap.org/node/3738434926
+8321,post_office,Bataichori Post Office,,,,,,Barura,বরুড়া,Bhabanipur,ভবানীপুর,23.394667,91.102492,coordinates,https://www.openstreetmap.org/node/3880351553
+8328,post_office,Chandina Upazila Post Office,চান্দিনা পোস্ট অফিস,,,,,Chandina,চান্দিনা,,,23.485332,91.008179,coordinates,https://www.openstreetmap.org/node/4387215996
+8329,post_office,Chauddagram Upazila Post Office চৌদ্দগ্রাম উপজেলা পোস্ট অফিস,Chauddagram Upazila Post Office চৌদ্দগ্রাম উপজেলা পোস্ট অফিস,,,,"Post Office Rd, Chauddagram",Chauddagram,চৌদ্দগ্রাম,,,23.221571,91.314091,coordinates,https://www.openstreetmap.org/way/527233062
+8332,post_office,ChowkBazar Post Office,,,,,"Comilla Bypass Road, Comilla",,,,,23.463136,91.194893,coordinates,https://www.openstreetmap.org/node/2572727632
+8333,post_office,Comilla Post Office,কুমিল্লা পোস্ট অফিস,,,,,,,,,23.466324,91.183644,coordinates,https://www.openstreetmap.org/node/5755178663
+8336,post_office,"Dhanpur Post Office, Doctor Bari",,,,,,Sadar Dakkhin,সদর দক্ষিণ,Jorkanoneast,জোড়কানন (পুর্ব),23.368520,91.253355,coordinates,https://www.openstreetmap.org/node/6149490019
+8352,post_office,Kandir Par Post Office,,,,,,,,,,23.457561,91.180426,coordinates,https://www.openstreetmap.org/node/6120543524
+8358,post_office,Madhaiya Post Office মাধাইয়া পোস্ট অফিস,Madhaiya Post Office মাধাইয়া পোস্ট অফিস,,,,,Debidwar,দেবিদ্বার,Vani,ভানী,23.503217,90.937651,coordinates,https://www.openstreetmap.org/node/5119380668
+8359,post_office,Master Poultry Feed & Cheeks,,,,,,Chandina,চান্দিনা,Keronkhal,কেরণখাল,23.495300,90.957276,coordinates,https://www.openstreetmap.org/node/4476273089
+8363,post_office,Monohorgonj Post Office,,,,,"Poamgaon - Monohorgonj Rd, Monohorganj, Cumilla",Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.162901,91.052923,coordinates,https://www.openstreetmap.org/node/10143359722
+8372,post_office,Payalgacha Post Office,,,,,,Barura,বরুড়া,,,23.286120,90.999470,coordinates,https://www.openstreetmap.org/node/3894564059
+8375,post_office,Rasulpur Post Office,,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.519061,91.168897,coordinates,https://www.openstreetmap.org/node/6152934263
+8376,post_office,Raypur Post Office রায়পুর পোস্ট অফিস,Raypur Post Office রায়পুর পোস্ট অফিস,,,,,Daudkandi,দাউদকান্দি,Zinglatoli,জিংলাতলী,23.535083,90.825705,coordinates,https://www.openstreetmap.org/node/6220336713

@@ -1,0 +1,82 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+517,digital_centre,Balukhali Union Digital Centre,বালুখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Balukhali,বালুখালী,,,source,https://balukhaliup.rangamati.gov.bd/
+518,digital_centre,Bandukbhanga Union Digital Centre,বন্দুকভাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Bandukbhanga,বন্দুকভাঙ্গা,,,source,https://bandukbhangaup.rangamati.gov.bd/
+519,digital_centre,Jibtali Union Digital Centre,জীবতলি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Jibtali,জীবতলি,,,source,https://jibtaliup.rangamati.gov.bd/
+520,digital_centre,Kutukchari Union Digital Centre,কুতুকছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Kutukchari,কুতুকছড়ি,,,source,https://kutukchariup.rangamati.gov.bd/
+521,digital_centre,Mogban Union Digital Centre,মগবান ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Mogban,মগবান,,,source,https://mogbanup.rangamati.gov.bd/
+522,digital_centre,Sapchari Union Digital Centre,সাপছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Sapchari,সাপছড়ি,,,source,https://sapchariup.rangamati.gov.bd/
+523,post_office,Rangamati Sadar,,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+524,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.sadar.rangamati.gov.bd/,,Rangamati Sadar,রাঙ্গামাটি সদর,,,,,source,https://post.sadar.rangamati.gov.bd/
+525,digital_centre,Chandraghona Union Digital Centre,চন্দ্রঘোনা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaptai,কাপ্তাই,Chandraghona,চন্দ্রঘোনা,,,source,https://chandraghonaup.rangamati.gov.bd/
+526,digital_centre,Chitmorom Union Digital Centre,চিৎমরম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaptai,কাপ্তাই,Chitmorom,চিৎমরম,,,source,https://chitmoromup.rangamati.gov.bd/
+527,digital_centre,Raikhali Union Digital Centre,রাইখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaptai,কাপ্তাই,Raikhali,রাইখালী,,,source,https://raikhaliup.rangamati.gov.bd/
+528,digital_centre,Wagga Union Digital Centre,ওয়াজ্ঞা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kaptai,কাপ্তাই,Wagga,ওয়াজ্ঞা,,,source,https://waggaup.rangamati.gov.bd/
+529,electricity_office,"কাপ্তাই বিদ্যুৎ বিতরন অফিস, লিচুবাগান","কাপ্তাই বিদ্যুৎ বিতরন অফিস, লিচুবাগান",,,https://kedo.kaptai.rangamati.gov.bd/,,Kaptai,কাপ্তাই,,,,,source,https://kedo.kaptai.rangamati.gov.bd/
+530,post_office,Betbunia,,,,,,Kaptai,কাপ্তাই,,,,,source,https://github.com/nuhil/bangladesh-geocode
+531,post_office,Chandraghona,,,,,,Kaptai,কাপ্তাই,,,,,source,https://github.com/nuhil/bangladesh-geocode
+532,post_office,Kalampati,,,,,,Kaptai,কাপ্তাই,,,,,source,https://github.com/nuhil/bangladesh-geocode
+533,post_office,Kaptai Nuton Bazar,,,,,,Kaptai,কাপ্তাই,,,,,source,https://github.com/nuhil/bangladesh-geocode
+534,post_office,Kaptai post office,,,,,"kaptai, post office road, Rangamati",Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.501869,92.211390,coordinates,https://www.openstreetmap.org/node/7389677451
+535,post_office,Kaptai Project,,,,,,Kaptai,কাপ্তাই,,,,,source,https://github.com/nuhil/bangladesh-geocode
+536,post_office,Longachh,,,,,,Kaptai,কাপ্তাই,,,,,source,https://github.com/nuhil/bangladesh-geocode
+537,post_office,Marishya,,,,,,Kaptai,কাপ্তাই,,,,,source,https://github.com/nuhil/bangladesh-geocode
+538,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.kaptai.rangamati.gov.bd/,,Kaptai,কাপ্তাই,,,,,source,https://post.kaptai.rangamati.gov.bd/
+539,telecom_office,"বিটিসিএল কাপ্তাই, রাঙ্গামাটি","বিটিসিএল কাপ্তাই, রাঙ্গামাটি",,,https://btcl.kaptai.rangamati.gov.bd/,,Kaptai,কাপ্তাই,,,,,source,https://btcl.kaptai.rangamati.gov.bd/
+540,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.kaptai.rangamati.gov.bd/,,Kaptai,কাপ্তাই,,,,,source,https://dphe.kaptai.rangamati.gov.bd/
+541,digital_centre,Betbunia Union Digital Centre,বেতবুনিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kawkhali,কাউখালী,Betbunia,বেতবুনিয়া,,,source,https://betbuniaup.rangamati.gov.bd/
+542,digital_centre,Ghagra Union Digital Centre,ঘাগড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Kawkhali,কাউখালী,Ghagra,ঘাগড়া,,,source,https://ghagraup.rangamati.gov.bd/
+543,digital_centre,Amtali Union Digital Centre,আমতলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baghaichhari,বাঘাইছড়ি,Amtali,আমতলী,,,source,https://amtaliup.rangamati.gov.bd/
+544,digital_centre,Baghaichari Union Digital Centre,বাঘাইছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baghaichhari,বাঘাইছড়ি,Baghaichari,বাঘাইছড়ি,,,source,https://baghaichariup.rangamati.gov.bd/
+545,digital_centre,Bongoltali Union Digital Centre,বঙ্গলতলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baghaichhari,বাঘাইছড়ি,Bongoltali,বঙ্গলতলী,,,source,https://bongoltaliup.rangamati.gov.bd/
+546,digital_centre,Khedarmara Union Digital Centre,খেদারমারা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baghaichhari,বাঘাইছড়ি,Khedarmara,খেদারমারা,,,source,https://khedarmaraup.rangamati.gov.bd/
+547,digital_centre,Marisha Union Digital Centre,মারিশ্যা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baghaichhari,বাঘাইছড়ি,Marisha,মারিশ্যা,,,source,https://marishaup.rangamati.gov.bd/
+548,digital_centre,Rupokari Union Digital Centre,রুপকারী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baghaichhari,বাঘাইছড়ি,Rupokari,রুপকারী,,,source,https://rupokariup.rangamati.gov.bd/
+549,digital_centre,Sajek Union Digital Centre,সাজেক ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baghaichhari,বাঘাইছড়ি,Sajek,সাজেক,,,source,https://sajekup.rangamati.gov.bd/
+550,digital_centre,Sharoyatali Union Digital Centre,সারোয়াতলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Baghaichhari,বাঘাইছড়ি,Sharoyatali,সারোয়াতলী,,,source,https://sharoyataliup.rangamati.gov.bd/
+551,post_office,উপজেলা পোষ্ট অফিস,উপজেলা পোষ্ট অফিস,,,https://post.baghaichari.rangamati.gov.bd/,,Baghaichhari,বাঘাইছড়ি,,,,,source,https://post.baghaichari.rangamati.gov.bd/
+552,digital_centre,Aimachara Union Digital Centre,আইমাছড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barkal,বরকল,Aimachara,আইমাছড়া,,,source,https://aimacharaup.rangamati.gov.bd/
+553,digital_centre,Barkal Union Digital Centre,বরকল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barkal,বরকল,Barkal,বরকল,,,source,https://barkalup.rangamati.gov.bd/
+554,digital_centre,Borohorina Union Digital Centre,বড় হরিণা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barkal,বরকল,Borohorina,বড় হরিণা,,,source,https://borohorinaup.rangamati.gov.bd/
+555,digital_centre,Subalong Union Digital Centre,সুবলং ইউনিয়ন ডিজিটাল সেন্টার,,,,,Barkal,বরকল,Subalong,সুবলং,,,source,https://subalongup.rangamati.gov.bd/
+556,post_office,Barakal,,,,,,Barkal,বরকল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+557,digital_centre,Atarakchara Union Digital Centre,আটারকছড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Langadu,লংগদু,Atarakchara,আটারকছড়া,,,source,https://atarakcharaup.rangamati.gov.bd/
+558,digital_centre,Bogachattar Union Digital Centre,বগাচতর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Langadu,লংগদু,Bogachattar,বগাচতর,,,source,https://bogachattarup.rangamati.gov.bd/
+559,digital_centre,Gulshakhali Union Digital Centre,গুলশাখালী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Langadu,লংগদু,Gulshakhali,গুলশাখালী,,,source,https://gulshakhaliup.rangamati.gov.bd/
+560,digital_centre,Kalapakujja Union Digital Centre,কালাপাকুজ্যা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Langadu,লংগদু,Kalapakujja,কালাপাকুজ্যা,,,source,https://kalapakujjaup.rangamati.gov.bd/
+561,digital_centre,Langad Union Digital Centre,লংগদু ইউনিয়ন ডিজিটাল সেন্টার,,,,,Langadu,লংগদু,Langad,লংগদু,,,source,https://langaduup.rangamati.gov.bd/
+562,digital_centre,Maeinimukh Union Digital Centre,মাইনীমুখ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Langadu,লংগদু,Maeinimukh,মাইনীমুখ,,,source,https://maeinimukhup.rangamati.gov.bd/
+563,digital_centre,Vasannadam Union Digital Centre,ভাসান্যাদম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Langadu,লংগদু,Vasannadam,ভাসান্যাদম,,,source,https://vasannadamup.rangamati.gov.bd/
+564,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.langadu.rangamati.gov.bd/,,Langadu,লংগদু,,,,,source,https://pbs.langadu.rangamati.gov.bd/
+565,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.langadu.rangamati.gov.bd/,,Langadu,লংগদু,,,,,source,https://post.langadu.rangamati.gov.bd/
+566,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.langadu.rangamati.gov.bd/,,Langadu,লংগদু,,,,,source,https://dphe.langadu.rangamati.gov.bd/
+567,digital_centre,Bangalhalia Union Digital Centre,বাঙ্গালহালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajasthali,রাজস্থলী,Bangalhalia,বাঙ্গালহালিয়া,,,source,https://bangalhaliaup.rangamati.gov.bd/
+568,digital_centre,Gaindya Union Digital Centre,গাইন্দ্যা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajasthali,রাজস্থলী,Gaindya,গাইন্দ্যা,,,source,https://gaindyaup.rangamati.gov.bd/
+569,digital_centre,Ghilachari Union Digital Centre,ঘিলাছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Rajasthali,রাজস্থলী,Ghilachari,ঘিলাছড়ি,,,source,https://ghilachariup.rangamati.gov.bd/
+570,post_office,Rajsthali,,,,,,Rajasthali,রাজস্থলী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+571,post_office,উপজেলা ডাকঘর,উপজেলা ডাকঘর,,,https://postoffice.rajasthali.rangamati.gov.bd/,,Rajasthali,রাজস্থলী,,,,,source,https://postoffice.rajasthali.rangamati.gov.bd/
+572,telecom_office,উপজেলা টেলিফোন এক্সচেঞ্জ,উপজেলা টেলিফোন এক্সচেঞ্জ,,,https://tnt.rajasthali.rangamati.gov.bd/,,Rajasthali,রাজস্থলী,,,,,source,https://tnt.rajasthali.rangamati.gov.bd/
+573,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.rajasthali.rangamati.gov.bd/,,Rajasthali,রাজস্থলী,,,,,source,https://dphe.rajasthali.rangamati.gov.bd/
+574,digital_centre,Belaichari Union Digital Centre,বিলাইছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Belaichhari,বিলাইছড়ি,Belaichari,বিলাইছড়ি,,,source,https://belaichariup.rangamati.gov.bd/
+575,digital_centre,Farua Union Digital Centre,ফারুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Belaichhari,বিলাইছড়ি,Farua,ফারুয়া,,,source,https://faruaup.rangamati.gov.bd/
+576,digital_centre,Kengrachari Union Digital Centre,কেংড়াছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Belaichhari,বিলাইছড়ি,Kengrachari,কেংড়াছড়ি,,,source,https://kengrachariup.rangamati.gov.bd/
+577,post_office,Bilaichhari,,,,,,Belaichhari,বিলাইছড়ি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+578,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.belaichari.rangamati.gov.bd/,,Belaichhari,বিলাইছড়ি,,,,,source,https://dphe.belaichari.rangamati.gov.bd/
+579,digital_centre,Banajogichara Union Digital Centre,বনযোগীছড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Jurachhari,জুরাছড়ি,Banajogichara,বনযোগীছড়া,,,source,https://banajogicharaup.rangamati.gov.bd/
+580,digital_centre,Dumdumya Union Digital Centre,দুমদুম্যা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Jurachhari,জুরাছড়ি,Dumdumya,দুমদুম্যা,,,source,https://dumdumyaup.rangamati.gov.bd/
+581,digital_centre,Juraichari Union Digital Centre,জুরাছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Jurachhari,জুরাছড়ি,Juraichari,জুরাছড়ি,,,source,https://juraichariup.rangamati.gov.bd/
+582,digital_centre,Moidong Union Digital Centre,মৈদং ইউনিয়ন ডিজিটাল সেন্টার,,,,,Jurachhari,জুরাছড়ি,Moidong,মৈদং,,,source,https://moidongup.rangamati.gov.bd/
+583,post_office,Jarachhari,,,,,,Jurachhari,জুরাছড়ি,,,,,source,https://github.com/nuhil/bangladesh-geocode
+584,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.juraichari.rangamati.gov.bd/,,Jurachhari,জুরাছড়ি,,,,,source,https://dphe.juraichari.rangamati.gov.bd/
+585,digital_centre,Burighat Union Digital Centre,বুড়িঘাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Naniarchar,নানিয়ারচর,Burighat,বুড়িঘাট,,,source,https://burighatup.rangamati.gov.bd/
+586,digital_centre,Ghilachhari Union Digital Centre,ঘিলাছড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Naniarchar,নানিয়ারচর,Ghilachhari,ঘিলাছড়ি,,,source,https://ghilachhariup.rangamati.gov.bd/
+587,digital_centre,Naniarchar Union Digital Centre,নানিয়ারচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Naniarchar,নানিয়ারচর,Naniarchar,নানিয়ারচর,,,source,https://naniarcharup.rangamati.gov.bd/
+588,digital_centre,Sabekkhong Union Digital Centre,সাবেক্ষ্যং ইউনিয়ন ডিজিটাল সেন্টার,,,,,Naniarchar,নানিয়ারচর,Sabekkhong,সাবেক্ষ্যং,,,source,https://sabekkhongup.rangamati.gov.bd/
+589,post_office,Nanichhar,,,,,,Naniarchar,নানিয়ারচর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+590,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.naniarchar.rangamati.gov.bd/,,Naniarchar,নানিয়ারচর,,,,,source,https://post.naniarchar.rangamati.gov.bd/
+591,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,উপজেলা জনস্বাস্থ্য প্রকৌশল অফিস,,,https://dphe.naniarchar.rangamati.gov.bd/,,Naniarchar,নানিয়ারচর,,,,,source,https://dphe.naniarchar.rangamati.gov.bd/
+592,electricity_office,"বিদ্যুৎ উন্নয়ন বোর্ড, রাঙ্গামাটি","বিদ্যুৎ উন্নয়ন বোর্ড, রাঙ্গামাটি","+88035163043, 01531211788",,https://pdb.rangamati.gov.bd/,,,,,,,,source,https://pdb.rangamati.gov.bd/pages/static-pages/69910a8135ce18e1c07375b0
+593,post_office,aptai Post Office কাপ্তাই ডাকঘর,aptai Post Office কাপ্তাই ডাকঘর,,,,"চট্টগ্রাম - কাপ্তাই রোড, Baraichari",Kaptai,কাপ্তাই,Chandraghona,চন্দ্রঘোনা,22.502575,92.139581,coordinates,https://www.openstreetmap.org/way/531746117
+594,post_office,Rangamati Post Office,,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.660579,92.166894,coordinates,https://www.openstreetmap.org/node/4707811122
+595,post_office,"ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, রাঙ্গামাটি বিভাগ, রাঙ্গামাটি","ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, রাঙ্গামাটি বিভাগ, রাঙ্গামাটি","02-226640499, 02-226640500",bpoicc@gmail.com,https://post.rangamati.gov.bd/,"ডেপুটি পোস্টমাস্টার জেনারেল এর কার্যালয়, ভেদভেদী, রাঙ্গামাটি-৪৫০০",,,,,,,source,https://post.rangamati.gov.bd/pages/static-pages/online-communication-mrltn7-6ad1c6b3fde009fa70fc525b
+596,telecom_office,"বাংলাদেশ টেলিকমিউনিকেশনস কোম্পানী লিমিটেড (বিটিসিএল), রাঙ্গামাটি","বাংলাদেশ টেলিকমিউনিকেশনস কোম্পানী লিমিটেড (বিটিসিএল), রাঙ্গামাটি","02333372152, 02333372156",dgmrangamati@gmail.com,https://btcl.rangamati.gov.bd/,,,,,,,,source,https://btcl.rangamati.gov.bd/pages/static-pages/6990db0c35ce18e1c071fddb
+597,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, রাঙ্গামাটি","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, রাঙ্গামাটি",,,https://dphe.rangamati.gov.bd/,,,,,,,,source,https://dphe.rangamati.gov.bd/

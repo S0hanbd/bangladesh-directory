@@ -1,0 +1,16 @@
+﻿source_id,category,name,bn_name,phone,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+441,bus_terminal,Alamdanga Pouro Bus Terminal,আলমডাঙ্গা পৌর বাস টার্মিনাল,,Alamdanga,আলমডাঙ্গা,,,23.758632,88.934953,coordinates,https://www.openstreetmap.org/way/474306351
+442,bus_terminal,Chuadanga Delux,,+8801716070075,Alamdanga,আলমডাঙ্গা,,,23.758284,88.934980,coordinates,https://www.openstreetmap.org/node/4682937166
+443,bus_terminal,Purbasha Paribohon,,+8801711136971,Alamdanga,আলমডাঙ্গা,,,23.758411,88.934983,coordinates,https://www.openstreetmap.org/node/4682937163
+444,bus_terminal,Royel Express,,+8801775113324,Alamdanga,আলমডাঙ্গা,,,23.758452,88.935014,coordinates,https://www.openstreetmap.org/node/4682937162
+445,bus_terminal,Sumon Delax,,+8801710627581,Alamdanga,আলমডাঙ্গা,,,23.758331,88.934994,coordinates,https://www.openstreetmap.org/node/4682937165
+446,railway_station,Alamdanga Railway Station,আলমডাঙ্গা,,Alamdanga,আলমডাঙ্গা,,,23.761411,88.936510,coordinates,https://www.openstreetmap.org/node/4823956868
+447,railway_station,Ansar Baria,আনসার বাড়ীয়া,,Jibannagar,জীবননগর,Andulbaria,আন্দুলবাড়ীয়া,23.492078,88.885269,coordinates,https://www.openstreetmap.org/way/1408712452
+448,railway_station,Chuadanga,চুয়াডাঙ্গা,,Chuadanga Sadar,চুয়াডাঙ্গা সদর,,,23.638038,88.854628,coordinates,https://www.openstreetmap.org/node/2545403737
+449,railway_station,Darshana Railway Junction,দর্শনা রেলওয়ে জংশন,,Damurhuda,দামুড়হুদা,,,23.526468,88.797129,coordinates,https://www.openstreetmap.org/node/1731369808
+450,railway_station,Gaidghat Old Station,গাইদঘাট পুরান স্টেশন,,Damurhuda,দামুড়হুদা,Hawli,হাওলী,23.609924,88.826840,coordinates,https://www.openstreetmap.org/node/6235279715
+451,railway_station,Jayarampur,জয়রামপুর,,Damurhuda,দামুড়হুদা,Hawli,হাওলী,23.570697,88.809658,coordinates,https://www.openstreetmap.org/way/1408717380
+452,railway_station,Mominpur,মমিনপুর,,Chuadanga Sadar,চুয়াডাঙ্গা সদর,Mominpur,মোমিনপুর,23.684259,88.878959,coordinates,https://www.openstreetmap.org/node/6273897626
+453,railway_station,Munshiganj,মুন্সীগঞ্জ,,Alamdanga,আলমডাঙ্গা,Jehala,জেহালা,23.716573,88.893863,coordinates,https://www.openstreetmap.org/node/6273897627
+454,railway_station,Uthli,উথলী,,Jibannagar,জীবননগর,Uthali,উথলী,23.492523,88.845134,coordinates,https://www.openstreetmap.org/way/1408713406
+455,railway_station,দর্শনা হল্ট রেল স্টেশন,দর্শনা হল্ট রেল স্টেশন,,Damurhuda,দামুড়হুদা,,,23.529072,88.809846,coordinates,https://www.openstreetmap.org/way/1151984163

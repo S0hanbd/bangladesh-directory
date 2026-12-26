@@ -1,0 +1,33 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+298,bus_terminal,Banani বনানী,Banani বনানী,,,,Shajahanpur,শাজাহানপুর,,,24.814460,89.380052,coordinates,https://www.openstreetmap.org/node/5144827241
+299,bus_terminal,Bogra Truck Terminal বগুড়া ট্রাক টার্মিনাল,Bogra Truck Terminal বগুড়া ট্রাক টার্মিনাল,,,Bogra,Bogura Sadar,বগুড়া সদর,Nishindara,নিশিন্দারা,24.853991,89.350190,coordinates,https://www.openstreetmap.org/way/529642746
+300,bus_terminal,BRTC Bogra Bus Depo,,,,,Bogura Sadar,বগুড়া সদর,,,24.849404,89.371754,coordinates,https://www.openstreetmap.org/node/6139914593
+301,bus_terminal,Bus Stand Terminal বাসস্ট্যান্ড টার্মিনাল,Bus Stand Terminal বাসস্ট্যান্ড টার্মিনাল,,,,Sherpur,শেরপুর,,,24.669826,89.416238,coordinates,https://www.openstreetmap.org/way/529916395
+302,bus_terminal,Charmatha Bus Terminal চারমাথা বাস টার্মিনাল,Charmatha Bus Terminal চারমাথা বাস টার্মিনাল,,,Bogra,Bogura Sadar,বগুড়া সদর,Nishindara,নিশিন্দারা,24.857987,89.349501,coordinates,https://www.openstreetmap.org/way/529639547
+303,bus_terminal,chelopara Bus Station,,,,"Chondon - Baisha Road, Bogra, 5800",Bogura Sadar,বগুড়া সদর,Shabgram,সাবগ্রাম,24.852295,89.378192,coordinates,https://www.openstreetmap.org/way/626400784
+304,bus_terminal,"Pakurtola Bus Stand, Bus ticket agenc",,,,,Shibganj,শিবগঞ্জ,Deuly,দেউলি,25.043319,89.366940,coordinates,https://www.openstreetmap.org/node/13004186474
+305,bus_terminal,Thanthania Bus Stand,,,,Bogra,Bogura Sadar,বগুড়া সদর,,,24.833166,89.376180,coordinates,https://www.openstreetmap.org/node/1117221681
+306,bus_terminal,Truck Turminal,,,,,Sherpur,শেরপুর,,,24.663478,89.420605,coordinates,https://www.openstreetmap.org/way/529918451
+307,ferry_ghat,Bangla,,,,Sariakandi road,Sariakandi,সারিয়াকান্দি,Sariakandi Sadar,সারিয়াকান্দি সদর,24.892036,89.580659,coordinates,https://www.openstreetmap.org/node/5988779785
+308,other,Bibir Pukur Bus Stop বিবিরপুকুর বাস স্টপ,Bibir Pukur Bus Stop বিবিরপুকুর বাস স্টপ,,,,Kahaloo,কাহালু,Narhatta,নারহট্ট,24.864564,89.246404,coordinates,https://www.openstreetmap.org/node/5144670660
+309,other,BRTC Bogura Bus Depot,বিআরটিসি বগুড়া বাস ডিপো,02-05166145,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+310,other,Kamtara Trimohoni Bus Stop,,,,,Shibganj,শিবগঞ্জ,Buriganj,বুড়িগঞ্জ,24.968674,89.251858,coordinates,https://www.openstreetmap.org/node/6130548498
+311,other,Matidali Biman Mor Bus Stop মাটিডালি বিমান মোড় বাস স্টপ,Matidali Biman Mor Bus Stop মাটিডালি বিমান মোড় বাস স্টপ,,,,Bogura Sadar,বগুড়া সদর,Nishindara,নিশিন্দারা,24.889205,89.360263,coordinates,https://www.openstreetmap.org/node/5156565377
+312,other,Paglapir Bus Stop পাগলাপীর বাস স্টপ,Paglapir Bus Stop পাগলাপীর বাস স্টপ,,,,Kahaloo,কাহালু,Narhatta,নারহট্ট,24.867767,89.233868,coordinates,https://www.openstreetmap.org/node/5144669923
+313,other,Shekhahar Bus Stop,শেখাহার বাস স্ট্যান্ড,,,,Kahaloo,কাহালু,Birkedar,বীরকেদার,24.869369,89.216076,coordinates,https://www.openstreetmap.org/node/5144665085
+314,railway_station,Bogura Railway Station,বগুড়া রেলওয়ে স্টেশন,65042,https://railway.gov.bd/,,Bogura Sadar,বগুড়া সদর,,,24.848569,89.366668,coordinates,
+315,railway_station,Chatiangram,ছাতিয়ানগ্রাম,,,,Adamdighi,আদমদিঘি,Chhatiangram,ছাতিয়ানগ্রাম,24.843859,88.994465,coordinates,https://www.openstreetmap.org/node/1472108320
+316,railway_station,Nasratpur Station,,,,,Adamdighi,আদমদিঘি,Nasaratpur,নশরতপুর,24.813639,89.076159,coordinates,https://www.openstreetmap.org/node/7585261304
+317,railway_station,Panchpir Majar Rail Station,পাঁচপীর মাজার রেলস্টেশন,,,,Kahaloo,কাহালু,Durgapur,দূর্গাপুর,24.827355,89.221064,coordinates,https://www.openstreetmap.org/node/7520976320
+318,railway_station,Raninagar Railway Station,,,,,Adamdighi,আদমদিঘি,Shantahar,সান্তাহার,24.741447,88.969519,coordinates,https://www.openstreetmap.org/node/10779079786
+319,railway_station,Santahar Junction,সান্তাহার জংশন,,,,Adamdighi,আদমদিঘি,,,24.806194,88.986057,coordinates,https://www.openstreetmap.org/node/1133342959
+320,railway_station,Sonotala,সোনাতলা,,,,Sonatala,সোনাতলা,,,25.042220,89.497449,coordinates,https://www.openstreetmap.org/node/2572045057
+321,railway_station,আদমদিঘী,আদমদিঘী,,,,Adamdighi,আদমদিঘি,Adamdighi,আদমদিঘি,24.808658,89.047511,coordinates,https://www.openstreetmap.org/node/7520976315
+322,railway_station,আলতাফনগর,আলতাফনগর,,,,Dupchachia,দুপচাচিঁয়া,Gobindapur,গোবিন্দপুর,24.818665,89.128947,coordinates,https://www.openstreetmap.org/node/7520976317
+323,railway_station,কাহালু,কাহালু,,,,Kahaloo,কাহালু,,,24.833080,89.266657,coordinates,https://www.openstreetmap.org/node/7520976321
+324,railway_station,গাবতলী,গাবতলী,,,,Gabtali,গাবতলী,Naruamala,নাড়ুয়ামালা,24.885402,89.451822,coordinates,https://www.openstreetmap.org/node/7520976322
+325,railway_station,তালোড়া,তালোড়া,,,,Dupchachia,দুপচাচিঁয়া,Talora,তালোড়া,24.823787,89.178578,coordinates,https://www.openstreetmap.org/node/7520976319
+326,railway_station,নশরৎপুর,নশরৎপুর,,,,Adamdighi,আদমদিঘি,Nasaratpur,নশরতপুর,24.813940,89.076998,coordinates,https://www.openstreetmap.org/node/7520976316
+327,railway_station,ভেলুড়পাড়া,ভেলুড়পাড়া,,,,Sonatala,সোনাতলা,Zorgacha,জোড়গাছা,24.981764,89.500767,coordinates,https://www.openstreetmap.org/node/7521827322
+328,railway_station,সুখানপুকুর,সুখানপুকুর,,,,Gabtali,গাবতলী,Sonarai,সোনারায়,24.927058,89.480003,coordinates,https://www.openstreetmap.org/node/7520976323
+329,railway_station,সৈয়দ আহমেদ কলেজ,সৈয়দ আহমেদ কলেজ,,,,Sonatala,সোনাতলা,Digdair,দিগদাইড়,24.944387,89.492032,coordinates,https://www.openstreetmap.org/node/7520976324

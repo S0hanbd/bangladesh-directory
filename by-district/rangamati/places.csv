@@ -1,0 +1,56 @@
+﻿source_id,category,name,bn_name,phone,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+588,museum,ক্ষুদ্র নৃগোষ্ঠীর যাদুঘর,ক্ষুদ্র নৃগোষ্ঠীর যাদুঘর,,,রাঙ্গামাটি সদর,Rangamati Sadar,রাঙ্গামাটি সদর,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/ক্ষুদ্র-নৃগোষ্ঠীর-যাদুঘর-fe65c0-6990be1c35ce18e1c0707454
+589,park,ডিসি বাংলো পার্ক,ডিসি বাংলো পার্ক,,,"ডিসি বাংলো সংলগ্ন, রাঙ্গামাটি সদর, রাঙ্গামাটি পার্বত্য জেলা",Rangamati Sadar,রাঙ্গামাটি সদর,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/ডিসি-বাংলো-পার্ক-7d6127-6990be2635ce18e1c0707a40
+590,tourist_attraction,টেক্মটাইল মার্কেট,টেক্মটাইল মার্কেট,,,"তবলছড়ি, রাঙ্গামাটি সদর, রাঙ্গামাটি পার্বত্য জেলা",Rangamati Sadar,রাঙ্গামাটি সদর,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/টেক্মটাইল-মার্কেট-650115-6990be2035ce18e1c070769c
+591,tourist_attraction,পেদা টিং টিং,পেদা টিং টিং,,,কাপ্তাই হ্রদ,Kaptai,কাপ্তাই,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/পেদা-টিং-টিং-727be3-6990be1c35ce18e1c070746d
+592,tourist_attraction,বনশ্রী পর্যটন কমপ্লেক্ম,বনশ্রী পর্যটন কমপ্লেক্ম,,,"বড়ইছড়ি, কাপ্তাই, রাঙ্গামাটি পার্বত্য জেলা",Kaptai,কাপ্তাই,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/বনশ্রী-পর্যটন-কমপ্লেক্ম-859176-6990be2035ce18e1c07076ad
+593,tourist_attraction,রাইন্যা টুগুন ইকো রিসোর্ট,রাইন্যা টুগুন ইকো রিসোর্ট,,,রাঙ্গামাটি ও কাপ্তাই মাঝামাঝি কামিলাছড়ি নামক এলাকায়,Kaptai,কাপ্তাই,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/রাইন্যা-টুগুন-ইকো-রিসোর্ট-ff2a27-6990be1a35ce18e1c0707363
+594,park,নীলাদ্রি রিসোর্ট ও শিশুপার্ক,নীলাদ্রি রিসোর্ট ও শিশুপার্ক,,,বিলাইছড়ি,Belaichhari,বিলাইছড়ি,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/নীলাদ্রি-রিসোর্ট-ও-শিশুপার্ক-0eb6a6-6990be2735ce18e1c0707ad0
+595,buddhist_monastery,Ananda Bihar,আনন্দ বিহার,,,"Tabalchari Road, Rangamati",Rangamati Sadar,রাঙ্গামাটি সদর,,,22.640674,92.190101,coordinates,https://www.openstreetmap.org/way/1165945973
+596,buddhist_monastery,BanaBhante Building,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Sapchari,সাপছড়ি,22.666267,92.170471,coordinates,https://www.openstreetmap.org/way/440705044
+597,buddhist_monastery,Ben Ghor,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.663350,92.171979,coordinates,https://www.openstreetmap.org/way/440702264
+598,buddhist_monastery,Chitmorom Buddhist Temple/চিৎমরম বৌদ্ধ বিহার,Chitmorom Buddhist Temple/চিৎমরম বৌদ্ধ বিহার,,,Chittagong-Kaptai Highway,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.493995,92.195564,coordinates,https://www.openstreetmap.org/node/4668663263
+599,buddhist_monastery,Furmon Buddhist Temple,ফুরমোন পাহাড় বৌদ্ধ মন্দির,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Sapchari,সাপছড়ি,22.658879,92.104468,coordinates,https://www.openstreetmap.org/node/4708535530
+600,buddhist_monastery,Kachalong Arjopur Dormojjol Bana Bihar,কাচালং আর্যপুর ধর্মজ্জল বন বিহার,,,,Baghaichhari,বাঘাইছড়ি,,,23.147777,92.224021,coordinates,https://www.openstreetmap.org/node/12153810686
+601,buddhist_monastery,Khedarmara vabna Center,খেদারমারা ভাবনা কেন্দ্র,,,,Baghaichhari,বাঘাইছড়ি,Khedarmara,খেদারমারা,23.077446,92.205358,coordinates,https://www.openstreetmap.org/node/12154092583
+602,buddhist_monastery,Raj Bihar,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.662169,92.174055,coordinates,https://www.openstreetmap.org/way/440702263
+603,buddhist_monastery,RajBana Bihar,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Sapchari,সাপছড়ি,22.665756,92.170610,coordinates,https://www.openstreetmap.org/node/1841677930
+604,buddhist_monastery,ShaatShorgo,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.664378,92.171207,coordinates,https://www.openstreetmap.org/way/440703319
+605,buddhist_monastery,Tri Ratna Bihar,ত্রিরত্ন বিহার,,,,Kawkhali,কাউখালী,Kalampati,কলমপতি,22.614269,92.020111,coordinates,https://www.openstreetmap.org/way/1084731557
+606,heritage_site,Chittagong Hill Tracts,পার্বত্য চট্টগ্রাম,,,,Kaptai,কাপ্তাই,Chitmorom,চিৎমরম,22.471099,92.200402,coordinates,https://www.openstreetmap.org/relation/13610971
+607,library,Central Library,,,,"Rangamati - Kaptai Link Road, Rangamati",Rangamati Sadar,রাঙ্গামাটি সদর,,,22.613137,92.166077,coordinates,https://www.openstreetmap.org/way/1383817038
+608,library,"জেলা সরকারি গণগ্রন্থাগার, রাঙ্গামাটি","জেলা সরকারি গণগ্রন্থাগার, রাঙ্গামাটি",,http://publiclibrary.rangamati.gov.bd,,,,,,,,source,https://publiclibrary.gov.bd/pages/static-pages/6922db9a933eb65569e0b31c
+609,mosque,Baitul Aman Jamee Mosque,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.661348,92.166374,coordinates,https://www.openstreetmap.org/way/531869586
+610,mosque,BGB Camp Masjid বিজিবি ক্যাম্প মসজিদ,BGB Camp Masjid বিজিবি ক্যাম্প মসজিদ,,,,Baghaichhari,বাঘাইছড়ি,Sajek,সাজেক,23.391229,92.284337,coordinates,https://www.openstreetmap.org/way/531605343
+611,mosque,BGB Mosque বিজিবি মসজিদ,BGB Mosque বিজিবি মসজিদ,,,,Kaptai,কাপ্তাই,Chandraghona,চন্দ্রঘোনা,22.506272,92.143440,coordinates,https://www.openstreetmap.org/way/531881326
+612,mosque,Bonorupa Jame Masjid,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.654747,92.175497,coordinates,https://www.openstreetmap.org/node/4707811091
+613,mosque,Kaptai Upazila Jame Masjid কাপ্তাই উপজেলা জামে মসজিদ Chittagong - Kaptai Rd,Kaptai Upazila Jame Masjid কাপ্তাই উপজেলা জামে মসজিদ Chittagong - Kaptai Rd,,,,Kaptai,কাপ্তাই,Chandraghona,চন্দ্রঘোনা,22.502994,92.140674,coordinates,https://www.openstreetmap.org/way/531877410
+614,mosque,Log Gate Jame Masjid লগ গেইট জামে মসজিদ,Log Gate Jame Masjid লগ গেইট জামে মসজিদ,,,,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.503084,92.210910,coordinates,https://www.openstreetmap.org/way/531885263
+615,mosque,Manikchari Jame Mosjid,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.649472,92.137607,coordinates,https://www.openstreetmap.org/way/531863691
+616,mosque,Narsari Para Jame mosjid,,,,,Baghaichhari,বাঘাইছড়ি,Sajek,সাজেক,23.283178,92.155352,coordinates,https://www.openstreetmap.org/way/531602791
+617,mosque,Notun Bazar Jame Masjid নতুন বাজার জামে মসজিদ,Notun Bazar Jame Masjid নতুন বাজার জামে মসজিদ,,,,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.500852,92.212749,coordinates,https://www.openstreetmap.org/way/509457956
+618,mosque,Notun Para Jamee Mosque,,,,,Kawkhali,কাউখালী,Betbunia,বেতবুনিয়া,22.539613,91.980324,coordinates,https://www.openstreetmap.org/way/531652434
+619,mosque,PSTS Mosque,,,,,Kawkhali,কাউখালী,Betbunia,বেতবুনিয়া,22.545673,92.005103,coordinates,https://www.openstreetmap.org/way/531654282
+620,mosque,Talukdarpara Jame Mosque,,,,,Kawkhali,কাউখালী,Betbunia,বেতবুনিয়া,22.545065,91.993584,coordinates,https://www.openstreetmap.org/way/531652861
+621,mosque,ঘাগড়া জামে মসজিদ গাগড়া জামে মসজিদ,ঘাগড়া জামে মসজিদ গাগড়া জামে মসজিদ,,,,Kawkhali,কাউখালী,Ghagra,ঘাগড়া,22.609067,92.097123,coordinates,https://www.openstreetmap.org/way/531860688
+622,museum,Rangamati Cultural Institute,ক্ষুদ্র নৃগোষ্ঠী সাংস্কৃতিক ইনস্টিটিউট জাদুঘর,,,Chittagong - Rangamati Rd,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.661206,92.155494,coordinates,https://www.openstreetmap.org/node/4707811087
+623,other,Chandra Bangsha Shishu Sadan,,,,,Kawkhali,কাউখালী,Ghagra,ঘাগড়া,22.596212,92.084424,coordinates,https://www.openstreetmap.org/way/531860134
+624,park,Bangabondhu Statue,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.663068,92.157556,coordinates,https://www.openstreetmap.org/way/531866027
+625,park,DC Banglow Park,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Balukhali,বালুখালী,22.640789,92.201004,coordinates,https://www.openstreetmap.org/node/4707811107
+626,park,Deer Park,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Balukhali,বালুখালী,22.640515,92.202945,coordinates,https://www.openstreetmap.org/node/4707811108
+627,park,Kaptai National Park,,,,,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.499946,92.177386,coordinates,https://www.openstreetmap.org/node/5162388582
+628,park,Polwell Nature Park,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,Balukhali,বালুখালী,22.640567,92.198859,coordinates,https://www.openstreetmap.org/node/4707811106
+629,park,Sajek Valley - সাজেক ভ্যালি / মেঘের উপত্যকায় জীবন,Sajek Valley - সাজেক ভ্যালি / মেঘের উপত্যকায় জীবন,,,"Sajek, Sajek BGB, Dighinala - Sajek Rd",Baghaichhari,বাঘাইছড়ি,Sajek,সাজেক,23.390922,92.285505,coordinates,https://www.openstreetmap.org/node/9873260928
+630,park,Waggachara Tea Estate,,,,,Kaptai,কাপ্তাই,Chandraghona,চন্দ্রঘোনা,22.504142,92.148115,coordinates,https://www.openstreetmap.org/way/484952938
+631,park,কাসালং সংরক্ষিত বনাঞ্চল,কাসালং সংরক্ষিত বনাঞ্চল,,,,Baghaichhari,বাঘাইছড়ি,Sajek,সাজেক,23.572197,92.148349,coordinates,https://www.openstreetmap.org/node/11192480802
+632,park,রাঙ্গামাটি পার্ক,রাঙ্গামাটি পার্ক,,,"রিজার্ভ বাজার, রাঙ্গামাটি পার্বত্য জেলা",,,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/রাঙ্গামাটি-পার্ক-c8d227-6990be2535ce18e1c07079ac
+633,stadium,Rangamati Stadium,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.660062,92.168702,coordinates,https://www.openstreetmap.org/way/173321815
+634,temple,লগ গেইট কালি বাড়ী মন্দির,লগ গেইট কালি বাড়ী মন্দির,+8801820042496,,"লগ গেইট, chattogram-kaptai highway, Rangamati",Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.503198,92.209926,coordinates,https://www.openstreetmap.org/node/5162392263
+635,tourist_attraction,Dhupchhori Waterfall,,,,,Barkal,বরকল,Subalong,সুবলং,22.706819,92.237366,coordinates,https://www.openstreetmap.org/node/4707867076
+636,tourist_attraction,Giri Waterfall,গিরি ঝর্ণা,,,,Barkal,বরকল,Subalong,সুবলং,22.711872,92.245832,coordinates,https://www.openstreetmap.org/node/4707867075
+637,tourist_attraction,Lake View Spot,,,,,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.501884,92.213909,coordinates,https://www.openstreetmap.org/node/4707867087
+638,tourist_attraction,Rajbari,,,,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.662916,92.173488,coordinates,https://www.openstreetmap.org/way/173330327
+639,tourist_attraction,Shublong Waterfall,,,,,Barkal,বরকল,Subalong,সুবলং,22.713108,92.249054,coordinates,https://www.openstreetmap.org/node/4707867074
+640,tourist_attraction,Waggachara Tea Estate,,,,,Kaptai,কাপ্তাই,Chandraghona,চন্দ্রঘোনা,22.504048,92.147349,coordinates,https://www.openstreetmap.org/node/4707867292
+641,tourist_attraction,আরণ্যক,আরণ্যক,,,"ভেদভেদী, রাঙ্গামাটি",,,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/আরণ্যক-8c7830-6990be2735ce18e1c0707aca
+642,tourist_attraction,ঝুলন্ত ব্রিজ,ঝুলন্ত ব্রিজ,,,"তবলছড়ি ডিয়ার পার্ক, তবলছড়ি, রাঙ্গামাটি",,,,,,,source,https://rangamati.gov.bd/pages/tourist-spot/ঝুলন্ত-ব্রিজ-603cc1-6990be1c35ce18e1c0707452

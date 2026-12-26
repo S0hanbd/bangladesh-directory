@@ -1,0 +1,14 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+35,land_port,Bilonia Land Port,বিলোনিয়া স্থলবন্দর,,"বিলোনিয়া, পরশুরাম, ফেনী",Parashuram,পরশুরাম,,,,,source,https://blpa.gov.bd/pages/office-contents/6922d89a933eb65569df9144
+36,bus_terminal,M/S Harun Enterprise এম / এস হারুন এন্টারপ্রাইজ,M/S Harun Enterprise এম / এস হারুন এন্টারপ্রাইজ,,,Feni Sadar,ফেনী সদর,,,22.998685,91.405468,coordinates,https://www.openstreetmap.org/way/527434980
+37,bus_terminal,Mohipal Bus Stand,মহিপাল বাস স্ট্যান্ড,,,Feni Sadar,ফেনী সদর,,,23.010903,91.379126,coordinates,https://www.openstreetmap.org/way/527423566
+38,bus_terminal,Sonagazi Bus Stand,সোনাগাজী বাস স্ট্যান্ড,,"Feni - Sonagazi - Muhuriganj Project Road, Sonagazi",Sonagazi,সোনাগাজী,,,22.850880,91.390919,coordinates,https://www.openstreetmap.org/way/1118363210
+39,bus_terminal,Star Line Special Ltd.,,,,Feni Sadar,ফেনী সদর,,,23.009221,91.388173,coordinates,https://www.openstreetmap.org/node/13668686318
+40,other,Bogdadia Bus Stop বোগদাদিয়া,Bogdadia Bus Stop বোগদাদিয়া,,,Feni Sadar,ফেনী সদর,Chonua,ছনুয়া,22.949036,91.464776,coordinates,https://www.openstreetmap.org/node/5127925721
+41,railway_station,Anandapur,আনন্দপুর,,,Fulgazi,ফুলগাজী,Munshirhat,মুন্সিরহাট,23.090391,91.431302,coordinates,https://www.openstreetmap.org/node/10139464266
+42,railway_station,Belonia Railway Station,,,,Parashuram,পরশুরাম,,,23.241666,91.450142,coordinates,https://www.openstreetmap.org/node/10139535698
+43,railway_station,Feni Junction,ফেনী জংশন,74875,,Feni Sadar,ফেনী সদর,,,23.013103,91.403182,coordinates,
+44,railway_station,Fulgazi Railway Station,ফুলগাজী রেলওয়ে স্টেশন,,Feni,Fulgazi,ফুলগাজী,Fulgazi,ফুলগাজী,23.147527,91.431265,coordinates,https://www.openstreetmap.org/node/10140023315
+45,railway_station,Muhurigang,মুহরীগঞ্জ,,,Chhagalnaiya,ছাগলনাইয়া,Gopal,ঘোপাল,22.938327,91.514693,coordinates,https://www.openstreetmap.org/way/527475744
+46,railway_station,Parshuram Railway Station,পরশুরাম রেলওয়ে স্টেশন,,পরশুরাম,Parashuram,পরশুরাম,,,23.216143,91.445304,coordinates,https://www.openstreetmap.org/node/10139557255
+47,railway_station,Sharshadi Railway Station,শর্শদী রেল ষ্টেশন,,,Feni Sadar,ফেনী সদর,Sarishadi,শর্শদি,23.058452,91.339368,coordinates,https://www.openstreetmap.org/node/7747004790

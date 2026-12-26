@@ -1,0 +1,126 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+4082,digital_centre,Alinagor Union Digital Centre,আলীনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Alinagor,আলীনগর,,,source,https://alinagorup.bhola.gov.bd/
+4083,digital_centre,Bapta Union Digital Centre,বাপ্তা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Bapta,বাপ্তা,,,source,https://baptaup.bhola.gov.bd/
+4084,digital_centre,Charshamya Union Digital Centre,চরসামাইয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Charshamya,চরসামাইয়া,,,source,https://charshamyaup.bhola.gov.bd/
+4085,digital_centre,Dhania Union Digital Centre,ধনিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Dhania,ধনিয়া,,,source,https://dhaniaup.bhola.gov.bd/
+4086,digital_centre,Ilisha Union Digital Centre,ইলিশা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Ilisha,ইলিশা,,,source,https://ilishaup.bhola.gov.bd/
+4087,digital_centre,Kachia Union Digital Centre,কাচিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Kachia,কাচিয়া,,,source,https://kachiaup.bhola.gov.bd/
+4088,digital_centre,North Digholdi Union Digital Centre,উত্তর দিঘলদী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,North Digholdi,উত্তর দিঘলদী,,,source,https://northdigholdiup.bhola.gov.bd/
+4089,digital_centre,Razapur Union Digital Centre,রাজাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Razapur,রাজাপুর,,,source,https://razapurup.bhola.gov.bd/
+4090,digital_centre,Shibpur Union Digital Centre,শিবপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Shibpur,শিবপুর,,,source,https://shibpurup.bhola.gov.bd/
+4091,digital_centre,South Digholdi Union Digital Centre,দক্ষিণ দিঘলদী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,South Digholdi,দক্ষিণ দিঘলদী,,,source,https://southdigholdiup.bhola.gov.bd/
+4092,digital_centre,Vheduria Union Digital Centre,ভেদুরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Vheduria,ভেদুরিয়া,,,source,https://vheduriaup.bhola.gov.bd/
+4093,digital_centre,Vhelumia Union Digital Centre,ভেলুমিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Vhelumia,ভেলুমিয়া,,,source,https://vhelumiaup.bhola.gov.bd/
+4094,digital_centre,Westilisa Union Digital Centre,পশ্চিম ইলিশা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bhola Sadar,ভোলা সদর,Westilisa,পশ্চিম ইলিশা,,,source,https://westilisaup.bhola.gov.bd/
+4095,post_office,Bhola Sadar,,,,,,Bhola Sadar,ভোলা সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4096,post_office,Joynagar,,,,,,Bhola Sadar,ভোলা সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4097,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.sadar.bhola.gov.bd/,,Bhola Sadar,ভোলা সদর,,,,,source,https://post.sadar.bhola.gov.bd/
+4098,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.sadar.bhola.gov.bd/,,Bhola Sadar,ভোলা সদর,,,,,source,https://dphe.sadar.bhola.gov.bd/
+4099,digital_centre,Boromanika Union Digital Centre,বড় মানিকা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Borhanuddin,বোরহান উদ্দিন,Boromanika,বড় মানিকা,,,source,https://boromanikaup.bhola.gov.bd/
+4100,digital_centre,Deula Union Digital Centre,দেউলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,,,source,https://deulaup.bhola.gov.bd/
+4101,digital_centre,Kachia Union Digital Centre,কাচিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Borhanuddin,বোরহান উদ্দিন,Kachia,কাচিয়া,,,source,https://kachiaup4.bhola.gov.bd/
+4102,digital_centre,Pakshia Union Digital Centre,পক্ষিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Borhanuddin,বোরহান উদ্দিন,Pakshia,পক্ষিয়া,,,source,https://pakshiaup.bhola.gov.bd/
+4103,electricity_office,"বোরহানউদ্দিন বিদ্যুৎ সরবরাহ, ওজোপাডিকো, বোরহানউদ্দিন, ভোলা","বোরহানউদ্দিন বিদ্যুৎ সরবরাহ, ওজোপাডিকো, বোরহানউদ্দিন, ভোলা",,wz.borhanuddin@gmail.com,https://wzpdcl.borhanuddin.bhola.gov.bd/,,Borhanuddin,বোরহান উদ্দিন,,,,,source,https://wzpdcl.borhanuddin.bhola.gov.bd/pages/static-pages/697894a635ce18e1c0668bad
+4104,post_office,Borhanuddin UPO,,,,,,Borhanuddin,বোরহান উদ্দিন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4105,post_office,Mirzakalu,,,,,,Borhanuddin,বোরহান উদ্দিন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4106,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.borhanuddin.bhola.gov.bd/,,Borhanuddin,বোরহান উদ্দিন,,,,,source,https://dphe.borhanuddin.bhola.gov.bd/
+4107,digital_centre,Abdullahpur Union Digital Centre,আবদুল্লাহ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Abdullahpur,আবদুল্লাহ,,,source,https://abdullahpurup.bhola.gov.bd/
+4108,digital_centre,Abubakarpur Union Digital Centre,আবুবকরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Abubakarpur,আবুবকরপুর,,,source,https://abubakarpurup.bhola.gov.bd/
+4109,digital_centre,Aminabad Union Digital Centre,আমিনাবাদ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Aminabad,আমিনাবাদ,,,source,https://aminabadup.bhola.gov.bd/
+4110,digital_centre,Aslampur Union Digital Centre,আছলামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Aslampur,আছলামপুর,,,source,https://aslampurup.bhola.gov.bd/
+4111,digital_centre,Charkolmi Union Digital Centre,চরকলমী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Charkolmi,চরকলমী,,,source,https://charkolmiup.bhola.gov.bd/
+4112,digital_centre,Charmadraj Union Digital Centre,চরমাদ্রাজ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Charmadraj,চরমাদ্রাজ,,,source,https://charmadrajup.bhola.gov.bd/
+4113,digital_centre,Charmanika Union Digital Centre,চরমানিকা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Charmanika,চরমানিকা,,,source,https://charmanikaup.bhola.gov.bd/
+4114,digital_centre,Dalchar Union Digital Centre,ঢালচর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Dalchar,ঢালচর,,,source,https://dalcharup.bhola.gov.bd/
+4115,digital_centre,Hazarigonj Union Digital Centre,হাজারীগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Hazarigonj,হাজারীগঞ্জ,,,source,https://hazarigonjup.bhola.gov.bd/
+4116,digital_centre,Jahanpur Union Digital Centre,জাহানপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Jahanpur,জাহানপুর,,,source,https://jahanpurup.bhola.gov.bd/
+4117,digital_centre,Kukrimukri Union Digital Centre,কুকরীমূকরী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Kukrimukri,কুকরীমূকরী,,,source,https://kukrimukriup.bhola.gov.bd/
+4118,digital_centre,Mujibnagar Union Digital Centre,মুজিব নগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Mujibnagar,মুজিব নগর,,,source,https://mujibnagarup.bhola.gov.bd/
+4119,digital_centre,Nazrulnagar Union Digital Centre,নজরুল নগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Nazrulnagar,নজরুল নগর,,,source,https://nazrulnagarup.bhola.gov.bd/
+4120,digital_centre,Nilkomol Union Digital Centre,নীলকমল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Nilkomol,নীলকমল,,,source,https://nilkomolup.bhola.gov.bd/
+4121,digital_centre,Nurabad Union Digital Centre,নুরাবাদ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Nurabad,নুরাবাদ,,,source,https://nurabadup.bhola.gov.bd/
+4122,digital_centre,Osmangonj Union Digital Centre,ওসমানগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Osmangonj,ওসমানগঞ্জ,,,source,https://osmangonjup.bhola.gov.bd/
+4123,digital_centre,Rasulpur Union Digital Centre,রসুলপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Rasulpur,রসুলপুর,,,source,https://rasulpurup.bhola.gov.bd/
+4124,digital_centre,Zinnagor Union Digital Centre,জিন্নাগড় ইউনিয়ন ডিজিটাল সেন্টার,,,,,Charfasson,চরফ্যাশন,Zinnagor,জিন্নাগড়,,,source,https://zinnagorup.bhola.gov.bd/
+4125,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.charfesson.bhola.gov.bd/,,Charfasson,চরফ্যাশন,,,,,source,https://pbs.charfesson.bhola.gov.bd/
+4126,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - চরফ্যাশন বিদ্যুৎ সরবরাহ, ভোলা অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - চরফ্যাশন বিদ্যুৎ সরবরাহ, ভোলা অফিস","01700709998, +880-492-374017",re.charfession@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,Charfasson,চরফ্যাশন,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+4127,electricity_office,"চরফ্যাশন বিদ্যুৎ সরবরাহ, ওজোপাডিকো, চরফ্যাশন, ভোলা","চরফ্যাশন বিদ্যুৎ সরবরাহ, ওজোপাডিকো, চরফ্যাশন, ভোলা",,wz.charfashion@gmail.com,https://wzpdcl.charfesson.bhola.gov.bd/,"আবাসিক প্রকৌশলীর কার্যালয় চরফ্যাশন বিদ্যুৎ সরবরাহ ওজোপাডিকোলিঃ, চরফ্যাশন, ভোলা",Charfasson,চরফ্যাশন,,,,,source,https://wzpdcl.charfesson.bhola.gov.bd/pages/static-pages/6978a2f335ce18e1c0670c71
+4128,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - চরফ্যাশন জোনাল অফিস","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - চরফ্যাশন জোনাল অফিস",,,https://pbs.bhola.gov.bd/,"চরফ্যাশন, ভোলা",Charfasson,চরফ্যাশন,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4129,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - চরফ্যাশন সাব-জোনাল অফিস অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - চরফ্যাশন সাব-জোনাল অফিস অভিযোগ কেন্দ্র",01769400891,,https://pbs.bhola.gov.bd/,"চরফ্যাশন, ভোলা ও ০১৭৬৯৪০০৮৯১",Charfasson,চরফ্যাশন,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4130,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - শশীভূষন অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - শশীভূষন অভিযোগ কেন্দ্র",01769402246,,https://pbs.bhola.gov.bd/,"শশীভূষন, চরফ্যাশন, ভোলা ও ০১৭৬৯৪০২২৪৬",Charfasson,চরফ্যাশন,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4131,post_office,Charfashion,,,,,,Charfasson,চরফ্যাশন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4132,post_office,Dularhat,,,,,,Charfasson,চরফ্যাশন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4133,post_office,Keramatganj,,,,,,Charfasson,চরফ্যাশন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4134,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.charfesson.bhola.gov.bd/,,Charfasson,চরফ্যাশন,,,,,source,https://post.charfesson.bhola.gov.bd/
+4135,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.charfesson.bhola.gov.bd/,,Charfasson,চরফ্যাশন,,,,,source,https://dphe.charfesson.bhola.gov.bd/
+4136,digital_centre,Char Khalipa Union Digital Centre,চর খলিফা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daulatkhan,দৌলতখান,Char Khalipa,চর খলিফা,,,source,https://charkhalipaup.bhola.gov.bd/
+4137,digital_centre,Charpata Union Digital Centre,চরপাতা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daulatkhan,দৌলতখান,Charpata,চরপাতা,,,source,https://charpataup.bhola.gov.bd/
+4138,digital_centre,Hazipur Union Digital Centre,হাজীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daulatkhan,দৌলতখান,Hazipur,হাজীপুর,,,source,https://hazipurup.bhola.gov.bd/
+4139,digital_centre,Madanpur Union Digital Centre,মদনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daulatkhan,দৌলতখান,Madanpur,মদনপুর,,,source,https://madanpurup.bhola.gov.bd/
+4140,digital_centre,Madua Union Digital Centre,মেদুয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daulatkhan,দৌলতখান,Madua,মেদুয়া,,,source,https://maduaup.bhola.gov.bd/
+4141,digital_centre,North Joy Nagar Union Digital Centre,উত্তর জয়নগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,,,source,https://northjoynagarup.bhola.gov.bd/
+4142,digital_centre,Sayedpur Union Digital Centre,সৈয়দপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daulatkhan,দৌলতখান,Sayedpur,সৈয়দপুর,,,source,https://sayedpurup.bhola.gov.bd/
+4143,digital_centre,Vhovanipur Union Digital Centre,ভবানীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Daulatkhan,দৌলতখান,Vhovanipur,ভবানীপুর,,,source,https://vhovanipurup.bhola.gov.bd/
+4144,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.doulatkhan.bhola.gov.bd/,,Daulatkhan,দৌলতখান,,,,,source,https://pbs.doulatkhan.bhola.gov.bd/
+4145,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - দৌলতখান এরিয়া অফিস অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - দৌলতখান এরিয়া অফিস অভিযোগ কেন্দ্র",01769400887,,https://pbs.bhola.gov.bd/,"দৌলতখান, ভোলা ও ০১৭৬৯৪০০৮৮৭",Daulatkhan,দৌলতখান,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4146,post_office,Doulatkhan,,,,,,Daulatkhan,দৌলতখান,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4147,post_office,Hajipur,,,,,,Daulatkhan,দৌলতখান,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4148,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.doulatkhan.bhola.gov.bd/,,Daulatkhan,দৌলতখান,,,,,source,https://dphe.doulatkhan.bhola.gov.bd/
+4149,digital_centre,Hazirhat Union Digital Centre,হাজীর হাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Monpura,মনপুরা,Hazirhat,হাজীর হাট,,,source,https://hazirhatup.bhola.gov.bd/
+4150,digital_centre,Monpura Union Digital Centre,মনপুরা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Monpura,মনপুরা,Monpura,মনপুরা,,,source,https://monpuraup.bhola.gov.bd/
+4151,digital_centre,North Sakuchia Union Digital Centre,উত্তর সাকুচিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Monpura,মনপুরা,North Sakuchia,উত্তর সাকুচিয়া,,,source,https://sakuchianorthup.bhola.gov.bd/
+4152,digital_centre,South Sakuchia Union Digital Centre,দক্ষিন সাকুচিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Monpura,মনপুরা,South Sakuchia,দক্ষিন সাকুচিয়া,,,source,https://sakuchiasouthup.bhola.gov.bd/
+4153,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - মনপুরা বিদ্যুৎ সরবরাহ, ভোলা অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - মনপুরা বিদ্যুৎ সরবরাহ, ভোলা অফিস",01700709704,re.monpura@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,Monpura,মনপুরা,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+4154,electricity_office,"মনপুরা বিদ্যুৎ সরবরাহ, ওজোপাডিকো, মনপুরা, ভোলা","মনপুরা বিদ্যুৎ সরবরাহ, ওজোপাডিকো, মনপুরা, ভোলা",,,https://wzpdcl.monpura.bhola.gov.bd/,,Monpura,মনপুরা,,,,,source,https://wzpdcl.monpura.bhola.gov.bd/
+4155,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.monpura.bhola.gov.bd/,,Monpura,মনপুরা,,,,,source,https://dphe.monpura.bhola.gov.bd/
+4156,digital_centre,Baro Molongchora Union Digital Centre,বড় মলংচড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tazumuddin,তজুমদ্দিন,Baro Molongchora,বড় মলংচড়া,,,source,https://baromolongchoraup.bhola.gov.bd/
+4157,digital_centre,Chadpur Union Digital Centre,চাঁদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tazumuddin,তজুমদ্দিন,Chadpur,চাঁদপুর,,,source,https://chadpurup.bhola.gov.bd/
+4158,digital_centre,Chanchra Union Digital Centre,চাচঁড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tazumuddin,তজুমদ্দিন,Chanchra,চাচঁড়া,,,source,https://chanchraup.bhola.gov.bd/
+4159,digital_centre,Shambupur Union Digital Centre,শম্ভুপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tazumuddin,তজুমদ্দিন,Shambupur,শম্ভুপুর,,,source,https://shambupurup.bhola.gov.bd/
+4160,digital_centre,Sonapur Union Digital Centre,সোনাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Tazumuddin,তজুমদ্দিন,Sonapur,সোনাপুর,,,source,https://sonapurup.bhola.gov.bd/
+4161,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - তজুমদ্দিন অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - তজুমদ্দিন অভিযোগ কেন্দ্র",01769400890,,https://pbs.bhola.gov.bd/,"তজুমদ্দিন, ভোলা ও ০১৭৬৯৪০০৮৯০",Tazumuddin,তজুমদ্দিন,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4162,post_office,ডাক বিভাগ,ডাক বিভাগ,,,https://post.tazumuddin.bhola.gov.bd/,,Tazumuddin,তজুমদ্দিন,,,,,source,https://post.tazumuddin.bhola.gov.bd/
+4163,telecom_office,Bangladesh Telecommunications Company Limited (Head Office),বাংলাদেশ টেলিকমিউনিকেশনস কোম্পানি লিমিটেড,"+880 2 48311500, 02-58312345","md@btcl.gov.bd, noc@btcl.gov.bd",https://btcl.gov.bd/,,Tazumuddin,তজুমদ্দিন,,,,,source,https://btcl.gov.bd/pages/static-pages/6922defd933eb65569e1ef5b
+4164,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,,https://dphe.tazumuddin.bhola.gov.bd/,,Tazumuddin,তজুমদ্দিন,,,,,source,https://dphe.tazumuddin.bhola.gov.bd/
+4165,digital_centre,Badarpur Union Digital Centre,বদরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lalmohan,লালমোহন,Badarpur,বদরপুর,,,source,https://badarpurup.bhola.gov.bd/
+4166,digital_centre,Charbhuta Union Digital Centre,চরভূতা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lalmohan,লালমোহন,Charbhuta,চরভূতা,,,source,https://charbhutaup.bhola.gov.bd/
+4167,digital_centre,Dholigour Nagar Union Digital Centre,ধলীগৌর নগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lalmohan,লালমোহন,Dholigour Nagar,ধলীগৌর নগর,,,source,https://dholigournagarup.bhola.gov.bd/
+4168,digital_centre,Farajgonj Union Digital Centre,ফরাজগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lalmohan,লালমোহন,Farajgonj,ফরাজগঞ্জ,,,source,https://farajgonjup.bhola.gov.bd/
+4169,digital_centre,Kalma Union Digital Centre,কালমা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lalmohan,লালমোহন,Kalma,কালমা,,,source,https://kalmaup.bhola.gov.bd/
+4170,digital_centre,Lalmohan Union Digital Centre,লালমোহন ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lalmohan,লালমোহন,Lalmohan,লালমোহন,,,source,https://lalmohanup.bhola.gov.bd/
+4171,digital_centre,Lord Hardinge Union Digital Centre,লর্ড হার্ডিঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lalmohan,লালমোহন,Lord Hardinge,লর্ড হার্ডিঞ্জ,,,source,https://lordhardingeup.bhola.gov.bd/
+4172,digital_centre,Paschim Char Umed Union Digital Centre,পশ্চিম চর উমেদ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lalmohan,লালমোহন,Paschim Char Umed,পশ্চিম চর উমেদ,,,source,https://paschimcharumedup.bhola.gov.bd/
+4173,digital_centre,Ramagonj Union Digital Centre,রমাগঞ্জ ইউনিয়ন ডিজিটাল সেন্টার,,,,,Lalmohan,লালমোহন,Ramagonj,রমাগঞ্জ,,,source,https://ramagonjup.bhola.gov.bd/
+4174,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,01769-400088,lalmohonzo.bholapbs@gmail.com,https://pbs.lalmohan.bhola.gov.bd/,,Lalmohan,লালমোহন,,,,,source,https://pbs.lalmohan.bhola.gov.bd/pages/static-pages/69788e2035ce18e1c0664b34
+4175,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - লালমোহন জোনাল অফিস","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - লালমোহন জোনাল অফিস",,,https://pbs.bhola.gov.bd/,"লালমোহন, ভোলা",Lalmohan,লালমোহন,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4176,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - লালমোহন জোনাল অফিস অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - লালমোহন জোনাল অফিস অভিযোগ কেন্দ্র",01769400888,,https://pbs.bhola.gov.bd/,"লালমোহন, ভোলা ও ০১৭৬৯৪০০৮৮৮",Lalmohan,লালমোহন,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4177,post_office,Daurihat,,,,,,Lalmohan,লালমোহন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4178,post_office,Gazaria,,,,,,Lalmohan,লালমোহন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4179,post_office,Hajirhat,,,,,,Lalmohan,লালমোহন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4180,post_office,Hatshoshiganj,,,,,,Lalmohan,লালমোহন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4181,post_office,Lalmohan UPO,,,,,,Lalmohan,লালমোহন,,,,,source,https://github.com/nuhil/bangladesh-geocode
+4182,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.lalmohan.bhola.gov.bd/,,Lalmohan,লালমোহন,,,,,source,https://post.lalmohan.bhola.gov.bd/
+4183,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,,https://dphe.lalmohan.bhola.gov.bd/,,Lalmohan,লালমোহন,,,,,source,https://dphe.lalmohan.bhola.gov.bd/
+4184,electricity_office,Bhola PBS,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা",01769404062,,https://pbs.bhola.gov.bd/,,,,,,,,source,https://pbs.bhola.gov.bd/
+4185,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - বোরহানউদ্দিন বিদ্যুৎ সরবরাহ, ভোলা অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - বোরহানউদ্দিন বিদ্যুৎ সরবরাহ, ভোলা অফিস",01700709996,re.borhanuddin@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,,,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+4186,electricity_office,"ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - ভোলা বিদ্যুৎ সরবরাহ, ভোলা অফিস","ওয়েস্ট জোন পাওয়ার ডিস্ট্রিবিউশন কোম্পানি লি. - ভোলা বিদ্যুৎ সরবরাহ, ভোলা অফিস","01700709988, +880-491-61335",xen.bhola@wzpdcl.gov.bd,https://wzpdcl.gov.bd/,,,,,,,,source,https://wzpdcl.gov.bd/pages/static-pages/6922dc49933eb65569e0f7f0
+4187,electricity_office,"পল্লী বিদ্যুতায়ন বোর্ড, ভোলা","পল্লী বিদ্যুতায়ন বোর্ড, ভোলা",,"xenrebbhola@gmail.com, xenbhola@reb.gov.bd",https://reb.bhola.gov.bd/,,,,,,,,source,https://reb.bhola.gov.bd/pages/static-pages/6978a3cb35ce18e1c067457d
+4188,electricity_office,"পল্লী বিদ্যুতায়ন বোর্ড, ভোলা - নির্বাহী প্রকৌশলী (সিষ্টেম অপারেশন ও বিতরণ) এর কার্যালয়","পল্লী বিদ্যুতায়ন বোর্ড, ভোলা - নির্বাহী প্রকৌশলী (সিষ্টেম অপারেশন ও বিতরণ) এর কার্যালয়",+0247-9966245,,https://reb.bhola.gov.bd/,"বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড, ভোলা। মোহনা ভবন, বাড়ী নং-৪১৭/৯ বীরশ্রেষ্ঠ মোস্তফা কামাল বাস টার্মিনাল, ভোলা সদর, ভোলা",Bhola Sadar,ভোলা সদর,,,,,text,https://reb.bhola.gov.bd/pages/static-pages/697895ad35ce18e1c066adf2
+4189,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - খেয়াঘাট অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - খেয়াঘাট অভিযোগ কেন্দ্র",01769402097,,https://pbs.bhola.gov.bd/,"খেয়াঘাট, ভোলা ও ০১৭৬৯৪০২০৯৭",,,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4190,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - তজুমুদ্দিন সাব-জোনাল অফিস","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - তজুমুদ্দিন সাব-জোনাল অফিস",,,https://pbs.bhola.gov.bd/,"তজুমু্দ্দিন, ভোলা",,,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4191,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - দঃআইচা সাব-জোনাল অফিস","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - দঃআইচা সাব-জোনাল অফিস",,,https://pbs.bhola.gov.bd/,"দঃআইচা, ভোলা",,,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4192,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - পরানগঞ্জ জোনাল অফিস","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - পরানগঞ্জ জোনাল অফিস",,,https://pbs.bhola.gov.bd/,"পরানগঞ্জ, ভোলা",,,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4193,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - বোরহানউদ্দিন অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - বোরহানউদ্দিন অভিযোগ কেন্দ্র",01769400889,,https://pbs.bhola.gov.bd/,"বোরহানউদ্দিন, ভোলা ও ০১৭৬৯৪০০৮৮৯",,,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4194,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - বোরহানউদ্দিন সাব-জোনাল অফিস","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - বোরহানউদ্দিন সাব-জোনাল অফিস",,,https://pbs.bhola.gov.bd/,"বোরহানউদ্দিন, ভোলা",,,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4195,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - ভোলা এরিয়া অফিস অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - ভোলা এরিয়া অফিস অভিযোগ কেন্দ্র",01769400885,,https://pbs.bhola.gov.bd/,"পরানগঞ্জ, ভোলা ও ০১৭৬৯৪০০৮৮৫",,,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4196,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - ভোলা পবিস (সদর)","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - ভোলা পবিস (সদর)",,,https://pbs.bhola.gov.bd/,"বাংলাবাজার, ভোলা",,,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4197,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - শান্তির হাট অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - শান্তির হাট অভিযোগ কেন্দ্র",01769402562,,https://pbs.bhola.gov.bd/,"শান্তির হাট, ভোলা ও ০১৭৬৯৪০২৫৬২",,,,,,,source,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4198,electricity_office,"ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - সদর দপ্তর অভিযোগ কেন্দ্র","ভোলা পল্লী বিদ্যুৎ সমিতি, ভোলা - সদর দপ্তর অভিযোগ কেন্দ্র",01769400886,,https://pbs.bhola.gov.bd/,"বাংলবাজার, ভোলা ও ০১৭৬৯৪০০৮৮৬",Bhola Sadar,ভোলা সদর,,,,,text,https://pbs.bhola.gov.bd/pages/static-pages/69789ba535ce18e1c066fa3a
+4199,electricity_office,"ভোলা বিদ্যুৎ সরবরাহ, ওজোপাডিকো, ভোলা","ভোলা বিদ্যুৎ সরবরাহ, ওজোপাডিকো, ভোলা",,,https://wzpdcl.bhola.gov.bd/,,,,,,,,source,https://wzpdcl.bhola.gov.bd/
+4200,gas_office,সুন্দরবন গ্যাস কোম্পানী লিমিটেড - ভোলা আঞ্চলিক বিপণন কার্যালয়,সুন্দরবন গ্যাস কোম্পানী লিমিটেড - ভোলা আঞ্চলিক বিপণন কার্যালয়,+8802-478894377,abikabhola@sgcl.gov.bd,https://sgcl.gov.bd/,"খেয়াঘাট সড়ক, চরনোয়াবাদ, ভোলা",,,,,,,source,https://sgcl.gov.bd/pages/static-pages/6922dc4c933eb65569e0f907
+4201,post_office,Bhola Central Post Office,,,,,,Bhola Sadar,ভোলা সদর,,,22.687073,90.644511,coordinates,https://www.openstreetmap.org/way/1030318559
+4202,post_office,Chayolta Toli Post Office,,,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.594159,90.682719,coordinates,https://www.openstreetmap.org/node/6105800251
+4203,post_office,Joynogor post ofice,,,,,,Daulatkhan,দৌলতখান,North Joy Nagar,উত্তর জয়নগর,22.593503,90.658937,coordinates,https://www.openstreetmap.org/node/6105800617
+4204,post_office,Post office In front of Talukdar hosue,,,,,,Borhanuddin,বোরহান উদ্দিন,Deula,দেউলা,22.446520,90.700915,coordinates,https://www.openstreetmap.org/node/6106909761
+4205,telecom_office,"বিটিসিএল, ভোলা","বিটিসিএল, ভোলা","049161777, 049162255",sdet.btcl.bhola@gmail.com,https://btcl.bhola.gov.bd/,,,,,,,,source,https://btcl.bhola.gov.bd/pages/static-pages/6978a39e35ce18e1c06731eb
+4206,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, ভোলা","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, ভোলা",,ee.bhola@dphe.gov.bd,https://dphe.bhola.gov.bd/,,,,,,,,source,https://dphe.bhola.gov.bd/pages/static-pages/69789b8d35ce18e1c066efef

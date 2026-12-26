@@ -1,0 +1,16 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+743,bus_terminal,Moulvibazar Bus Terminal,মৌলভীবাজার বাস টার্মিনাল,,Moulvibazar,Moulvibazar Sadar,মৌলভীবাজার সদর,,,24.485682,91.765851,coordinates,https://www.openstreetmap.org/node/5211881212
+744,bus_terminal,Sherpur Bus Stand,,,,Moulvibazar Sadar,মৌলভীবাজার সদর,Khalilpur,খলিলপুর,24.626990,91.677763,coordinates,https://www.openstreetmap.org/node/5168466295
+745,railway_station,Baramchal,বরমচাল,,,Kulaura,কুলাউড়া,Baramchal,বরমচাল,24.587583,91.978853,coordinates,https://www.openstreetmap.org/node/9846256978
+746,railway_station,Barlekha,বড়লেখা,,,Baralekha,বড়লেখা,,,24.705269,92.191107,coordinates,https://www.openstreetmap.org/node/4885600898
+747,railway_station,Bhanugach Railway Station,ভানুগাছ রেল স্টেশন,,"Railway Station Road, Komol Ganj",Kamalganj,কমলগঞ্জ,Kamalgonj,কমলগঞ্জ,24.351743,91.841292,coordinates,https://www.openstreetmap.org/node/2571271408
+748,railway_station,Kalaura Junction,কুলাউড়া জংশন,56004,,Kulaura,কুলাউড়া,,,24.522557,92.036661,coordinates,
+749,railway_station,Monu Rail Station,মনু রেল স্টেশন,,Kulaura,Kulaura,কুলাউড়া,Hazipur,হাজীপুর,24.426032,91.939108,coordinates,https://www.openstreetmap.org/node/10613937592
+750,railway_station,Shahbazpur,শাহবাজপুর,,,Baralekha,বড়লেখা,Uttar Shahbajpur,উত্তর শাহবাজপুর,24.804231,92.236862,coordinates,https://www.openstreetmap.org/node/830103537
+751,railway_station,Shamshernagar Railway Station,শমশেরনগর,,,Kamalganj,কমলগঞ্জ,Shamshernagar,শমশেরনগর,24.382882,91.900396,coordinates,https://www.openstreetmap.org/node/2572009861
+752,railway_station,Sreemangal Railway Station,শ্রীমঙ্গল,71350,"Sreemangal, 3210",Sreemangal,শ্রীমঙ্গল,,,24.306613,91.734825,coordinates,
+753,railway_station,Tilagaon Railway Station,টিলাগাঁও রেলওয়ে স্টেশন,,3231,Kulaura,কুলাউড়া,Tilagaon,টিলাগাঁও,24.439496,91.955026,coordinates,https://www.openstreetmap.org/way/497870360
+754,railway_station,কাঁঠালতলী,কাঁঠালতলী,,,Baralekha,বড়লেখা,,,24.672406,92.170700,coordinates,https://www.openstreetmap.org/node/7601439483
+755,railway_station,জুড়ী,জুড়ী,,,Juri,জুড়ী,Jafornagar,জায়ফরনগর,24.593916,92.115944,coordinates,https://www.openstreetmap.org/node/7601439532
+756,railway_station,দক্ষিণভাগ,দক্ষিণভাগ,,,Baralekha,বড়লেখা,Dakshinbhag Dakkhin,দক্ষিণভাগ (দক্ষিণ),24.637966,92.161306,coordinates,https://www.openstreetmap.org/node/7601439494
+757,railway_station,মুড়াউল,মুড়াউল,,,Baralekha,বড়লেখা,Dakkhin Shahbajpur,দক্ষিণ শাহবাজপুর,24.757010,92.209082,coordinates,https://www.openstreetmap.org/node/7601435381

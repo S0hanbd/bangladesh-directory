@@ -1,0 +1,4 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+438,ferry_ghat,Nawra Ghat,,Kalia,কালিয়া,Salamabad,সালামাবাদ,23.056528,89.644849,coordinates,https://www.openstreetmap.org/node/5283250843
+439,railway_station,নড়াইল,নড়াইল,Narail Sadar,নড়াইল সদর,,,23.176970,89.495664,coordinates,https://www.openstreetmap.org/node/8737709420
+440,railway_station,লোহাগড়া,লোহাগড়া,Lohagara,লোহাগড়া,Joypur,জয়পুর,23.202144,89.638832,coordinates,https://www.openstreetmap.org/node/8737709419

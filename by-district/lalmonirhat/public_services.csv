@@ -1,0 +1,73 @@
+﻿source_id,category,name,bn_name,phone,email,website,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+6993,digital_centre,Barobari Union Digital Centre,বড়বাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Barobari,বড়বাড়ী,,,source,https://barobariup.lalmonirhat.gov.bd/
+6994,digital_centre,Gokunda Union Digital Centre,গোকুন্ডা ইউনিয়ন ডিজিটাল সেন্টার,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Gokunda,গোকুন্ডা,,,source,https://gokundaup.lalmonirhat.gov.bd/
+6995,digital_centre,Harati Union Digital Centre,হারাটি ইউনিয়ন ডিজিটাল সেন্টার,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Harati,হারাটি,,,source,https://haratiup.lalmonirhat.gov.bd/
+6996,digital_centre,Khuniagachh Union Digital Centre,খুনিয়াগাছ ইউনিয়ন ডিজিটাল সেন্টার,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Khuniagachh,খুনিয়াগাছ,,,source,https://khuniagachhup.lalmonirhat.gov.bd/
+6997,digital_centre,Kulaghat Union Digital Centre,কুলাঘাট ইউনিয়ন ডিজিটাল সেন্টার,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Kulaghat,কুলাঘাট,,,source,https://kulaghatup.lalmonirhat.gov.bd/
+6998,digital_centre,Mogolhat Union Digital Centre,মোগলহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Mogolhat,মোগলহাট,,,source,https://mogolhatup.lalmonirhat.gov.bd/
+6999,digital_centre,Mohendranagar Union Digital Centre,মহেন্দ্রনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Mohendranagar,মহেন্দ্রনগর,,,source,https://mohendranagarup.lalmonirhat.gov.bd/
+7000,digital_centre,Panchagram Union Digital Centre,পঞ্চগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Panchagram,পঞ্চগ্রাম,,,source,https://panchagramup.lalmonirhat.gov.bd/
+7001,digital_centre,Rajpur Union Digital Centre,রাজপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Rajpur,রাজপুর,,,source,https://rajpurup.lalmonirhat.gov.bd/
+7002,post_office,Kulaghat SO,,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7003,post_office,Lalmonirhat Sadar,,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7004,post_office,Moghalhat Post Office,,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Mogolhat,মোগলহাট,25.995847,89.457168,coordinates,https://www.openstreetmap.org/way/541862371
+7005,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, সদর, লালমনিরহাট","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, সদর, লালমনিরহাট",,,https://dphe.sadar.lalmonirhat.gov.bd/,Lalmonirhat Sadar,লালমনিরহাট সদর,,,,,source,https://dphe.sadar.lalmonirhat.gov.bd/
+7006,digital_centre,Bhotmari Union Digital Centre,ভোটমারী ইউনিয়ন ডিজিটাল সেন্টার,,,,Kaliganj,কালীগঞ্জ,Bhotmari,ভোটমারী,,,source,https://bhotmariup.lalmonirhat.gov.bd/
+7007,digital_centre,Cholbola Union Digital Centre,চলবলা ইউনিয়ন ডিজিটাল সেন্টার,,,,Kaliganj,কালীগঞ্জ,Cholbola,চলবলা,,,source,https://cholbolaup.lalmonirhat.gov.bd/
+7008,digital_centre,Chondropur Union Digital Centre,চন্দ্রপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Kaliganj,কালীগঞ্জ,Chondropur,চন্দ্রপুর,,,source,https://chondropurup.lalmonirhat.gov.bd/
+7009,digital_centre,Dologram Union Digital Centre,দলগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,Kaliganj,কালীগঞ্জ,Dologram,দলগ্রাম,,,source,https://dologramup.lalmonirhat.gov.bd/
+7010,digital_centre,Goral Union Digital Centre,গোড়ল ইউনিয়ন ডিজিটাল সেন্টার,,,,Kaliganj,কালীগঞ্জ,Goral,গোড়ল,,,source,https://goralup.lalmonirhat.gov.bd/
+7011,digital_centre,Kakina Union Digital Centre,কাকিনা ইউনিয়ন ডিজিটাল সেন্টার,,,,Kaliganj,কালীগঞ্জ,Kakina,কাকিনা,,,source,https://kakinaup.lalmonirhat.gov.bd/
+7012,digital_centre,Modati Union Digital Centre,মদাতী ইউনিয়ন ডিজিটাল সেন্টার,,,,Kaliganj,কালীগঞ্জ,Modati,মদাতী,,,source,https://modatiup.lalmonirhat.gov.bd/
+7013,digital_centre,Tushbhandar Union Digital Centre,তুষভান্ডার ইউনিয়ন ডিজিটাল সেন্টার,,,,Kaliganj,কালীগঞ্জ,Tushbhandar,তুষভান্ডার,,,source,https://tushbhandarup.lalmonirhat.gov.bd/
+7014,electricity_office,"কালীগঞ্জ বিদ্যুৎ সরবরাহ, বিদ্যুৎ উন্নয়ন বোর্ড কালীগঞ্জ, লালমনিরহাট","কালীগঞ্জ বিদ্যুৎ সরবরাহ, বিদ্যুৎ উন্নয়ন বোর্ড কালীগঞ্জ, লালমনিরহাট",,,https://pdb.kaliganj.lalmonirhat.gov.bd/,Kaliganj,কালীগঞ্জ,,,,,source,https://pdb.kaliganj.lalmonirhat.gov.bd/
+7015,post_office,Tushbhandar,,,,,Kaliganj,কালীগঞ্জ,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7016,post_office,Upazila Post Office,Upazila Post Office,,,https://post.kaliganj.lalmonirhat.gov.bd/,Kaliganj,কালীগঞ্জ,,,,,source,https://post.kaliganj.lalmonirhat.gov.bd/
+7017,water_office,"জনস্বাস্থ্য প্রকৌশল অফিস, কালীগঞ্জ, লালমনিরহাট","জনস্বাস্থ্য প্রকৌশল অফিস, কালীগঞ্জ, লালমনিরহাট",,,https://dphe.kaliganj.lalmonirhat.gov.bd/,Kaliganj,কালীগঞ্জ,,,,,source,https://dphe.kaliganj.lalmonirhat.gov.bd/
+7018,digital_centre,Barokhata Union Digital Centre,বড়খাতা ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Barokhata,বড়খাতা,,,source,https://barokhataup.lalmonirhat.gov.bd/
+7019,digital_centre,Dawabari Union Digital Centre,ডাউয়াবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Dawabari,ডাউয়াবাড়ী,,,source,https://dawabariup.lalmonirhat.gov.bd/
+7020,digital_centre,Fakirpara Union Digital Centre,ফকিরপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Fakirpara,ফকিরপাড়া,,,source,https://fakirparaup.lalmonirhat.gov.bd/
+7021,digital_centre,Goddimari Union Digital Centre,গড্ডিমারী ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Goddimari,গড্ডিমারী,,,source,https://goddimariup.lalmonirhat.gov.bd/
+7022,digital_centre,Gotamari Union Digital Centre,গোতামারী ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Gotamari,গোতামারী,,,source,https://gotamariup.lalmonirhat.gov.bd/
+7023,digital_centre,Nowdabas Union Digital Centre,নওদাবাস ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Nowdabas,নওদাবাস,,,source,https://nowdabasup.lalmonirhat.gov.bd/
+7024,digital_centre,Paticapara Union Digital Centre,পাটিকাপাড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Paticapara,পাটিকাপাড়া,,,source,https://paticaparaup.lalmonirhat.gov.bd/
+7025,digital_centre,Shaniajan Union Digital Centre,সানিয়াজান ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Shaniajan,সানিয়াজান,,,source,https://shaniajanup.lalmonirhat.gov.bd/
+7026,digital_centre,Sindurna Union Digital Centre,সিন্দুর্ণা ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Sindurna,সিন্দুর্ণা,,,source,https://sindurnaup.lalmonirhat.gov.bd/
+7027,digital_centre,Singimari Union Digital Centre,সিংগীমারী ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Singimari,সিংগীমারী,,,source,https://singimariup.lalmonirhat.gov.bd/
+7028,digital_centre,Tongvhanga Union Digital Centre,টংভাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Tongvhanga,টংভাঙ্গা,,,source,https://tongvhangaup.lalmonirhat.gov.bd/
+7029,digital_centre,Vhelaguri Union Digital Centre,ভেলাগুড়ি ইউনিয়ন ডিজিটাল সেন্টার,,,,Hatibandha,হাতীবান্ধা,Vhelaguri,ভেলাগুড়ি,,,source,https://vhelaguriup.lalmonirhat.gov.bd/
+7030,post_office,Hatibandha,,,,,Hatibandha,হাতীবান্ধা,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7031,post_office,Upazila Post Office,Upazila Post Office,,,https://post.hatibandha.lalmonirhat.gov.bd/,Hatibandha,হাতীবান্ধা,,,,,source,https://post.hatibandha.lalmonirhat.gov.bd/
+7032,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, হাতীবান্ধা, লালমনিরহাট","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, হাতীবান্ধা, লালমনিরহাট",,"ae.lal.hat@dphe.gov.bd, dphe.hatibandha@yahoo.com",https://dphe.hatibandha.lalmonirhat.gov.bd/,Hatibandha,হাতীবান্ধা,,,,,source,https://dphe.hatibandha.lalmonirhat.gov.bd/pages/static-pages/69774bffc4774958d7c17fc1
+7033,digital_centre,Baura Union Digital Centre,বাউড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Patgram,পাটগ্রাম,Baura,বাউড়া,,,source,https://bauraup.lalmonirhat.gov.bd/
+7034,digital_centre,Burimari Union Digital Centre,বুড়িমারী ইউনিয়ন ডিজিটাল সেন্টার,,,,Patgram,পাটগ্রাম,Burimari,বুড়িমারী,,,source,https://burimariup.lalmonirhat.gov.bd/
+7035,digital_centre,Jagatber Union Digital Centre,জগতবেড় ইউনিয়ন ডিজিটাল সেন্টার,,,,Patgram,পাটগ্রাম,Jagatber,জগতবেড়,,,source,https://jagatberup.lalmonirhat.gov.bd/
+7036,digital_centre,Jongra Union Digital Centre,জোংড়া ইউনিয়ন ডিজিটাল সেন্টার,,,,Patgram,পাটগ্রাম,Jongra,জোংড়া,,,source,https://jongraup.lalmonirhat.gov.bd/
+7037,digital_centre,Kuchlibari Union Digital Centre,কুচলিবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Patgram,পাটগ্রাম,Kuchlibari,কুচলিবাড়ী,,,source,https://kuchlibariup.lalmonirhat.gov.bd/
+7038,digital_centre,Patgram Union Digital Centre,পাটগ্রাম ইউনিয়ন ডিজিটাল সেন্টার,,,,Patgram,পাটগ্রাম,Patgram,পাটগ্রাম,,,source,https://patgramup.lalmonirhat.gov.bd/
+7039,digital_centre,Sreerampur Union Digital Centre,শ্রীরামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Patgram,পাটগ্রাম,Sreerampur,শ্রীরামপুর,,,source,https://sreerampurup.lalmonirhat.gov.bd/
+7040,post_office,Baura Post Office,,,,,Patgram,পাটগ্রাম,Baura,বাউড়া,26.241370,89.087773,coordinates,https://www.openstreetmap.org/node/5240586052
+7041,post_office,Burimari,,,,,Patgram,পাটগ্রাম,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7042,post_office,Patgram Post Office,,,,,Patgram,পাটগ্রাম,,,26.346881,89.025033,coordinates,https://www.openstreetmap.org/way/542030079
+7043,water_office,"উপজেলা জনস্বাস্থ্য প্রকৌশল, পাটগ্রাম, লালমনিরহাট","উপজেলা জনস্বাস্থ্য প্রকৌশল, পাটগ্রাম, লালমনিরহাট",,,https://dphe.patgram.lalmonirhat.gov.bd/,Patgram,পাটগ্রাম,,,,,source,https://dphe.patgram.lalmonirhat.gov.bd/
+7044,digital_centre,Bhadai Union Digital Centre,ভাদাই ইউনিয়ন ডিজিটাল সেন্টার,,,,Aditmari,আদিতমারী,Bhadai,ভাদাই,,,source,https://bhadaiup.lalmonirhat.gov.bd/
+7045,digital_centre,Bhelabari Union Digital Centre,ভেলাবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Aditmari,আদিতমারী,Bhelabari,ভেলাবাড়ী,,,source,https://bhelabariup.lalmonirhat.gov.bd/
+7046,digital_centre,Durgapur Union Digital Centre,দূর্গাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Aditmari,আদিতমারী,Durgapur,দূর্গাপুর,,,source,https://durgapurup.lalmonirhat.gov.bd/
+7047,digital_centre,Kamlabari Union Digital Centre,কমলাবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,Aditmari,আদিতমারী,Kamlabari,কমলাবাড়ী,,,source,https://kamlabariup.lalmonirhat.gov.bd/
+7048,digital_centre,Mohishkhocha Union Digital Centre,মহিষখোচা ইউনিয়ন ডিজিটাল সেন্টার,,,,Aditmari,আদিতমারী,Mohishkhocha,মহিষখোচা,,,source,https://mohishkhochaup.lalmonirhat.gov.bd/
+7049,digital_centre,Palashi Union Digital Centre,পলাশী ইউনিয়ন ডিজিটাল সেন্টার,,,,Aditmari,আদিতমারী,Palashi,পলাশী,,,source,https://palashiup.lalmonirhat.gov.bd/
+7050,digital_centre,Sarpukur Union Digital Centre,সারপুকুর ইউনিয়ন ডিজিটাল সেন্টার,,,,Aditmari,আদিতমারী,Sarpukur,সারপুকুর,,,source,https://sarpukurup.lalmonirhat.gov.bd/
+7051,post_office,Aditmari,,,,,Aditmari,আদিতমারী,,,,,source,https://github.com/nuhil/bangladesh-geocode
+7052,post_office,"উপজেলা পোষ্ট অফিস, আদিতমারী, লালমনিরহাট","উপজেলা পোষ্ট অফিস, আদিতমারী, লালমনিরহাট",,,https://post.aditmari.lalmonirhat.gov.bd/,Aditmari,আদিতমারী,,,,,source,https://post.aditmari.lalmonirhat.gov.bd/
+7053,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, আদিতমারী, লালমনিরহাট","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, আদিতমারী, লালমনিরহাট",,eng.asifmustafa123@gmail.com,https://dphe.aditmari.lalmonirhat.gov.bd/,Aditmari,আদিতমারী,,,,,source,https://dphe.aditmari.lalmonirhat.gov.bd/pages/static-pages/69776127c4774958d7c203ae
+7054,electricity_office,District Electricity Development Board Office,District Electricity Development Board Office,,connection.lalmonirhat@nesco.gov.bd,https://pdb.lalmonirhat.gov.bd/,,,,,,,source,https://pdb.lalmonirhat.gov.bd/pages/static-pages/69773718c4774958d7c0ccf0
+7055,electricity_office,"কুড়িগ্রাম-লালমনিরহাট পল্লী বিদ্যুৎ সমিতি - অভিযোগকেন্দ্র, লালমনিরহাট জোনাল অফিস","কুড়িগ্রাম-লালমনিরহাট পল্লী বিদ্যুৎ সমিতি - অভিযোগকেন্দ্র, লালমনিরহাট জোনাল অফিস",01769400542,,https://pbs.kurigram.gov.bd/,,,,,,,source,https://pbs.kurigram.gov.bd/pages/static-pages/69776122c4774958d7c2015e
+7056,electricity_office,"কুড়িগ্রাম-লালমনিরহাট পল্লী বিদ্যুৎ সমিতি, লালমনিরহাট জোনাল অফিস","কুড়িগ্রাম-লালমনিরহাট পল্লী বিদ্যুৎ সমিতি, লালমনিরহাট জোনাল অফিস",01769-400542,,https://pbs.lalmonirhat.gov.bd/,,,,,,,source,https://pbs.lalmonirhat.gov.bd/pages/static-pages/69774ce9c4774958d7c1a51a
+7057,post_office,Barakhata Post Office,,,,,Hatibandha,হাতীবান্ধা,Barokhata,বড়খাতা,26.203360,89.111867,coordinates,https://www.openstreetmap.org/node/5240576308
+7058,post_office,Central Post Office,,,,,Kaliganj,কালীগঞ্জ,Tushbhandar,তুষভান্ডার,25.968184,89.223591,coordinates,https://www.openstreetmap.org/way/542008939
+7059,post_office,Karimpur Postoffice,,,,,Kaliganj,কালীগঞ্জ,Tushbhandar,তুষভান্ডার,25.968051,89.202649,coordinates,https://www.openstreetmap.org/node/5240531936
+7060,post_office,Mehernagar Post office মেহের নগর পোস্ট অফিস,Mehernagar Post office মেহের নগর পোস্ট অফিস,,,,Kaliganj,কালীগঞ্জ,Tushbhandar,তুষভান্ডার,25.954991,89.241885,coordinates,https://www.openstreetmap.org/node/5240484071
+7061,post_office,Mohedranager Post Office,,,,,Lalmonirhat Sadar,লালমনিরহাট সদর,Mohendranagar,মহেন্দ্রনগর,25.874953,89.445851,coordinates,https://www.openstreetmap.org/node/5239180258
+7062,post_office,"প্রধান ডাকঘর, লালমনিরহাট","প্রধান ডাকঘর, লালমনিরহাট",,,https://post.lalmonirhat.gov.bd/,,,,,,,source,https://post.lalmonirhat.gov.bd/
+7063,telecom_office,"বাংলাদেশ টেলিকমিউনিকেশনস কোম্পানী লিঃ, লালমনিরহাট","বাংলাদেশ টেলিকমিউনিকেশনস কোম্পানী লিঃ, লালমনিরহাট",,,https://btcl.lalmonirhat.gov.bd/,,,,,,,source,https://btcl.lalmonirhat.gov.bd/
+7064,water_office,"জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, লালমনিরহাট","জনস্বাস্থ্য প্রকৌশল অধিদপ্তর, লালমনিরহাট",+8802589986068,ee.lalmonirhat@dphe.gov.bd,https://dphe.lalmonirhat.gov.bd/,,,,,,,source,https://dphe.lalmonirhat.gov.bd/pages/static-pages/69773920c4774958d7c0f6d5

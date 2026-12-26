@@ -1,0 +1,18 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+200,bridge,Assam Bosti Bridge,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.634551,92.167215,coordinates,https://www.openstreetmap.org/way/1167083521
+201,bridge,Kalindipur Bridge,,Rangamati Sadar,রাঙ্গামাটি সদর,,,22.654709,92.168551,coordinates,https://www.openstreetmap.org/way/1165945970
+202,canal,Shijok Chara,,Baghaichhari,বাঘাইছড়ি,Baghaichari,বাঘাইছড়ি,23.166755,92.251561,coordinates,https://www.openstreetmap.org/way/1044505971
+203,dam,Kaptai Dam,কাপ্তাই বাঁধ,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.493978,92.232545,coordinates,https://www.openstreetmap.org/way/509457945
+204,dam,Kaptai Dam,,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.494141,92.225458,coordinates,https://www.openstreetmap.org/way/1042087277
+205,peak,Dhup Tareng Peak,,Rangamati Sadar,রাঙ্গামাটি সদর,Sapchari,সাপছড়ি,22.594928,92.128730,coordinates,https://www.openstreetmap.org/node/13339183974
+206,peak,Furmon Hill,ফুরমোন পাহাড়,Rangamati Sadar,রাঙ্গামাটি সদর,Sapchari,সাপছড়ি,22.654234,92.105888,coordinates,https://www.openstreetmap.org/node/4708535529
+207,peak,Rang Tlang,,Belaichhari,বিলাইছড়ি,Farua,ফারুয়া,22.042080,92.593389,coordinates,https://www.openstreetmap.org/node/2633868686
+208,peak,Shuvolong Hill,সুভলং পাহাড়,Barkal,বরকল,Subalong,সুবলং,22.711554,92.259731,coordinates,https://www.openstreetmap.org/node/4707867077
+209,river,kachalong River,,Baghaichhari,বাঘাইছড়ি,Bongoltali,বঙ্গলতলী,23.234925,92.156713,coordinates,https://www.openstreetmap.org/way/687541579
+210,river,Karnafuli River,কর্ণফুলী নদী,Barkal,বরকল,Barkal,বরকল,22.822860,92.336838,coordinates,https://www.openstreetmap.org/way/661437161
+211,river,Karnaphuli River,কর্ণফুলী নদী,Kaptai,কাপ্তাই,Kaptai,কাপ্তাই,22.493941,92.232587,coordinates,https://www.openstreetmap.org/way/910356830
+212,river,Khawthlangtuipui,,Barkal,বরকল,Bushanchara,ভূষনছড়া,22.904702,92.413390,coordinates,https://www.openstreetmap.org/way/661437160
+213,river,Myinee River,মাইনি নদী,Langadu,লংগদু,Atarakchara,আটারকছড়া,23.073270,92.168453,coordinates,https://www.openstreetmap.org/way/1313053498
+214,river,Thega,,Jurachhari,জুরাছড়ি,Dumdumya,দুমদুম্যা,22.661265,92.523693,coordinates,https://www.openstreetmap.org/way/661431807
+215,river,Tuiliampul,,Baghaichhari,বাঘাইছড়ি,Sajek,সাজেক,23.251438,92.396256,coordinates,https://www.openstreetmap.org/way/661447705
+216,water_body,Kaptai Lake,কাপ্তাই হ্রদ,Barkal,বরকল,Subalong,সুবলং,22.759524,92.203272,coordinates,https://www.openstreetmap.org/relation/1626722

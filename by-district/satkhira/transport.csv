@@ -1,0 +1,8 @@
+﻿source_id,category,name,bn_name,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+430,bus_terminal,Bus Terminal,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.723468,89.066505,coordinates,https://www.openstreetmap.org/way/483465518
+431,bus_terminal,Munshigang Bus Station,,Shyamnagar,শ্যামনগর,Munshiganj,মুন্সীগজ্ঞ,22.268217,89.195477,coordinates,https://www.openstreetmap.org/node/6357883372
+432,bus_terminal,Narkaltola Bus Stand,,Satkhira Sadar,সাতক্ষীরা সদর,,,22.723632,89.075659,coordinates,https://www.openstreetmap.org/node/5800953637
+433,ferry_ghat,Gabura Ghat,,Shyamnagar,শ্যামনগর,Gabura,গাবুরা,22.246074,89.248908,coordinates,https://www.openstreetmap.org/node/4631030368
+434,ferry_ghat,Nildumur Ghat,,Shyamnagar,শ্যামনগর,Burigoalini,বুড়িগোয়ালিনী,22.250165,89.242288,coordinates,https://www.openstreetmap.org/node/4631030369
+435,other,Kadamtala Bus Stop,,Satkhira Sadar,সাতক্ষীরা সদর,Agardari,আগরদাড়ী,22.737543,89.062736,coordinates,https://www.openstreetmap.org/node/5800315354
+436,river_port,Basantapur River Port,বসন্তপুর নদী বন্দর,,,,,,,source,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-biwta/2024/12/ae8a9a80f6a94e2dba89d6a24157f87b.pdf

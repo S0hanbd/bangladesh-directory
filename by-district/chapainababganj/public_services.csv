@@ -1,0 +1,74 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+2122,post_office,"Deopura Post Office, Deopura - Dhormopur Rd, Deopura",,,,,,Gomastapur,গোমস্তাপুর,Parbotipur,পার্বতীপুর,24.888951,88.462297,coordinates,https://www.openstreetmap.org/node/10654473842
+2127,post_office,Gomastapur Post Office,,,,,,Gomastapur,গোমস্তাপুর,Gomostapur,গোমস্তাপুর,24.782882,88.282792,coordinates,https://www.openstreetmap.org/way/531176239
+2131,post_office,Nawabganj Head Post Office,,,,,Chapai Nawabganj,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,24.599849,88.269054,coordinates,https://www.openstreetmap.org/node/8171625942
+2141,post_office,Sahibganj Post Office শিবগঞ্জ পোস্ট অফিস,Sahibganj Post Office শিবগঞ্জ পোস্ট অফিস,,,,,Shibganj,শিবগঞ্জ,,,24.682946,88.155912,coordinates,https://www.openstreetmap.org/node/5134978062
+2339,digital_centre,Baliadanga Union Digital Centre,বালিয়াডাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Baliadanga,বালিয়াডাঙ্গা,,,source,https://baliadangaup.chapainawabganj.gov.bd/
+2340,digital_centre,Baroghoria Union Digital Centre,বারঘরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Baroghoria,বারঘরিয়া,,,source,https://baroghoriaup.chapainawabganj.gov.bd/
+2341,digital_centre,Char Anupnagar Union Digital Centre,চর অনুপনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Char Anupnagar,চর অনুপনগর,,,source,https://charaunupnagarup.chapainawabganj.gov.bd/
+2342,digital_centre,Charbagdanga Union Digital Centre,চরবাগডাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Charbagdanga,চরবাগডাঙ্গা,,,source,https://charbagdangaup.chapainawabganj.gov.bd/
+2343,digital_centre,Debinagar Union Digital Centre,দেবীনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Debinagar,দেবীনগর,,,source,https://debinagarup.chapainawabganj.gov.bd/
+2344,digital_centre,Gobratola Union Digital Centre,গোবরাতলা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Gobratola,গোবরাতলা,,,source,https://gobratolaup.chapainawabganj.gov.bd/
+2345,digital_centre,Islampur Union Digital Centre,ইসলামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Islampur,ইসলামপুর,,,source,https://islampurup.chapainawabganj.gov.bd/
+2346,digital_centre,Jhilim Union Digital Centre,ঝিলিম ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Jhilim,ঝিলিম,,,source,https://jhilimup.chapainawabganj.gov.bd/
+2347,digital_centre,Moharajpur Union Digital Centre,মহারাজপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Moharajpur,মহারাজপুর,,,source,https://moharajpurup.chapainawabganj.gov.bd/
+2348,digital_centre,Narayanpur Union Digital Centre,নারায়নপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Narayanpur,নারায়নপুর,,,source,https://narayanpurup.chapainawabganj.gov.bd/
+2349,digital_centre,Ranihati Union Digital Centre,রানীহাটি ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Ranihati,রানীহাটি,,,source,https://ranihatiup.chapainawabganj.gov.bd/
+2350,digital_centre,Shahjahanpur Union Digital Centre,শাহজাহানপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,Shahjahanpur,শাহজাহানপুর,,,source,https://shahjahanpurup.chapainawabganj.gov.bd/
+2351,post_office,Amnura,,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2352,post_office,Chapinawbganj Sadar,,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2353,post_office,Gomashtapur,,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2354,post_office,Kansart,,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2355,post_office,Manaksha,,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2356,post_office,Rajarampur,,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2357,post_office,Ramchandrapur,,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2358,post_office,Rohanpur,,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2359,post_office,Shibganj U.P.O,,,,,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2360,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,chapaisadardphe@gmail.com,https://dphe.chapainawabganjsadar.chapainawabganj.gov.bd/,,Chapainawabganj Sadar,চাঁপাইনবাবগঞ্জ সদর,,,,,source,https://dphe.chapainawabganjsadar.chapainawabganj.gov.bd/pages/static-pages/697fe57435ce18e1c06db0ef
+2361,digital_centre,Bangabari Union Digital Centre,বাঙ্গাবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gomastapur,গোমস্তাপুর,Bangabari,বাঙ্গাবাড়ী,,,source,https://bangabariup.chapainawabganj.gov.bd/
+2362,digital_centre,Boalia Union Digital Centre,বোয়ালিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gomastapur,গোমস্তাপুর,Boalia,বোয়ালিয়া,,,source,https://boaliaup.chapainawabganj.gov.bd/
+2363,digital_centre,Chowdala Union Digital Centre,চৌডালা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gomastapur,গোমস্তাপুর,Chowdala,চৌডালা,,,source,https://chowdalaup.chapainawabganj.gov.bd/
+2364,digital_centre,Gomostapur Union Digital Centre,গোমস্তাপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gomastapur,গোমস্তাপুর,Gomostapur,গোমস্তাপুর,,,source,https://gomostapurup.chapainawabganj.gov.bd/
+2365,digital_centre,Parbotipur Union Digital Centre,পার্বতীপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gomastapur,গোমস্তাপুর,Parbotipur,পার্বতীপুর,,,source,https://parbotipurup.chapainawabganj.gov.bd/
+2366,digital_centre,Rahanpur Union Digital Centre,রহনপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Gomastapur,গোমস্তাপুর,Rahanpur,রহনপুর,,,source,https://rahanpurup.chapainawabganj.gov.bd/
+2367,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.gomostapur.chapainawabganj.gov.bd/,,Gomastapur,গোমস্তাপুর,,,,,source,https://pbs.gomostapur.chapainawabganj.gov.bd/
+2368,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,dphegomastapurcpn@gmail.com,https://dphe.gomostapur.chapainawabganj.gov.bd/,,Gomastapur,গোমস্তাপুর,,,,,source,https://dphe.gomostapur.chapainawabganj.gov.bd/pages/static-pages/697f8d6735ce18e1c06bc88f
+2369,digital_centre,Fhotepur Union Digital Centre,ফতেপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nachole,নাচোল,Fhotepur,ফতেপুর,,,source,https://fhotepurup.chapainawabganj.gov.bd/
+2370,digital_centre,Kosba Union Digital Centre,কসবা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nachole,নাচোল,Kosba,কসবা,,,source,https://kosbaup.chapainawabganj.gov.bd/
+2371,digital_centre,Nachol Union Digital Centre,নাচোল ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nachole,নাচোল,Nachol,নাচোল,,,source,https://nacholup.chapainawabganj.gov.bd/
+2372,digital_centre,Nezampur Union Digital Centre,নেজামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Nachole,নাচোল,Nezampur,নেজামপুর,,,source,https://nezampurup.chapainawabganj.gov.bd/
+2373,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,01769407552,cpbsnachole@gmail.com,https://pbs.nachol.chapainawabganj.gov.bd/,,Nachole,নাচোল,,,,,source,https://pbs.nachol.chapainawabganj.gov.bd/pages/static-pages/697fa61735ce18e1c06c647d
+2374,post_office,Mandumala,,,,,,Nachole,নাচোল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2375,post_office,Nachol,,,,,,Nachole,নাচোল,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2376,post_office,উপজেলা পোস্ট অফিস,উপজেলা পোস্ট অফিস,,,https://post.nachol.chapainawabganj.gov.bd/,,Nachole,নাচোল,,,,,source,https://post.nachol.chapainawabganj.gov.bd/
+2377,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,dphenachole@gmail.com,https://dphe.nachol.chapainawabganj.gov.bd/,,Nachole,নাচোল,,,,,source,https://dphe.nachol.chapainawabganj.gov.bd/pages/static-pages/697f894735ce18e1c06b9398
+2378,digital_centre,Bholahat Union Digital Centre,ভোলাহাট ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bholahat,ভোলাহাট,Bholahat,ভোলাহাট,,,source,https://bholahatup.chapainawabganj.gov.bd/
+2379,digital_centre,Daldoli Union Digital Centre,দলদলী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bholahat,ভোলাহাট,Daldoli,দলদলী,,,source,https://daldoliup.chapainawabganj.gov.bd/
+2380,digital_centre,Gohalbari Union Digital Centre,গোহালবাড়ী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bholahat,ভোলাহাট,Gohalbari,গোহালবাড়ী,,,source,https://gohalbariup.chapainawabganj.gov.bd/
+2381,digital_centre,Jambaria Union Digital Centre,জামবাড়িয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Bholahat,ভোলাহাট,Jambaria,জামবাড়িয়া,,,source,https://jambariaup.chapainawabganj.gov.bd/
+2382,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,,,https://pbs.bholahat.chapainawabganj.gov.bd/,,Bholahat,ভোলাহাট,,,,,source,https://pbs.bholahat.chapainawabganj.gov.bd/
+2383,post_office,Bholahat,,,,,,Bholahat,ভোলাহাট,,,,,source,https://github.com/nuhil/bangladesh-geocode
+2384,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,উপজেলা জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,,johnph151@gmail.com,https://dphe.bholahat.chapainawabganj.gov.bd/,www.dphe.bholahat.chapainawabganj.gov.bd এই ঠিকানায়,Bholahat,ভোলাহাট,,,,,source,https://dphe.bholahat.chapainawabganj.gov.bd/pages/static-pages/697fc88235ce18e1c06d0ad0
+2385,digital_centre,Binodpur Union Digital Centre,বিনোদপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Binodpur,বিনোদপুর,,,source,https://binodpurup.chapainawabganj.gov.bd/
+2386,digital_centre,Chakkirti Union Digital Centre,চককির্তী ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Chakkirti,চককির্তী,,,source,https://chakkirtiup.chapainawabganj.gov.bd/
+2387,digital_centre,Chatrajitpur Union Digital Centre,ছত্রাজিতপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Chatrajitpur,ছত্রাজিতপুর,,,source,https://chhatrajitpurup.chapainawabganj.gov.bd/
+2388,digital_centre,Daipukuria Union Digital Centre,দাইপুকুরিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Daipukuria,দাইপুকুরিয়া,,,source,https://daipukuriaup.chapainawabganj.gov.bd/
+2389,digital_centre,Dhainagar Union Digital Centre,ধাইনগর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Dhainagar,ধাইনগর,,,source,https://dhainagarup.chapainawabganj.gov.bd/
+2390,digital_centre,Durlovpur Union Digital Centre,দুর্লভপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Durlovpur,দুর্লভপুর,,,source,https://durlovpurup.chapainawabganj.gov.bd/
+2391,digital_centre,Ghorapakhia Union Digital Centre,ঘোড়াপাখিয়া ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Ghorapakhia,ঘোড়াপাখিয়া,,,source,https://ghorapakhiaup.chapainawabganj.gov.bd/
+2392,digital_centre,Mobarakpur Union Digital Centre,মোবারকপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Mobarakpur,মোবারকপুর,,,source,https://mobarakpurup.chapainawabganj.gov.bd/
+2393,digital_centre,Monakasha Union Digital Centre,মনাকষা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Monakasha,মনাকষা,,,source,https://monakashaup.chapainawabganj.gov.bd/
+2394,digital_centre,Noyalavanga Union Digital Centre,নয়ালাভাঙ্গা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Noyalavanga,নয়ালাভাঙ্গা,,,source,https://noyalavangaup.chapainawabganj.gov.bd/
+2395,digital_centre,Panka Union Digital Centre,পাঁকা ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Panka,পাঁকা,,,source,https://pankaup.chapainawabganj.gov.bd/
+2396,digital_centre,Shahabajpur Union Digital Centre,শাহাবাজপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Shahabajpur,শাহাবাজপুর,,,source,https://shahabajpurup.chapainawabganj.gov.bd/
+2397,digital_centre,Shyampur Union Digital Centre,শ্যামপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Shyampur,শ্যামপুর,,,source,https://shyampurup.chapainawabganj.gov.bd/
+2398,digital_centre,Ujirpur Union Digital Centre,উজিরপুর ইউনিয়ন ডিজিটাল সেন্টার,,,,,Shibganj,শিবগঞ্জ,Ujirpur,উজিরপুর,,,source,https://ujirpurup.chapainawabganj.gov.bd/
+2399,electricity_office,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,উপজেলা পল্লী বিদ্যুৎ সমিতি অফিস,"01769404036, 01704106680",,https://pbs.shibganj.chapainawabganj.gov.bd/,,Shibganj,শিবগঞ্জ,,,,,source,https://pbs.shibganj.chapainawabganj.gov.bd/pages/static-pages/697f8d7c35ce18e1c06bd222
+2400,water_office,উপজেলা জনস্বাস্থ্য প্রকৌশল,উপজেলা জনস্বাস্থ্য প্রকৌশল,,"babuluu14@gmail.com, dphe.chapainawabganj@gmail.com",https://dphe.shibganj.chapainawabganj.gov.bd/,,Shibganj,শিবগঞ্জ,,,,,source,https://dphe.shibganj.chapainawabganj.gov.bd/pages/static-pages/697fdd1335ce18e1c06d9fa1
+2401,electricity_office,ChapaiNawabgonj PBS,চাঁপাইনবাবগঞ্জ পল্লী বিদ্যুৎ সমিতি,01769-400017,chapaipbs@gmail.com,https://pbs.chapainawabganj.gov.bd/,,,,,,,,source,https://pbs.chapainawabganj.gov.bd/pages/static-pages/697faa3735ce18e1c06c6d1f
+2402,electricity_office,"নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি - বিক্রয় ও বিতরণ বিভাগ ১, নেসকো, চাঁপাইনবাবগঞ্জ","নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি - বিক্রয় ও বিতরণ বিভাগ ১, নেসকো, চাঁপাইনবাবগঞ্জ",01324-278303,,https://nesco.gov.bd/,,,,,,,,source,https://nesco.gov.bd/pages/static-pages/6922dc86933eb65569e10d1e
+2403,electricity_office,"নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি - বিক্রয় ও বিতরণ বিভাগ ২, নেসকো, চাঁপাইনবাবগঞ্জ","নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসি - বিক্রয় ও বিতরণ বিভাগ ২, নেসকো, চাঁপাইনবাবগঞ্জ",01324-278304,,https://nesco.gov.bd/,,,,,,,,source,https://nesco.gov.bd/pages/static-pages/6922dc86933eb65569e10d1e
+2404,electricity_office,বিদ্যুৎ উন্নয়ন বোর্ড,বিদ্যুৎ উন্নয়ন বোর্ড,"0781-52230, 0781-52242",xen.chapai@bpdb.gov.bd,https://pdb.chapainawabganj.gov.bd/,,,,,,,,source,https://pdb.chapainawabganj.gov.bd/pages/static-pages/697fc21235ce18e1c06cfcbe
+2405,post_office,ডাক বিভাগ,ডাক বিভাগ,0781-52214,,https://post.chapainawabganj.gov.bd/,,,,,,,,source,https://post.chapainawabganj.gov.bd/pages/static-pages/697fc21235ce18e1c06cfcc3
+2406,telecom_office,"বিটিসিএল, চাঁপাইনবাবগঞ্জ","বিটিসিএল, চাঁপাইনবাবগঞ্জ",0781-52700,aechapai.btcl@gmail.com,https://btcl.chapainawabganj.gov.bd/,,,,,,,,source,https://btcl.chapainawabganj.gov.bd/pages/static-pages/697fc21135ce18e1c06cfca0
+2407,water_office,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,জনস্বাস্থ্য প্রকৌশল অধিদপ্তর,+8802587738489,dphe.chapainawabganj@gmail.com,https://dphe.chapainawabganj.gov.bd/,"হুজরাপুর, চাঁপাইনবাবগঞ্জ",,,,,,,source,https://dphe.chapainawabganj.gov.bd/

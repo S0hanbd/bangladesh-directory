@@ -1,0 +1,35 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+1,airport,Cumilla Airport,কুমিল্লা বিমানবন্দর,08176119,apmcomilla@caab.gov.bd,,,,,,,23.439098,91.188731,coordinates,
+2,bus_terminal,Companiganj Bus Station,,,,,,Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.637878,90.971050,coordinates,https://www.openstreetmap.org/node/6197151829
+3,bus_terminal,Companiganj Bus Terminal,,,,,,Muradnagar,মুরাদনগর,Nobipur (East),নবীপুর (পুর্ব),23.639724,90.971339,coordinates,https://www.openstreetmap.org/relation/9209986
+4,bus_terminal,Doulatpur Bus Station,,,,,,Lalmai,লালমাই,Bagmara (North),বাগমারা (উত্তর),23.351374,91.171867,coordinates,https://www.openstreetmap.org/node/6189291143
+5,bus_terminal,Doyal Super,,,,,কুমিল্লা - চাঁদপুর মহাসড়ক,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.418440,91.172517,coordinates,https://www.openstreetmap.org/node/12551957289
+6,bus_terminal,Gouripur Junction Bus Station,,,,,,Daudkandi,দাউদকান্দি,Gouripur,গৌরীপুর,23.530580,90.781994,coordinates,https://www.openstreetmap.org/node/5119207564
+7,bus_terminal,Jangalia Bus Terminal,,,,,Cumilla,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.434674,91.172477,coordinates,https://www.openstreetmap.org/way/337402755
+8,bus_terminal,KORER PAR BUS STATION,,,,,,Muradnagar,মুরাদনগর,Akubpur,আকুবপুর,23.742739,90.992739,coordinates,https://www.openstreetmap.org/node/4364477059
+9,bus_terminal,Laksham Bus terminal,লাকসাম বাস টার্মিনাল,,,,,Laksam,লাকসাম,,,23.237183,91.123545,coordinates,https://www.openstreetmap.org/way/1217710217
+10,bus_terminal,Muradnagar Bus Station,মুরাদনগর বাস ষ্টেশন,,,,"Muradnagar-Homna Road, Comilla, 3540",Muradnagar,মুরাদনগর,Nobipur (West),নবীপুর (পশ্চিম),23.639141,90.930631,coordinates,https://www.openstreetmap.org/way/692535916
+11,bus_terminal,Sashongasa Bus Stand,,,,,,,,,,23.467428,91.163955,coordinates,https://www.openstreetmap.org/way/657109789
+12,ferry_ghat,Ramkrisnapur Launch Ghat,,,,,,Homna,হোমনা,Chanderchor,চান্দেরচর,23.726407,90.847396,coordinates,https://www.openstreetmap.org/way/1291256276
+13,land_port,Bibir Bazar Land Port,বিবির বাজার স্থলবন্দর,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Jagannatpur,জগন্নাথপুর,23.461247,91.250444,coordinates,
+14,other,BRTC Cumilla Bus Depot,বিআরটিসি কুমিল্লা বাস ডিপো,02-08161988,,https://brtc.gov.bd,,,,,,,,source,https://brtc.gov.bd/pages/static-pages/6922e14e933eb65569e2b6c0
+15,other,Comilla Cantonment Road Junction Bus Stop কুমিল্লা সেনানিবাস জংশন,Comilla Cantonment Road Junction Bus Stop কুমিল্লা সেনানিবাস জংশন,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,,,23.478694,91.117183,coordinates,https://www.openstreetmap.org/node/5123675494
+16,other,Daudkandi Bus Stop,,,,,,Daudkandi,দাউদকান্দি,,,23.531277,90.714562,coordinates,https://www.openstreetmap.org/node/6194521697
+17,other,Eliotganj Bus Stop ইলিয়টগঞ্জ বাস স্টপ,Eliotganj Bus Stop ইলিয়টগঞ্জ বাস স্টপ,,,,,Daudkandi,দাউদকান্দি,South Eliotgonj,দক্ষিন ইলিয়টগঞ্জ,23.514090,90.868733,coordinates,https://www.openstreetmap.org/node/5119311755
+18,other,Raipur Bus Stop রায়পুর বাস স্টপ,Raipur Bus Stop রায়পুর বাস স্টপ,,,,,Daudkandi,দাউদকান্দি,North Eliotgonj,উত্তর ইলিয়টগঞ্জ,23.533887,90.830658,coordinates,https://www.openstreetmap.org/node/5119260207
+19,other,Shahidnagar Bus Stop শহীদ নগর বাস স্টপ,Shahidnagar Bus Stop শহীদ নগর বাস স্টপ,,,,,Daudkandi,দাউদকান্দি,Sundolpur,সুন্দলপুর,23.529909,90.756053,coordinates,https://www.openstreetmap.org/way/526419962
+20,railway_station,Alishwar Railway Station,আলীশ্বর রেলওয়ে স্টেশন,,,,Cumilla,Lalmai,লালমাই,Perul (North),পেরুল (উত্তর),23.306137,91.138195,coordinates,https://www.openstreetmap.org/node/11282795146
+21,railway_station,Bipulashar Station,বিপুলাসার স্টেশন,,,,Cumilla,Manoharganj,মনোহরগঞ্জ,Bipulashar,বিপুলাসার,23.077209,91.108075,coordinates,https://www.openstreetmap.org/node/10038487203
+22,railway_station,Chitoshi,চিতোষী,,,,,Barura,বরুড়া,Laxmipur,লক্ষীপুর,23.235726,91.029358,coordinates,https://www.openstreetmap.org/node/2571319154
+23,railway_station,Cumilla Railway Station,কুমিল্লা,"76358, 76353, 76028",,,,,,,,23.463641,91.166733,coordinates,
+24,railway_station,Gunboti,গুণবতী,,,,"Comilla, 3583",Chauddagram,চৌদ্দগ্রাম,Goonabati,গুনবতী,23.087673,91.297430,coordinates,https://www.openstreetmap.org/node/6887820126
+25,railway_station,Hasanpur,হাসানপুর,,,,,Nangalkot,নাঙ্গলকোট,Mokara,মোকরা,23.135506,91.237261,coordinates,https://www.openstreetmap.org/node/7740073824
+26,railway_station,Khila Train Station,,,,,Comilla,Manoharganj,মনোহরগঞ্জ,Khela,খিলা,23.171128,91.128760,coordinates,https://www.openstreetmap.org/node/9606070054
+27,railway_station,Laksham Junction,লাকসাম,,,,,Laksam,লাকসাম,,,23.254915,91.123696,coordinates,https://www.openstreetmap.org/way/1205403453
+28,railway_station,Lalmai Railway Station,লালমাই,,,,,Sadar Dakkhin,সদর দক্ষিণ,Baropara,বারপাড়া,23.356356,91.151568,coordinates,https://www.openstreetmap.org/node/4385477451
+29,railway_station,Mainamati Railway Station,ময়নামতি রেলওয়ে স্টেশন,,,https://railway.gov.bd/,Cumilla,Sadar Dakkhin,সদর দক্ষিণ,Bijoypur,বিজয়পুর,23.434710,91.171021,coordinates,https://www.openstreetmap.org/node/11282732069
+30,railway_station,Nangolkot,নাঙ্গলকোট,,,,Cumilla,Nangalkot,নাঙ্গলকোট,,,23.165343,91.201230,coordinates,https://www.openstreetmap.org/node/2571837941
+31,railway_station,Natherpetua Train Station,নাথেরপেটুয়া রেলওয়ে স্টেশন,,,,"Cumilla, 3570",Manoharganj,মনোহরগঞ্জ,Natherpetua,নাথেরপেটুয়া,23.113221,91.115424,coordinates,https://www.openstreetmap.org/node/9655483827
+32,railway_station,Rajapur,রাজাপুর,,,,,Burichang,বুড়িচং,Rajapur,রাজাপুর,23.580083,91.152285,coordinates,https://www.openstreetmap.org/node/3708384897
+33,railway_station,Sadam Rasulpur,সদর রসুলপুর,,,,,Adarsha Sadar,কুমিল্লা আদর্শ সদর,Amratoli,আমড়াতলী,23.518988,91.168319,coordinates,https://www.openstreetmap.org/node/3680546772
+34,railway_station,Shashidal Railway Station,শশীদল রেলওয়ে স্টেশন,,,,"Shashidal, Cumilla, 3500",Brahmanpara,ব্রাহ্মণপাড়া,Shashidal,শশীদল,23.638528,91.146879,coordinates,https://www.openstreetmap.org/node/13432204290

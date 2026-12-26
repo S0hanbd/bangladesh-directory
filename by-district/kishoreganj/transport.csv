@@ -1,0 +1,24 @@
+﻿source_id,category,name,bn_name,phone,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+925,bus_terminal,Bhairab,ভৈরব,,,Bhairab,ভৈরব,,,24.055164,90.984425,coordinates,https://www.openstreetmap.org/node/4551592291
+926,bus_terminal,Bhairab Bus Station,ভৈরব বাস স্টেশন,,,Bhairab,ভৈরব,,,24.055333,90.982916,coordinates,https://www.openstreetmap.org/node/5174301421
+927,bus_terminal,Borpul Bus Stand বড়পুল বাসস্ট্যান্ড,Borpul Bus Stand বড়পুল বাসস্ট্যান্ড,,Mymensingh - Kishoreganj-Bhairav highway,Kishoreganj Sadar,কিশোরগঞ্জ সদর,Latibabad,লতিবাবাদ,24.469065,90.770761,coordinates,https://www.openstreetmap.org/node/13844594801
+928,bus_terminal,Gafargaon/Bhaluka CNG Station,,,,Hossainpur,হোসেনপুর,Sidhla,সিদলা,24.416131,90.651582,coordinates,https://www.openstreetmap.org/node/5873841921
+929,bus_terminal,Gaital Bus Stand - গাইটাল বাসস্ট্যান্ড,Gaital Bus Stand - গাইটাল বাসস্ট্যান্ড,,Mymensingh-Kishoreganj Road,Kishoreganj Sadar,কিশোরগঞ্জ সদর,Latibabad,লতিবাবাদ,24.457760,90.775110,coordinates,https://www.openstreetmap.org/node/3312649670
+930,bus_terminal,Kuliarchar Bus Station,,,,Kuliarchar,কুলিয়ারচর,,,24.146519,90.929588,coordinates,https://www.openstreetmap.org/way/658137456
+931,bus_terminal,Nagua Bus Stand,,,,Kishoreganj Sadar,কিশোরগঞ্জ সদর,,,24.431108,90.773890,coordinates,https://www.openstreetmap.org/node/3312647154
+932,bus_terminal,Sylhet Bus Station,সিলেট বাস স্টেশন,,,Bhairab,ভৈরব,,,24.055286,90.983893,coordinates,https://www.openstreetmap.org/node/5174259954
+933,bus_terminal,ভৈরব বাস টারমিনাল,ভৈরব বাস টারমিনাল,,,Bhairab,ভৈরব,,,24.054885,90.981700,coordinates,https://www.openstreetmap.org/way/533332504
+934,ferry_ghat,Dighirpar,,,,Bajitpur,বাজিতপুর,Dighirpar,দিঘীরপাড়,24.232205,90.984048,coordinates,https://www.openstreetmap.org/node/5952156678
+935,ferry_ghat,Itna Ferry Ghat,,,,Itna,ইটনা,Itna,ইটনা,24.530805,91.093722,coordinates,https://www.openstreetmap.org/node/6164251819
+936,ferry_ghat,Kuliarchar Upazila Ferry Terminal,,,,Kuliarchar,কুলিয়ারচর,,,24.151408,90.934640,coordinates,https://www.openstreetmap.org/node/6163500202
+937,ferry_ghat,Mithamoin Ferry Ghat,,,,Mithamain,মিঠামইন,Mithamoin,মিঠামইন,24.416937,91.055594,coordinates,https://www.openstreetmap.org/node/6165163581
+938,ferry_ghat,Tarail Ferry Ghat,,,,Tarail,তাড়াইল,Tarail-Sachail,তাড়াইল-সাচাইল,24.545785,90.892419,coordinates,https://www.openstreetmap.org/node/6162708723
+939,ferry_ghat,Tarail Ferry Ghat 2,,,,Tarail,তাড়াইল,Tarail-Sachail,তাড়াইল-সাচাইল,24.547700,90.893419,coordinates,https://www.openstreetmap.org/node/6162783313
+940,other,Kamalpur Bus Stop,কামালপুর বাস স্টপ,,,Bhairab,ভৈরব,,,24.054028,90.987147,coordinates,https://www.openstreetmap.org/node/5174249356
+941,railway_station,Bajitpur Railway Station,বাজিতপুর,,,Bajitpur,বাজিতপুর,,,24.199723,90.913024,coordinates,https://www.openstreetmap.org/node/6153977598
+942,railway_station,Bhairab Bazar Junction,ভৈরব জংশন রেলওয়ে স্টেশন,09419470477,,Bhairab,ভৈরব,,,24.050259,90.978195,coordinates,
+943,railway_station,Gachihata,গচিহাটা,,,Katiadi,কটিয়াদী,Shahasram Dhuldia,সহশ্রাম ধুলদিয়া,24.341929,90.824569,coordinates,https://www.openstreetmap.org/node/2571356558
+944,railway_station,Kishoreganj Railway Station,কিশোরগঞ্জ রেলওয়ে স্টেশন,55245,,Kishoreganj Sadar,কিশোরগঞ্জ সদর,,,24.426305,90.788662,coordinates,
+945,railway_station,Kuliarchar Railway Station,কুলিয়ারচর,,,Kuliarchar,কুলিয়ারচর,,,24.151002,90.928675,coordinates,https://www.openstreetmap.org/node/2571458092
+946,railway_station,Manik Khali railway Station,মানিক খালী,,,Katiadi,কটিয়াদী,Chandpur,চান্দপুর,24.297937,90.846490,coordinates,https://www.openstreetmap.org/node/2571694486
+947,railway_station,Sararchar,সরারচর,,,Bajitpur,বাজিতপুর,Sararchar,সরারচর,24.218480,90.900866,coordinates,https://www.openstreetmap.org/way/395729040

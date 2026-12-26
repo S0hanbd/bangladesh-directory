@@ -1,0 +1,579 @@
+﻿source_id,category,name,bn_name,phone,email,website,address,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+15484,atm,Dutch Bangla Bank,ডাচ-বাংলা ব্যাংক,,,,,,,,,22.806771,89.577194,coordinates,https://www.openstreetmap.org/node/6146723375
+15485,atm,Mercantile Bank ATM,,,,,,,,,,22.819996,89.553234,coordinates,https://www.openstreetmap.org/node/7997115841
+15486,atm,Prime Bank,প্রাইম ব্যাংক,,,,,,,,,22.810298,89.561399,coordinates,https://www.openstreetmap.org/node/5914974405
+15487,atm,Prime Bank ATM,প্রাইম ব্যাংক এটিএম,,,,,,,,,22.806616,89.568715,coordinates,https://www.openstreetmap.org/node/3752533792
+15488,atm,Trust ATM,ট্রাস্ট এটিএম,,,,,,,,,22.842593,89.548249,coordinates,https://www.openstreetmap.org/node/6036283356
+15489,cafe,10 no Word Commitionar Tea Stall,,,,,,,,,,22.856558,89.535603,coordinates,https://www.openstreetmap.org/node/4722286689
+15490,cafe,Cafe of Sagor Vai,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.801453,89.538747,coordinates,https://www.openstreetmap.org/node/6620656852
+15491,cafe,Cafeteria,,,,,Khulna,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.898319,89.503079,coordinates,https://www.openstreetmap.org/way/189988015
+15492,cafe,Cafeteria,,,,,Khulna,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.897920,89.503216,coordinates,https://www.openstreetmap.org/way/552107187
+15493,cafe,Kader Mama,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.802521,89.537184,coordinates,https://www.openstreetmap.org/node/3576612086
+15494,cafe,Litu's Hotel,,,,,"West Tootpara Main Road, Khulna",,,,,22.802331,89.566630,coordinates,https://www.openstreetmap.org/node/6072285294
+15495,cafe,Rustom's cafe,,,,,"KU, Khulna",Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.802780,89.533089,coordinates,https://www.openstreetmap.org/node/6146661328
+15496,cinema,Janata Cinema Hall,,,,,,,,,,22.899265,89.510328,coordinates,https://www.openstreetmap.org/node/3566600299
+15497,cinema,Januta Cinema Hall,,,,,,,,,,22.899305,89.510335,coordinates,https://www.openstreetmap.org/way/350947245
+15498,cinema,Picture Palace,পিকচার প্যালেস,,,,,,,,,22.816501,89.564074,coordinates,https://www.openstreetmap.org/node/3352983417
+15499,cinema,Sangkha Cinema Hall,,,,,,,,,,22.814549,89.565275,coordinates,https://www.openstreetmap.org/node/702577420
+15500,cinema,Society Hall,,,,,,,,,,22.817083,89.565695,coordinates,https://www.openstreetmap.org/node/702577418
+15501,community_centre,Andharmanik Torun Shongho Club,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.593029,89.427736,coordinates,https://www.openstreetmap.org/way/652908020
+15502,community_centre,Atra Rainbow Youth Associations and Voluntary Blood Donation Unit,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.385253,89.264750,coordinates,https://www.openstreetmap.org/node/6126373123
+15503,community_centre,Atra village association,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.386638,89.263091,coordinates,https://www.openstreetmap.org/node/6126373128
+15504,community_centre,Bangabondhu Jubo Porishad,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.373554,89.290348,coordinates,https://www.openstreetmap.org/node/6126667151
+15505,community_centre,Borobari Social Development Foundation,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.306659,89.306037,coordinates,https://www.openstreetmap.org/node/6114040664
+15506,community_centre,Gobindapur Community Clinic,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.379942,89.262603,coordinates,https://www.openstreetmap.org/node/6126373116
+15507,community_centre,Gobindapur Pragati Youth Association,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.378884,89.263425,coordinates,https://www.openstreetmap.org/node/6126373114
+15508,community_centre,Gorkhali Kacharipara Bornali Shongho,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.590018,89.421159,coordinates,https://www.openstreetmap.org/way/652908021
+15509,community_centre,Horihorpur Akota Youth Songho,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.274000,89.322813,coordinates,https://www.openstreetmap.org/node/6114699194
+15510,community_centre,Horihorpur Progoti Youth Songho,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.269764,89.326924,coordinates,https://www.openstreetmap.org/node/6114699189
+15511,community_centre,Kalna Community Clinic,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.371157,89.287448,coordinates,https://www.openstreetmap.org/node/6126372958
+15512,community_centre,Kalna Village Association,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.382988,89.283842,coordinates,https://www.openstreetmap.org/node/6126372978
+15513,community_centre,Khajurardanga Community Clinic,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.387289,89.275243,coordinates,https://www.openstreetmap.org/node/6126373101
+15514,community_centre,Khoria Hayatkhali Community Clinic,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.391267,89.310753,coordinates,https://www.openstreetmap.org/node/6126372957
+15515,community_centre,Khoria Mothbari Community Clinic,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.358510,89.314359,coordinates,https://www.openstreetmap.org/node/6126372927
+15516,community_centre,Kopotakko Smrity Shongho,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.266238,89.320198,coordinates,https://www.openstreetmap.org/node/6114699153
+15517,community_centre,Lokha Village Association,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.365690,89.271352,coordinates,https://www.openstreetmap.org/node/6126373087
+15518,community_centre,Maharajpur Union Parishad No. 4,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.384821,89.281747,coordinates,https://www.openstreetmap.org/node/6126372979
+15519,community_centre,PJJM Officers Club,,,,,Khulna,,,,,22.861855,89.550470,coordinates,https://www.openstreetmap.org/way/550037390
+15520,community_centre,social development foundation,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.598262,89.480968,coordinates,https://www.openstreetmap.org/way/335304819
+15521,community_centre,South Deyara Para Community Clinic,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.397762,89.297312,coordinates,https://www.openstreetmap.org/node/6126372973
+15522,community_centre,South Mothbari Community Clinic,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.353001,89.323268,coordinates,https://www.openstreetmap.org/node/6126372925
+15523,community_centre,Tribal Munda resource Center,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.302641,89.305238,coordinates,https://www.openstreetmap.org/node/6114699331
+15524,drinking_water,Akhil Roy house's tubewell,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.569503,89.479681,coordinates,https://www.openstreetmap.org/node/6030080185
+15525,drinking_water,Asutush Babu house's tubewell,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.567521,89.478860,coordinates,https://www.openstreetmap.org/node/6030080186
+15526,drinking_water,Bikash Roy house's tubewell,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.547985,89.481803,coordinates,https://www.openstreetmap.org/node/6030080190
+15527,drinking_water,Diponkar Monddal's tubewell,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.562665,89.479067,coordinates,https://www.openstreetmap.org/node/6030080189
+15528,drinking_water,Khalek chana House's Tubewell,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.518989,89.472208,coordinates,https://www.openstreetmap.org/node/6030080549
+15529,drinking_water,Majhi Bari Tubewell,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.540235,89.474114,coordinates,https://www.openstreetmap.org/node/6030081101
+15530,drinking_water,Norendro roy house's tubewell,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.514287,89.472511,coordinates,https://www.openstreetmap.org/node/6030080528
+15531,drinking_water,Porajoy Nagar Mosjid r paser tubewell,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.519554,89.464052,coordinates,https://www.openstreetmap.org/node/6030080224
+15532,drinking_water,Porajoy Nagar Mosque's tubewell,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.519117,89.466594,coordinates,https://www.openstreetmap.org/node/6030080229
+15533,drinking_water,Sham Mondal house's tube well,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.566300,89.458313,coordinates,https://www.openstreetmap.org/node/6030081115
+15534,drinking_water,Subashcandra House's Tubewall,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.527378,89.473863,coordinates,https://www.openstreetmap.org/node/6030080550
+15535,factory,Bypass Saw Mill,,,,,,Dighalia,দিঘলিয়া,Aronghata,আড়ংঘাটা,22.872627,89.491680,coordinates,https://www.openstreetmap.org/node/5179712664
+15536,factory,Crescent Jute Mills,,,,,,,,,,22.866187,89.547238,coordinates,https://www.openstreetmap.org/way/545601295
+15537,factory,Factories,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.607504,89.522048,coordinates,https://www.openstreetmap.org/way/323385426
+15538,factory,Fish Processing Factories,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.607481,89.521992,coordinates,https://www.openstreetmap.org/node/3301866765
+15539,factory,Fultala Jute Mills Ltd. ফুলতলা জুট মিলস লিমিটেড,Fultala Jute Mills Ltd. ফুলতলা জুট মিলস লিমিটেড,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.977836,89.461952,coordinates,https://www.openstreetmap.org/way/534819992
+15540,factory,Guard room,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.803831,89.530112,coordinates,https://www.openstreetmap.org/node/3207905275
+15541,factory,Katkata ghat Platun,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.302800,89.309208,coordinates,https://www.openstreetmap.org/node/6114699328
+15542,factory,semi auto rice mill,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.639640,89.474754,coordinates,https://www.openstreetmap.org/node/6126339672
+15543,factory,Shagor mill/Surma mill,,,,,,Dighalia,দিঘলিয়া,Senhati,সেনহাটি,22.872287,89.546404,coordinates,https://www.openstreetmap.org/way/545523535
+15544,factory,Star mell,,,,,,Dighalia,দিঘলিয়া,Senhati,সেনহাটি,22.864651,89.555818,coordinates,https://www.openstreetmap.org/way/545674006
+15545,factory,Supet Jute Mills Ltd.,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.975445,89.467195,coordinates,https://www.openstreetmap.org/way/534819567
+15546,fast_food,KFC,,,,,,,,,,22.813332,89.555976,coordinates,https://www.openstreetmap.org/node/11007006575
+15547,fast_food,Khulna University New Cafeteria,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.802918,89.532804,coordinates,https://www.openstreetmap.org/way/1204641406
+15548,fast_food,Meghna Fast-food And Restrudent,,,,,,,,,,22.778545,89.580648,coordinates,https://www.openstreetmap.org/node/5179616824
+15549,fuel_station,Four Brothers Petrol Pump (Proposed),,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.806942,89.524905,coordinates,https://www.openstreetmap.org/way/470730084
+15550,fuel_station,Fultala Filling Station ফুলতলা ফিলিং স্টেশন,Fultala Filling Station ফুলতলা ফিলিং স্টেশন,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.977587,89.463506,coordinates,https://www.openstreetmap.org/way/534819776
+15551,fuel_station,M/S Sobhan Filling Station,এম / এস সোবহান ফিলিং স্টেশনের,,,,,Rupsa,রূপসা,Noihati,নৈহাটি,22.776352,89.605093,coordinates,https://www.openstreetmap.org/node/5317808312
+15552,fuel_station,Maria filling station মারিয়া ফিলিং স্টেশনে,Maria filling station মারিয়া ফিলিং স্টেশনে,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.805681,89.524773,coordinates,https://www.openstreetmap.org/node/5179702292
+15553,fuel_station,Meghna Oil Dipo,,,,,,,,,,22.868029,89.534934,coordinates,https://www.openstreetmap.org/way/306048641
+15554,fuel_station,Mim Filling Station,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.926390,89.485838,coordinates,https://www.openstreetmap.org/way/533982821
+15555,fuel_station,Mim Filling Station,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.943911,89.482299,coordinates,https://www.openstreetmap.org/way/534799258
+15556,fuel_station,Padma Oil Depot,,,,,,,,,,22.866960,89.532330,coordinates,https://www.openstreetmap.org/way/306048638
+15557,fuel_station,Rupa Filling Station রুপা ফিলিং স্টেশন,Rupa Filling Station রুপা ফিলিং স্টেশন,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.784688,89.540575,coordinates,https://www.openstreetmap.org/way/533971361
+15558,fuel_station,Sk Filling Station,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.934163,89.488817,coordinates,https://www.openstreetmap.org/way/534797360
+15559,fuel_station,South Bengal Service Station সাউথ বেঙ্গল সার্ভিস স্টেশন,South Bengal Service Station সাউথ বেঙ্গল সার্ভিস স্টেশন,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.980237,89.459217,coordinates,https://www.openstreetmap.org/way/534820999
+15560,fuel_station,"Super Filling Station, Phultala সুপার ফিলিং স্টেশনে, ফুলতলা","Super Filling Station, Phultala সুপার ফিলিং স্টেশনে, ফুলতলা",,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.971498,89.476259,coordinates,https://www.openstreetmap.org/way/534814891
+15561,graveyard,Bosupara Muslim Cemetry,বসুপাড়া কবরস্থান,,,,,,,,,22.810739,89.550207,coordinates,https://www.openstreetmap.org/way/336081523
+15562,graveyard,choukuni sana bari grave yard,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.390171,89.326544,coordinates,https://www.openstreetmap.org/way/651881074
+15563,graveyard,Christian Cemetry,,,,,,,,,,22.814358,89.562049,coordinates,https://www.openstreetmap.org/way/330213751
+15564,graveyard,Crematorium's basement,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.286600,89.329823,coordinates,https://www.openstreetmap.org/node/6114699228
+15565,graveyard,deluti cremetion ground,,,,,,Dacope,দাকোপ,,,22.578476,89.506731,coordinates,https://www.openstreetmap.org/node/6126763103
+15566,graveyard,Foorti Stadium,,,,,,Paikgachha,পাইকগাছা,Raruli,রাড়ুলী,22.579335,89.264237,coordinates,https://www.openstreetmap.org/way/608010212
+15567,graveyard,Goalkhali graveyard,,,,,,,,,,22.853957,89.536650,coordinates,https://www.openstreetmap.org/way/306094745
+15568,graveyard,graveyard,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.462368,89.395555,coordinates,https://www.openstreetmap.org/way/651881071
+15569,graveyard,Graveyard in front of Sanapara,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.562004,89.426546,coordinates,https://www.openstreetmap.org/way/1307767093
+15570,graveyard,Horihorpur crematorium,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.274205,89.323386,coordinates,https://www.openstreetmap.org/node/6114699193
+15571,graveyard,Kakrabuniya Gazibari Graveyard,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.575429,89.430599,coordinates,https://www.openstreetmap.org/node/6116779885
+15572,graveyard,khatail banibari cremation ground,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.598174,89.481043,coordinates,https://www.openstreetmap.org/node/6126763122
+15573,graveyard,Lakhikhkhola universal crematorium,,,,,,Koyra,কয়রা,Bagali,বাগালী,22.410066,89.291034,coordinates,https://www.openstreetmap.org/way/653725306
+15574,graveyard,Naldanga Sheikh Bari Graveyard,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.596438,89.440770,coordinates,https://www.openstreetmap.org/node/6116779175
+15575,graveyard,pankhali east para graveyard,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.626383,89.517299,coordinates,https://www.openstreetmap.org/node/6126339924
+15576,graveyard,pankhali govt graveyard,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.631832,89.497518,coordinates,https://www.openstreetmap.org/node/6126339799
+15577,graveyard,Phultala Graveyard ফুলতলা কবরস্থান,Phultala Graveyard ফুলতলা কবরস্থান,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.967821,89.477761,coordinates,https://www.openstreetmap.org/node/5185688830
+15578,graveyard,Tootpara Graveyard,,,,,,,,,,22.805927,89.569075,coordinates,https://www.openstreetmap.org/way/371695362
+15579,graveyard,Universal crematorium,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.383857,89.309793,coordinates,https://www.openstreetmap.org/way/653725286
+15580,graveyard,কবরখানা,কবরখানা,,,,,Paikgachha,পাইকগাছা,Deluti,দেলুটি,22.619583,89.409790,coordinates,https://www.openstreetmap.org/way/664568843
+15581,graveyard,দেলুটি কবরখানা,দেলুটি কবরখানা,,,,,Paikgachha,পাইকগাছা,Deluti,দেলুটি,22.601047,89.407248,coordinates,https://www.openstreetmap.org/way/335120998
+15582,graveyard,মহেশ্বেরপাশা কালিবাড়ি কবরস্থান,মহেশ্বেরপাশা কালিবাড়ি কবরস্থান,,,,,,,,,22.880222,89.506839,coordinates,https://www.openstreetmap.org/way/342426935
+15583,graveyard,মাগুরা দেলুটি কবরখানা,মাগুরা দেলুটি কবরখানা,,,,Deluti,Paikgachha,পাইকগাছা,Deluti,দেলুটি,22.612935,89.405656,coordinates,https://www.openstreetmap.org/way/664567298
+15584,guest_house,CSS Ava Center,,,,https://www.cssbd.org/,"82, Rupsha Strand Road",,,,,22.806379,89.576883,coordinates,https://www.openstreetmap.org/node/4731477022
+15585,guest_house,CSS Ava Center,,,,https://www.cssbd.org/,"83, Rupsha Strand Road, Khulna",,,,,22.806248,89.576802,coordinates,https://www.openstreetmap.org/way/551242580
+15586,guest_house,Home sweet home,,,,,,,,,,22.848155,89.545833,coordinates,https://www.openstreetmap.org/node/4986677222
+15587,guest_house,Kazi Bari Arfangashia,,,,,"Arfangashia, Arfangashia Road, Terokhada",Terokhada,তেরখাদা,Terokhada,তেরখাদা,22.976321,89.651962,coordinates,https://www.openstreetmap.org/node/9710872127
+15588,guest_house,PJJM Officers Guest House,,,,,Khulna,,,,,22.862192,89.550477,coordinates,https://www.openstreetmap.org/way/550037393
+15590,hostel,A+ Building,,,,,Khulna,,,,,22.806446,89.571563,coordinates,https://www.openstreetmap.org/node/4384847170
+15591,hostel,Baitun najat madrasha complex,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.798481,89.562907,coordinates,https://www.openstreetmap.org/way/350862163
+15592,hostel,Mangrove Hostel 7,,,,,"JuriBita Mosjid Rd, Khulna",,,,,22.842572,89.535055,coordinates,https://www.openstreetmap.org/node/9520870812
+15593,hostel,New women hostel,,,,,Khulna,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.803147,89.531315,coordinates,https://www.openstreetmap.org/node/3207905276
+15594,hostel,Womens Hostel,,,,,"Jalil Sarani, Khulna",,,,,22.835436,89.534371,coordinates,https://www.openstreetmap.org/way/305282720
+15595,hotel,castle salam,,,,,,,,,,22.810405,89.562448,coordinates,https://www.openstreetmap.org/node/6293198285
+15596,hotel,City Inn Ltd,,,cityinnltd@gmail.com,https://cityinnltd.com/,"Majid Sarani, Khulna",,,,,22.820908,89.551160,coordinates,https://www.openstreetmap.org/way/627318257
+15597,hotel,Hotel Boisakhi,,,,,,,,,,22.817605,89.564187,coordinates,https://www.openstreetmap.org/node/3352983414
+15598,hotel,Hotel Castle Salam,,,hotelcastlesalam@gmail.com,https://hotelcastlesalam.com/,"G-8, KDA Avenue, Khulna",,,,,22.809906,89.562417,coordinates,https://www.openstreetmap.org/way/627318730
+15599,hotel,Hotel Jalico,,+880412831962,jalicohotel@yahoo.com,,"77, Lower Jessore Road, Khulna-9100",,,,,22.815435,89.564195,coordinates,https://www.openstreetmap.org/node/4618207097
+15600,hotel,Hotel Millennium,,,,,"Majid Sarani, Khulna",,,,,22.820790,89.550782,coordinates,https://www.openstreetmap.org/way/627319042
+15601,hotel,Hotel Mövenpick Khulna,হোটেল মোভেনপিক ইন্টারন্যাশনাল,,,https://www.movenpick.com/en.html,"Boikali More, Jessore Road, Khulna",,,,,22.842181,89.539511,coordinates,https://www.openstreetmap.org/way/627317901
+15602,hotel,Hotel Royal International,,,,,"KDA Avenue, Khulna",,,,,22.810396,89.561809,coordinates,https://www.openstreetmap.org/way/627318729
+15603,hotel,Hotel Tiger Garden International,,,,,"01, KDA Avenue, Khulna",,,,,22.821211,89.553464,coordinates,https://www.openstreetmap.org/way/627318483
+15604,hotel,New safe hotel,,,,,,,,,,22.816114,89.563502,coordinates,https://www.openstreetmap.org/node/4423904091
+15605,hotel,Peninsular Khulna,,,,,,,,,,22.836098,89.520859,coordinates,https://www.openstreetmap.org/way/1067147128
+15606,hotel,PHULTALA ABASHIK HOTEL,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.973688,89.473291,coordinates,https://www.openstreetmap.org/way/534817378
+15607,hotel,Radisson blu Khulna,,,,,,,,,,22.813373,89.536843,coordinates,https://www.openstreetmap.org/node/9798454849
+15608,hotel,The Grand Placid,,,info@thegrandplacid.com,https://thegrandplacid.com/,"4/5, Sher-E-Bangla Road, Khulna",,,,,22.811237,89.556858,coordinates,https://www.openstreetmap.org/way/440892695
+15609,hotel,Titan international,,,,,"Sat rastar Mor, Khulna",,,,,22.810363,89.561091,coordinates,https://www.openstreetmap.org/node/3753036142
+15610,hotel,Western Inn,,+88 041-724754,westerninnkhulna@gmail.com,https://westerninnkhulna.com/,"51, লোয়ার যশোর রোড, Khulna",,,,,22.813710,89.566740,coordinates,https://www.openstreetmap.org/way/627319189
+15611,industrial_area,Ajax Jute Mills,,,,,,,,,,22.900818,89.514623,coordinates,https://www.openstreetmap.org/way/608605152
+15612,industrial_area,BADC Fertile Godown,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.911274,89.515533,coordinates,https://www.openstreetmap.org/way/350932235
+15613,industrial_area,Bangladesh Cable Shilpa Limited,,,,,,,,,,22.907361,89.515499,coordinates,https://www.openstreetmap.org/way/607951251
+15614,industrial_area,Barge Mounted Power Plant,,,,,"BIDC Road, Khulna",,,,,22.867555,89.538403,coordinates,https://www.openstreetmap.org/way/148142850
+15615,industrial_area,Bengal Printing and Packaging,,,,,,,,,,22.804133,89.580049,coordinates,https://www.openstreetmap.org/way/656187521
+15616,industrial_area,BJMC Khulna Circle,,,,,,Rupsa,রূপসা,Aichgati,আইচগাতী,22.849499,89.553836,coordinates,https://www.openstreetmap.org/way/1304969433
+15617,industrial_area,Brick Kiln,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.599786,89.519731,coordinates,https://www.openstreetmap.org/way/335094227
+15618,industrial_area,Brick Kiln,,,,,,Dumuria,ডুমুরিয়া,Ghutudia,গুটুদিয়া,22.772405,89.476675,coordinates,https://www.openstreetmap.org/way/335098302
+15619,industrial_area,brick kiln,,,,,,Dumuria,ডুমুরিয়া,Ghutudia,গুটুদিয়া,22.816600,89.450608,coordinates,https://www.openstreetmap.org/way/335100602
+15620,industrial_area,Brick Kiln,,,,,,Dumuria,ডুমুরিয়া,Vandarpara,ভান্ডারপাড়া,22.768327,89.472813,coordinates,https://www.openstreetmap.org/way/335120336
+15621,industrial_area,Brick Yard,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.760617,89.564352,coordinates,https://www.openstreetmap.org/way/335097979
+15622,industrial_area,BSCIC Industrial Estate,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.916544,89.505004,coordinates,https://www.openstreetmap.org/way/607951820
+15623,industrial_area,Daulatpur Industrial Area,,,,,,,,,,22.880102,89.521653,coordinates,https://www.openstreetmap.org/way/627314317
+15624,industrial_area,Et er vata,,,,,,Dumuria,ডুমুরিয়া,Rudaghora,রুদাঘরা,22.855591,89.403372,coordinates,https://www.openstreetmap.org/way/656041801
+15625,industrial_area,Factory Of Modern Soap,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.458421,89.336863,coordinates,https://www.openstreetmap.org/way/651786924
+15626,industrial_area,"Gas Transmission Company Limited (GTCL), Substation",,,,,,Dighalia,দিঘলিয়া,Aronghata,আড়ংঘাটা,22.874501,89.490510,coordinates,https://www.openstreetmap.org/way/533982214
+15627,industrial_area,Khalishpur Industrial Area,খালিশপুর শিল্পাঞ্চল,,,,,,,,,22.859626,89.543032,coordinates,https://www.openstreetmap.org/way/627314982
+15628,industrial_area,Khalishpur Jute Mills,,,,,"BIDC Rd, Khulna",,,,,22.865956,89.542088,coordinates,https://www.openstreetmap.org/way/545601298
+15629,industrial_area,Khulna Power Company Limited I and II,,,,,,,,,,22.868001,89.536683,coordinates,https://www.openstreetmap.org/way/1043525209
+15630,industrial_area,Khulna Shipyard,,,,http://w3.khulnashipyard.com/,,,,,,22.789202,89.579766,coordinates,https://www.openstreetmap.org/way/371641805
+15631,industrial_area,KPCL-1,,,,,,,,,,22.868219,89.537010,coordinates,https://www.openstreetmap.org/way/1043525205
+15632,industrial_area,Platinum Jubilee Jute Mill ltd.,,,,,,,,,,22.861292,89.548535,coordinates,https://www.openstreetmap.org/way/1299951273
+15633,industrial_area,Poles & Concretes Ltd.,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.909887,89.510495,coordinates,https://www.openstreetmap.org/way/666810714
+15634,industrial_area,Potential Dock,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.601605,89.523656,coordinates,https://www.openstreetmap.org/way/336135943
+15635,industrial_area,Potential Dock,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.603276,89.525430,coordinates,https://www.openstreetmap.org/way/336135946
+15636,industrial_area,Potential Dock,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.601070,89.522931,coordinates,https://www.openstreetmap.org/way/336137273
+15637,industrial_area,Seven Rings Cement,,,,,,,,,,22.784621,89.581232,coordinates,https://www.openstreetmap.org/way/638630230
+15638,industrial_area,Ship Yard,,,,,,Batiaghata,বটিয়াঘাটা,Botiaghata,বটিয়াঘাটা,22.738538,89.520077,coordinates,https://www.openstreetmap.org/way/335856111
+15639,industrial_area,Ship Yard,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.602377,89.525045,coordinates,https://www.openstreetmap.org/way/336133456
+15640,industrial_area,Ship Yard,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.604010,89.525171,coordinates,https://www.openstreetmap.org/way/336133902
+15641,industrial_area,Ship Yard,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.601757,89.523937,coordinates,https://www.openstreetmap.org/way/336135941
+15642,industrial_area,Sonali Jute Mills,,,,,,,,,,22.904644,89.515660,coordinates,https://www.openstreetmap.org/way/608605153
+15643,industrial_area,খুলনা হাইটেক পার্ক,খুলনা হাইটেক পার্ক,,,,,,,,,22.799989,89.580219,coordinates,https://www.openstreetmap.org/way/692560808
+15644,marketplace,Al Babor Jame Mosque Hayat khali Bazar,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.381876,89.309529,coordinates,https://www.openstreetmap.org/way/653725284
+15645,marketplace,Alok Ujjol Youth Club besise Tetultola bazar,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.536714,89.441950,coordinates,https://www.openstreetmap.org/node/6119713900
+15646,marketplace,Atra rainbow market,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.385332,89.265289,coordinates,https://www.openstreetmap.org/way/653725299
+15647,marketplace,Baka Bazar,বাঁকা বাজার,,,,,Paikgachha,পাইকগাছা,Raruli,রাড়ুলী,22.604689,89.262687,coordinates,https://www.openstreetmap.org/node/5758241882
+15648,marketplace,Baroaria Bazar,বারআড়িয়া বাজার,,,,Baroaria,Batiaghata,বটিয়াঘাটা,Surkhali,সুরখালী,22.646494,89.427130,coordinates,https://www.openstreetmap.org/node/6218164754
+15649,marketplace,baroi khali bazar,,,,,,Dacope,দাকোপ,,,22.585608,89.512956,coordinates,https://www.openstreetmap.org/node/6126763109
+15650,marketplace,Bazar beside Sluice Gate,,,,,,Koyra,কয়রা,,,22.304820,89.331181,coordinates,https://www.openstreetmap.org/node/6114040755
+15651,marketplace,Bedkashi bazar,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.309262,89.296041,coordinates,https://www.openstreetmap.org/node/6113693018
+15652,marketplace,Bedkashi Kashir Hatkhola bazar,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.289049,89.295738,coordinates,https://www.openstreetmap.org/node/6113692349
+15653,marketplace,Bodbuniya Bazar,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.569619,89.459076,coordinates,https://www.openstreetmap.org/node/6113665112
+15654,marketplace,Borobari Bazar,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.311673,89.306695,coordinates,https://www.openstreetmap.org/node/6114040905
+15655,marketplace,Chidor Market,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.373652,89.290093,coordinates,https://www.openstreetmap.org/way/653725287
+15656,marketplace,chokkuni bazar,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.406129,89.320280,coordinates,https://www.openstreetmap.org/node/6111623864
+15657,marketplace,choukuni mid bazar,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.393712,89.320256,coordinates,https://www.openstreetmap.org/node/6111622441
+15658,marketplace,d.m bazar,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.464241,89.390508,coordinates,https://www.openstreetmap.org/node/6111624200
+15659,marketplace,Dighirpar Ranjon Market,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.304197,89.300660,coordinates,https://www.openstreetmap.org/node/6113692852
+15660,marketplace,Fencing canal adjacent markets.,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.402072,89.272625,coordinates,https://www.openstreetmap.org/way/653725305
+15661,marketplace,Gilabari Bazar,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.446850,89.347113,coordinates,https://www.openstreetmap.org/node/6111623880
+15662,marketplace,Gobindapur Abda Bazar,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.378631,89.263884,coordinates,https://www.openstreetmap.org/way/653725296
+15663,marketplace,Gorkhali Pucca Ghat Bazar,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.578007,89.405361,coordinates,https://www.openstreetmap.org/node/6113665114
+15664,marketplace,Hayatkhali Bazar,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.382429,89.309786,coordinates,https://www.openstreetmap.org/way/653725285
+15665,marketplace,Hazrat Khali Bazar,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.381321,89.309959,coordinates,https://www.openstreetmap.org/way/653725283
+15666,marketplace,Housing Bazar,হাউজিং বাজার,,,,,,,,,22.855452,89.544842,coordinates,https://www.openstreetmap.org/node/6271044255
+15667,marketplace,Ikhari Cow Market ইখড়ি গরুর হাট,ইখড়ি গরুর হাট,,,,,Terokhada,তেরখাদা,Terokhada,তেরখাদা,22.929981,89.664372,coordinates,https://www.openstreetmap.org/way/1073032475
+15668,marketplace,Jhiliyaghat bazar,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.326787,89.313725,coordinates,https://www.openstreetmap.org/node/6114041058
+15669,marketplace,Jirbunia Bazar,,,,,,Paikgachha,পাইকগাছা,Deluti,দেলুটি,22.625298,89.403329,coordinates,https://www.openstreetmap.org/node/6218884397
+15670,marketplace,Jorshing Bazar,,,,,,Koyra,কয়রা,South Bedkashi,দক্ষিণ বেদকাশী,22.248363,89.344852,coordinates,https://www.openstreetmap.org/node/9520141464
+15671,marketplace,Kalabagi Thursday Hut,,,,,,Dacope,দাকোপ,Sutarkhali,সুতারখালী,22.424259,89.449511,coordinates,https://www.openstreetmap.org/node/6121913273
+15672,marketplace,kalikapur chourasta bazar,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.414324,89.325939,coordinates,https://www.openstreetmap.org/node/6111623865
+15673,marketplace,Kalna Bazar,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.375587,89.279026,coordinates,https://www.openstreetmap.org/way/653725294
+15674,marketplace,Kaminibasiya Tetultola bazar,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.537531,89.442642,coordinates,https://www.openstreetmap.org/node/6113665111
+15675,marketplace,Katakhali Bazar,,,,,Katakhali,Paikgachha,পাইকগাছা,Chandkhali,চাঁদখালী,22.569377,89.261370,coordinates,https://www.openstreetmap.org/node/5759928752
+15676,marketplace,Katkata Bazar,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.302870,89.308639,coordinates,https://www.openstreetmap.org/node/6114040667
+15677,marketplace,Katkata Bazar,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.303138,89.308765,coordinates,https://www.openstreetmap.org/node/6114699330
+15678,marketplace,KDA Market,,,,,,,,,,22.872027,89.520594,coordinates,https://www.openstreetmap.org/way/552087244
+15679,marketplace,khorolkathi bazar,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.395222,89.351911,coordinates,https://www.openstreetmap.org/node/6111623824
+15680,marketplace,Khorolkathi Hat,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.414354,89.356476,coordinates,https://www.openstreetmap.org/node/6111623866
+15681,marketplace,lokkhikhola hut,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.603713,89.442554,coordinates,https://www.openstreetmap.org/node/6126763395
+15682,marketplace,Madarbariya Battala Bazar.,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.414768,89.277889,coordinates,https://www.openstreetmap.org/way/653725311
+15683,marketplace,Mistripara Bazar,,,,,,,,,,22.802367,89.561472,coordinates,https://www.openstreetmap.org/way/324283113
+15684,marketplace,Mojamnagar Bazar,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.561104,89.422330,coordinates,https://www.openstreetmap.org/node/6113665113
+15685,marketplace,Mostafa Fish Market মোস্তফা মাছের বাজার,Mostafa Fish Market মোস্তফা মাছের বাজার,,,,,Dumuria,ডুমুরিয়া,Ghutudia,গুটুদিয়া,22.829596,89.513898,coordinates,https://www.openstreetmap.org/way/550840735
+15686,marketplace,moukhali bazar,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.641162,89.475381,coordinates,https://www.openstreetmap.org/node/6126339719
+15687,marketplace,moukhali bazar,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.644036,89.477152,coordinates,https://www.openstreetmap.org/node/6126339724
+15688,marketplace,Notun Bazar নতুন বাজার,Notun Bazar নতুন বাজার,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.956890,89.480392,coordinates,https://www.openstreetmap.org/node/5185680424
+15689,marketplace,Nutun Bazar Fish; M/S Nuruzzaman Fish,,,,,,,,,,22.807330,89.577755,coordinates,https://www.openstreetmap.org/node/6146716970
+15690,marketplace,Padmapukur Fultala Bazar,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.266130,89.320401,coordinates,https://www.openstreetmap.org/node/6114699154
+15691,marketplace,Phone Showroom,,,,,,,,,,22.821575,89.553147,coordinates,https://www.openstreetmap.org/way/1257176970
+15692,marketplace,Pother Bazaar Fish Market,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.947418,89.479201,coordinates,https://www.openstreetmap.org/node/5185636607
+15693,marketplace,Retail fish market,,,,,Rupsha Ghat Rd,,,,,22.807451,89.578587,coordinates,https://www.openstreetmap.org/way/656289685
+15694,marketplace,Retail kacha bazar,,,,,Rupsha Ghat Rd,,,,,22.807472,89.578778,coordinates,https://www.openstreetmap.org/way/656291497
+15695,marketplace,Sutir Dhar Bazar,,,,,,Koyra,কয়রা,Koyra,কয়রা,22.347233,89.330631,coordinates,https://www.openstreetmap.org/way/653725281
+15696,marketplace,Terokhada Bazar,,,,,,Terokhada,তেরখাদা,Barasat,বারাসাত,22.940153,89.669553,coordinates,https://www.openstreetmap.org/way/1073266486
+15697,marketplace,vagba kathaltola bazar,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.391274,89.336100,coordinates,https://www.openstreetmap.org/node/6111623823
+15698,marketplace,Vagba super market,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.469478,89.355886,coordinates,https://www.openstreetmap.org/node/6111624199
+15699,marketplace,আলমনগর বাজার,আলমনগর বাজার,,,,,,,,,22.850112,89.544861,coordinates,https://www.openstreetmap.org/node/6271044254
+15700,marketplace,কাজী নাছির উদ্দিন মার্কেট,কাজী নাছির উদ্দিন মার্কেট,,,,"Arfangashia to Rammajhi Terokhada Road আড়ফাঙ্গাশিয়া টু রামমাঝী তেরখাদা রোড, কাজী নগর বাজার",Terokhada,তেরখাদা,Terokhada,তেরখাদা,22.975517,89.659266,coordinates,https://www.openstreetmap.org/way/1470014924
+15701,marketplace,কাটেংগা বাজার,কাটেংগা বাজার,,,,,Terokhada,তেরখাদা,Barasat,বারাসাত,22.939942,89.667677,coordinates,https://www.openstreetmap.org/way/1072965483
+15702,marketplace,কেডিএ শিরোমনি মার্কেট,কেডিএ শিরোমনি মার্কেট,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.914187,89.504105,coordinates,https://www.openstreetmap.org/way/350935321
+15703,marketplace,চক্রাখালী,চক্রাখালী,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.763420,89.527533,coordinates,https://www.openstreetmap.org/node/6514770549
+15704,marketplace,চিত্রালী বাজার,চিত্রালী বাজার,,,,,,,,,22.862098,89.535952,coordinates,https://www.openstreetmap.org/node/6271044256
+15705,marketplace,জোড়াকল বাজার,জোড়াকল বাজার,,,,,,,,,22.800914,89.569699,coordinates,https://www.openstreetmap.org/node/3416912318
+15706,marketplace,জোড়াগেট বাজার,জোড়াগেট বাজার,,,,,,,,,22.831271,89.550700,coordinates,https://www.openstreetmap.org/way/330215861
+15707,marketplace,দৌলতপুর বাজার,দৌলতপুর বাজার,,,,,,,,,22.871275,89.525713,coordinates,https://www.openstreetmap.org/node/6271044257
+15708,marketplace,নতুন বাজার,নতুন বাজার,,,,,,,,,22.807548,89.577348,coordinates,https://www.openstreetmap.org/node/6146715128
+15709,marketplace,ফুলবাড়ীগেট বাজার,ফুলবাড়ীগেট বাজার,,,,,,,,,22.897700,89.510976,coordinates,https://www.openstreetmap.org/node/6271044258
+15710,marketplace,বড় বাজার,বড় বাজার,,,,,,,,,22.819039,89.563455,coordinates,https://www.openstreetmap.org/node/697962174
+15711,marketplace,বান্ধা বাজার,বান্ধা বাজার,,,,,,,,,22.783144,89.578305,coordinates,https://www.openstreetmap.org/node/6271044253
+15712,marketplace,শিরোমনি বাজার,শিরোমনি বাজার,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.913806,89.504503,coordinates,https://www.openstreetmap.org/node/6271044259
+15713,office,ABUL HOSSAIN GIRLS HIGH SCHOOL,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.606322,89.522092,coordinates,https://www.openstreetmap.org/way/1033582433
+15714,office,Agriculture Training Institute,,,,,,,,,,22.873132,89.517327,coordinates,https://www.openstreetmap.org/way/552111107
+15715,office,AMADI JAIGIRMOHAL TOKIM UDDIN HIGH SCHOOL,,,,,,Koyra,কয়রা,Amadi,আমাদি,22.457883,89.278171,coordinates,https://www.openstreetmap.org/way/1033545143
+15716,office,Amtola Dolito Office,,,,,,Dacope,দাকোপ,Banishanta,বানিশান্তা,22.463651,89.583909,coordinates,https://www.openstreetmap.org/node/6088508331
+15717,office,Arfangashia Govt. Primary School,আড়ফাঙ্গাশিয়া সরকারী প্রাথমিক বিদ্যালয়,,,,"Arfangashia, Arfangashia Road, terokhada khulna",Terokhada,তেরখাদা,Barasat,বারাসাত,22.973854,89.653409,coordinates,https://www.openstreetmap.org/way/687312483
+15718,office,Ashiya Hafijiya Madrasha,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.312257,89.300147,coordinates,https://www.openstreetmap.org/node/6113693002
+15719,office,BAJUA SECONDARY GIRLS SCHOOL,,,,,,Dacope,দাকোপ,Bajua,বাজুয়া,22.527759,89.565864,coordinates,https://www.openstreetmap.org/way/1033580686
+15720,office,BAJUA UNION HIGH SCHOOL,,,,,,Dacope,দাকোপ,Bajua,বাজুয়া,22.528692,89.568307,coordinates,https://www.openstreetmap.org/way/1033580687
+15721,office,BAMIA M M HIGH SCHOOL,,,,,,Koyra,কয়রা,Bagali,বাগালী,22.432386,89.277815,coordinates,https://www.openstreetmap.org/way/1033521281
+15722,office,BANSH KHALI HIGH SCHOOL,,,,,,Koyra,কয়রা,Bagali,বাগালী,22.419083,89.310583,coordinates,https://www.openstreetmap.org/node/9521855391
+15723,office,Bedkashi Habibiya Dakhil Madrasha,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.312034,89.302363,coordinates,https://www.openstreetmap.org/node/6113692993
+15724,office,BTCL Exchange Khulna,বিটিসিএল এক্সচেঞ্জ খুলনা,+88041-760300,,https://www.btcl.gov.bd/,,,,,,22.857947,89.544618,coordinates,https://www.openstreetmap.org/node/7387952099
+15725,office,BURIRDABUR SESDP MODEL HIGH SCHOOL,,,,,,Dacope,দাকোপ,Laudoba,লাউডোব,22.490276,89.536177,coordinates,https://www.openstreetmap.org/way/1033579282
+15726,office,CHALNA BAZAR GOVT. GIRLS HIGH SCHOOL,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.603173,89.522419,coordinates,https://www.openstreetmap.org/node/9522271284
+15727,office,CHUNKURI HIGH SCHOOL,,,,,,Dacope,দাকোপ,Bajua,বাজুয়া,22.567452,89.529603,coordinates,https://www.openstreetmap.org/node/9522347918
+15728,office,Civil Engineers Office,,,,,Khulna,,,,,22.860969,89.549467,coordinates,https://www.openstreetmap.org/way/550037375
+15729,office,DAKKIN GUNARI SECONDSRY SCHOOL,,,,,,Dacope,দাকোপ,Sutarkhali,সুতারখালী,22.483854,89.448726,coordinates,https://www.openstreetmap.org/way/1033571606
+15730,office,Darul Arkam Abtedayi Madrasha,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.304080,89.290996,coordinates,https://www.openstreetmap.org/node/6113692792
+15731,office,Fatematu Jahura girls Hafijiya Madrasha,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.312482,89.292553,coordinates,https://www.openstreetmap.org/node/6113693037
+15732,office,Gibon Bima,,,,,,,,,,22.820990,89.552682,coordinates,https://www.openstreetmap.org/node/11688026765
+15733,office,girls madrasa,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.643130,89.465436,coordinates,https://www.openstreetmap.org/node/6126339596
+15734,office,Gono Sahazya Sangstha গন সাহায্য সংস্থা,Gono Sahazya Sangstha গন সাহায্য সংস্থা,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.949322,89.477779,coordinates,https://www.openstreetmap.org/way/534801566
+15735,office,Hadda east para club,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.457609,89.399429,coordinates,https://www.openstreetmap.org/node/6112891096
+15736,office,Ikhari Dhakil Madrasha,,,,,"Ikhari, Terakhada Road খুলনা টু তেরখাদা রোড, Terokhada Khulna",Terokhada,তেরখাদা,Barasat,বারাসাত,22.929842,89.663643,coordinates,https://www.openstreetmap.org/way/1073032053
+15737,office,"Institute of Library, Arts, Commerce and Sciences",,,,http://ilacs.ac.bd/,"5/1, Korpara Rd, Tutpara, Khulna",,,,,22.803417,89.567963,coordinates,https://www.openstreetmap.org/node/6071752212
+15738,office,JAKARIA SHIKHA NEKETAN,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.391845,89.284638,coordinates,https://www.openstreetmap.org/node/9521837429
+15739,office,Jorshing Govt. Primary School,,,,,,Koyra,কয়রা,South Bedkashi,দক্ষিণ বেদকাশী,22.248037,89.344407,coordinates,https://www.openstreetmap.org/node/9520141463
+15740,office,KATNIA A.K. HIGH SCHOOL,,,,,,Koyra,কয়রা,Bagali,বাগালী,22.406009,89.293753,coordinates,https://www.openstreetmap.org/node/9521837434
+15741,office,Khademul Islam Madrasha Complex,,,,,"Purba Baniakhamar Main Rd, Khulna",,,,,22.801026,89.563630,coordinates,https://www.openstreetmap.org/node/3302228773
+15742,office,Khulna Chingri bonik somity offfice,,,,,Rupsha Ghat Rd,,,,,22.807406,89.578895,coordinates,https://www.openstreetmap.org/node/6146725801
+15743,office,Khulna WASA Water Reservoir,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.933446,89.486325,coordinates,https://www.openstreetmap.org/way/612366170
+15744,office,kona goljahan bibi furkaniya madrasa,,,,,,Dacope,দাকোপ,Tildanga,তিলডাঙ্গা,22.589164,89.479560,coordinates,https://www.openstreetmap.org/node/6126763114
+15745,office,KUMKHALI B B GIRLS HIGH SCHOOL,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.465586,89.385073,coordinates,https://www.openstreetmap.org/way/1033545146
+15746,office,LALUA BAGALI M.M. SECONDARY SCHOOL,,,,,,Koyra,কয়রা,Bagali,বাগালী,22.446767,89.250803,coordinates,https://www.openstreetmap.org/way/1033544422
+15747,office,LAUDOBE BADAMTALA HIGH SCHOOL,,,,,,Dacope,দাকোপ,Laudoba,লাউডোব,22.517322,89.573660,coordinates,https://www.openstreetmap.org/way/1033580685
+15748,office,lokkikhola dumolalum islamic madrasa,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.610329,89.468397,coordinates,https://www.openstreetmap.org/node/6126763124
+15749,office,MALIKHALI B.B. ADARSHA JUNIOR GIRLS HIGH SCHOOL,,,,,,Koyra,কয়রা,Bagali,বাগালী,22.410053,89.318883,coordinates,https://www.openstreetmap.org/node/9521837435
+15750,office,"Masum Primary school, Dacope",,,,,Dacope,Dacope,দাকোপ,Pankhali,পানখালী,22.606417,89.521259,coordinates,https://www.openstreetmap.org/node/8820819232
+15751,office,MILONI MADDYAMIK BIDDYAPITH,,,,,,Koyra,কয়রা,Bagali,বাগালী,22.407823,89.257822,coordinates,https://www.openstreetmap.org/way/1033520729
+15752,office,Moktab beside Patharkhali Jame Mosque,,,,,,Koyra,কয়রা,,,22.304409,89.330762,coordinates,https://www.openstreetmap.org/node/6114040752
+15753,office,Noyani Balaka Youth Club,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.435728,89.341472,coordinates,https://www.openstreetmap.org/node/6112891138
+15754,office,Ocoxe,,,,https://www.ocoxe.com/,"Mangrove Hostel 7 (4th Floor), JuriBita Mosjid, Boikali, Boro Boyra, Khulna",,,,,22.842568,89.535040,coordinates,https://www.openstreetmap.org/node/9520809130
+15755,office,pankhali rabeya khatun mohila madrasa,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.632580,89.499932,coordinates,https://www.openstreetmap.org/node/6126339833
+15756,office,Phultala Upazila Porishod,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.969063,89.477412,coordinates,https://www.openstreetmap.org/way/534814055
+15757,office,PJJM Accounts Offuce,,,,,,,,,,22.860389,89.549511,coordinates,https://www.openstreetmap.org/way/1299951240
+15758,office,PJJM Head Office,,,,,Khulna,,,,,22.860582,89.549697,coordinates,https://www.openstreetmap.org/way/550037371
+15759,office,PJJM Main Gate,,,,,Khulna,,,,,22.860432,89.547387,coordinates,https://www.openstreetmap.org/way/552027931
+15760,office,Pugmark Tours and Travels,,,,,,,,,,22.821990,89.553624,coordinates,https://www.openstreetmap.org/node/6188826510
+15761,office,Royermahal Madrasah,,,,,"Jalil Sarani, Khulna",,,,,22.835980,89.523406,coordinates,https://www.openstreetmap.org/way/305284629
+15762,office,S@ifur's Coaching,,,,,"Khan A Sabur Road, Daulatpur, Khulna",,,,,22.867260,89.527436,coordinates,https://www.openstreetmap.org/node/3629353790
+15763,office,SB. BUSINESS POINT,,+88041724385,,,"01, Khulna City Bypass (JOY BANGLAR MORE), KHUL:NA",Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.806870,89.524737,coordinates,https://www.openstreetmap.org/way/705895839
+15764,office,SHAHID SMRITI SECONDARY GIRLS SCHOOL,,,,,,Dacope,দাকোপ,Bajua,বাজুয়া,22.578810,89.521901,coordinates,https://www.openstreetmap.org/node/9522347919
+15765,office,Shoradha Cable TV Network,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.799496,89.562928,coordinates,https://www.openstreetmap.org/node/3599914409
+15766,office,Shunnak,,,,http://shunnak.com,"47, Khan Jahan Ali Rd, Khulna",,,,,22.810961,89.562021,coordinates,https://www.openstreetmap.org/node/2446215626
+15767,office,Sonadanga,,,,,"30, Road 6",,,,,22.821246,89.543596,coordinates,https://www.openstreetmap.org/node/9999315318
+15768,office,SONAR BANGLA HIGH SCHOOL,,,,,,Dacope,দাকোপ,Bajua,বাজুয়া,22.549620,89.546210,coordinates,https://www.openstreetmap.org/node/9522329681
+15769,office,SUNDARBAN SECONDARY SCHOOL,,,,,,Koyra,কয়রা,Amadi,আমাদি,22.467048,89.323059,coordinates,https://www.openstreetmap.org/way/1033545144
+15770,office,Sunmun Hatchery,,,,,,Dacope,দাকোপ,Banishanta,বানিশান্তা,22.494324,89.580476,coordinates,https://www.openstreetmap.org/node/6088590077
+15771,office,SUTERKHALI HIGH SCHOOL,,,,,,Dacope,দাকোপ,Sutarkhali,সুতারখালী,22.488687,89.470403,coordinates,https://www.openstreetmap.org/way/1033570592
+15772,office,V.K. S. A. GILA BARI P.G. UNITED ACADEMY,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.457739,89.336741,coordinates,https://www.openstreetmap.org/way/1033545145
+15773,office,"Weather Office, Khulna আবহাওয়া অফিস, খুলনা","Weather Office, Khulna আবহাওয়া অফিস, খুলনা",,,,Khulna,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.799833,89.529241,coordinates,https://www.openstreetmap.org/way/533974011
+15774,office,চিত্রা মহিলা কলেজ,চিত্রা মহিলা কলেজ,,,,"তেরখাদা দক্ষিনপাড়া, খুলনা-তেরখাদা রোড, তেরখাদা, খুলনা",Terokhada,তেরখাদা,Terokhada,তেরখাদা,22.935015,89.665476,coordinates,https://www.openstreetmap.org/way/1097453585
+15775,other,G LPG GAS,,,,,,Dacope,দাকোপ,Bajua,বাজুয়া,22.597256,89.526037,coordinates,https://www.openstreetmap.org/way/640427854
+15776,other,khatail eid gah field,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.615498,89.478349,coordinates,https://www.openstreetmap.org/node/6126339963
+15777,other,molla bari eidgah,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.622731,89.495823,coordinates,https://www.openstreetmap.org/node/6126339953
+15778,pharmacy,A. R. Pharma,,,,,,,,,,22.778210,89.581352,coordinates,https://www.openstreetmap.org/node/5179584821
+15779,pharmacy,Afsana Medical hall,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.599201,89.518484,coordinates,https://www.openstreetmap.org/node/9576872889
+15780,pharmacy,Aideal Homeo Hall,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.798356,89.563171,coordinates,https://www.openstreetmap.org/node/7395119236
+15781,pharmacy,Aminul Pharmacy,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.798362,89.563167,coordinates,https://www.openstreetmap.org/node/7394782002
+15782,pharmacy,Ayesha Pharmacy,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.800585,89.563032,coordinates,https://www.openstreetmap.org/node/7398575410
+15783,pharmacy,Aziz Medicalhall,,,,,"Tarer Pukur Rd, Khulna",,,,,22.811916,89.560891,coordinates,https://www.openstreetmap.org/node/7393165212
+15784,pharmacy,Borhan Pharmacy,,,,,,Dumuria,ডুমুরিয়া,Dumuria,ডুমুরিয়া,22.809884,89.411159,coordinates,https://www.openstreetmap.org/node/9579051355
+15785,pharmacy,Bulu square Medical Shop,,,,,,,,,,22.827355,89.537194,coordinates,https://www.openstreetmap.org/node/9578996216
+15786,pharmacy,Caynika Pharmacy,,,,,"Central Road More, Khulna",,,,,22.806518,89.567456,coordinates,https://www.openstreetmap.org/node/7395163961
+15787,pharmacy,Dilip Pharmecy,,,mollickkhulna@gmail.com,,"123, Shamsur Rahman Road",,,,,22.812133,89.561374,coordinates,https://www.openstreetmap.org/node/7133766785
+15788,pharmacy,Goldar pharmacy,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.601786,89.519373,coordinates,https://www.openstreetmap.org/node/9576872893
+15789,pharmacy,Habib medical,,,,,Khulna,,,,,22.810984,89.561603,coordinates,https://www.openstreetmap.org/way/381331726
+15790,pharmacy,Israt Pharmacy,,,,,,,,,,22.802905,89.563041,coordinates,https://www.openstreetmap.org/node/8655012235
+15791,pharmacy,Joy Medical hall,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.599239,89.518509,coordinates,https://www.openstreetmap.org/node/9576872890
+15792,pharmacy,Kaji Pharmacy,,,,,,,,,,22.812388,89.557372,coordinates,https://www.openstreetmap.org/node/9578996208
+15793,pharmacy,Khulna Homiopatic Medical,,,,,,,,,,22.812240,89.556907,coordinates,https://www.openstreetmap.org/node/9578996207
+15794,pharmacy,Kumkum pharmacy,,,,,,Koyra,কয়রা,Koyra,কয়রা,22.348909,89.288523,coordinates,https://www.openstreetmap.org/node/9575850296
+15795,pharmacy,Kushum pharmacy,,,,,,Dumuria,ডুমুরিয়া,Dumuria,ডুমুরিয়া,22.807585,89.418115,coordinates,https://www.openstreetmap.org/node/9579051358
+15796,pharmacy,M/S. Jamila Pharmacy,,,,,"20, Korapara Road, Khulna",,,,,22.803164,89.566798,coordinates,https://www.openstreetmap.org/node/6072265525
+15797,pharmacy,Ma Pharmacy,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.801542,89.562916,coordinates,https://www.openstreetmap.org/node/7417219738
+15798,pharmacy,Madina Pharmacy,,,,,"Moyla Pota By Pass Rd, Khulna",,,,,22.812795,89.557152,coordinates,https://www.openstreetmap.org/node/7393142954
+15799,pharmacy,Mayesha pharmacy,,,,,,Paikgachha,পাইকগাছা,,,22.593843,89.318804,coordinates,https://www.openstreetmap.org/node/9576872901
+15800,pharmacy,Mokter Pharmacy,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.914282,89.503150,coordinates,https://www.openstreetmap.org/node/3606454744
+15801,pharmacy,Neuron pharmacy,,,,,,Dumuria,ডুমুরিয়া,Dumuria,ডুমুরিয়া,22.807607,89.418072,coordinates,https://www.openstreetmap.org/node/9579051359
+15802,pharmacy,Niramoy Homio Hall,,,,,,,,,,22.813569,89.557189,coordinates,https://www.openstreetmap.org/node/9578996211
+15803,pharmacy,Nur Pharmacy,,,,,"Moyla Pota By Pass Rd, Khulna",,,,,22.812748,89.557154,coordinates,https://www.openstreetmap.org/node/7393147896
+15804,pharmacy,Nusrat Pharmacy,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.802880,89.563156,coordinates,https://www.openstreetmap.org/node/7417288362
+15805,pharmacy,Omar Madical Hall,,,,,,,,,,22.815676,89.562538,coordinates,https://www.openstreetmap.org/node/3753105585
+15806,pharmacy,P quise Pharmacy,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.802163,89.562984,coordinates,https://www.openstreetmap.org/node/7417280687
+15807,pharmacy,Rafsan mecidine corner,,,,,,Batiaghata,বটিয়াঘাটা,Botiaghata,বটিয়াঘাটা,22.737494,89.514816,coordinates,https://www.openstreetmap.org/node/9576872887
+15808,pharmacy,Rahman pharmacy,,,,,,Koyra,কয়রা,Koyra,কয়রা,22.348517,89.288836,coordinates,https://www.openstreetmap.org/node/9575850295
+15809,pharmacy,S Homeo Chikitsaloy,,,,,"21, Korapara Road, Khulna",,,,,22.803163,89.566921,coordinates,https://www.openstreetmap.org/node/6072262862
+15810,pharmacy,Salma Medical hall,,,,,,Koyra,কয়রা,Koyra,কয়রা,22.345129,89.290608,coordinates,https://www.openstreetmap.org/node/9575850293
+15811,pharmacy,Samsunnahar pharmacy,,,,,,Dumuria,ডুমুরিয়া,Dumuria,ডুমুরিয়া,22.809914,89.411077,coordinates,https://www.openstreetmap.org/node/9579051353
+15812,pharmacy,Sana Medical hall,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.599167,89.518465,coordinates,https://www.openstreetmap.org/node/9576872888
+15813,pharmacy,Sarmin pharmacy,,,,,,Paikgachha,পাইকগাছা,,,22.593858,89.318957,coordinates,https://www.openstreetmap.org/node/9576872902
+15814,pharmacy,Shahjahan Pharma,,,,,,,,,,22.812450,89.557010,coordinates,https://www.openstreetmap.org/node/9578996204
+15815,pharmacy,Shamim Homio Hall,,,,,,,,,,22.813136,89.557263,coordinates,https://www.openstreetmap.org/node/9578996210
+15816,pharmacy,Shefa Pharmacy,,,,,,,,,,22.812507,89.557179,coordinates,https://www.openstreetmap.org/node/9578996209
+15817,pharmacy,Sheikh pharmacy,,,,,,Dumuria,ডুমুরিয়া,Dumuria,ডুমুরিয়া,22.809982,89.411142,coordinates,https://www.openstreetmap.org/node/9579051354
+15818,pharmacy,Standard Pharmacy,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.898059,89.506647,coordinates,https://www.openstreetmap.org/node/3578173294
+15819,pharmacy,Sumon Medical Hall,,,,,,,,,,22.812292,89.556933,coordinates,https://www.openstreetmap.org/node/9578996206
+15820,pharmacy,Tamim Drags,,,,,"Dolkhola Bazar Rd, Khulna",,,,,22.807758,89.560912,coordinates,https://www.openstreetmap.org/node/7460736209
+15821,pharmacy,Vorot Pharmacy,,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.974026,89.475084,coordinates,https://www.openstreetmap.org/node/9576872885
+15822,pitch,cricket pitch,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.799600,89.533039,coordinates,https://www.openstreetmap.org/way/314839742
+15823,pitch,cricket pitch,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.799578,89.532965,coordinates,https://www.openstreetmap.org/way/314839747
+15824,pitch,KU Central Field,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.803658,89.536723,coordinates,https://www.openstreetmap.org/way/306070760
+15825,pitch,lisure,,,,,,,,,,22.817019,89.567255,coordinates,https://www.openstreetmap.org/way/235429452
+15826,pitch,Saradanga Math,সারাডাঙ্গা মাঠ,,,,"Kadarnath Rd, Mahershawpasa",,,,,22.881623,89.508707,coordinates,https://www.openstreetmap.org/way/574538067
+15827,pitch,St. Joseph High School,,,,,,,,,,22.808845,89.566512,coordinates,https://www.openstreetmap.org/way/1056160752
+15828,pitch,Tennis court,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.800284,89.533119,coordinates,https://www.openstreetmap.org/way/310113013
+15829,pitch,Zilla school play ground,,,,,,,,,,22.812873,89.573481,coordinates,https://www.openstreetmap.org/way/235429419
+15830,pitch,খুলনা জেলা স্টেডিয়াম,খুলনা জেলা স্টেডিয়াম,,,,,,,,,22.814255,89.568661,coordinates,https://www.openstreetmap.org/way/133773410
+15831,playground,abu naser hospital helipad,,,,,,,,,,22.853678,89.528695,coordinates,https://www.openstreetmap.org/way/1013611208
+15832,playground,Azam Khan Govt Commerce College,,,,,,,,,,22.811710,89.568168,coordinates,https://www.openstreetmap.org/way/1056160751
+15833,playground,B.L.College Play Ground,,,,,,,,,,22.867465,89.529353,coordinates,https://www.openstreetmap.org/way/293514117
+15834,playground,Balir Math,,,,,,,,,,22.798703,89.564568,coordinates,https://www.openstreetmap.org/way/354248078
+15835,playground,Bangabashi school Math,,,,,,,,,,22.859223,89.537480,coordinates,https://www.openstreetmap.org/way/1056155233
+15836,playground,Bangladesh Bank Colony & School Playground,,,,,,,,,,22.811288,89.560415,coordinates,https://www.openstreetmap.org/node/4312247534
+15837,playground,Barakpur High School Playground,,,,,,Dighalia,দিঘলিয়া,Barakpur,বারাকপুর,22.915822,89.521037,coordinates,https://www.openstreetmap.org/way/1055962097
+15838,playground,Bedkashi Dighipar Eidgah Moidan,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.304312,89.297401,coordinates,https://www.openstreetmap.org/way/652046428
+15839,playground,"BKSP, Khulna",,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.928601,89.484691,coordinates,https://www.openstreetmap.org/way/533983323
+15840,playground,BN college and School Playground,,,,,,,,,,22.851174,89.530038,coordinates,https://www.openstreetmap.org/way/343393392
+15841,playground,Central Play Ground,,,,,,,,,,22.806642,89.571375,coordinates,https://www.openstreetmap.org/way/440705960
+15842,playground,Damodar M.M High School Playground,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.950388,89.479553,coordinates,https://www.openstreetmap.org/way/1056150817
+15843,playground,Gajirhat Khelar Math,,,,,,Dighalia,দিঘলিয়া,Gajirhat,গাজীরহাট,22.989572,89.568372,coordinates,https://www.openstreetmap.org/way/1055962099
+15844,playground,Govt Haji Muhammad Mohsin College Math,,,,,,,,,,22.851814,89.541543,coordinates,https://www.openstreetmap.org/way/1056155231
+15845,playground,Govt. Laboratory High School,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.898243,89.497877,coordinates,https://www.openstreetmap.org/way/1056152429
+15846,playground,Hazi Foyez Uddin School Math,,,,,,,,,,22.834734,89.533579,coordinates,https://www.openstreetmap.org/way/1056157135
+15847,playground,Horipodor Math,হরিপদর মাঠ,,,,,Dighalia,দিঘলিয়া,Barakpur,বারাকপুর,22.915329,89.525773,coordinates,https://www.openstreetmap.org/way/1185222085
+15848,playground,Kashipur mat,,,,,"Kashipur Rd, Kashipur",,,,,22.864987,89.533312,coordinates,https://www.openstreetmap.org/way/293514366
+15849,playground,KDA Nibir R/A Playground,,,,,,,,,,22.903300,89.512152,coordinates,https://www.openstreetmap.org/way/1306994021
+15850,playground,Khan Jahan Ali College Math,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.913994,89.505324,coordinates,https://www.openstreetmap.org/way/1056150840
+15851,playground,Khulna Collegiate Girl's School & KCC Women's College,,,,,,,,,,22.803128,89.574941,coordinates,https://www.openstreetmap.org/way/1056160755
+15852,playground,Khulna Metropolitan Police Lines Math,,,,,,,,,,22.840462,89.529882,coordinates,https://www.openstreetmap.org/way/1056157139
+15853,playground,Khulna Mohila Polytechnic Institute Math,,,,,,,,,,22.847327,89.545645,coordinates,https://www.openstreetmap.org/way/1056155228
+15854,playground,KUET Main Playground,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.899505,89.504289,coordinates,https://www.openstreetmap.org/way/189988131
+15855,playground,KUET Res. Math,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.902763,89.500829,coordinates,https://www.openstreetmap.org/way/1056152427
+15856,playground,M A Majid School Ground,,,,,,Dighalia,দিঘলিয়া,Digholia,দিঘলিয়া,22.894543,89.522465,coordinates,https://www.openstreetmap.org/way/1055962095
+15857,playground,M A Majid School Ground 2,,,,,,Dighalia,দিঘলিয়া,Digholia,দিঘলিয়া,22.894807,89.522982,coordinates,https://www.openstreetmap.org/way/1055962094
+15858,playground,Mayuri Playground,,,,,,Dumuria,ডুমুরিয়া,Ghutudia,গুটুদিয়া,22.813560,89.525064,coordinates,https://www.openstreetmap.org/way/1085681144
+15859,playground,Mayuri Playground,,,,,,Dumuria,ডুমুরিয়া,Ghutudia,গুটুদিয়া,22.809321,89.527283,coordinates,https://www.openstreetmap.org/way/1085681145
+15860,playground,Phultala M.M. College,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.977954,89.470047,coordinates,https://www.openstreetmap.org/way/563178142
+15861,playground,PJJM Junior Officers Residential Area Playground,,,,,,,,,,22.862470,89.546239,coordinates,https://www.openstreetmap.org/way/1299952218
+15862,playground,PJJM Senior Officers Residential Area Playground,,,,,,,,,,22.862116,89.550069,coordinates,https://www.openstreetmap.org/node/12041295739
+15863,playground,Play ground,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.942363,89.484776,coordinates,https://www.openstreetmap.org/way/534799118
+15864,playground,Play Ground of Colleage,,,,,,Paikgachha,পাইকগাছা,,,22.589203,89.316488,coordinates,https://www.openstreetmap.org/way/655900545
+15865,playground,Playground of Paikgacha Govt High School,,,,,,Paikgachha,পাইকগাছা,,,22.586077,89.319226,coordinates,https://www.openstreetmap.org/way/655868043
+15866,playground,Port school,,,,,,,,,,22.835513,89.549067,coordinates,https://www.openstreetmap.org/way/551378131
+15867,playground,PTI School Field,,,,,,,,,,22.807835,89.565475,coordinates,https://www.openstreetmap.org/way/551865983
+15868,playground,Railway Math,,,,,,,,,,22.821196,89.558280,coordinates,https://www.openstreetmap.org/way/1056157133
+15869,playground,Rotary School Math,,,,,,,,,,22.848902,89.542175,coordinates,https://www.openstreetmap.org/way/1056155229
+15870,playground,School Math,,,,,,Dighalia,দিঘলিয়া,Digholia,দিঘলিয়া,22.905632,89.521438,coordinates,https://www.openstreetmap.org/way/1055962096
+15871,playground,Scout Play Ground,,,,,B L College Rd,,,,,22.853769,89.537975,coordinates,https://www.openstreetmap.org/way/293509229
+15872,playground,Sheikh Para Math,,,,,,,,,,22.814869,89.550685,coordinates,https://www.openstreetmap.org/way/1056159123
+15873,playground,Sheikh Rasel Womens Sports Complex,,,,,,,,,,22.818741,89.540576,coordinates,https://www.openstreetmap.org/way/1056159122
+15874,playground,St. Joseph High School,,,,,,,,,,22.808819,89.566914,coordinates,https://www.openstreetmap.org/way/1056160753
+15875,playground,Teacher's Training College Math,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.897986,89.499183,coordinates,https://www.openstreetmap.org/way/1056152430
+15876,playground,Tennis Court,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.900948,89.502069,coordinates,https://www.openstreetmap.org/way/369568181
+15877,playground,Union Matt,,,,,,,,,,22.861592,89.536599,coordinates,https://www.openstreetmap.org/way/306048635
+15878,playground,Uttar Para Maath,,,,,,,,,,22.868793,89.517734,coordinates,https://www.openstreetmap.org/node/13739271501
+15879,playground,আড়ফাঙ্গাশিয়া সরকারী প্রাথমিক বিদ্যালয় মাঠ,আড়ফাঙ্গাশিয়া সরকারী প্রাথমিক বিদ্যালয় মাঠ,,,,,Terokhada,তেরখাদা,Barasat,বারাসাত,22.973709,89.653617,coordinates,https://www.openstreetmap.org/way/1073274766
+15880,playground,ইখড়ি দশভাইয়া সরকারী প্রাথমিক বিদ্যালয় মাঠ,ইখড়ি দশভাইয়া সরকারী প্রাথমিক বিদ্যালয় মাঠ,,,,,Terokhada,তেরখাদা,Barasat,বারাসাত,22.926935,89.670442,coordinates,https://www.openstreetmap.org/way/1072933095
+15881,playground,সার্কিট হাউজ ময়দান,সার্কিট হাউজ ময়দান,,,,,,,,,22.813188,89.569744,coordinates,https://www.openstreetmap.org/way/330209881
+15882,power_plant,Khulna 225 MW Combined Cycle Power Plant,,,,,,,,,,22.865641,89.536203,coordinates,https://www.openstreetmap.org/way/1043525207
+15883,power_plant,Khulna 330 MW Combined Cycle Power Plant,,,,,,,,,,22.865730,89.539684,coordinates,https://www.openstreetmap.org/way/1173794119
+15884,power_plant,Khulna power stations,,,,,,,,,,22.865641,89.537824,coordinates,https://www.openstreetmap.org/relation/19911418
+15885,power_plant,KPCL-2 (Khulna-II) Power Plant,,,,,,,,,,22.868284,89.536309,coordinates,https://www.openstreetmap.org/way/1043525206
+15886,power_plant,Orion Power Rupsha Ltd,,,,,,Batiaghata,বটিয়াঘাটা,Amirpur,আমিরপুর,22.765966,89.584657,coordinates,https://www.openstreetmap.org/way/690245883
+15887,power_plant,Rupsha power station,,,,,,,,,,22.852181,89.551357,coordinates,https://www.openstreetmap.org/way/1382512464
+15888,power_plant,"Terokhada Power Station, Terokhada, Khulna",,,,,"Ikhari, Terakhada Road খুলনা টু তেরখাদা রোড, Terokhada, Khulna",Terokhada,তেরখাদা,Chagladoho,ছাগলাদহ,22.923645,89.665089,coordinates,https://www.openstreetmap.org/way/1073027135
+15889,power_substation,Electric Station,,,,,"Khulna City Bypass, Lobonchora, Khulna",Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.783132,89.544354,coordinates,https://www.openstreetmap.org/way/550399829
+15890,power_substation,Gallamari,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.788223,89.536280,coordinates,https://www.openstreetmap.org/way/147998690
+15891,power_substation,Goalpara,,,,,,,,,,22.867495,89.537857,coordinates,https://www.openstreetmap.org/way/148142798
+15892,power_substation,Khulna South,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.795462,89.506714,coordinates,https://www.openstreetmap.org/way/147998784
+15893,restaurant,Abbas Hotel,চুকনগর আব্বাস হোটেল,,,,,Dumuria,ডুমুরিয়া,Atlia,আটলিয়া,22.840593,89.296115,coordinates,https://www.openstreetmap.org/node/11005754192
+15894,restaurant,Adi Gosh Hotel and Restaurant,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.897067,89.509719,coordinates,https://www.openstreetmap.org/node/3606451802
+15895,restaurant,Al Jamil's Fish Grill & BBQ হোটেল আল-জামিল,Al Jamil's Fish Grill & BBQ হোটেল আল-জামিল,,,,,Dighalia,দিঘলিয়া,Aronghata,আড়ংঘাটা,22.873159,89.491569,coordinates,https://www.openstreetmap.org/node/5179716822
+15896,restaurant,Canton Chinese Restaurant,,+880 1197-267815,,,Ahsan Ahmed Rd,,,,,22.813354,89.566413,coordinates,https://www.openstreetmap.org/node/4853090721
+15897,restaurant,Chittagong Darbar,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.798618,89.528841,coordinates,https://www.openstreetmap.org/node/5179630564
+15898,restaurant,Cloud 9,,,,,,,,,,22.810002,89.561232,coordinates,https://www.openstreetmap.org/node/4267747992
+15899,restaurant,Country Lunge,,,,,,,,,,22.810322,89.561262,coordinates,https://www.openstreetmap.org/node/3753056270
+15900,restaurant,CSS Ava center,,,,,,,,,,22.806175,89.576936,coordinates,https://www.openstreetmap.org/node/6146719816
+15901,restaurant,Cuknogor Restaurent,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.797737,89.527976,coordinates,https://www.openstreetmap.org/node/5179622212
+15902,restaurant,Fan Fair,,,,,"South Central Rd, Khulna",,,,,22.810732,89.568190,coordinates,https://www.openstreetmap.org/node/2451991257
+15903,restaurant,Firefly Restaurant,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.784931,89.539953,coordinates,https://www.openstreetmap.org/node/5179621481
+15904,restaurant,Gazi Hotel গাজী হোটেল,Gazi Hotel গাজী হোটেল,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.941703,89.484022,coordinates,https://www.openstreetmap.org/node/5185640337
+15905,restaurant,Hotel Sourav,,,,,,,,,,22.816237,89.563168,coordinates,https://www.openstreetmap.org/node/702577425
+15906,restaurant,Jamila hotel&resturent,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.797851,89.563378,coordinates,https://www.openstreetmap.org/node/7417133745
+15907,restaurant,Kacchi Ghor,,,,,,,,,,22.810322,89.561359,coordinates,https://www.openstreetmap.org/node/5914973386
+15908,restaurant,Kaifang chainis restaurant,,,,,Khulna,,,,,22.819171,89.557458,coordinates,https://www.openstreetmap.org/way/440636494
+15909,restaurant,Kamrul Hotel,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.798140,89.527350,coordinates,https://www.openstreetmap.org/node/5179629539
+15910,restaurant,Kostury Hotel and Restaurant,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.897703,89.509939,coordinates,https://www.openstreetmap.org/node/3606451573
+15911,restaurant,"Mejban bari, Khulna",,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.799518,89.535360,coordinates,https://www.openstreetmap.org/node/5179660257
+15912,restaurant,Muslim Hotel,,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.983417,89.447482,coordinates,https://www.openstreetmap.org/node/5185813667
+15913,restaurant,Raihan Bakery রায়হান বেকারি,Raihan Bakery রায়হান বেকারি,,,,,,,,,22.778493,89.580857,coordinates,https://www.openstreetmap.org/node/5179615657
+15914,restaurant,Sagor Vai Stall,,,,,Khulna,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.802297,89.538418,coordinates,https://www.openstreetmap.org/node/5013377491
+15915,restaurant,মান্নান চটপটি,মান্নান চটপটি,,,,,,,,,22.815378,89.564988,coordinates,https://www.openstreetmap.org/node/11045600135
+15916,shelter,124 no West Deyara Para Government Private College Kam Cyclone Center,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.394439,89.276026,coordinates,https://www.openstreetmap.org/node/6126373135
+15917,shelter,Shimla Ait No. 127 No. Khajurardanga Sar: Primary School Kam Cyclone Center,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.385102,89.275468,coordinates,https://www.openstreetmap.org/node/6126373100
+15918,shop,A S Store,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.802112,89.562985,coordinates,https://www.openstreetmap.org/node/7417227722
+15919,shop,Afil Gate Bazaar,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.934766,89.488550,coordinates,https://www.openstreetmap.org/node/5185639363
+15920,shop,Al-Modina Electric,,,,,"Paiser More, Korapa Road, Khulna",,,,,22.803075,89.567358,coordinates,https://www.openstreetmap.org/node/6072268863
+15921,shop,Alek Chaca Tea Stall,,,,,"Hall Entrance, Khulna",Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.802177,89.538461,coordinates,https://www.openstreetmap.org/node/6146668410
+15922,shop,Allahardan hardware,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.797865,89.563368,coordinates,https://www.openstreetmap.org/node/7417145249
+15923,shop,Angels Studio,,,,,,,,,,22.811185,89.567260,coordinates,https://www.openstreetmap.org/node/7997145154
+15924,shop,Apex Show Room এপেক্স শো রুম,Apex Show Room এপেক্স শো রুম,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.973686,89.475517,coordinates,https://www.openstreetmap.org/node/5185760169
+15925,shop,ATM's Tea Stall,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.897602,89.507132,coordinates,https://www.openstreetmap.org/node/3563999169
+15926,shop,Babul Tea Stall,,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.983158,89.448778,coordinates,https://www.openstreetmap.org/node/5185804599
+15927,shop,Bania Khamar Boro Mosjid Road,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.804925,89.562992,coordinates,https://www.openstreetmap.org/node/7398699011
+15928,shop,Banishanta Bazar,,,,,,Dacope,দাকোপ,Banishanta,বানিশান্তা,22.459080,89.583072,coordinates,https://www.openstreetmap.org/node/6088508330
+15929,shop,Basu Store,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.805339,89.561203,coordinates,https://www.openstreetmap.org/node/7460696740
+15930,shop,Bata,,,,,,,,,,22.817500,89.563291,coordinates,https://www.openstreetmap.org/node/4266920705
+15931,shop,bg,,,,,,,,,,22.801232,89.555463,coordinates,https://www.openstreetmap.org/node/3268329424
+15932,shop,Bhai Bhai Store,,,,,"Forid Molla Mor, West Tootpara Main Road, Khulna",,,,,22.801402,89.566687,coordinates,https://www.openstreetmap.org/node/6072291664
+15933,shop,Biltu Tea Stall,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.947397,89.478486,coordinates,https://www.openstreetmap.org/node/5185662986
+15934,shop,Bismillah Enterprise,,,,,Khulna,,,,,22.807146,89.577024,coordinates,https://www.openstreetmap.org/way/550809408
+15935,shop,Bismillah Store,,,,,"Sufian der goli, Khulna",,,,,22.797828,89.563359,coordinates,https://www.openstreetmap.org/node/7417150331
+15936,shop,BIWTC,,,,,Khulna,,,,,22.814635,89.564270,coordinates,https://www.openstreetmap.org/way/324630408
+15937,shop,Bonoful & Sweets,,,,,"Tarer Pukur Rd, Khulna",,,,,22.810513,89.560792,coordinates,https://www.openstreetmap.org/node/3752972127
+15938,shop,Bottolamor bazar,,,,,,Dacope,দাকোপ,Banishanta,বানিশান্তা,22.483165,89.551991,coordinates,https://www.openstreetmap.org/node/6088508342
+15939,shop,Chef De Dolce,,,,,,,,,,22.811102,89.567255,coordinates,https://www.openstreetmap.org/node/7997157052
+15940,shop,chingra 2 side divide single phase pole,,,,,,Dumuria,ডুমুরিয়া,Shovna,শোভনা,22.799711,89.416699,coordinates,https://www.openstreetmap.org/node/13276912701
+15941,shop,chingra single phase 2 side divide pole,,,,,,Dumuria,ডুমুরিয়া,Shovna,শোভনা,22.801064,89.416524,coordinates,https://www.openstreetmap.org/node/13276915701
+15942,shop,City Laundry,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.798427,89.563267,coordinates,https://www.openstreetmap.org/node/7394644325
+15943,shop,CP Feed India office,,,,,,,,,,22.807313,89.579217,coordinates,https://www.openstreetmap.org/node/6146716971
+15944,shop,Dia Market,,,,,"Rupsha Strand Road, Khulna",,,,,22.807158,89.577507,coordinates,https://www.openstreetmap.org/node/6146726343
+15945,shop,Famous Shoe /Hasan shoe,,,,,"Dharma Shabha Rd, Khulna",,,,,22.815797,89.562607,coordinates,https://www.openstreetmap.org/way/371778816
+15946,shop,Farm,,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.804849,89.532530,coordinates,https://www.openstreetmap.org/node/3207890227
+15947,shop,Fatema Enterprise,,,,,Khulna,,,,,22.808170,89.577160,coordinates,https://www.openstreetmap.org/way/551424671
+15948,shop,Friends Electronics,ফ্রেন্ডস ইলেক্ট্রনিক্স,,,,Baka Bazar,Paikgachha,পাইকগাছা,Raruli,রাড়ুলী,22.604560,89.262858,coordinates,https://www.openstreetmap.org/node/5758241746
+15949,shop,Gazi Motors গাজী মটরস,Gazi Motors গাজী মটরস,,,,Khulna,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.798419,89.531058,coordinates,https://www.openstreetmap.org/way/335120878
+15950,shop,General shop & tea stall,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.950870,89.478942,coordinates,https://www.openstreetmap.org/node/5185623657
+15951,shop,Grocery Stores মুদির দোকান,Grocery Stores মুদির দোকান,,,,,,,,,22.778538,89.579301,coordinates,https://www.openstreetmap.org/node/5179618509
+15952,shop,H. T. Furniture,,,,,Khulna,,,,,22.807252,89.576947,coordinates,https://www.openstreetmap.org/way/550809410
+15953,shop,Habib Tea Stall,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.799470,89.562919,coordinates,https://www.openstreetmap.org/node/3599924967
+15954,shop,Halim's Tea Stall,,,,,,Dighalia,দিঘলিয়া,Jogipol,যোগীপোল,22.897622,89.507081,coordinates,https://www.openstreetmap.org/node/3563999170
+15955,shop,Hanif Store,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.797969,89.563371,coordinates,https://www.openstreetmap.org/node/7460691003
+15956,shop,Harun&Basar Phone Shop,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.798359,89.563170,coordinates,https://www.openstreetmap.org/node/7394782024
+15957,shop,Hoque Brothers,,,,,"Dolkhola Bazar Rd, Khulna",,,,,22.808666,89.560713,coordinates,https://www.openstreetmap.org/node/7460774305
+15958,shop,Hoque Store হক স্টোর,Hoque Store হক স্টোর,,,,,,,,,22.778363,89.578025,coordinates,https://www.openstreetmap.org/node/5179618806
+15959,shop,Humayun er dokan,,,,,Khulna,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.802846,89.533081,coordinates,https://www.openstreetmap.org/node/3207880801
+15960,shop,Hurunnahar Zafor Market,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.947474,89.478665,coordinates,https://www.openstreetmap.org/node/5185663771
+15961,shop,Jahangir Store,,,,,"Purba Baniakhamar Road, Khulna",,,,,22.797777,89.563413,coordinates,https://www.openstreetmap.org/way/730176292
+15962,shop,Jahangir Tea Stall,,,,,,,,,,22.800603,89.540528,coordinates,https://www.openstreetmap.org/way/655853659
+15963,shop,Jakir Store,,,,,"Dolkhola Bazar Rd, Khulna",,,,,22.806929,89.560898,coordinates,https://www.openstreetmap.org/node/7460662080
+15964,shop,Jamila Hotel&restaurant,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.797875,89.563358,coordinates,https://www.openstreetmap.org/node/7417153110
+15965,shop,Jhorna store,,,,,,,,,,22.798660,89.563209,coordinates,https://www.openstreetmap.org/node/3600013961
+15966,shop,Jolil Tower,,,,,,,,,,22.815591,89.564318,coordinates,https://www.openstreetmap.org/node/3506984297
+15967,shop,Kalinagar Bazer,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.533318,89.485009,coordinates,https://www.openstreetmap.org/node/6029932291
+15968,shop,Kalinagar Bazer Khaddobandar,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.533366,89.484445,coordinates,https://www.openstreetmap.org/node/6029932292
+15969,shop,Kamrul Store,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.800277,89.562985,coordinates,https://www.openstreetmap.org/node/7419749554
+15970,shop,Kamrul Store,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.800005,89.563021,coordinates,https://www.openstreetmap.org/node/7419759473
+15971,shop,Kanij Enterprise,,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.989977,89.446886,coordinates,https://www.openstreetmap.org/node/5185807375
+15972,shop,Kewra কেওড়া,Kewra কেওড়া,,,,Khulna,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.799630,89.536628,coordinates,https://www.openstreetmap.org/way/308407516
+15973,shop,Khadiza Trading,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.972921,89.475260,coordinates,https://www.openstreetmap.org/node/5185756587
+15974,shop,Khokon'S Store,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.459156,89.337826,coordinates,https://www.openstreetmap.org/node/6111624195
+15975,shop,L Rahman Store,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.801872,89.563023,coordinates,https://www.openstreetmap.org/node/7417184993
+15976,shop,Liton Motors,,,,,Khulna,,,,,22.808086,89.577052,coordinates,https://www.openstreetmap.org/way/551424672
+15977,shop,Lotto,,,,,"Jessore Road, Khulna",,,,,22.818650,89.558290,coordinates,https://www.openstreetmap.org/node/3352983416
+15978,shop,M/s Mahamuda Store,,,,,"120, West Tootpara Main Road, Khulna",,,,,22.802021,89.566594,coordinates,https://www.openstreetmap.org/node/6072286296
+15979,shop,M/S Sarder Enterprise,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.947249,89.479604,coordinates,https://www.openstreetmap.org/node/5185652303
+15980,shop,Ma Fashion মা ফ্যাশন,Ma Fashion মা ফ্যাশন,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.973734,89.474363,coordinates,https://www.openstreetmap.org/node/5185759187
+15981,shop,madhobi radio service,,,,,,,,,,22.809808,89.572603,coordinates,https://www.openstreetmap.org/node/4339200292
+15982,shop,Mahabub Store,,,,,Korapara Road,,,,,22.803180,89.566708,coordinates,https://www.openstreetmap.org/node/6072264727
+15983,shop,Maruf Hotel & Tea Stall,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.947864,89.479344,coordinates,https://www.openstreetmap.org/node/5185640390
+15984,shop,Mayer Doa Laundry/Mobile Recharge,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.798365,89.563164,coordinates,https://www.openstreetmap.org/node/7394644326
+15985,shop,Mim Depertmental Store,,,,,Sat rastar Mor,,,,,22.810442,89.560969,coordinates,https://www.openstreetmap.org/node/3753043525
+15986,shop,Mim store,,,,,"Khan Jahan Ali Rd, Khulna",,,,,22.804250,89.573477,coordinates,https://www.openstreetmap.org/node/3752397629
+15987,shop,Moiz Pharmacy,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.804332,89.562926,coordinates,https://www.openstreetmap.org/node/4312211452
+15988,shop,Molla Enterprise,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.802004,89.562899,coordinates,https://www.openstreetmap.org/node/7417230504
+15989,shop,Mona,,,,,"Jessore Road, Khulna",,,,,22.867133,89.526922,coordinates,https://www.openstreetmap.org/way/551888933
+15990,shop,Motaleb store,,,,,,,,,,22.799721,89.562959,coordinates,https://www.openstreetmap.org/node/3599872627
+15991,shop,Moumi Shopping Center,,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.974428,89.475527,coordinates,https://www.openstreetmap.org/node/5185767555
+15992,shop,Mowla store,,,,,"Tutpara Main Road, Khulna",,,,,22.798079,89.565852,coordinates,https://www.openstreetmap.org/node/7460630372
+15993,shop,Moyna Tea Stall,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.800741,89.563073,coordinates,https://www.openstreetmap.org/node/7417183355
+15994,shop,Mridha exclusive Shoe,,,,,"6, Cemetry Rd",,,,,22.815722,89.562556,coordinates,https://www.openstreetmap.org/node/3753124005
+15995,shop,Mrs. Nazmul & sons steel,,,,,"Tutpara Koborkhana mor, Khulna",,,,,22.806590,89.568411,coordinates,https://www.openstreetmap.org/node/3752549792
+15996,shop,Mukul Hotel & Tea Stall,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.947356,89.479513,coordinates,https://www.openstreetmap.org/node/5185654797
+15997,shop,Narial Store,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.803330,89.562967,coordinates,https://www.openstreetmap.org/node/7419799903
+15998,shop,New market,,,,,,,,,,22.824676,89.550714,coordinates,https://www.openstreetmap.org/node/4267761489
+15999,shop,New Satkhira Ghosh Dairy,,,,,,,,,,22.811473,89.566443,coordinates,https://www.openstreetmap.org/node/5268039321
+16000,shop,Nupur Traders,,,,,Khulna,,,,,22.807965,89.577522,coordinates,https://www.openstreetmap.org/way/551424694
+16001,shop,Nuruzzaman shop,,,,,Rupsha Strand Road,,,,,22.807280,89.577728,coordinates,https://www.openstreetmap.org/node/6146766350
+16002,shop,Palash Electric,,,,,Khulna,,,,,22.807920,89.576992,coordinates,https://www.openstreetmap.org/way/550809418
+16003,shop,Panna General Store,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.947902,89.479628,coordinates,https://www.openstreetmap.org/node/5185666656
+16004,shop,Parjoy Nogar Bazar,,,,,,Dacope,দাকোপ,Kamarkhola,কামারখোলা,22.535911,89.449662,coordinates,https://www.openstreetmap.org/node/6028996136
+16005,shop,Pother Bazaar পথের বাজার,Pother Bazaar পথের বাজার,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.947574,89.479516,coordinates,https://www.openstreetmap.org/node/5185655500
+16006,shop,Prince Fish,,,,,,,,,,22.807291,89.578181,coordinates,https://www.openstreetmap.org/node/6146729306
+16007,shop,Probasi Hardware,,,,,"Purba Baniakhamar Main Road, Khulna",,,,,22.802988,89.563102,coordinates,https://www.openstreetmap.org/node/7417265505
+16008,shop,"Profesor sha newaz, s garden",,,,,,,,,,22.798187,89.563617,coordinates,https://www.openstreetmap.org/way/354252066
+16009,shop,Rafsan Enterprise,,,,,"7, Korapa Road, Khulna",,,,,22.803001,89.567290,coordinates,https://www.openstreetmap.org/node/6072276702
+16010,shop,Rahim Store,,,,,"Purba Baniakhamar Road, Khulna",,,,,22.797036,89.564374,coordinates,https://www.openstreetmap.org/node/7417422978
+16011,shop,Rajib Telecom,,,,,,,,,,22.799488,89.562925,coordinates,https://www.openstreetmap.org/node/3599904751
+16012,shop,Rana Tea Store,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.800812,89.563087,coordinates,https://www.openstreetmap.org/node/7417163657
+16013,shop,Rangu Pan Dokan,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.800767,89.563074,coordinates,https://www.openstreetmap.org/node/7417180007
+16014,shop,Rezaul Tea Store,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.800464,89.562984,coordinates,https://www.openstreetmap.org/node/7417193455
+16015,shop,Rob Store,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.797959,89.563370,coordinates,https://www.openstreetmap.org/node/7460680499
+16016,shop,Robin'S Store,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.463359,89.343392,coordinates,https://www.openstreetmap.org/node/6111624196
+16017,shop,Runa Hardware & Cycle Store,,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.941234,89.484308,coordinates,https://www.openstreetmap.org/node/5185642562
+16018,shop,Sabbir Tea Stall সাব্বির টি স্টল,Sabbir Tea Stall সাব্বির টি স্টল,,,,,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.806467,89.524871,coordinates,https://www.openstreetmap.org/node/5179704259
+16019,shop,Safe N Save,,,,,Khulna,,,,,22.823746,89.550462,coordinates,https://www.openstreetmap.org/node/4267752792
+16020,shop,Safe N Save,,,,,,,,,,22.823770,89.550499,coordinates,https://www.openstreetmap.org/way/305581389
+16021,shop,Selim General Store সেলিম জেনারেল স্টোর,Selim General Store সেলিম জেনারেল স্টোর,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.947614,89.479224,coordinates,https://www.openstreetmap.org/node/5185664234
+16022,shop,Shatkhira Ghosh Dairy,,,,,Khulna,,,,,22.807517,89.576942,coordinates,https://www.openstreetmap.org/way/550809406
+16023,shop,Shek Tea Stall,,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.974599,89.474805,coordinates,https://www.openstreetmap.org/node/5185776180
+16024,shop,Shovon Shoes & Bichitra শোভন জুতা ও বিচিত্রা,Shovon Shoes & Bichitra শোভন জুতা ও বিচিত্রা,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.974670,89.475887,coordinates,https://www.openstreetmap.org/node/5185771759
+16025,shop,Shri Krishna Store,শ্রী কৃষ্ণ স্টোর,,,,,,,,,22.806164,89.546051,coordinates,https://www.openstreetmap.org/node/11026025549
+16026,shop,Siddik store,,,,,,,,,,22.799818,89.562962,coordinates,https://www.openstreetmap.org/node/3599259487
+16027,shop,Sohid Store,,,,,"Dokkhin Baniakhamar Main Road, Khulna",,,,,22.798344,89.563289,coordinates,https://www.openstreetmap.org/node/7460642649
+16028,shop,Sohrab tea stall,,,,,,,,,,22.799456,89.562916,coordinates,https://www.openstreetmap.org/node/3599924968
+16029,shop,Sopno,,,,,,,,,,22.817888,89.546309,coordinates,https://www.openstreetmap.org/node/3352996092
+16030,shop,Sourav Bakery and Confectionary,,,,,Khulna,,,,,22.807969,89.577236,coordinates,https://www.openstreetmap.org/way/551424678
+16031,shop,Sumon Pan Dokan,,,,,,,,,,22.799780,89.562954,coordinates,https://www.openstreetmap.org/node/3599273145
+16032,shop,Tanvir Enterprise তানভীর এন্টারপ্রাইজ,Tanvir Enterprise তানভীর এন্টারপ্রাইজ,,,,,Phultala,ফুলতলা,Atra Gilatola,আটরা গিলাতলা,22.934481,89.488496,coordinates,https://www.openstreetmap.org/node/5185637575
+16033,shop,Tanvirs Arena 9,,,,,,Phultala,ফুলতলা,Damodar,দামোদর,22.957313,89.480346,coordinates,https://www.openstreetmap.org/node/5185679440
+16034,shop,Tapan dar dokan,,,,,Khulna,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.802838,89.533162,coordinates,https://www.openstreetmap.org/node/3207880844
+16035,shop,Tea stall of Amal mondal,,,,,,Koyra,কয়রা,North Bedkashi,উত্তর বেদকাশী,22.304211,89.317378,coordinates,https://www.openstreetmap.org/node/6114040685
+16036,shop,Uttar Banishanta Bazar,,,,,,Dacope,দাকোপ,Banishanta,বানিশান্তা,22.504341,89.578673,coordinates,https://www.openstreetmap.org/node/6088508345
+16037,shop,Vabir dokan,,,,,Khulna,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.802746,89.533126,coordinates,https://www.openstreetmap.org/node/3207880802
+16038,shop,Vagba shako beside rahim store,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.469348,89.356077,coordinates,https://www.openstreetmap.org/node/6112891118
+16039,shop,"Walton Plaza Terokhada, Khulna","ওয়ালটন প্লাজা, তেরখাদা, খুলনা",,,,"Terokhada New Bus Stand, s opposite Side, Terokhada Khulna, খুলনা-তেরখাদা রোড, Terokhada, Terokhada, khulna",Terokhada,তেরখাদা,Terokhada,তেরখাদা,22.936472,89.666954,coordinates,https://www.openstreetmap.org/node/10050945428
+16040,shop,Zahid's Tea Stall,,,,,"Road 17, Khulna",,,,,22.801650,89.552787,coordinates,https://www.openstreetmap.org/way/655853166
+16041,shop,Zaman Enterprise জামান এন্টারপ্রাইজ,Zaman Enterprise জামান এন্টারপ্রাইজ,,,,Khulna,,,,,22.779121,89.570767,coordinates,https://www.openstreetmap.org/way/385532174
+16042,shop,জিকো ফিস,জিকো ফিস,,,,,,,,,22.807264,89.579594,coordinates,https://www.openstreetmap.org/node/6146757054
+16043,shop,ড্রীমল্যান্ড ফিস,ড্রীমল্যান্ড ফিস,,,,,,,,,22.807212,89.579614,coordinates,https://www.openstreetmap.org/node/6146773884
+16044,shop,বিছমিল্লাহ স্টোর,বিছমিল্লাহ স্টোর,,,,"Rupsha Ghat Rd, Khulna",,,,,22.807375,89.578159,coordinates,https://www.openstreetmap.org/node/6146717639
+16045,shop,মক্কা ফিস,মক্কা ফিস,,,,,,,,,22.807250,89.579437,coordinates,https://www.openstreetmap.org/node/6146768212
+16046,shop,মেঘনা ফিস,মেঘনা ফিস,,,,,,,,,22.807191,89.579737,coordinates,https://www.openstreetmap.org/node/6146777130
+16047,shop,যয়তুন শপিং প্লাজা,যয়তুন শপিং প্লাজা,,,,,Phultala,ফুলতলা,Fultola,ফুলতলা,22.974529,89.476056,coordinates,https://www.openstreetmap.org/node/5185771739
+16048,shop,রমজান টি স্টল,রমজান টি স্টল,,,,Launch Ghat Rupsha,,,,,22.807199,89.579905,coordinates,https://www.openstreetmap.org/node/6146726741
+16049,shop,লাবনী ফিস,লাবনী ফিস,,,,,,,,,22.807289,89.579445,coordinates,https://www.openstreetmap.org/node/6146770718
+16050,sports_centre,clab,,,,,,Dighalia,দিঘলিয়া,Senhati,সেনহাটি,22.874423,89.551807,coordinates,https://www.openstreetmap.org/node/5339419831
+16051,sports_centre,Mega Gym,,,,,,,,,,22.810388,89.561055,coordinates,https://www.openstreetmap.org/node/3753040132
+16052,sports_centre,Shoroar khan,,,,,,Dighalia,দিঘলিয়া,Senhati,সেনহাটি,22.876024,89.543209,coordinates,https://www.openstreetmap.org/way/545525694
+16053,sports_centre,শেখ রাসেল আন্তর্জাতিক টেনিস কমপ্লেক্স,শেখ রাসেল আন্তর্জাতিক টেনিস কমপ্লেক্স,,,,,,,,,22.814213,89.569689,coordinates,https://www.openstreetmap.org/way/745651781
+16054,theatre,Mukto Moncho,মুক্ত মঞ্চ,,,,Khulna,Batiaghata,বটিয়াঘাটা,Jolma,জলমা,22.801703,89.533786,coordinates,https://www.openstreetmap.org/way/310118093
+16055,toilets,baroi feri ghar public toilet,,,,,,Dacope,দাকোপ,,,22.582037,89.511256,coordinates,https://www.openstreetmap.org/node/6126763107
+16056,toilets,jonoshadharon toilet,,,,,,Dacope,দাকোপ,Pankhali,পানখালী,22.608575,89.476578,coordinates,https://www.openstreetmap.org/node/6126763165
+16057,toilets,Kalna Bazar Public Toilet,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.376538,89.278598,coordinates,https://www.openstreetmap.org/node/6126373099
+16058,workshop,Ator Ali Rice Mill,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.431122,89.343218,coordinates,https://www.openstreetmap.org/node/6111623877
+16059,workshop,Habibulla Rice Mill,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.380364,89.263946,coordinates,https://www.openstreetmap.org/node/6126373117
+16060,workshop,Khanis Halder's rice mill,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.380841,89.331060,coordinates,https://www.openstreetmap.org/node/6126372929
+16061,workshop,Mothbari Sudangshur Rice Mill,,,,,,Koyra,কয়রা,Moharajpur,মহারাজপুর,22.353525,89.320155,coordinates,https://www.openstreetmap.org/node/6126372926
+16062,workshop,vagba west para sana rice mill,,,,,,Koyra,কয়রা,Moheswaripur,মহেশ্বরীপুর,22.466757,89.350122,coordinates,https://www.openstreetmap.org/node/6111624198

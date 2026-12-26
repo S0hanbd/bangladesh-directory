@@ -1,0 +1,18 @@
+﻿source_id,category,name,bn_name,phone,upazila,upazila_bn,union_name,union_bn,lat,lon,match_method,source_url
+456,bus_terminal,Bus Station,,,Daulatpur,দৌলতপুর,Ramkrishnopur,রামকৃষ্ণপুর,24.049752,88.761979,coordinates,https://www.openstreetmap.org/way/1192245898
+457,bus_terminal,Grarage,,,Kushtia Sadar,কুষ্টিয়া সদর,Harinarayanpur,হরিনারায়নপুর,23.724483,89.147834,coordinates,https://www.openstreetmap.org/way/532464653
+458,bus_terminal,Kushtia Central Bus Terminal,,,Kushtia Sadar,কুষ্টিয়া সদর,,,23.890997,89.116800,coordinates,https://www.openstreetmap.org/node/4748459130
+459,bus_terminal,Mojompur Bus Terminal,,,Kushtia Sadar,কুষ্টিয়া সদর,,,23.907874,89.120640,coordinates,https://www.openstreetmap.org/way/531889372
+460,ferry_ghat,Kushtia,,,Kumarkhali,কুমারখালী,Shelaidah,শিলাইদহ,23.925983,89.224194,coordinates,https://www.openstreetmap.org/node/13011418054
+461,ferry_ghat,Pabna,,,Kumarkhali,কুমারখালী,Charsadipur,চরসাদীপুর,23.949114,89.226573,coordinates,https://www.openstreetmap.org/node/8486054145
+462,other,Mohishkundi Bus Stop,,,Daulatpur,দৌলতপুর,Ramkrishnopur,রামকৃষ্ণপুর,24.049658,88.761690,coordinates,https://www.openstreetmap.org/node/11042327121
+463,railway_station,Bheramara,ভেড়ামারা,,Bheramara,ভেড়ামারা,,,24.023205,88.991867,coordinates,https://www.openstreetmap.org/node/2571238290
+464,railway_station,Halsa,হালসা,,Mirpur,মিরপুর,Ambaria,আমবাড়ীয়া,23.815332,88.991767,coordinates,https://www.openstreetmap.org/node/6273912365
+465,railway_station,Jagati,জগতি,,Kushtia Sadar,কুষ্টিয়া সদর,Barkhada,বারখাদা,23.890680,89.098808,coordinates,https://www.openstreetmap.org/node/7537304277
+466,railway_station,Khoksha,খোকসা,,Khoksa,খোকসা,Shomospur,শোমসপুর,23.830885,89.302974,coordinates,https://www.openstreetmap.org/node/2571451237
+467,railway_station,Kumarkhali,কুমারখালী,,Kumarkhali,কুমারখালী,,,23.860576,89.241024,coordinates,https://www.openstreetmap.org/node/2571469118
+468,railway_station,Kushtia,কুষ্টিয়া,53058,Kushtia Sadar,কুষ্টিয়া সদর,,,23.902472,89.145561,coordinates,
+469,railway_station,Kushtia Court Station,কুষ্টিয়া কোর্ট স্টেশন,53065,Kushtia Sadar,কুষ্টিয়া সদর,,,23.907067,89.128287,coordinates,
+470,railway_station,Poradaha Junction,পোড়াদহ জংশন,,Mirpur,মিরপুর,Poradaha,পোড়াদহ,23.864680,89.032612,coordinates,https://www.openstreetmap.org/node/1675547046
+471,railway_station,চড়াইকোল,চড়াইকোল,,Kumarkhali,কুমারখালী,Nandolalpur,নন্দলালপুর,23.877724,89.204876,coordinates,https://www.openstreetmap.org/node/7537304278
+472,railway_station,মিরপুর,মিরপুর,,Mirpur,মিরপুর,,,23.941538,88.997014,coordinates,https://www.openstreetmap.org/node/7455839040
